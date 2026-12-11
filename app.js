@@ -23,8 +23,9 @@ async function loadSubtitles(videoId, lang){
 async function loadSlices(video){
   const [et, en] = await Promise.all(['et','en'].map(lang=>loadSubtitles(video.id, lang)));
   const total = Math.ceil(et.at(-1).e);
-  return Array.from({length:Math.ceil(total/sliceSeconds)}, (_,k)=>
-    ({video, subs:{et, en}, s:k*sliceSeconds, e:Math.min((k+1)*sliceSeconds, total)}));
+  const count = Math.max(1, Math.round(total/sliceSeconds));
+  return Array.from({length:count}, (_,k)=>
+    ({video, subs:{et, en}, s:k*sliceSeconds, e:k===count-1 ? total : (k+1)*sliceSeconds}));
 }
 
 function showError(err){
@@ -33,9 +34,10 @@ function showError(err){
 }
 
 const {sliceSeconds, channels, videos} = await load('config.json').then(res=>res.json()).catch(err=>{ showError(err); throw err; });
-const CARDS_AHEAD = 3, RETRY_MS = 5000;
+const CARDS_AHEAD = 3, RETRY_MS = 5000, SEEK_TIMEOUT_MS = 3000;
 const slices = [], cards = [];
-let nextVideo = 0, loading = false;
+const playable = [...videos], unseen = {};
+let queue = [], lastChannel = null, loading = false;
 
 const icon = (name, body) => `<svg class="${name}" viewBox="0 0 24 24" aria-hidden="true">${body}</svg>`;
 const langIcon = code => icon('cc', `<rect x="2" y="4" width="20" height="16" rx="3"/><text x="12" y="15.2" text-anchor="middle">${code}</text>`);
@@ -78,17 +80,39 @@ function appendCards(added){
   if (!player) makePlayer();
 }
 
+function shuffle(items){
+  const shuffled = [...items];
+  for (let i=shuffled.length-1; i>0; i--){
+    const j = Math.floor(Math.random()*(i+1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  return shuffled;
+}
+
+function nextVideo(){
+  if (!queue.length) queue = shuffle(playable);
+  const otherChannel = queue.findIndex(video=>video.channel!==lastChannel);
+  const [video] = queue.splice(Math.max(otherChannel, 0), 1);
+  lastChannel = video.channel;
+  return video;
+}
+
+async function nextSlice(video){
+  if (!unseen[video.id]?.length) unseen[video.id] = shuffle(await loadSlices(video));
+  return unseen[video.id].pop();
+}
+
 async function loadAhead(){
   if (loading) return;
   loading = true;
-  while (nextVideo<videos.length && slices.length-active <= CARDS_AHEAD){
+  while (playable.length && slices.length-active <= CARDS_AHEAD){
+    const video = nextVideo();
     try {
-      appendCards(await loadSlices(videos[nextVideo]));
-      nextVideo++;
+      appendCards([await nextSlice(video)]);
     } catch (err){
       console.error(err);
       if (!slices.length) showError(err);
-      if (err.retryable===false) nextVideo++;
+      if (err.retryable===false) playable.splice(playable.indexOf(video), 1);
       else await new Promise(done=>setTimeout(done, RETRY_MS));
     }
   }
@@ -123,11 +147,12 @@ function onState(state){
 
 function showActive(){
   const {s, video} = slices[active];
-  if (playerVideoId!==video.id){
-    playerVideoId = video.id;
-    player.loadVideoById(video.id, s);
-  }
-  restart();
+  if (playerVideoId===video.id) return restart();
+  playerVideoId = video.id;
+  seekTarget = s;
+  seekDeadline = Date.now()+SEEK_TIMEOUT_MS;
+  player.loadVideoById(video.id, s);
+  playActive();
 }
 
 function applySound(){
@@ -223,7 +248,7 @@ function seekWithinPart(t){
   if (!ready) return;
   const sl = slices[active];
   seekTarget = Math.max(sl.s, Math.min(sl.e-0.5, t));
-  seekDeadline = Date.now()+3000;
+  seekDeadline = Date.now()+SEEK_TIMEOUT_MS;
   player.seekTo(seekTarget, !dragging);
   showProgress(seekTarget);
 }
