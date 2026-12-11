@@ -7,8 +7,7 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1
 #feed{position:relative;isolation:isolate;background:#000;height:100dvh;overflow-y:auto;scroll-snap-type:y mandatory;scroll-behavior:smooth;scrollbar-width:none}
 .card,.screen{height:100dvh}
 .card{position:relative;z-index:1;scroll-snap-align:start;scroll-snap-stop:always}
-.screen{position:absolute;z-index:0;top:calc(var(--row,0) * 100dvh);left:0;right:0}
-.screen.waiting{z-index:-1}
+.screen{position:absolute;z-index:0;top:calc(var(--active,0) * 100dvh);left:0;right:0}
 .live .stage{background:none}
 .live .ph{visibility:hidden}
 .stage{position:relative;height:100%;container-type:size;display:flex;flex-direction:column;justify-content:flex-end;background:#000;overflow:hidden}

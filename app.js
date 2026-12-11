@@ -67,13 +67,15 @@ function cardHtml(sl, i){
 </section>`;
 }
 
+const screen = Object.assign(document.createElement('div'), {className:'screen', innerHTML:'<div class="stage"><div class="vid"></div></div>'});
+
 function appendCards(added){
-  if (!slices.length){ feed.className = ''; feed.replaceChildren(); }
+  if (!slices.length){ feed.className = ''; feed.replaceChildren(screen); }
   const first = slices.length;
   slices.push(...added);
   feed.insertAdjacentHTML('beforeend', added.map((sl,k)=>cardHtml(sl, first+k)).join(''));
   for (const card of [...feed.querySelectorAll('.card')].slice(first)){ cards.push(card); io.observe(card); }
-  assignSlots();
+  if (!player) makePlayer();
 }
 
 async function loadAhead(){
@@ -94,129 +96,43 @@ async function loadAhead(){
 }
 
 const PLAYING = 1, PAUSED = 2, BUFFERING = 3, ENDED = 0;
-const PLAYER_COUNT = 3;
-const slots = [];
+let player, playerVideoId, ready = false, hasPlayed = false;
 let active = 0, apiReady = false, soundOn = true, userPaused = false;
 const textAt = (cues, t) => { const c = cues.findLast(c=>c.s<=t); return c && t<c.e+0.4 ? c.text : ''; };
 
-const currentSlot = () => slots.find(slot=>slot.index===active);
-const isLive = i => cards[i].classList.contains('live');
-const setLive = (i, live) => cards[i].classList.toggle('live', live);
-const isNearStart = slot => Math.abs(slot.player.getCurrentTime()-slices[slot.index].s) < 1.5;
-
-function createSlot(index){
-  const screen = Object.assign(document.createElement('div'), {className:'screen', innerHTML:'<div class="stage"><div class="vid"></div></div>'});
-  const slot = {index, screen, player:null, videoId:null, ready:false, hasPlayed:false, unlocked:false, audible:false};
-  slots.push(slot);
-  feed.append(screen);
-  createPlayer(slot);
-}
-
-function createPlayer(slot, wait=5000){
-  const mount = document.createElement('div');
-  slot.screen.querySelector('.vid').replaceChildren(mount);
-  const {s, video} = slices[slot.index];
+function makePlayer(wait=5000){
+  if (!apiReady || !slices.length) return;
+  const slot = document.createElement('div');
+  screen.querySelector('.vid').replaceChildren(slot);
+  const {s, video} = slices[active];
   const vars = {start:Math.floor(s), playsinline:1, controls:0, disablekb:1, fs:0, rel:0, iv_load_policy:3, cc_load_policy:0};
   if (location.protocol.startsWith('http')) vars.origin = location.origin;
-  slot.videoId = video.id;
-  const created = slot.player = new YT.Player(mount, {videoId:video.id, playerVars:vars, events:{
-    onReady: () => { if (slot.player!==created) return; slot.ready = true; startSlot(slot); },
-    onStateChange: e => { if (slot.player===created) onState(slot, e.data); },
-    onAutoplayBlocked: () => { if (slot.player===created && slot.index===active) recoverSound(); }
+  playerVideoId = video.id;
+  const created = player = new YT.Player(slot, {videoId:video.id, playerVars:vars, events:{
+    onReady: () => { if (player!==created) return; ready = true; showActive(); },
+    onStateChange: e => { if (player===created) onState(e.data); },
+    onAutoplayBlocked: () => { if (player===created) playMuted(); }
   }});
-  setTimeout(() => { if (slot.player===created && !slot.ready) createPlayer(slot, wait*2); }, wait);
+  setTimeout(() => { if (player===created && !ready) makePlayer(wait*2); }, wait);
 }
 
-function assignSlots(){
-  if (!apiReady) return;
-  const wanted = [active, active+1, active-1].filter(i=>slices[i]);
-  for (const i of wanted){
-    if (slots.some(slot=>slot.index===i)) continue;
-    const spare = slots.find(slot=>!wanted.includes(slot.index));
-    if (spare) moveSlot(spare, i);
-    else if (slots.length<PLAYER_COUNT) createSlot(i);
-  }
-  placeScreens();
-}
-
-function moveSlot(slot, i){
-  setLive(slot.index, false);
-  slot.index = i;
-  if (slot.ready && i!==active) preload(slot);
-}
-
-// iOS does not load muted video off screen, so a neighbor waits hidden behind the active screen until it is live.
-function placeScreens(){
-  for (const {index, screen} of slots){
-    const waiting = index!==active && !isLive(index);
-    screen.classList.toggle('waiting', waiting);
-    screen.style.setProperty('--row', waiting ? active : index);
-  }
-}
-
-function startSlot(slot){ slot.index===active ? showActive() : preload(slot); }
-
-function seekSlot(slot, t){
-  const {video} = slices[slot.index];
-  if (slot.videoId===video.id) return slot.player.seekTo(t, !dragging);
-  slot.videoId = video.id;
-  slot.player.loadVideoById(video.id, t);
-}
-
-function preload(slot){
-  slot.player.mute();
-  seekSlot(slot, slices[slot.index].s);
-  slot.player.playVideo();
-}
-
-function holdPreloaded(slot){
-  if (slot.player.getPlayerState()!==PLAYING) return;
-  if (!isLive(slot.index) && !isNearStart(slot)) return;
-  slot.player.pauseVideo();
-  setLive(slot.index, true);
-  placeScreens();
-}
-
-function unlockNeighbors(){
-  for (const slot of slots){
-    if (!slot.ready || slot.unlocked || slot.index===active) continue;
-    slot.unlocked = true;
-    slot.player.unMute();
-    slot.player.mute();
-    slot.player.playVideo();
-  }
-}
-
-function recoverSound(){
-  const blocked = currentSlot();
-  blocked.audible = false;
-  const audible = slots.find(slot=>slot.audible);
-  if (!soundOn || !audible) return playMuted();
-  for (const slot of [blocked, audible]) setLive(slot.index, false);
-  [blocked.index, audible.index] = [audible.index, blocked.index];
-  placeScreens();
-  preload(blocked);
-  showActive();
-}
-
-function onState(slot, state){
-  if (state===PLAYING) slot.hasPlayed = true;
-  if (slot.index!==active) return;
+function onState(state){
   if (state===ENDED) restart();
-  if (state===PLAYING) setPaused(false);
+  if (state===PLAYING){ hasPlayed = true; setPaused(false); }
 }
 
 function showActive(){
-  const slot = currentSlot();
-  if (!slot?.ready) return;
-  if (slot.videoId===slices[active].video.id && isNearStart(slot)) playActive();
-  else restart();
+  const {s, video} = slices[active];
+  if (playerVideoId!==video.id){
+    playerVideoId = video.id;
+    player.loadVideoById(video.id, s);
+  }
+  restart();
 }
 
 function applySound(){
   document.body.classList.toggle('muted', !soundOn);
-  const slot = currentSlot();
-  if (slot?.ready) soundOn ? slot.player.unMute() : slot.player.mute();
+  if (ready) soundOn ? player.unMute() : player.mute();
 }
 
 function setPaused(paused){
@@ -227,35 +143,30 @@ function setPaused(paused){
 function playMuted(){
   soundOn = false;
   applySound();
-  currentSlot().player.playVideo();
+  player.playVideo();
 }
 
-function isStalled({player, hasPlayed}){
-  const state = player.getPlayerState();
-  return hasPlayed ? state===PAUSED : ![PLAYING,BUFFERING].includes(state);
-}
+const isStalled = state => hasPlayed ? state===PAUSED : ![PLAYING,BUFFERING].includes(state);
 
 let watchdog;
 function playActive(){
-  const slot = currentSlot();
-  if (!slot?.ready) return;
+  if (!ready) return;
   setPaused(false);
   applySound();
-  slot.player.playVideo();
+  player.playVideo();
   clearTimeout(watchdog);
   watchdog = setTimeout(()=>{
-    if (!userPaused && soundOn && isStalled(slot)) recoverSound();
+    if (!userPaused && soundOn && isStalled(player.getPlayerState())) playMuted();
   },1500);
 }
 
 function restart(){ seekWithinPart(slices[active].s); playActive(); }
 
 function togglePlay(){
-  const slot = currentSlot();
-  if (!slot?.ready) return;
+  if (!ready) return;
   if (userPaused) return playActive();
   setPaused(true);
-  slot.player.pauseVideo();
+  player.pauseVideo();
 }
 
 function enableSound(){
@@ -276,7 +187,7 @@ function toggleLanguage(lang){
 }
 
 function clearCard(i){
-  cards[i].classList.remove('paused');
+  cards[i].classList.remove('live', 'paused');
   for (const lang of ['et','en']) document.getElementById(lang+i).textContent = '';
   const bar = document.getElementById('g'+i);
   bar.value = 0;
@@ -284,19 +195,17 @@ function clearCard(i){
 }
 
 function activate(i){
-  const left = currentSlot();
-  if (left?.ready) isLive(active) ? left.player.pauseVideo() : preload(left);
   clearCard(active);
   clearTimeout(watchdog);
   active = i; seekTarget = null; dragging = false;
   setPaused(false);
   setCaptionsOpen(false);
-  assignSlots();
+  feed.style.setProperty('--active', i);
   loadAhead();
-  showActive();
+  if (ready) showActive();
 }
 
-window.onYouTubeIframeAPIReady = () => { apiReady = true; assignSlots(); };
+window.onYouTubeIframeAPIReady = () => { apiReady = true; makePlayer(); };
 
 const io = new IntersectionObserver(es=>{
   for (const e of es) if (e.isIntersecting && +e.target.dataset.i!==active) activate(+e.target.dataset.i);
@@ -311,12 +220,11 @@ function showProgress(t){
 }
 
 function seekWithinPart(t){
-  const slot = currentSlot();
-  if (!slot?.ready) return;
+  if (!ready) return;
   const sl = slices[active];
   seekTarget = Math.max(sl.s, Math.min(sl.e-0.5, t));
   seekDeadline = Date.now()+3000;
-  seekSlot(slot, seekTarget);
+  player.seekTo(seekTarget, !dragging);
   showProgress(seekTarget);
 }
 
@@ -329,15 +237,11 @@ for (const type of ['pointerup','pointercancel']) document.addEventListener(type
 feed.addEventListener('input', ev=>seekWithinPart(slices[active].s + +ev.target.value));
 
 setInterval(()=>{
-  for (const slot of slots) if (slot.ready && slot.index!==active) holdPreloaded(slot);
-  const slot = currentSlot();
-  if (!slot?.ready) return;
-  const {player} = slot;
+  if (!ready) return;
   const sl = slices[active], now = player.getCurrentTime(), playing = player.getPlayerState()===PLAYING;
   if (!dragging && (Math.abs(now-seekTarget)<1 || Date.now()>seekDeadline)) seekTarget = null;
   const t = seekTarget ?? now;
-  if (seekTarget===null && playing) t >= sl.e ? restart() : setLive(active, true);
-  if (playing && soundOn && !player.isMuted()) slot.audible = true;
+  if (seekTarget===null && playing) t >= sl.e ? restart() : cards[active].classList.add('live');
   if (!dragging) showProgress(t);
   for (const [lang, cues] of Object.entries(sl.subs)){
     const el = document.getElementById(lang+active), text = textAt(cues, t);
@@ -350,7 +254,6 @@ feed.addEventListener('click', ev=>{
     if (!userPaused) togglePlay();
     return;
   }
-  unlockNeighbors();
   const justUnmuted = enableSound();
   const language = ev.target.closest('.lang');
   if (language) toggleLanguage(language.dataset.lang);
@@ -368,7 +271,7 @@ document.addEventListener('keydown', ev=>{
   ev.preventDefault();
   const justUnmuted = enableSound();
   if (step) cards[active+step]?.scrollIntoView();
-  else if (jump) seekWithinPart((seekTarget ?? currentSlot()?.player.getCurrentTime?.() ?? 0) + jump);
+  else if (jump) seekWithinPart((seekTarget ?? (ready ? player.getCurrentTime() : 0)) + jump);
   else if (!justUnmuted && !ev.repeat) togglePlay();
 });
 
