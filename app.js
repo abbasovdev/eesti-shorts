@@ -12,7 +12,7 @@ const parseSrt = (path, srt) => srt.replace(/\r/g,'').trim().split(/\n\s*\n/).ma
   if (timing<0) throw Object.assign(new Error(`${path}: no timing line in "${block.trim()}"`), {retryable:false});
   const [start,end] = lines[timing].split('-->');
   const text = lines.slice(timing+1).join(' ').replace(/^>>\s*/,'– ').replace(/\s>>\s*/g,' – ');
-  return {s:toSec(start), e:toSec(end), text};
+  return {s:toSec(start), e:toSec(end), words:text.split(/\s+/).filter(Boolean), pairs:[]};
 });
 
 async function loadSubtitles(videoId, lang){
@@ -20,8 +20,18 @@ async function loadSubtitles(videoId, lang){
   return parseSrt(path, await (await load(path)).text());
 }
 
+async function loadWordPairs(videoId){
+  try {
+    return await (await load(`subtitles/${videoId}/words.json`)).json();
+  } catch (err){
+    if (err.retryable!==false) throw err;
+    return [];
+  }
+}
+
 async function loadSlices(video){
-  const [et, en] = await Promise.all(['et','en'].map(lang=>loadSubtitles(video.id, lang)));
+  const [et, en, pairs] = await Promise.all([loadSubtitles(video.id, 'et'), loadSubtitles(video.id, 'en'), loadWordPairs(video.id)]);
+  et.forEach((cue, i)=>{ cue.pairs = pairs[i] ?? []; });
   const total = Math.ceil(et.at(-1).e);
   const count = Math.max(1, Math.round(total/sliceSeconds));
   return Array.from({length:count}, (_,k)=>
@@ -121,8 +131,8 @@ async function loadAhead(){
 
 const PLAYING = 1, PAUSED = 2, BUFFERING = 3, ENDED = 0;
 let player, playerVideoId, ready = false, hasPlayed = false;
-let active = 0, apiReady = false, soundOn = true, userPaused = false;
-const textAt = (cues, t) => { const c = cues.findLast(c=>c.s<=t); return c && t<c.e+0.4 ? c.text : ''; };
+let active = 0, apiReady = false, soundOn = true, userPaused = false, captionFrozen = false;
+const cueAt = (cues, t) => { const c = cues.findLast(c=>c.s<=t); return c && t<c.e+0.4 ? c : null; };
 
 function makePlayer(wait=5000){
   if (!apiReady || !slices.length) return;
@@ -160,7 +170,36 @@ function applySound(){
   if (ready) soundOn ? player.unMute() : player.mute();
 }
 
+function showCue(el, cue){
+  if (el.cue===cue) return;
+  el.cue = cue;
+  const words = (cue?.words ?? []).map((word, i)=>{
+    const span = Object.assign(document.createElement('span'), {className:'word', textContent:word});
+    span.dataset.i = i;
+    return span;
+  });
+  el.replaceChildren(...words.flatMap((span, i)=>i ? [' ', span] : [span]));
+}
+
+function highlightWord(word){
+  const et = word.closest('.et'), en = et.closest('.stage').querySelector('.en'), i = +word.dataset.i;
+  const pairs = et.cue.pairs.filter(([first, last])=>first<=i && i<=last);
+  const inRange = (el, from, to) => [...el.querySelectorAll('.word')].slice(from, to+1);
+  clearHighlight();
+  for (const span of [word, ...pairs.flatMap(([a,b,c,d])=>[...inRange(et,a,b), ...inRange(en,c,d)])]) span.classList.add('on');
+}
+
+function clearHighlight(){
+  document.querySelectorAll('.word.on').forEach(span=>span.classList.remove('on'));
+}
+
+function unfreezeCaption(){
+  captionFrozen = false;
+  clearHighlight();
+}
+
 function setPaused(paused){
+  if (!paused) unfreezeCaption();
   userPaused = paused;
   cards[active].classList.toggle('paused', paused);
 }
@@ -213,7 +252,7 @@ function toggleLanguage(lang){
 
 function clearCard(i){
   cards[i].classList.remove('live', 'paused');
-  for (const lang of ['et','en']) document.getElementById(lang+i).textContent = '';
+  for (const lang of ['et','en']) showCue(document.getElementById(lang+i), null);
   const bar = document.getElementById('g'+i);
   bar.value = 0;
   bar.style.removeProperty('--p');
@@ -247,6 +286,7 @@ function showProgress(t){
 function seekWithinPart(t){
   if (!ready) return;
   const sl = slices[active];
+  unfreezeCaption();
   seekTarget = Math.max(sl.s, Math.min(sl.e-0.5, t));
   seekDeadline = Date.now()+SEEK_TIMEOUT_MS;
   player.seekTo(seekTarget, !dragging);
@@ -268,9 +308,8 @@ setInterval(()=>{
   const t = seekTarget ?? now;
   if (seekTarget===null && playing) t >= sl.e ? restart() : cards[active].classList.add('live');
   if (!dragging) showProgress(t);
-  for (const [lang, cues] of Object.entries(sl.subs)){
-    const el = document.getElementById(lang+active), text = textAt(cues, t);
-    if (el.textContent !== text) el.textContent = text;
+  if (!captionFrozen) for (const [lang, cues] of Object.entries(sl.subs)){
+    showCue(document.getElementById(lang+active), cueAt(cues, t));
   }
 },150);
 
@@ -284,7 +323,19 @@ feed.addEventListener('click', ev=>{
   if (language) toggleLanguage(language.dataset.lang);
   else if (ev.target.closest('.captionsToggle')) setCaptionsOpen(!captionsOpen());
   else if (captionsOpen()) setCaptionsOpen(false);
+  else if (ev.target.matches('.et .word')){
+    if (!userPaused && !justUnmuted) togglePlay();
+    highlightWord(ev.target);
+    captionFrozen = userPaused;
+  }
   else if (ev.target.classList.contains('tap') && !justUnmuted) togglePlay();
+});
+
+feed.addEventListener('pointerover', ev=>{
+  if (ev.pointerType==='mouse' && ev.target.matches('.et .word')) highlightWord(ev.target);
+});
+feed.addEventListener('pointerout', ev=>{
+  if (!userPaused && ev.target.matches('.et .word')) clearHighlight();
 });
 
 document.addEventListener('keydown', ev=>{

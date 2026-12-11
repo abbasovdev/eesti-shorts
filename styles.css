@@ -41,6 +41,10 @@ svg .solid{fill:currentColor}
 .sub:empty{visibility:hidden}
 .en{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));color:var(--en);font-size:clamp(16px,2.6dvh,26px);font-weight:600}
 .et{order:1;margin-bottom:8px;color:var(--et);font-size:clamp(20px,3.8dvh,38px);font-weight:800}
+.et{pointer-events:auto}
+.et .word{cursor:pointer;padding:.2em 0;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+.word.on{border-radius:.25em;background:var(--en);color:#000;box-shadow:0 0 0 .06em var(--en)}
+.et .word.on{padding:0}
 .hideEn .en,.hideEt .et{display:none}
 .seek{--h:4px;--thumb:0;--fill:calc(var(--p,0) * (100% - 16px) + 8px);order:3;width:100%;height:24px;margin:0 0 var(--safe-bottom);background:none;appearance:none;-webkit-appearance:none;outline:none;cursor:pointer;touch-action:none}
 .seek:hover,.seek:active,.seek:focus-visible{--h:6px;--thumb:1}
