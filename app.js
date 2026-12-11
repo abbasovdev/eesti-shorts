@@ -46,19 +46,17 @@ function cardHtml(sl, i){
   const {channel} = sl.video;
   return `
 <section class="card" data-i="${i}">
-  <div class="bar">
-    <a class="act" href="https://www.youtube.com/channel/${channel.id}?sub_confirmation=1" target="_blank" rel="noopener" aria-label="Subscribe to ${channel.handle} on YouTube"><img class="logo" src="${channel.logo}" onerror="this.onerror=null;this.src='${channel.logoFallback}'" alt=""><span class="handle">${channel.handle}</span></a>
-  </div>
   <div class="stage">
     <div class="sub en" id="en${i}"></div>
     <div class="vid"><div class="ph">Loading video…</div><div class="tap"></div></div>
     <div class="soundHint">🔇 Tap for sound</div>
     <input class="seek" id="g${i}" type="range" min="0" max="${sl.e-sl.s-0.5}" step="0.1" value="0" aria-label="Seek">
     <div class="sub et" id="et${i}"></div>
-  </div>
-  <div class="bar end">
-    <button class="act" data-lang="En" aria-label="English subtitles" aria-pressed="${pressed('En')}"><span class="round">${langIcon('EN')}</span></button>
-    <button class="act" data-lang="Et" aria-label="Estonian subtitles" aria-pressed="${pressed('Et')}"><span class="round">${langIcon('ET')}</span></button>
+    <div class="controls">
+      <a class="channel" href="https://www.youtube.com/channel/${channel.id}?sub_confirmation=1" target="_blank" rel="noopener" aria-label="Subscribe to ${channel.handle} on YouTube"><img class="logo" src="${channel.logo}" onerror="this.onerror=null;this.src='${channel.logoFallback}'" alt=""><span class="handle">${channel.handle}</span><span class="subscribe">Subscribe</span></a>
+      <button class="lang" data-lang="En" aria-label="English subtitles" aria-pressed="${pressed('En')}"><span class="round">${langIcon('EN')}</span></button>
+      <button class="lang" data-lang="Et" aria-label="Estonian subtitles" aria-pressed="${pressed('Et')}"><span class="round">${langIcon('ET')}</span></button>
+    </div>
   </div>
 </section>`;
 }
