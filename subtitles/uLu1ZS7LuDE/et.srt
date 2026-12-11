@@ -1,0 +1,7555 @@
+1
+00:00:01,309 --> 00:00:02,120
+[muusika]
+
+2
+00:00:02,120 --> 00:00:05,399
+Bus bu busino
+
+3
+00:00:07,799 --> 00:00:10,400
+busino [muusika]
+
+4
+00:00:10,400 --> 00:00:13,100
+bus bu busino.
+
+5
+00:00:13,100 --> 00:00:15,120
+[muusika]
+
+6
+00:00:15,480 --> 00:00:17,080
+Kasino
+
+7
+00:00:17,080 --> 00:00:20,080
+>> busino
+
+8
+00:00:20,960 --> 00:00:22,980
+[muusika]
+
+9
+00:00:23,359 --> 00:00:25,279
+>> Eesti
+
+10
+00:00:25,279 --> 00:00:26,199
+esu
+
+11
+00:00:26,199 --> 00:00:28,119
+>> saadet toetab
+
+12
+00:00:28,119 --> 00:00:30,039
+Casiino. Tere head Eesti vaatajad ja
+
+13
+00:00:30,039 --> 00:00:31,880
+kuulajad. Tere Aleksander Popov.
+
+14
+00:00:31,880 --> 00:00:33,000
+>> Tere
+
+15
+00:00:33,000 --> 00:00:34,480
+>> Aleksander. Ilma eeta.
+
+16
+00:00:34,480 --> 00:00:36,520
+>> Ilma eeta lõpus. Jah.
+
+17
+00:00:36,520 --> 00:00:39,239
+Aleksandr, meeste terviseku on meil
+
+18
+00:00:39,239 --> 00:00:40,840
+praegu käimas ja sina oled kuidagi
+
+19
+00:00:40,840 --> 00:00:43,879
+saanud selle eestkõnelejaks, [naer]
+
+20
+00:00:43,879 --> 00:00:45,320
+et mis värk on?
+
+21
+00:00:45,320 --> 00:00:47,920
+>> Ee ega ma ei ma ei tea, kuidas see nagu
+
+22
+00:00:47,920 --> 00:00:49,719
+niimoodi läks, et et ma tean, et ma
+
+23
+00:00:49,719 --> 00:00:53,680
+eelmine aasta tegin koostööd pikema
+
+24
+00:00:53,680 --> 00:00:55,600
+sõpruse päevaga,
+
+25
+00:00:55,600 --> 00:00:58,519
+mis on selline ettevõtja Rain Vääna vee
+
+26
+00:00:58,519 --> 00:01:00,559
+eest veetav. See olees mõttes väga äge
+
+27
+00:01:00,559 --> 00:01:02,559
+projekt, kus põhimõtteliselt ta alustab
+
+28
+00:01:02,559 --> 00:01:06,119
+sama sõpruskonnast ja kutsub üles mehi
+
+29
+00:01:06,119 --> 00:01:08,920
+arsti juurde minema. M et nagu noh autol
+
+30
+00:01:08,920 --> 00:01:12,080
+me teatavasti need, kes on autojuhid ee
+
+31
+00:01:12,080 --> 00:01:13,240
+kui öeld automaaniks, peab ikka
+
+32
+00:01:13,240 --> 00:01:15,159
+tehnoülevaatuses käima ja tead vahetad
+
+33
+00:01:15,159 --> 00:01:17,960
+rehvegi vahepeal, aga oma tervise peale
+
+34
+00:01:17,960 --> 00:01:19,439
+ma võib-olla alati nii palju ei mõtle ja
+
+35
+00:01:19,439 --> 00:01:21,560
+ja ma arvan, et mulle kuidagi see see
+
+36
+00:01:21,560 --> 00:01:25,119
+ühesõnaga see meie ühine olelemine ja
+
+37
+00:01:25,119 --> 00:01:27,600
+läbikäimine sai alguse sellest, et ma
+
+38
+00:01:27,600 --> 00:01:30,640
+eelmine aasta kirjutasin ühe väikse
+
+39
+00:01:30,640 --> 00:01:34,399
+standup tunni ee meeste füüsilisest ja
+
+40
+00:01:34,399 --> 00:01:36,399
+vaimsest tervisest ja siis ta kuidagi
+
+41
+00:01:36,399 --> 00:01:38,040
+sealt niimoodi see pall veerama hakkas.
+
+42
+00:01:38,040 --> 00:01:39,520
+>> Mhm. No millal sa viimati arsti juures
+
+43
+00:01:39,520 --> 00:01:40,159
+käisid?
+
+44
+00:01:40,159 --> 00:01:43,399
+>> Ee mina käisin viimati arsti juures ee
+
+45
+00:01:43,399 --> 00:01:46,200
+eelmise aasta novembris.
+
+46
+00:01:46,200 --> 00:01:47,399
+>> Aasta tagasi. Aa no see ongi nagu
+
+47
+00:01:47,399 --> 00:01:49,399
+tehnoülevatus siis iga aasta onju. Just
+
+48
+00:01:49,399 --> 00:01:49,759
+>> jah.
+
+49
+00:01:49,759 --> 00:01:51,479
+>> Ee vanematel mudelitel peab käima iga
+
+50
+00:01:51,479 --> 00:01:53,439
+aasta. Kui on väga uus asi, siis ei pea
+
+51
+00:01:53,439 --> 00:01:54,680
+iga aasta minema, onju.
+
+52
+00:01:54,680 --> 00:01:56,000
+>> Kuigi vist ma olen aru saanud, et nagu
+
+53
+00:01:56,000 --> 00:01:57,399
+väikeste lastega kohati võib juhtuda
+
+54
+00:01:57,399 --> 00:01:59,439
+seda, et et sa natuke nii-öelda
+
+55
+00:01:59,439 --> 00:02:01,200
+vanemlikus paanikas võib-olla satud
+
+56
+00:02:01,200 --> 00:02:02,920
+tihemini, aga siis tõmbab nivo paika.
+
+57
+00:02:02,920 --> 00:02:03,360
+Jah.
+
+58
+00:02:03,360 --> 00:02:07,240
+>> Jah. Aga räägi siis. oled sa kuidagi
+
+59
+00:02:07,240 --> 00:02:10,200
+heidelnud enda vaimse füüsilise
+
+60
+00:02:10,200 --> 00:02:12,120
+tervisega?
+
+61
+00:02:12,120 --> 00:02:12,200
+No
+
+62
+00:02:12,200 --> 00:02:14,879
+>> minu jaoks ee siuke füüsilise tervise
+
+63
+00:02:14,879 --> 00:02:16,440
+ehitlus on vist nagu terve elu käinud,
+
+64
+00:02:16,440 --> 00:02:19,840
+et ee kaalud kaal mul nagu Joojo nagu
+
+65
+00:02:19,840 --> 00:02:22,040
+hea sõber ütleb, et et käib kogu aeg
+
+66
+00:02:22,040 --> 00:02:24,480
+üles alla. Ee
+
+67
+00:02:24,480 --> 00:02:26,440
+vaimse tervise
+
+68
+00:02:26,440 --> 00:02:28,160
+heitluste peale hakkasin ma tõsisemalt
+
+69
+00:02:28,160 --> 00:02:30,040
+mõtlema peale seda, kui füüsiline tervis
+
+70
+00:02:30,040 --> 00:02:32,519
+alla andis. et ee et ma olen nagu
+
+71
+00:02:32,519 --> 00:02:35,120
+kuidagi viimeste aastate jooksul
+
+72
+00:02:35,120 --> 00:02:36,400
+hakanud rohkem mõtlema selle peale, mis
+
+73
+00:02:36,400 --> 00:02:38,440
+vanad kreeklased ütlesid, et terves
+
+74
+00:02:38,440 --> 00:02:40,599
+kehast terve vaim. Et isiklikust
+
+75
+00:02:40,599 --> 00:02:43,280
+kogemust julgen öelda küll, et kui kui
+
+76
+00:02:43,280 --> 00:02:46,000
+keha ei jõua, siis ei saa vaim ka nagu
+
+77
+00:02:46,000 --> 00:02:48,200
+välja vedada, sest keha on katki. Ja
+
+78
+00:02:48,200 --> 00:02:50,319
+vastupidi samamoodi, et kui kui vaim ei
+
+79
+00:02:50,319 --> 00:02:53,360
+ole nagu terav ja ei ole sinuga kaasas,
+
+80
+00:02:53,360 --> 00:02:55,120
+siis sellest kehatreenimisest on nagu
+
+81
+00:02:55,120 --> 00:02:57,720
+vähe kasul sellepärast, et see vaim ei
+
+82
+00:02:57,720 --> 00:02:59,959
+näe nagu tal mingit kasutust. et minu
+
+83
+00:02:59,959 --> 00:03:04,239
+jaoks ee pikk selline
+
+84
+00:03:04,239 --> 00:03:07,040
+tervisega võitlemine vist päädis ee
+
+85
+00:03:07,040 --> 00:03:10,200
+ütleme omamoodi sellega, et 2022
+
+86
+00:03:10,200 --> 00:03:14,640
+sügis sattusin ee kardioloogia emosse.
+
+87
+00:03:14,640 --> 00:03:17,920
+Võiks öelda top kolm ei soovita, ei ole
+
+88
+00:03:17,920 --> 00:03:19,319
+nagu päris see koht, kus nagu iga päev
+
+89
+00:03:19,319 --> 00:03:23,280
+tahaks üles ärgata. et mul oli süda oli
+
+90
+00:03:23,280 --> 00:03:25,159
+rütmist väljas ja selgus, et mul oli
+
+91
+00:03:25,159 --> 00:03:27,680
+mõnda aega selline huvitav olukord, kus
+
+92
+00:03:27,680 --> 00:03:29,560
+üks südamepool
+
+93
+00:03:29,560 --> 00:03:31,720
+lõi hästi aeglaselt ja teisel oli
+
+94
+00:03:31,720 --> 00:03:34,120
+rämmar, et ee selline need kaks ei
+
+95
+00:03:34,120 --> 00:03:36,680
+saanud omavahel läbi ja mu keha oli
+
+96
+00:03:36,680 --> 00:03:39,640
+hakanud tasapisi ennast otses mõttes
+
+97
+00:03:39,640 --> 00:03:41,200
+välja lülitama sellepärast, et ta
+
+98
+00:03:41,200 --> 00:03:43,439
+lihtsalt ei suutnud ennast välja vedada.
+
+99
+00:03:43,439 --> 00:03:46,000
+Verevarustusele häiritud. Mina muidugi
+
+100
+00:03:46,000 --> 00:03:49,439
+sellise klassikalise mehena aastaid
+
+101
+00:03:49,439 --> 00:03:52,319
+ignoreerisin kõiki põlevaid tulukesi, et
+
+102
+00:03:52,319 --> 00:03:54,480
+noh autojuhid mõned teevad seda ka. Ma
+
+103
+00:03:54,480 --> 00:03:57,079
+olen kuulnud, et kui mootorituli mõnda
+
+104
+00:03:57,079 --> 00:03:58,680
+aega põleb, siis noh loodad, et äkki
+
+105
+00:03:58,680 --> 00:04:00,599
+veel veab välja, aga lõpuks lähed ikka
+
+106
+00:04:00,599 --> 00:04:04,200
+ülevaatusele ja mina pingutasin üle
+
+107
+00:04:04,200 --> 00:04:05,599
+sellega. Mina ei läinud õigel ajal
+
+108
+00:04:05,599 --> 00:04:10,519
+ülevaatusele ja lõpuks helistasin e
+
+109
+00:04:10,519 --> 00:04:12,720
+sellisel numbril nagu 112 ja ütlesin, et
+
+110
+00:04:12,720 --> 00:04:15,640
+mul on abi vaja, sest et ee ma ei saa
+
+111
+00:04:15,640 --> 00:04:17,600
+korralikult hingata. No seda nad kuulsid
+
+112
+00:04:17,600 --> 00:04:20,359
+ise ka. Ma kõlasin suht ee tähesõedade
+
+113
+00:04:20,359 --> 00:04:24,199
+pahalasena seal ilma lisaventilaatorita.
+
+114
+00:04:24,199 --> 00:04:28,680
+Ja siis kui mul see süda nii-öelda rütmi
+
+115
+00:04:28,680 --> 00:04:31,639
+saadi selline Jason Statemil on selle
+
+116
+00:04:31,639 --> 00:04:33,320
+legendaarne film nagu Crank, et ma küll
+
+117
+00:04:33,320 --> 00:04:34,600
+ei pidanud iseendale juhtmeid külge
+
+118
+00:04:34,600 --> 00:04:36,320
+panema, et selle tegid arstid minu eest,
+
+119
+00:04:36,320 --> 00:04:41,000
+aga aga mul jah löödi rütm vooluga paika
+
+120
+00:04:41,000 --> 00:04:41,759
+tagasi,
+
+121
+00:04:41,759 --> 00:04:43,520
+>> et saidki need kaks seda külge, et
+
+122
+00:04:43,520 --> 00:04:45,000
+lihtsalt said surtsu ja
+
+123
+00:04:45,000 --> 00:04:47,800
+>> jah pandi narkoosi alla ja anti surakat
+
+124
+00:04:47,800 --> 00:04:48,560
+ja
+
+125
+00:04:48,560 --> 00:04:51,120
+>> tõmmati nivoo paika ja siis öeldi, et
+
+126
+00:04:51,120 --> 00:04:54,000
+nüüd on [ohked][ahhetused]
+
+127
+00:04:54,000 --> 00:04:58,400
+ee jätku jätkukuurid ee ravimitega, et
+
+128
+00:04:58,400 --> 00:04:59,880
+nüüd ma nagu naeran, et kui ma mulle
+
+129
+00:04:59,880 --> 00:05:02,160
+noore mehena kõik ütlesid, et ära võta
+
+130
+00:05:02,160 --> 00:05:05,240
+tabletti, tablett on halb, siis nüüd
+
+131
+00:05:05,240 --> 00:05:07,080
+mulle öeldakse, et vaata, et sa tabletti
+
+132
+00:05:07,080 --> 00:05:09,880
+võtmata ei jäta, sest muidu on halb.
+
+133
+00:05:09,880 --> 00:05:14,240
+>> Ja sellele järgnes selline
+
+134
+00:05:14,240 --> 00:05:18,319
+üheksa kuud ee iseendaga olemist,
+
+135
+00:05:18,319 --> 00:05:20,160
+milleks ma teps mitte valmis ei olnud.
+
+136
+00:05:20,160 --> 00:05:25,520
+Oupärast, et ee enne seda ma kasutasin
+
+137
+00:05:25,520 --> 00:05:28,319
+sotsiaalseid lubrikante ee poes kergelt
+
+138
+00:05:28,319 --> 00:05:32,120
+kättesaadavaid erinevaid toredaid jooke
+
+139
+00:05:32,120 --> 00:05:34,199
+ja
+
+140
+00:05:34,199 --> 00:05:36,199
+üritasin nendega oma oma tumedaid
+
+141
+00:05:36,199 --> 00:05:41,319
+mõtteid ee kuidagi ära uuda. Eem ei
+
+142
+00:05:41,319 --> 00:05:42,919
+tulnud välja. Nad ei lähe mitte kuskile.
+
+143
+00:05:42,919 --> 00:05:45,319
+Nad jäävad sul ajusagaratesse tallele
+
+144
+00:05:45,319 --> 00:05:47,880
+ootama seda võimalust, et tulla sinuga
+
+145
+00:05:47,880 --> 00:05:49,560
+rääkima. Ja nii na mu ka rääkisid seal
+
+146
+00:05:49,560 --> 00:05:55,960
+üheksa kuud kuni ee juulis 2023 ee käis
+
+147
+00:05:55,960 --> 00:06:00,199
+väike krõks ära ja ma olin
+
+148
+00:06:00,199 --> 00:06:02,000
+põhimõtteliselt veendunud, et mulle
+
+149
+00:06:02,000 --> 00:06:04,800
+sellest pullist niimoodi elu aitab. Aga
+
+150
+00:06:04,800 --> 00:06:08,120
+siis ee niimoodi mm
+
+151
+00:06:08,120 --> 00:06:09,680
+ma ei teagi, oskas muud kirjeldada. Ma
+
+152
+00:06:09,680 --> 00:06:11,520
+ei suutnud välja mõelda, mis oleks see
+
+153
+00:06:11,520 --> 00:06:14,400
+kõige lihtsam lahendus ee lõpule teha,
+
+154
+00:06:14,400 --> 00:06:18,560
+et et ma oma tunnis miks ma jäin, viskan
+
+155
+00:06:18,560 --> 00:06:20,240
+selle üle seda musta nalja, et mul oli
+
+156
+00:06:20,240 --> 00:06:23,599
+selline kaks mõtet, et kas see vesi või
+
+157
+00:06:23,599 --> 00:06:25,919
+raudtee. Veega on muidugi see, et kui sa
+
+158
+00:06:25,919 --> 00:06:27,199
+stronkana hakkad merra kõndima, siis
+
+159
+00:06:27,199 --> 00:06:28,680
+lähb maru kaua läheb aega ja nagu
+
+160
+00:06:28,680 --> 00:06:30,599
+sügavaks läheb ja
+
+161
+00:06:30,599 --> 00:06:32,039
+>> jõud ümber mõelda. Onj. No täpselt nii.
+
+162
+00:06:32,039 --> 00:06:33,919
+Sa oled otsepidi Helsingis, nagu leia
+
+163
+00:06:33,919 --> 00:06:35,039
+töö ja ole õnnelik, mis seal ikka
+
+164
+00:06:35,039 --> 00:06:38,440
+juured. Aga teisipidi noh raudteega ma
+
+165
+00:06:38,440 --> 00:06:39,919
+tea, äkki on bussipäev nagu, et siis
+
+166
+00:06:39,919 --> 00:06:41,120
+kuidagi totter seal raudtee peal seda
+
+167
+00:06:41,120 --> 00:06:45,000
+ronge oodata. Aga igatahes jaa, mul ee
+
+168
+00:06:45,000 --> 00:06:47,080
+see nii-öelda füüsiline käik jäi
+
+169
+00:06:47,080 --> 00:06:47,759
+tegemata.
+
+170
+00:06:47,759 --> 00:06:48,160
+>> Mhm.
+
+171
+00:06:48,160 --> 00:06:51,639
+>> Et nüüd ma siis aastast 2023
+
+172
+00:06:51,639 --> 00:06:54,599
+ee panen ennast kokku nagu hamtidamti
+
+173
+00:06:54,599 --> 00:06:57,360
+Alis Imedamaal.
+
+174
+00:06:57,360 --> 00:07:00,360
+See on huvitav asi, et ma saan aru, et
+
+175
+00:07:00,360 --> 00:07:01,680
+see üheksa kuud sa olid siis Kaine,
+
+176
+00:07:01,680 --> 00:07:02,680
+onju. Mhm.
+
+177
+00:07:02,680 --> 00:07:04,360
+>> Et ee seda ma olen rääkinud ka siin
+
+178
+00:07:04,360 --> 00:07:06,360
+teiste inimestega, et ma tegin ka
+
+179
+00:07:06,360 --> 00:07:08,080
+millalgi ma tegin Kaine aasta endale
+
+180
+00:07:08,080 --> 00:07:10,039
+niisama niimoodi eksperiment
+
+181
+00:07:10,039 --> 00:07:12,000
+eksperimendi mõttes onju ja siis noh
+
+182
+00:07:12,000 --> 00:07:16,160
+saidki aru, et ega ega sul nagu noh
+
+183
+00:07:16,160 --> 00:07:17,199
+põhimõtteliselt võib-olla see on nagu
+
+184
+00:07:17,199 --> 00:07:19,080
+positiivne, et ma sain ka aru, et ega
+
+185
+00:07:19,080 --> 00:07:21,319
+kõik mu probleemid ei tule joomisest
+
+186
+00:07:21,319 --> 00:07:23,599
+onju, et pigem need asjad tulevad isegi
+
+187
+00:07:23,599 --> 00:07:26,479
+teravamalt esile, kui sa kui sa ei joo,
+
+188
+00:07:26,479 --> 00:07:28,879
+onju, et kuigi noh ju peaga võib-olla
+
+189
+00:07:28,879 --> 00:07:29,800
+igaüks saab aru sellest
+
+190
+00:07:29,800 --> 00:07:31,639
+psühholoogilisest pohmakest, kui sa oled
+
+191
+00:07:31,639 --> 00:07:34,120
+mingisug ugune mõttetult mingi peoöö
+
+192
+00:07:34,120 --> 00:07:35,800
+kuskil veetnud ja siis järgmine päev on
+
+193
+00:07:35,800 --> 00:07:37,199
+sitt olla ja siis sa mõtled, et kogu su
+
+194
+00:07:37,199 --> 00:07:38,280
+elu on sitt ja nii edasi. Siuke
+
+195
+00:07:38,280 --> 00:07:39,680
+psühholoogiline pohmakas onju, mis
+
+196
+00:07:39,680 --> 00:07:41,360
+tunne, et noh niisama on ka sitt olla,
+
+197
+00:07:41,360 --> 00:07:44,440
+onju, aga Kaine peaga jah tulevad isegi
+
+198
+00:07:44,440 --> 00:07:46,240
+võib-olla teravamalt esile mingisugused
+
+199
+00:07:46,240 --> 00:07:49,840
+isiklikud teemad. Aga mis need ohumärgid
+
+200
+00:07:49,840 --> 00:07:51,680
+olid, mida sa, millele sa tähelepanu ei
+
+201
+00:07:51,680 --> 00:07:53,120
+pööranud, sa ütlesid, mitu aastat nagu
+
+202
+00:07:53,120 --> 00:07:54,960
+ei läinud ülevaatusele?
+
+203
+00:07:54,960 --> 00:07:57,960
+>> No mul, kuna mul lapsest saati on olnud
+
+204
+00:07:57,960 --> 00:08:01,199
+kaaluga muresid, ma olin lapse suht
+
+205
+00:08:01,199 --> 00:08:02,280
+rullakas laps. No ma olen vist
+
+206
+00:08:02,280 --> 00:08:04,050
+siiamaani. lihtsalt pikemaks kasvada
+
+207
+00:08:04,050 --> 00:08:04,879
+[ohked][ahhetused]
+
+208
+00:08:04,879 --> 00:08:06,919
+siis ee
+
+209
+00:08:06,919 --> 00:08:09,759
+noh omal ajal kooliajal näiteks mul oli
+
+210
+00:08:09,759 --> 00:08:13,159
+ka see, et et ülekaal, hingamisraskused,
+
+211
+00:08:13,159 --> 00:08:15,599
+hakkad trepist käies tundsid, et noh
+
+212
+00:08:15,599 --> 00:08:17,800
+võtab võhmale mingi hetk tegid natuke
+
+213
+00:08:17,800 --> 00:08:20,720
+trenni, läks paremaks, aga siis mul oli
+
+214
+00:08:20,720 --> 00:08:22,199
+aastaid näiteks see, et noh, ma
+
+215
+00:08:22,199 --> 00:08:24,599
+reaalselt tundsin, et stiilis jalad
+
+216
+00:08:24,599 --> 00:08:26,400
+paistetavad. Mõtlesin, et pagan võtab
+
+217
+00:08:26,400 --> 00:08:28,479
+või noh pigem oli mõte oli nagu see, et
+
+218
+00:08:28,479 --> 00:08:29,800
+peaks äkki ma lihtsalt ostsin number
+
+219
+00:08:29,800 --> 00:08:32,399
+väiksemad tossud noh, et et ei no ei
+
+220
+00:08:32,399 --> 00:08:34,519
+vaatad nagu omast arust jalgu, et noh
+
+221
+00:08:34,519 --> 00:08:37,000
+spetsialist ka aru ei saa. Hiljem arst
+
+222
+00:08:37,000 --> 00:08:39,159
+sa oled, et teil noormes on jalgades nii
+
+223
+00:08:39,159 --> 00:08:41,159
+palju vedelikku, et me võime spaa avada
+
+224
+00:08:41,159 --> 00:08:43,360
+põhimõtteliselt selle ettevõtmisega. Ma
+
+225
+00:08:43,360 --> 00:08:44,800
+ignoreerisin oma hingamisraskuseid. Ma
+
+226
+00:08:44,800 --> 00:08:46,519
+ignoreerisin seda, et mul on jätkuvalt
+
+227
+00:08:46,519 --> 00:08:49,880
+kõrge vererõhk. Ma olin aastaid üritanud
+
+228
+00:08:49,880 --> 00:08:51,640
+saada
+
+229
+00:08:51,640 --> 00:08:53,360
+või noh
+
+230
+00:08:53,360 --> 00:08:55,959
+samamoodi lapsena mul oli väga palju
+
+231
+00:08:55,959 --> 00:08:58,200
+arstide vahelt käimis, sest kõik
+
+232
+00:08:58,200 --> 00:08:59,720
+üritasid välja mõelda, miks väiksel
+
+233
+00:08:59,720 --> 00:09:02,519
+sassil on kõrge vererõhk. Üks arsti
+
+234
+00:09:02,519 --> 00:09:03,519
+ütles, et see on sellepärast, et sa
+
+235
+00:09:03,519 --> 00:09:05,720
+paks. Võtad kaalust alla, läheb
+
+236
+00:09:05,720 --> 00:09:08,200
+paremaks. Sass võttis kaalust alla,
+
+237
+00:09:08,200 --> 00:09:11,240
+vererõhk oli ikka noh, kolmekohalised
+
+238
+00:09:11,240 --> 00:09:13,320
+numbrid. Läksid järgmise arsti juurde,
+
+239
+00:09:13,320 --> 00:09:15,240
+ta ütlesid, no kui kaal ei ole, siis on
+
+240
+00:09:15,240 --> 00:09:17,360
+geenid. Ühesõnaga, et kas isal on kõrge
+
+241
+00:09:17,360 --> 00:09:20,320
+vererõk? On vanaisal ka. Jaa. No näed,
+
+242
+00:09:20,320 --> 00:09:21,920
+ühesõnaga geenid
+
+243
+00:09:21,920 --> 00:09:25,079
+>> peate tegelema. Sass tegelas tegi ee
+
+244
+00:09:25,079 --> 00:09:27,360
+võttis tablette. Ee eks see sama hommik,
+
+245
+00:09:27,360 --> 00:09:29,600
+kui ma 2022 ärkasin selle
+
+246
+00:09:29,600 --> 00:09:32,200
+hingamisraskusega. Esimene asi, mis ma
+
+247
+00:09:32,200 --> 00:09:33,720
+tegin peale seda, kui ma olin
+
+248
+00:09:33,720 --> 00:09:35,800
+otsustanud, et ma pean voodist välja
+
+249
+00:09:35,800 --> 00:09:40,279
+saama, sest ma ei taha noh siia hinge
+
+250
+00:09:40,279 --> 00:09:42,880
+ehitaja, et et nagu, et kui mind otsima
+
+251
+00:09:42,880 --> 00:09:45,399
+tullakse, et kui ma peaks välja vedama,
+
+252
+00:09:45,399 --> 00:09:47,040
+et ma ei tea, ma tahaks tugitoolis oma
+
+253
+00:09:47,040 --> 00:09:50,079
+raamatute juures olla, mitte voodis. Aga
+
+254
+00:09:50,079 --> 00:09:51,720
+ma sain voodist välja, ma läksin võtsin
+
+255
+00:09:51,720 --> 00:09:53,519
+vererõhutablette. Noh, umbes see mõte,
+
+256
+00:09:53,519 --> 00:09:54,959
+et noh, mul on mul on ju mingid ravimid,
+
+257
+00:09:54,959 --> 00:09:57,880
+ma võtan midagi. Ma ignoreerisin seda,
+
+258
+00:09:57,880 --> 00:10:00,399
+et mul on jälle hingamisraskused. Kuigi
+
+259
+00:10:00,399 --> 00:10:04,320
+tehniliselt ma olin kaalust alla võtta.
+
+260
+00:10:04,320 --> 00:10:06,839
+Minu minu peas oli mõte nagu see, et sa
+
+261
+00:10:06,839 --> 00:10:08,480
+oled lihtsalt väsinud, sa oled üle
+
+262
+00:10:08,480 --> 00:10:12,880
+töötanud. nagu see ei ole tervis,
+
+263
+00:10:12,880 --> 00:10:16,279
+see on siin. Mida tegi on? Ee ma
+
+264
+00:10:16,279 --> 00:10:18,399
+ignoreerisin seda, et et ma olin kogu
+
+265
+00:10:18,399 --> 00:10:20,320
+aeg väsin ka siis, kui sa noh said
+
+266
+00:10:20,320 --> 00:10:22,440
+magada näiteks. Võitsid nädalavahetusel
+
+267
+00:10:22,440 --> 00:10:24,640
+muud ei teinud, kui magasid.
+
+268
+00:10:24,640 --> 00:10:27,079
+Ärkasid ülesse ikka sama läbi, nagu sa
+
+269
+00:10:27,079 --> 00:10:30,399
+olid enne seda, kui sa magama läksid. Ee
+
+270
+00:10:30,399 --> 00:10:33,800
+vererõhk püsis kõrge ravimitega. oleks
+
+271
+00:10:33,800 --> 00:10:36,160
+pidanud minema võib-olla ise arsti
+
+272
+00:10:36,160 --> 00:10:38,800
+juurde ja ütlema, et kuule, midagi on
+
+273
+00:10:38,800 --> 00:10:40,079
+nagu valest. Noh, selles mõttes ma ju
+
+274
+00:10:40,079 --> 00:10:41,680
+võtan ravimeid, ma teen kõike seda, mis
+
+275
+00:10:41,680 --> 00:10:43,839
+te ütlesite. Kuidas ta ikka noh
+
+276
+00:10:43,839 --> 00:10:46,360
+rekordeid purtab.
+
+277
+00:10:46,360 --> 00:10:49,000
+Aga see kõik on siin on siin peas kinni,
+
+278
+00:10:49,000 --> 00:10:51,240
+et ee
+
+279
+00:10:51,240 --> 00:10:52,800
+ma olen tagantjärgi selle peale niimoodi
+
+280
+00:10:52,800 --> 00:10:56,839
+mõelnud, et ma ma kardan, et see on ka
+
+281
+00:10:56,839 --> 00:10:59,360
+väga palju sellega seotud, et lapsest
+
+282
+00:10:59,360 --> 00:11:01,959
+saati meestele kas nüüd kõigile, aga
+
+283
+00:11:01,959 --> 00:11:03,320
+vähemalt mina mõtlen enda peale, et no
+
+284
+00:11:03,320 --> 00:11:06,240
+see selline sotsiaalne surve ja sisend
+
+285
+00:11:06,240 --> 00:11:08,160
+on see, et nagu meil filmiklassiku
+
+286
+00:11:08,160 --> 00:11:11,079
+ütleb, mehed ei nut sa vingud ära. Ole
+
+287
+00:11:11,079 --> 00:11:13,519
+heit nagu tähendab mis on üks käsi ei
+
+288
+00:11:13,519 --> 00:11:15,639
+tööta, tee teise käega.
+
+289
+00:11:15,639 --> 00:11:17,360
+jalg ei tööta, sul on teine jalg veel.
+
+290
+00:11:17,360 --> 00:11:19,680
+Noh, see sa kogu aeg leiad endale neid
+
+291
+00:11:19,680 --> 00:11:21,480
+põju. Sa ei taha nõrkust näidata
+
+292
+00:11:21,480 --> 00:11:23,120
+sellepärast, et sul on natuke see, et
+
+293
+00:11:23,120 --> 00:11:24,720
+kohe kui ma seda nõrkust näitan, need
+
+294
+00:11:24,720 --> 00:11:27,279
+šakalid kasutavad seda ära või noh, kus
+
+295
+00:11:27,279 --> 00:11:28,600
+mis ma nüüd lähen sinna arsti juurde,
+
+296
+00:11:28,600 --> 00:11:30,519
+tal on tal on nii palju tööd, ma siin
+
+297
+00:11:30,519 --> 00:11:32,639
+tulen oma peavaluga või mingi tõmblava
+
+298
+00:11:32,639 --> 00:11:34,600
+silmaga, et noh, nalja teed on
+
+299
+00:11:34,600 --> 00:11:36,040
+>> Mhm.
+
+300
+00:11:36,040 --> 00:11:38,200
+>> Jah. see see suhtumine, et mehed ei nuta
+
+301
+00:11:38,200 --> 00:11:40,240
+ja nii edasi, et näitad enda tugevat
+
+302
+00:11:40,240 --> 00:11:41,839
+poolt, et noh mina olen alati vaadanud
+
+303
+00:11:41,839 --> 00:11:43,720
+ka seda, et ma saan ju aru selle
+
+304
+00:11:43,720 --> 00:11:45,480
+mõjudest ja nii edasi, aga selles on ka
+
+305
+00:11:45,480 --> 00:11:47,360
+mingi ääretu
+
+306
+00:11:47,360 --> 00:11:50,000
+minu jaoks vähemalt siuke optimism või
+
+307
+00:11:50,000 --> 00:11:51,360
+positiivne noh põhimõtteliselt, et sa
+
+308
+00:11:51,360 --> 00:11:53,000
+alati nagu näed asja paremat külge,
+
+309
+00:11:53,000 --> 00:11:54,360
+onju, see sama näide, mis sa tõid, et
+
+310
+00:11:54,360 --> 00:11:55,800
+üks käsi ei tööta, teisega saad ikka
+
+311
+00:11:55,800 --> 00:11:56,680
+teha, onju,
+
+312
+00:11:56,680 --> 00:11:58,240
+>> et ma saan aru, see võib üle koormata,
+
+313
+00:11:58,240 --> 00:12:00,440
+aga selles on ka mingi tohutu siuke ma
+
+314
+00:12:00,440 --> 00:12:03,279
+ei tea hakkama saajalik ellusuhtumine,
+
+315
+00:12:03,279 --> 00:12:05,320
+onju, et et alati kuidagi saab ja nii
+
+316
+00:12:05,320 --> 00:12:07,399
+edasi, et noh kui üleüldiselt rääkida
+
+317
+00:12:07,399 --> 00:12:09,480
+sellisest suhtumisest, et ee et alati
+
+318
+00:12:09,480 --> 00:12:11,040
+saab ja ei olegi mõtet vinguda ja nii
+
+319
+00:12:11,040 --> 00:12:15,519
+edasi, onju. Aga kas nagu füüsilised
+
+320
+00:12:15,519 --> 00:12:18,560
+märgid, need, mida sa siis eiresid,
+
+321
+00:12:18,560 --> 00:12:21,519
+et ee noh sa ütlesid, et et sa arvasid,
+
+322
+00:12:21,519 --> 00:12:23,240
+et kõik on siin, mida ta on, et kuidas
+
+323
+00:12:23,240 --> 00:12:25,079
+ta siis ee kuidas see nagu vaimsele
+
+324
+00:12:25,079 --> 00:12:26,560
+tervisele mõjub? Ma ei tea, olid sa siis
+
+325
+00:12:26,560 --> 00:12:28,920
+aastaid kuidagi mingi masenduses või või
+
+326
+00:12:28,920 --> 00:12:30,680
+kuidas see mõjus sulle?
+
+327
+00:12:30,680 --> 00:12:32,639
+>> Mõjus mulle
+
+328
+00:12:32,639 --> 00:12:35,160
+see läbi, et mul mul ei ole kunagi olnud
+
+329
+00:12:35,160 --> 00:12:37,440
+nagu väga head arvamust iseendast selles
+
+330
+00:12:37,440 --> 00:12:40,760
+suhtes, et ma juba lapsest saati
+
+331
+00:12:40,760 --> 00:12:43,519
+>> kasvasin on kuidagi selle noh kas
+
+332
+00:12:43,519 --> 00:12:46,120
+teadmise arusaamise
+
+333
+00:12:46,120 --> 00:12:47,839
+tundega,
+
+334
+00:12:47,839 --> 00:12:51,639
+et ma kuidagi ei sobitu, et ee kellegi
+
+335
+00:12:51,639 --> 00:12:52,959
+alati oli kellelgi midagi öelda mu
+
+336
+00:12:52,959 --> 00:12:55,528
+välimuse, mu kehakaalu, mu riiete, mu
+
+337
+00:12:55,528 --> 00:12:56,240
+[ohked]
+
+338
+00:12:56,240 --> 00:12:58,040
+ee selle kohta, et ma olen poole
+
+339
+00:12:58,040 --> 00:13:00,240
+eestlane, pool venel, mis iganes. ee
+
+340
+00:13:00,240 --> 00:13:03,760
+selline see nii-öelda see kiusamine,
+
+341
+00:13:03,760 --> 00:13:06,360
+sotsiaalne pinge lähtuvalt sellest, et
+
+342
+00:13:06,360 --> 00:13:10,240
+ee sa üritud üritad sobituda kuskile,
+
+343
+00:13:10,240 --> 00:13:13,360
+aga see ei tule välja, sa ei leia oma
+
+344
+00:13:13,360 --> 00:13:17,519
+kohta. Ee oli nagu olemas. Ee hiljem
+
+345
+00:13:17,519 --> 00:13:21,120
+kuidagi üritasid seda tasandada sellega,
+
+346
+00:13:21,120 --> 00:13:22,120
+et ma mõtlesin, et ainult sellega, et ma
+
+347
+00:13:22,120 --> 00:13:24,639
+teen mingeid oma asju, ülikoolid, asjad,
+
+348
+00:13:24,639 --> 00:13:26,399
+aga minu jaoks nagu selline suur pauk
+
+349
+00:13:26,399 --> 00:13:28,440
+oli aasta 2010. Ma kaotasin oma isa ja
+
+350
+00:13:28,440 --> 00:13:31,000
+siis ma ei osanud nagu midagi muud moodi
+
+351
+00:13:31,000 --> 00:13:34,000
+sellega kuidagi tegeleda, et sa noh
+
+352
+00:13:34,000 --> 00:13:38,639
+üritad need mõtted välja saada peast
+
+353
+00:13:38,639 --> 00:13:41,279
+käepäraste vahenditega. Sa ei oska
+
+354
+00:13:41,279 --> 00:13:44,560
+leinata, sul ei ole sa tunned, et või sa
+
+355
+00:13:44,560 --> 00:13:46,560
+arvad, et sul ei ole tugigruppi, et sul
+
+356
+00:13:46,560 --> 00:13:48,680
+pole kellegi juurde minna. Sa ei julge
+
+357
+00:13:48,680 --> 00:13:51,480
+minna lähedaste juurde sellepärast, et
+
+358
+00:13:51,480 --> 00:13:54,440
+sul on piinlik, sul on häbi, sul on hirm
+
+359
+00:13:54,440 --> 00:13:57,759
+öelda neile, et sul on mingid mõtted või
+
+360
+00:13:57,759 --> 00:13:59,920
+tunded.
+
+361
+00:13:59,920 --> 00:14:04,120
+Ja niimoodi ma 13 aastat ee ise
+
+362
+00:14:04,120 --> 00:14:07,399
+iseennast selles spiraalis ee muudkui
+
+363
+00:14:07,399 --> 00:14:11,240
+allapoole vedasin ja ja vaimse tervise
+
+364
+00:14:11,240 --> 00:14:13,600
+puhul
+
+365
+00:14:13,600 --> 00:14:15,680
+eks ta see koormus oligi see, et et noh
+
+366
+00:14:15,680 --> 00:14:17,720
+mingi hetk ma ma andsin selles mõttes
+
+367
+00:14:17,720 --> 00:14:20,279
+alla iseenda pealt, et ma ütlesin, et et
+
+368
+00:14:20,279 --> 00:14:23,240
+pekki ka, et noh kui ma noh, kui mind
+
+369
+00:14:23,240 --> 00:14:25,120
+kellegile vaja ei ole, siis on ikka
+
+370
+00:14:25,120 --> 00:14:26,680
+tõmblet noh selles mõttes, et siis ei
+
+371
+00:14:26,680 --> 00:14:28,279
+ole mõtet nagu selle kehaga tegeleda,
+
+372
+00:14:28,279 --> 00:14:29,759
+sellepärast, et sind ei ole kellegi
+
+373
+00:14:29,759 --> 00:14:32,560
+vaja. Ja kui su keha on lõtv ja ei ole
+
+374
+00:14:32,560 --> 00:14:35,000
+võimeline seda viimast vaimujäänust
+
+375
+00:14:35,000 --> 00:14:36,720
+kandma, [ahhetused]
+
+376
+00:14:36,720 --> 00:14:38,959
+siis ee lõpuks sa sa oledki nagu
+
+377
+00:14:38,959 --> 00:14:41,240
+lihtsalt sellises ambivalentses seisus.
+
+378
+00:14:41,240 --> 00:14:44,320
+Ee kindlasti oli kurbust, oli masendust,
+
+379
+00:14:44,320 --> 00:14:46,759
+oli leina, millega ei osanud tegeleda ja
+
+380
+00:14:46,759 --> 00:14:50,600
+ja lõpuks elu oligi põhimõtteliselt
+
+381
+00:14:50,600 --> 00:14:52,519
+sellistes hallides ja tumedates
+
+382
+00:14:52,519 --> 00:14:55,600
+toonides, et päike võis õues paista, aga
+
+383
+00:14:55,600 --> 00:14:57,759
+mingit nagu päikesekiirt läbi ei tulnud.
+
+384
+00:14:57,759 --> 00:14:58,240
+Nii et
+
+385
+00:14:58,240 --> 00:15:00,279
+>> Mhm.
+
+386
+00:15:00,279 --> 00:15:02,440
+Siis on vaja tavaliselt otsida endast
+
+387
+00:15:02,440 --> 00:15:05,079
+vanem naine, kes kellel on see
+
+388
+00:15:05,079 --> 00:15:07,959
+päästmiskompleks, et ta päästab ära
+
+389
+00:15:07,959 --> 00:15:09,880
+noorema poisi.
+
+390
+00:15:09,880 --> 00:15:11,440
+A seda teed sa ei läinud?
+
+391
+00:15:11,440 --> 00:15:13,320
+>> Ei läinud. Jah. Vot ei tulnud seda
+
+392
+00:15:13,320 --> 00:15:15,800
+mõtet, et et nad
+
+393
+00:15:15,800 --> 00:15:19,079
+>> nüüd muidugi noh mõni võiks öelda, et et
+
+394
+00:15:19,079 --> 00:15:22,959
+aega veel on ee et alles neljas 10 käib,
+
+395
+00:15:22,959 --> 00:15:24,639
+et et aga ei selle seda teed ma ei
+
+396
+00:15:24,639 --> 00:15:26,639
+läinud. et ee ma olin kuidagi
+
+397
+00:15:26,639 --> 00:15:28,600
+põhimõtteliselt kapseldunud iseendasse,
+
+398
+00:15:28,600 --> 00:15:32,519
+et et ma olin ee
+
+399
+00:15:32,519 --> 00:15:34,040
+noh vahepeal näiteks koroona aeg oli
+
+400
+00:15:34,040 --> 00:15:36,360
+see, kus mul ma vahetult enne koroonat
+
+401
+00:15:36,360 --> 00:15:39,360
+või siis koroona nii-öelda 2019 jah vist
+
+402
+00:15:39,360 --> 00:15:43,199
+oli siin 2020 ee
+
+403
+00:15:43,199 --> 00:15:45,120
+liitusin sellise pundiga nagu
+
+404
+00:15:45,120 --> 00:15:49,759
+kaalulangetajad ee nime ponchikud ee
+
+405
+00:15:49,759 --> 00:15:52,120
+puntmeh tuli kokku, et et proovida kaalu
+
+406
+00:15:52,120 --> 00:15:54,160
+langetada ja ja see oli selles mõttes
+
+407
+00:15:54,160 --> 00:15:58,440
+nagu nagu ee huvitav algatus, et hiljem
+
+408
+00:15:58,440 --> 00:16:00,759
+haiglas arstij juhtis mu tähelepanu ka
+
+409
+00:16:00,759 --> 00:16:03,880
+sellele, et et poleks ma seda sammu ette
+
+410
+00:16:03,880 --> 00:16:06,240
+võtnud, ma oleks tulemused palju
+
+411
+00:16:06,240 --> 00:16:07,519
+kurvemad olnud, ehk siis kui ma poleks
+
+412
+00:16:07,519 --> 00:16:09,920
+hakanud oma kaaluga tegelema, sest et
+
+413
+00:16:09,920 --> 00:16:13,639
+ponchikute programmi alguses ee noh
+
+414
+00:16:13,639 --> 00:16:16,440
+elektron kaal näitas 149,9, aga ma
+
+415
+00:16:16,440 --> 00:16:18,800
+arvan, et ma olin ikka kindlasti üle 150
+
+416
+00:16:18,800 --> 00:16:19,120
+kil.
+
+417
+00:16:19,120 --> 00:16:20,440
+>> Kui pikk sa oled?
+
+418
+00:16:20,440 --> 00:16:22,120
+>> Me86.
+
+419
+00:16:22,120 --> 00:16:24,560
+>> No siis on vist palju jah. See on nagu
+
+420
+00:16:24,560 --> 00:16:26,600
+selles mõttes si pikkusten on nagu see,
+
+421
+00:16:26,600 --> 00:16:30,319
+et kui sa ikkagi ma selles mõttes ee
+
+422
+00:16:30,319 --> 00:16:32,120
+naeran tagantjärgi, et see oli omamoodi
+
+423
+00:16:32,120 --> 00:16:34,040
+selline
+
+424
+00:16:34,040 --> 00:16:36,519
+negatiivne rammumehe võistlus, et et
+
+425
+00:16:36,519 --> 00:16:38,759
+rammumeestel on see kuulus harjutus
+
+426
+00:16:38,759 --> 00:16:40,480
+Atlase kivid, kus nad tõstavad suuri
+
+427
+00:16:40,480 --> 00:16:41,839
+kive pedestaali peale
+
+428
+00:16:41,839 --> 00:16:43,480
+kõrgusejärjestuses. Siis noh mina käin
+
+429
+00:16:43,480 --> 00:16:45,319
+siin ühte sada kivi iseendaga kogu aeg
+
+430
+00:16:45,319 --> 00:16:48,079
+kaasas noh. et et ee et ma tean seda
+
+431
+00:16:48,079 --> 00:16:50,199
+tunnet, mis on siis, et sa isegi ei
+
+432
+00:16:50,199 --> 00:16:52,920
+hakka allapoole vaatama, kas sa seal oma
+
+433
+00:16:52,920 --> 00:16:54,600
+varbaid näed, et ei näe sa seal mitte
+
+434
+00:16:54,600 --> 00:16:57,399
+midagi. Sul on suur päästevest on kogu
+
+435
+00:16:57,399 --> 00:16:59,959
+aeg kaasas. Parkuse ponchikute programm
+
+436
+00:16:59,959 --> 00:17:02,319
+lõpuni ei läinud,
+
+437
+00:17:02,319 --> 00:17:04,439
+sest ee me poole pealt avastasime, et
+
+438
+00:17:04,439 --> 00:17:06,199
+mees, kes selle kokku pani, on kelm ja
+
+439
+00:17:06,199 --> 00:17:08,919
+kadus ära.
+
+440
+00:17:08,919 --> 00:17:11,240
+Nii et noh, mina minu jaoks positiivne
+
+441
+00:17:11,240 --> 00:17:13,679
+oli see, et ma ma jätkasin, ma sain
+
+442
+00:17:13,679 --> 00:17:14,959
+nii-öelda selle liikumisharjumise
+
+443
+00:17:14,959 --> 00:17:17,079
+tagasi. Koroona oli võib-olla ka selles
+
+444
+00:17:17,079 --> 00:17:20,959
+mõttes natuke päästev, mitte see haigus
+
+445
+00:17:20,959 --> 00:17:23,720
+ise, aga aga ma koroona ajal hakkasin
+
+446
+00:17:23,720 --> 00:17:25,280
+jala hästi palju käima, sest noh, meil
+
+447
+00:17:25,280 --> 00:17:27,400
+teatavasti öeldi [norsked] valitsuse
+
+448
+00:17:27,400 --> 00:17:30,480
+tasandil, et ee vältige kinniseid ruume,
+
+449
+00:17:30,480 --> 00:17:32,240
+ära mine bussi, kellegi vanaema võib
+
+450
+00:17:32,240 --> 00:17:33,520
+haigeks jääda. Ma ütlesin, et noh, ma ei
+
+451
+00:17:33,520 --> 00:17:35,600
+taha olla see tüüp, kelle pärast kellegi
+
+452
+00:17:35,600 --> 00:17:37,039
+vanaema haigeks jääb. Ma hakkasin jala
+
+453
+00:17:37,039 --> 00:17:39,802
+käima ja taskuhäälinguid kuulama.
+
+454
+00:17:39,802 --> 00:17:40,480
+>> [ohked]
+
+455
+00:17:40,480 --> 00:17:42,520
+>> Ja noh, see liigutamine ja liikumise
+
+456
+00:17:42,520 --> 00:17:46,640
+juurde tagasi viimine, ta pehmendas
+
+457
+00:17:46,640 --> 00:17:47,840
+seda maandumist.
+
+458
+00:17:47,840 --> 00:17:48,280
+>> Mhm.
+
+459
+00:17:48,280 --> 00:17:50,280
+>> Sest ee
+
+460
+00:17:50,280 --> 00:17:54,440
+noh ma arvan, et kui ma oleks selle 150
+
+461
+00:17:54,440 --> 00:17:56,760
+peale jäänud, ma oleks kindlasti noh ka
+
+462
+00:17:56,760 --> 00:17:58,280
+edasi läinud. Selles mõttes, et minu
+
+463
+00:17:58,280 --> 00:18:02,640
+jaoks e ee Brendon Fraseri tagasituleku
+
+464
+00:18:02,640 --> 00:18:04,640
+film vaal
+
+465
+00:18:04,640 --> 00:18:07,400
+oli väga selline
+
+466
+00:18:07,400 --> 00:18:09,039
+no võiks öelda isiklik ja südamlik
+
+467
+00:18:09,039 --> 00:18:10,960
+vaatamine, et mina kunagi nii suur ei
+
+468
+00:18:10,960 --> 00:18:16,000
+ole olnud, aga seda tunnet seoses noh
+
+469
+00:18:16,000 --> 00:18:19,200
+võitlust nende kontrollimatute ihadega,
+
+470
+00:18:19,200 --> 00:18:22,440
+mis sul tekivad aastate jooksul sellest,
+
+471
+00:18:22,440 --> 00:18:24,400
+et sa oled sinu jaoks on see tundub
+
+472
+00:18:24,400 --> 00:18:27,400
+olevat kuidagi selline
+
+473
+00:18:27,400 --> 00:18:30,200
+mõnu otsimise viis, et noh ma al söön,
+
+474
+00:18:30,200 --> 00:18:31,480
+siis mul on nagu hea tunne.
+
+475
+00:18:31,480 --> 00:18:32,240
+>> M
+
+476
+00:18:32,240 --> 00:18:34,039
+>> mõnus on olla.
+
+477
+00:18:34,039 --> 00:18:35,840
+Ee lihtsalt häda oli minul näiteks
+
+478
+00:18:35,840 --> 00:18:39,760
+selles, et kui ma kaalu kogusin, et ma
+
+479
+00:18:39,760 --> 00:18:43,919
+ee enne koroonat ee pikalt ee
+
+480
+00:18:43,919 --> 00:18:45,280
+no koroona ajal ka tegelikult mul oli
+
+481
+00:18:45,280 --> 00:18:47,320
+aastaid niimoodi, et ma eks ei söönud
+
+482
+00:18:47,320 --> 00:18:51,080
+hommikusööki, ma ma panin tööle, jooksid
+
+483
+00:18:51,080 --> 00:18:53,960
+päev läbi ringi, täitsid ka õhtu vee ja
+
+484
+00:18:53,960 --> 00:18:56,240
+kohviga ja siis kui sa koju jõudsid,
+
+485
+00:18:56,240 --> 00:18:58,080
+siis õgisid ennast poolfabrikaatidest
+
+486
+00:18:58,080 --> 00:19:00,400
+kurguauguni täis, sest sa tundsid
+
+487
+00:19:00,400 --> 00:19:02,200
+rämedat nälga.
+
+488
+00:19:02,200 --> 00:19:03,799
+Aga siis kui sa selleks ajaks, kui sa
+
+489
+00:19:03,799 --> 00:19:05,280
+aru said, et sa oled nagu liiga palju
+
+490
+00:19:05,280 --> 00:19:07,520
+söönud, see oli juba hilja ja noh
+
+491
+00:19:07,520 --> 00:19:09,720
+selline vaimselt ma olin juba alla andud
+
+492
+00:19:09,720 --> 00:19:11,039
+selles osas, et vahet ei ole, kuidas ma
+
+493
+00:19:11,039 --> 00:19:12,520
+välja näen. Et siis ta noh selles mõttes
+
+494
+00:19:12,520 --> 00:19:14,520
+selline õigardlus arvatavasti oleks
+
+495
+00:19:14,520 --> 00:19:17,320
+viinud selleni, et et ee kui ma poleks
+
+496
+00:19:17,320 --> 00:19:21,480
+ee südame rütmihäirete
+
+497
+00:19:21,480 --> 00:19:23,080
+kätehaiglasse jõudnud, siis ma oleks
+
+498
+00:19:23,080 --> 00:19:24,440
+mingi morbiidse rasvamisega sinna
+
+499
+00:19:24,440 --> 00:19:25,880
+jõudnud.
+
+500
+00:19:25,880 --> 00:19:28,120
+No õgardlus on see surmapatt, millega ka
+
+501
+00:19:28,120 --> 00:19:30,799
+mina väga suhestun, et ja noh mis
+
+502
+00:19:30,799 --> 00:19:33,000
+iganes, et ma ei ole 150 kilo kaalunud,
+
+503
+00:19:33,000 --> 00:19:35,360
+onju, aga noh ma isiklikult ju tean ja
+
+504
+00:19:35,360 --> 00:19:38,520
+tunnen ennast, et mul on ka harjumuseks
+
+505
+00:19:38,520 --> 00:19:41,000
+esiteks väga kiiresti süüa, nagu neelata
+
+506
+00:19:41,000 --> 00:19:43,640
+asju, onju põhimõtteliselt ja siuke nagu
+
+507
+00:19:43,640 --> 00:19:45,919
+ma kombel toitumine, et ma nagu pakin
+
+508
+00:19:45,919 --> 00:19:47,480
+ennast nii täis, onju ja siis ma olen
+
+509
+00:19:47,480 --> 00:19:49,159
+nagu madu lihtsalt vedelen diivanil, ma
+
+510
+00:19:49,159 --> 00:19:51,760
+ei suuda ennast liigutada onju, et ee et
+
+511
+00:19:51,760 --> 00:19:54,679
+samamoodi, et ee et kui mingi toit mait
+
+512
+00:19:54,679 --> 00:19:56,640
+kaitseb nii hästi, siis ma suudan ennast
+
+513
+00:19:56,640 --> 00:19:59,760
+nii täis pakkida noh liiga palju, et
+
+514
+00:19:59,760 --> 00:20:01,559
+söökl maitseb nii hästi ja siis ma olen
+
+515
+00:20:01,559 --> 00:20:03,520
+nagu liikumatult nagu noh täpselt madu,
+
+516
+00:20:03,520 --> 00:20:04,559
+onju,
+
+517
+00:20:04,559 --> 00:20:07,080
+>> et ee et selle surmapatuga ma väga
+
+518
+00:20:07,080 --> 00:20:08,840
+suhestun, aga aga sa ütleks, et see
+
+519
+00:20:08,840 --> 00:20:11,200
+kaalu kaalu teema sul noh sa ütlesid, et
+
+520
+00:20:11,200 --> 00:20:13,760
+läbi läbi elu on see kaasas käinud,
+
+521
+00:20:13,760 --> 00:20:16,159
+onju, et ee kas see on siis
+
+522
+00:20:16,159 --> 00:20:18,000
+toitumishäire või või mis see nagu
+
+523
+00:20:18,000 --> 00:20:19,520
+juurpõhjus on?
+
+524
+00:20:19,520 --> 00:20:22,000
+>> Ma ma ei tea
+
+525
+00:20:22,000 --> 00:20:23,480
+nagu spetsialist ei ole. Ma ei tea, ma
+
+526
+00:20:23,480 --> 00:20:26,880
+ma ei julge väita või või ma arvatavasti
+
+527
+00:20:26,880 --> 00:20:28,080
+ka ei taha väita, et mul mingi
+
+528
+00:20:28,080 --> 00:20:29,640
+toitumishäire on. Ma arvan, mul on pigem
+
+529
+00:20:29,640 --> 00:20:32,960
+see olnud, et ee noh ee lapsena ikka
+
+530
+00:20:32,960 --> 00:20:36,240
+tahtsid süüa krõpsu ja juua juu limpsi
+
+531
+00:20:36,240 --> 00:20:38,240
+ja ja selliseid nagu
+
+532
+00:20:38,240 --> 00:20:39,039
+>> ma siiamaani tahan.
+
+533
+00:20:39,039 --> 00:20:40,584
+>> Ma siiamaani tahan. Jah. Täpselt nii.
+
+534
+00:20:40,584 --> 00:20:42,039
+[naer]
+
+535
+00:20:42,039 --> 00:20:43,960
+See pole kuskile kadunud ja ma teen seda
+
+536
+00:20:43,960 --> 00:20:46,039
+siiamaani. Söön krõps või joon limpsi,
+
+537
+00:20:46,039 --> 00:20:47,960
+söön jäätist lihtsalt. Nüüd mul on see,
+
+538
+00:20:47,960 --> 00:20:49,600
+et et lapsena ma liigutasin vähe. Minu
+
+539
+00:20:49,600 --> 00:20:52,080
+jaoks esimene selline ee suurem nagu
+
+540
+00:20:52,080 --> 00:20:55,200
+võit oma kaalu üle
+
+541
+00:20:55,200 --> 00:20:57,480
+ee tuli noh siis kui ma kooliajal
+
+542
+00:20:57,480 --> 00:20:59,280
+käisin, põhikooli ajal käisin
+
+543
+00:20:59,280 --> 00:21:01,280
+maadlustrennis, siis oli noh seal oli
+
+544
+00:21:01,280 --> 00:21:03,640
+mingit liikumist elus
+
+545
+00:21:03,640 --> 00:21:06,000
+ja kohustuslik rahvatantskoolis Never
+
+546
+00:21:06,000 --> 00:21:07,360
+Forget. [ahhetused]
+
+547
+00:21:07,360 --> 00:21:11,080
+Ee aga teine selline
+
+548
+00:21:11,080 --> 00:21:14,480
+ja ja märkimisväärsem võit tuli mul
+
+549
+00:21:14,480 --> 00:21:17,200
+ikkagi
+
+550
+00:21:17,200 --> 00:21:19,080
+gümnaasiumi ajal, et noh see põhikooli
+
+551
+00:21:19,080 --> 00:21:21,120
+ajal mul küll nagu liikumist oli, aga ma
+
+552
+00:21:21,120 --> 00:21:23,600
+suutsin ikkagi edukalt üle õida, et aga
+
+553
+00:21:23,600 --> 00:21:25,000
+gümnaasiumi ajal ma vahetasin kooli ja
+
+554
+00:21:25,000 --> 00:21:27,039
+siis ma hakkasin kodust kooli jala käima
+
+555
+00:21:27,039 --> 00:21:29,720
+ja mul ma mäletan siiamaani, kuidas mu
+
+556
+00:21:29,720 --> 00:21:31,320
+kehalise kasvatuse õpetaja Kristjan
+
+557
+00:21:31,320 --> 00:21:32,240
+Kurik
+
+558
+00:21:32,240 --> 00:21:37,400
+>> tervitas talle ee ee 12 klassi lõpus
+
+559
+00:21:37,400 --> 00:21:41,559
+näitas mulle oma oma enda Kehkupõpsi
+
+560
+00:21:41,559 --> 00:21:44,840
+märkmikust. Ta oli järge pidanud mitte
+
+561
+00:21:44,840 --> 00:21:46,520
+ainult tulemuste üle, vaid et meil olid
+
+562
+00:21:46,520 --> 00:21:49,080
+ka mingid kaalumis. Ühesõnaga, et et ee
+
+563
+00:21:49,080 --> 00:21:54,000
+minu saavutused tõus ee siis nii-öelda
+
+564
+00:21:54,000 --> 00:21:57,799
+saavutuste tabelis ja ja kaalulangus ee
+
+565
+00:21:57,799 --> 00:21:59,840
+vastasjoonena, et noh läbi kümna ma olin
+
+566
+00:21:59,840 --> 00:22:01,080
+nagu selles mõttes paremasse vormi
+
+567
+00:22:01,080 --> 00:22:02,440
+läinud. Mingi osa sellest oli kindlasti
+
+568
+00:22:02,440 --> 00:22:05,039
+selles, et et ma jalaga käisin koolis.
+
+569
+00:22:05,039 --> 00:22:06,799
+Mingi osa oli sellest, et ma avastasin
+
+570
+00:22:06,799 --> 00:22:08,360
+võitluskunstid
+
+571
+00:22:08,360 --> 00:22:11,120
+ja noh liigutasin rohkem ja ja läbi
+
+572
+00:22:11,120 --> 00:22:13,480
+selle kuidagi mõtestasin enda jaoks ka
+
+573
+00:22:13,480 --> 00:22:15,600
+selle ära, et et no me gümnaasiumi ajel
+
+574
+00:22:15,600 --> 00:22:17,480
+ma võtsin selle otsuse, et [ahhetused]
+
+575
+00:22:17,480 --> 00:22:20,520
+et võib-olla nagu korraga ei peaks suurt
+
+576
+00:22:20,520 --> 00:22:22,600
+laisipakki ja kaheliitrist kokat
+
+577
+00:22:22,600 --> 00:22:24,400
+iseendasse sisse lükkama, et mitte, et
+
+578
+00:22:24,400 --> 00:22:27,720
+ei mahu. Seda probleemi ei ole.
+
+579
+00:22:27,720 --> 00:22:29,320
+Aga noh, võib-olla selline tead väike
+
+580
+00:22:29,320 --> 00:22:31,559
+väike doseerimine noh selline nüüd ma
+
+581
+00:22:31,559 --> 00:22:33,960
+hakkasin just näljamängud saagat lugema,
+
+582
+00:22:33,960 --> 00:22:36,279
+siis seal esimene osa on loetud, et siis
+
+583
+00:22:36,279 --> 00:22:39,200
+seal kui peakangelased omavahel toitu
+
+584
+00:22:39,200 --> 00:22:40,960
+jagavad, et et kauem jagaks, siis ma
+
+585
+00:22:40,960 --> 00:22:42,240
+olin see tegelt iseenesest väga
+
+586
+00:22:42,240 --> 00:22:43,600
+loogiline mõte. Noh, neil on küll
+
+587
+00:22:43,600 --> 00:22:46,345
+muidugi see nälg on ka majas, aga
+
+588
+00:22:46,345 --> 00:22:48,440
+[norsked] aga hiljem see noh kuidagi
+
+589
+00:22:48,440 --> 00:22:50,480
+ongi aastatega selles mõttes need üles
+
+590
+00:22:50,480 --> 00:22:53,039
+alla käimised on, et et ülikooli ajal
+
+591
+00:22:53,039 --> 00:22:56,279
+käisid tööl rohkem, tegid trenni, elasid
+
+592
+00:22:56,279 --> 00:22:58,559
+aktiivsemat eluviisi,
+
+593
+00:22:58,559 --> 00:23:00,679
+kaal langes, ee kirjutasid lõputööd,
+
+594
+00:23:00,679 --> 00:23:03,880
+kaal langes veel rohkem. Mingi hetk
+
+595
+00:23:03,880 --> 00:23:05,840
+kukkus
+
+596
+00:23:05,840 --> 00:23:11,400
+vaimne tasakaal nulli, lein kurbus,
+
+597
+00:23:11,400 --> 00:23:13,760
+oskamatus iseendaga toime tulla ja siis
+
+598
+00:23:13,760 --> 00:23:16,039
+toitsisidki vaimseid lahendusi selles,
+
+599
+00:23:16,039 --> 00:23:18,159
+et noh [ohked]
+
+600
+00:23:18,159 --> 00:23:21,120
+ee mingite ihade, olgu selleks siis
+
+601
+00:23:21,120 --> 00:23:25,000
+õgardus või või ennast mingite
+
+602
+00:23:25,000 --> 00:23:29,080
+meelemürkide valda andmine ee
+
+603
+00:23:29,080 --> 00:23:31,520
+võtsid üle, et see enesekontroll enda ei
+
+604
+00:23:31,520 --> 00:23:34,840
+ole kadus ja nüüd oleme tagasi selle
+
+605
+00:23:34,840 --> 00:23:37,919
+nivoo peal, et ee ma üritan
+
+606
+00:23:37,919 --> 00:23:40,120
+ennast regulaarselt liigutada, üritan
+
+607
+00:23:40,120 --> 00:23:42,240
+endale või noh tuletan meelde ka, aga
+
+608
+00:23:42,240 --> 00:23:43,760
+noh see on ikkagi üritus igapäevaselt ja
+
+609
+00:23:43,760 --> 00:23:48,640
+enda sundimine, et et et piiri pidada.
+
+610
+00:23:48,640 --> 00:23:50,960
+Ja mina pean muidugi ka seda mainima, et
+
+611
+00:23:50,960 --> 00:23:53,640
+minu jaoks vaimse tervise taastamise
+
+612
+00:23:53,640 --> 00:23:55,120
+puhul üks kõige kõige suuremaid
+
+613
+00:23:55,120 --> 00:23:56,679
+abivahendeid
+
+614
+00:23:56,679 --> 00:23:59,640
+on olnud ee selline süstemaatiline
+
+615
+00:23:59,640 --> 00:24:03,039
+distsiplineeritud lugemine, et ma võtan
+
+616
+00:24:03,039 --> 00:24:04,919
+iga päev endale tund aega, kus ma loen
+
+617
+00:24:04,919 --> 00:24:07,240
+midagi, et noh see on see minu minu tund
+
+618
+00:24:07,240 --> 00:24:09,640
+iseendale, kus ma teen seda, mis mulle
+
+619
+00:24:09,640 --> 00:24:11,320
+meeldib teha. Ma ma ei mõtle selle
+
+620
+00:24:11,320 --> 00:24:14,240
+peale, mis maailm minu ümber teeb.
+
+621
+00:24:14,240 --> 00:24:16,200
+Mitu korda sa oled juba maininud
+
+622
+00:24:16,200 --> 00:24:18,279
+kõndimist ja see on suht siuke
+
+623
+00:24:18,279 --> 00:24:20,440
+võtmekoht, et kunagi ma rääkisin
+
+624
+00:24:20,440 --> 00:24:22,600
+Kristian Bordiga juba aastaid tagasi,
+
+625
+00:24:22,600 --> 00:24:25,960
+siis ta ka kuidagi keeras minu minu
+
+626
+00:24:25,960 --> 00:24:29,480
+arusaama asjadest, et ee et füüsilist
+
+627
+00:24:29,480 --> 00:24:32,320
+liikumist kirjutatakse välja nagu
+
+628
+00:24:32,320 --> 00:24:34,600
+ravimit põhimõtteliselt, et ee et siin
+
+629
+00:24:34,600 --> 00:24:36,520
+on sulle üks tablett onju, aga hoopis
+
+630
+00:24:36,520 --> 00:24:38,919
+see retsept on see, et mine kõnni, onju,
+
+631
+00:24:38,919 --> 00:24:40,919
+mingi 10 000 sammu või midagi sellist,
+
+632
+00:24:40,919 --> 00:24:42,880
+>> et kõndimine tundub mulle tõsiselt hea.
+
+633
+00:24:42,880 --> 00:24:45,640
+pe hea ravim kõige vastu nii kaalu osas,
+
+634
+00:24:45,640 --> 00:24:48,720
+vaimse tervise osas, et ee et see on
+
+635
+00:24:48,720 --> 00:24:50,480
+siuke geniaalne asi, et mingi noh
+
+636
+00:24:50,480 --> 00:24:52,159
+inimene on nagu vist mõeldud liikuma
+
+637
+00:24:52,159 --> 00:24:54,120
+niimoodi kahel jalgel, onju.
+
+638
+00:24:54,120 --> 00:24:56,480
+>> Ei, täiesti rõõmus. Ee noh minu jaoks ma
+
+639
+00:24:56,480 --> 00:24:57,960
+mõtlengi taga jälle, et et kui see
+
+640
+00:24:57,960 --> 00:25:00,200
+koroona aeg
+
+641
+00:25:00,200 --> 00:25:02,880
+võtsingi endale selle, et ee kui on
+
+642
+00:25:02,880 --> 00:25:06,399
+võimalus, lähen jala. Siiamaani käin.
+
+643
+00:25:06,399 --> 00:25:08,440
+>> Mhm. Et noh, mis Tallinna liikluses
+
+644
+00:25:08,440 --> 00:25:10,880
+vahepeal on, noh, vaatad ummikus
+
+645
+00:25:10,880 --> 00:25:13,679
+hummikutest mööda kõndides vahepeal, et
+
+646
+00:25:13,679 --> 00:25:16,120
+noh, et ma võiks seal bussis ka olla,
+
+647
+00:25:16,120 --> 00:25:18,440
+aga noh, ma olen siin igaühel oma. Kuigi
+
+648
+00:25:18,440 --> 00:25:20,080
+ma olen sellega nõus, et see kõndimine
+
+649
+00:25:20,080 --> 00:25:22,760
+tõesti noh ee
+
+650
+00:25:22,760 --> 00:25:25,279
+Turo Wolden, mis hiljuti eesti keeldega
+
+651
+00:25:25,279 --> 00:25:27,840
+tõlgiti, ehk siis Elumetsas raamat
+
+652
+00:25:27,840 --> 00:25:30,919
+sellest, kuidas mees avastab looduse ja
+
+653
+00:25:30,919 --> 00:25:34,120
+looduses liikumise või se sama
+
+654
+00:25:34,120 --> 00:25:37,360
+niinimetatud linnaflanus, et ee
+
+655
+00:25:37,360 --> 00:25:39,720
+jalutamine ja oma kodulinnaga tutvumine,
+
+656
+00:25:39,720 --> 00:25:42,039
+et et kõndimine on selline huvitav asi,
+
+657
+00:25:42,039 --> 00:25:44,480
+et kas sa sead endale 10 000 sammu või
+
+658
+00:25:44,480 --> 00:25:47,320
+lihtsalt eesmärgi liikuda,
+
+659
+00:25:47,320 --> 00:25:49,440
+kui sa oled oled selle võtnud siis noh
+
+660
+00:25:49,440 --> 00:25:51,760
+aa ta ongi hea odav tegevus ka noh
+
+661
+00:25:51,760 --> 00:25:53,760
+selles mõttes, et meeletult kulusid
+
+662
+00:25:53,760 --> 00:25:54,679
+sulle noh
+
+663
+00:25:54,679 --> 00:25:56,200
+>> ütleme
+
+664
+00:25:56,200 --> 00:25:58,000
+>> eks mingit jalavarri on ikka vaja, aga
+
+665
+00:25:58,000 --> 00:26:00,159
+noh erinevalt mõnest muust spordist sul
+
+666
+00:26:00,159 --> 00:26:02,480
+ei ole nii palju erivahendeid vaja.
+
+667
+00:26:02,480 --> 00:26:05,720
+Tahad kepikõndi teha? Noh, võib-olla. Ee
+
+668
+00:26:05,720 --> 00:26:07,440
+võtad siis need juurde, aga lihtsalt
+
+669
+00:26:07,440 --> 00:26:10,440
+jalutamine, enda liigutamine
+
+670
+00:26:10,440 --> 00:26:14,960
+ee keha saab signaali selle kohta, et
+
+671
+00:26:14,960 --> 00:26:17,080
+hei, me hakkame jälle midagi tegema, eks
+
+672
+00:26:17,080 --> 00:26:18,559
+ole, et et järelikult tuleb ennast
+
+673
+00:26:18,559 --> 00:26:19,200
+liigutada.
+
+674
+00:26:19,200 --> 00:26:19,799
+>> M
+
+675
+00:26:19,799 --> 00:26:23,440
+>> ee samamoodi selline
+
+676
+00:26:23,440 --> 00:26:25,600
+vaimse tervise poole pealt kõndides sa
+
+677
+00:26:25,600 --> 00:26:27,640
+saad olla iseendaga.
+
+678
+00:26:27,640 --> 00:26:29,559
+Ma vahepeal
+
+679
+00:26:29,559 --> 00:26:32,520
+võtan oma kõrvaklapid ära, lihtsalt
+
+680
+00:26:32,520 --> 00:26:35,720
+lasen peast läbi mõtteid, mis iganes
+
+681
+00:26:35,720 --> 00:26:37,279
+sinna võivad tulla. Kui need mõtted
+
+682
+00:26:37,279 --> 00:26:39,360
+vahepeal liiga liiga nagu morbiidseks
+
+683
+00:26:39,360 --> 00:26:41,480
+lähevad, siis ma lükkan oma kõrvaklapid
+
+684
+00:26:41,480 --> 00:26:44,080
+pähe tagasi ja leian endale mingi muu
+
+685
+00:26:44,080 --> 00:26:46,240
+väljundi selle tööle jälle.
+
+686
+00:26:46,240 --> 00:26:48,480
+>> Midagi sellist. Ee mina kuulen, no või
+
+687
+00:26:48,480 --> 00:26:50,360
+Hollywood on teed või või mul on kuidagi
+
+688
+00:26:50,360 --> 00:26:51,600
+minu jaoks oli siuke huvitav, et et kui
+
+689
+00:26:51,600 --> 00:26:54,200
+ma koroona ajal jalutama hakkasin,
+
+690
+00:26:54,200 --> 00:26:56,240
+siis ee see oli ka see koht, kus ma
+
+691
+00:26:56,240 --> 00:27:00,840
+hakkasin kuulama elus esimest korda
+
+692
+00:27:00,840 --> 00:27:04,600
+nii-öelda siis audio sisu lähemalt, et
+
+693
+00:27:04,600 --> 00:27:07,840
+ma ise olen suur paberraamatute fänn. Ma
+
+694
+00:27:07,840 --> 00:27:10,559
+olen proovinud neid kuulata. Ee vahepeal
+
+695
+00:27:10,559 --> 00:27:12,200
+tuleb välja, vahepeal ei tule välja. Ma
+
+696
+00:27:12,200 --> 00:27:14,679
+ikka raamatu võtan kätte, taskuhäälingu
+
+697
+00:27:14,679 --> 00:27:16,520
+panen kõrva, aga ma avastasin nende
+
+698
+00:27:16,520 --> 00:27:19,000
+jaoks sellise huvitava asja nagu
+
+699
+00:27:19,000 --> 00:27:21,360
+filosoofia ajalugu ilma lünkadeta, mis
+
+700
+00:27:21,360 --> 00:27:24,320
+oli minu jaoks nagu selline
+
+701
+00:27:24,320 --> 00:27:27,840
+nagu naljakalt ee südamlik tagasiminek
+
+702
+00:27:27,840 --> 00:27:29,520
+ülikooli aega, et ma kunagi õppisin
+
+703
+00:27:29,520 --> 00:27:32,000
+õiguse poliitilist filosoofiat ja siis
+
+704
+00:27:32,000 --> 00:27:34,520
+kui ma tagantjärgi nüüd 10 aastat hiljem
+
+705
+00:27:34,520 --> 00:27:35,840
+koroona ajal hakkasin seda seda
+
+706
+00:27:35,840 --> 00:27:37,159
+taskuhäälingut kuulama, siis minu
+
+707
+00:27:37,159 --> 00:27:38,960
+esimene mõte oli see, et kus sa mees
+
+708
+00:27:38,960 --> 00:27:42,720
+olid, kui mul oli vaja seminari tööit?
+
+709
+00:27:42,720 --> 00:27:44,679
+Noh, et selles mõttes, et mitte, et
+
+710
+00:27:44,679 --> 00:27:46,000
+selles mingi halb oleks, aga ma
+
+711
+00:27:46,000 --> 00:27:47,159
+naerasin, et näed, et ma pidin müüma
+
+712
+00:27:47,159 --> 00:27:48,480
+kohale, ma pidin selle Platoni läbi
+
+713
+00:27:48,480 --> 00:27:50,279
+lugema, et oleks mul olnud nagu 10
+
+714
+00:27:50,279 --> 00:27:53,519
+aastat varem võtta Peter Adamsoni 20
+
+715
+00:27:53,519 --> 00:27:56,640
+minutiline selline sutsakas, mis võtab
+
+716
+00:27:56,640 --> 00:27:58,159
+kokku
+
+717
+00:27:58,159 --> 00:28:01,039
+mingid mõtted, mis on relevantsed. 10
+
+718
+00:28:01,039 --> 00:28:04,039
+aastat tagasi Sassile seminaris oleks
+
+719
+00:28:04,039 --> 00:28:05,679
+elu lihtsam olnud, aga mul oleks plaaton
+
+720
+00:28:05,679 --> 00:28:07,960
+lugemata jäänud. Aga ja see
+
+721
+00:28:07,960 --> 00:28:10,120
+kombinatsioon sellest, et su keha ja
+
+722
+00:28:10,120 --> 00:28:12,600
+vaim töötavad koos, see kõndimine on
+
+723
+00:28:12,600 --> 00:28:13,919
+selleks ideaalne asi.
+
+724
+00:28:13,919 --> 00:28:15,320
+>> See on tõesti hea asi. Ja noh, öeldakse
+
+725
+00:28:15,320 --> 00:28:17,440
+ju ka, et kui sa nagu mis iganes sul
+
+726
+00:28:17,440 --> 00:28:20,120
+tekib mingi loominguline plokk või või
+
+727
+00:28:20,120 --> 00:28:22,240
+kirjutades või ükskõik mis asja mõeldes
+
+728
+00:28:22,240 --> 00:28:24,039
+onju, jooksed kuidagi auku, siis mine
+
+729
+00:28:24,039 --> 00:28:25,799
+mine kõnni natuke nagu lase hingata
+
+730
+00:28:25,799 --> 00:28:28,720
+sellel mõttel onju. Ja mul oli ka siuke
+
+731
+00:28:28,720 --> 00:28:31,080
+periood, kus ma ka elus esimest korda
+
+732
+00:28:31,080 --> 00:28:35,840
+kuulasin audio sisu kõndides ja just
+
+733
+00:28:35,840 --> 00:28:38,200
+ma olen ka nagu lugenud põhimõtteliselt
+
+734
+00:28:38,200 --> 00:28:39,480
+ainult ilukirjandust, onju,
+
+735
+00:28:39,480 --> 00:28:41,360
+põhimõtteliselt ainult muinasjutte, aga
+
+736
+00:28:41,360 --> 00:28:43,559
+kõndides ma avastasin, et noh siuke
+
+737
+00:28:43,559 --> 00:28:45,200
+mingi populaarteaduslik või mingeid
+
+738
+00:28:45,200 --> 00:28:47,600
+ajaloo asju ma seal kuulasin. Kõige
+
+739
+00:28:47,600 --> 00:28:49,279
+rohkem mulle jäi meelde, mis ma kuulasin
+
+740
+00:28:49,279 --> 00:28:51,360
+inglise keeles, oli see Stepen Kingi on
+
+741
+00:28:51,360 --> 00:28:53,320
+writing, kus ta siis noh jagab
+
+742
+00:28:53,320 --> 00:28:55,360
+praktilisi nippe, kuidas tema kirjutab,
+
+743
+00:28:55,360 --> 00:28:57,080
+onju, et kuidas ta iga päev neli tundi
+
+744
+00:28:57,080 --> 00:28:58,519
+kindlalt kirjutab, et see jäi mulle
+
+745
+00:28:58,519 --> 00:29:00,559
+hästi meelde ja noh oli ka siuke nagu
+
+746
+00:29:00,559 --> 00:29:02,200
+praktiline või noh kuidagi kõndida seal
+
+747
+00:29:02,200 --> 00:29:04,279
+siukesid loenguid ja ja kasvõi mingeid
+
+748
+00:29:04,279 --> 00:29:06,080
+podcaste asju kuulata, et hästi põnev
+
+749
+00:29:06,080 --> 00:29:08,720
+onju, aga jah mingisugust meister ja
+
+750
+00:29:08,720 --> 00:29:11,480
+Margariitat ma ei tahaks ka kuulata, et
+
+751
+00:29:11,480 --> 00:29:13,679
+et see kuidagi jah mul ei lähe ka nagu
+
+752
+00:29:13,679 --> 00:29:15,880
+kokku kokku selle arusaamaga, et kuidas
+
+753
+00:29:15,880 --> 00:29:17,559
+mina olen harjunud tarbima elukirjandust
+
+754
+00:29:17,559 --> 00:29:22,080
+onju. Aga nüüd siis tunned sa, et sa
+
+755
+00:29:22,080 --> 00:29:27,159
+oled nii-öelda väljas sellest ohust?
+
+756
+00:29:27,159 --> 00:29:28,600
+Ee [ohked]
+
+757
+00:29:28,600 --> 00:29:33,080
+no ma tahaks öelda, et ohust jah,
+
+758
+00:29:33,080 --> 00:29:38,480
+et ee see etapp on nüüd läbi, et et ee
+
+759
+00:29:38,480 --> 00:29:41,440
+2023 sain
+
+760
+00:29:41,440 --> 00:29:44,919
+kõigepealt ravimitega abi. Ma mul vedas,
+
+761
+00:29:44,919 --> 00:29:48,519
+ma sain väga hea spetsialisti juurde,
+
+762
+00:29:48,519 --> 00:29:51,080
+kes mu ära kuulas, kes ütles mulle väga
+
+763
+00:29:51,080 --> 00:29:53,760
+väga selgelt ja ja väga ausalt, et
+
+764
+00:29:53,760 --> 00:29:55,880
+alustame tema arvates oleks mõistlik, et
+
+765
+00:29:55,880 --> 00:29:58,880
+ni on tabletiusku, et alustame ravimite
+
+766
+00:29:58,880 --> 00:30:00,760
+kuuriga, et siis selle pealt saab hakata
+
+767
+00:30:00,760 --> 00:30:05,799
+ehitama. ee olen käinud ka nagu
+
+768
+00:30:05,799 --> 00:30:08,480
+verbaalses teraapias oma mõtteid läbi
+
+769
+00:30:08,480 --> 00:30:12,799
+mõelnud ja nüüd ma tunnen, et ohust jah,
+
+770
+00:30:12,799 --> 00:30:16,159
+aga ee ausks öelda, et ma pean endale
+
+771
+00:30:16,159 --> 00:30:19,480
+ikkagi meenutama seda, et kui ma ei taha
+
+772
+00:30:19,480 --> 00:30:23,000
+tagasi kukkuda sellesse ohutsooni, siis
+
+773
+00:30:23,000 --> 00:30:26,679
+on teatud tegevused, mis vajavad
+
+774
+00:30:26,679 --> 00:30:29,320
+tegemist, et ennast rajal hoida. Selles
+
+775
+00:30:29,320 --> 00:30:33,080
+mõttes, et see taastumine
+
+776
+00:30:33,080 --> 00:30:37,240
+on üks asi, aga taastun püsimine see on
+
+777
+00:30:37,240 --> 00:30:39,360
+ikkagi nagu töö, et et siin nagu lõdvaks
+
+778
+00:30:39,360 --> 00:30:41,440
+ei saa selles mõttes lasta, et see
+
+779
+00:30:41,440 --> 00:30:42,080
+>> m
+
+780
+00:30:42,080 --> 00:30:43,799
+>> minu kogemus vähemalt ütleb mulle seda,
+
+781
+00:30:43,799 --> 00:30:46,039
+et ee
+
+782
+00:30:46,039 --> 00:30:49,320
+kui sa oled tagasi heas kohas, siis see
+
+783
+00:30:49,320 --> 00:30:51,679
+on märk sellest, et sa oled teinud head
+
+784
+00:30:51,679 --> 00:30:54,240
+tööd, aga sa pead selle tööga edasi
+
+785
+00:30:54,240 --> 00:30:56,960
+minema. Ehk siis nüüd sa pead
+
+786
+00:30:56,960 --> 00:30:59,360
+õppima oma kogemusest. Sul on mulle on
+
+787
+00:30:59,360 --> 00:31:03,320
+antud läbi teraapia teatud vahendid,
+
+788
+00:31:03,320 --> 00:31:05,639
+kuidas enda jaoks mingeid asju lahti
+
+789
+00:31:05,639 --> 00:31:10,039
+mõtestada, nii et ee ma ei läheks
+
+790
+00:31:10,039 --> 00:31:12,919
+nii-öelda tagasi nende abivahendite
+
+791
+00:31:12,919 --> 00:31:14,880
+juurde,
+
+792
+00:31:14,880 --> 00:31:18,200
+mida ma ennem kasutasin ee lootuses, et
+
+793
+00:31:18,200 --> 00:31:21,080
+see mind aitab, sest tegelikult ei. Et
+
+794
+00:31:21,080 --> 00:31:23,159
+noh mina ma isiklikust kogemust tean
+
+795
+00:31:23,159 --> 00:31:25,639
+seda, mis juhtub siis, kui nagu tagasi
+
+796
+00:31:25,639 --> 00:31:27,159
+tulevad mitte ainult need tumedad
+
+797
+00:31:27,159 --> 00:31:29,679
+mõtted, millest sa üritasid lahti saada,
+
+798
+00:31:29,679 --> 00:31:32,120
+vaid ka kõik need mõtted, mis kaasnevad
+
+799
+00:31:32,120 --> 00:31:33,880
+nendest mõtetest lahti saamisega. Ehk
+
+800
+00:31:33,880 --> 00:31:35,600
+siis sul on selline meister ja
+
+801
+00:31:35,600 --> 00:31:39,720
+Margarita, aga päris elus, et noh ala sa
+
+802
+00:31:39,720 --> 00:31:41,960
+oled iseenda mõtetega oma enda pimedas
+
+803
+00:31:41,960 --> 00:31:44,039
+toas ja saad aru, et need mõtted ei lähe
+
+804
+00:31:44,039 --> 00:31:45,720
+ära. et noh sul sul vahepeal on täpselt
+
+805
+00:31:45,720 --> 00:31:50,000
+selline tunne, et ee su ruum on täis
+
+806
+00:31:50,000 --> 00:31:52,000
+erinevaid
+
+807
+00:31:52,000 --> 00:31:54,360
+kujundeid, mingeid kogusid, kellel
+
+808
+00:31:54,360 --> 00:31:57,080
+kõigil on mingi tume lugu. Erinevus on
+
+809
+00:31:57,080 --> 00:31:58,720
+lihtsalt või noh põhiline probleem on
+
+810
+00:31:58,720 --> 00:32:01,440
+selles, et kõik need lood on sinu lood,
+
+811
+00:32:01,440 --> 00:32:03,159
+mida sa kuulad ja mõtled, et täiesti
+
+812
+00:32:03,159 --> 00:32:05,399
+kosmos. Noh, ma tõesti ma tegin seda.
+
+813
+00:32:05,399 --> 00:32:06,799
+>> Ma ei saa, mul ei ole ajamasinat, ma ei
+
+814
+00:32:06,799 --> 00:32:09,120
+saa ajast tagasi minna. Ma ei saa öelda
+
+815
+00:32:09,120 --> 00:32:12,440
+noorele sassile, et ära tee seda, muidu
+
+816
+00:32:12,440 --> 00:32:15,000
+juhtub see [norsked] või tee seda, siis
+
+817
+00:32:15,000 --> 00:32:17,799
+juhtub see. Oleks tore. Aga nüüd ma pean
+
+818
+00:32:17,799 --> 00:32:19,600
+nende tulemustega elama. Ma pean
+
+819
+00:32:19,600 --> 00:32:22,760
+arvestama sellega, et ee see kogemus,
+
+820
+00:32:22,760 --> 00:32:26,240
+mis mul on, on minu põhiline töövahend.
+
+821
+00:32:26,240 --> 00:32:30,240
+Selle pealt ma kas õpin või ei. Suht
+
+822
+00:32:30,240 --> 00:32:33,559
+selline trammiteed on. Siiamaani on
+
+823
+00:32:33,559 --> 00:32:35,600
+õppimine nagu välja tulnud, aga ma pean
+
+824
+00:32:35,600 --> 00:32:38,559
+endale kogu aeg meelde tuletama, et ee
+
+825
+00:32:38,559 --> 00:32:40,639
+et puhkus
+
+826
+00:32:40,639 --> 00:32:43,799
+on vajalik. Ma küll pole elus kunagi
+
+827
+00:32:43,799 --> 00:32:46,440
+päris puhkusel käinud, nii et ma ei oska
+
+828
+00:32:46,440 --> 00:32:48,320
+selle kohta ühtegi soovitust anda, aga
+
+829
+00:32:48,320 --> 00:32:50,880
+ma tean seda, et et vahepeal nii-öelda
+
+830
+00:32:50,880 --> 00:32:53,159
+oluline on võtta aega iseendale selle
+
+831
+00:32:53,159 --> 00:32:55,360
+jaoks, et aru saada, et maailmas on
+
+832
+00:32:55,360 --> 00:32:57,080
+palju rohkemad kui kõik see, mis meie
+
+833
+00:32:57,080 --> 00:32:58,600
+ümber toimub.
+
+834
+00:32:58,600 --> 00:33:00,600
+Ma olen ka mõelnud selgeks selle mõtte
+
+835
+00:33:00,600 --> 00:33:02,799
+elus, et kuidagi, mis võib-olla kõlab
+
+836
+00:33:02,799 --> 00:33:05,159
+valesti, aga
+
+837
+00:33:05,159 --> 00:33:08,039
+aga saavutustele tagasivaatamine või
+
+838
+00:33:08,039 --> 00:33:09,720
+selle tähistamine on üsna libe tee
+
+839
+00:33:09,720 --> 00:33:12,120
+tihtipeale, et just noh kasvõi võtta kui
+
+840
+00:33:12,120 --> 00:33:13,919
+mingi kerge toitumise näide onju, et sa
+
+841
+00:33:13,919 --> 00:33:15,240
+mõtled, et hea küll, ma hakkan paremini
+
+842
+00:33:15,240 --> 00:33:16,559
+toituma.
+
+843
+00:33:16,559 --> 00:33:18,200
+nädal aega oled puhtalt söönud ja siis
+
+844
+00:33:18,200 --> 00:33:20,880
+mõtled, oh, ma nüüd ma premeerin ennast
+
+845
+00:33:20,880 --> 00:33:23,159
+onju ühe ühe mingi suure pitsa või
+
+846
+00:33:23,159 --> 00:33:25,760
+asjaga, et see on jah alati siuke libe
+
+847
+00:33:25,760 --> 00:33:28,240
+tee, kuigi see on ka inimeseks olemise
+
+848
+00:33:28,240 --> 00:33:31,159
+siuke ühiskonna elu suur osa, et me
+
+849
+00:33:31,159 --> 00:33:33,600
+jagame igast auhindu asj inimestele ja
+
+850
+00:33:33,600 --> 00:33:35,559
+me tähistame saavutusi ja vaatame
+
+851
+00:33:35,559 --> 00:33:37,200
+tagasi, kui tublit tööd me oleme teinud
+
+852
+00:33:37,200 --> 00:33:39,039
+ja nii edasi, onju. Aga noh, seal peab
+
+853
+00:33:39,039 --> 00:33:41,799
+jah mingisugust tasakaalu säilitama.
+
+854
+00:33:41,799 --> 00:33:46,360
+Kui ee tumedate mõtetega üksinda pimedas
+
+855
+00:33:46,360 --> 00:33:49,000
+toas olemine, noh, siis ma ei soovitaks
+
+856
+00:33:49,000 --> 00:33:50,840
+sulle kindlasti sellist kogemust nagu
+
+857
+00:33:50,840 --> 00:33:53,080
+pimeumi minna kunagi, kus sa sõna
+
+858
+00:33:53,080 --> 00:33:56,240
+otseses mõttes teed seda, onju. Aga kui
+
+859
+00:33:56,240 --> 00:33:59,360
+rääkida suitsiidsetest mõtetest,
+
+860
+00:33:59,360 --> 00:34:01,960
+kas seal on mingi selline punkt ka, et
+
+861
+00:34:01,960 --> 00:34:04,120
+ütleme,
+
+862
+00:34:04,120 --> 00:34:06,720
+kus tõesti su peas käib nagu ära klikk
+
+863
+00:34:06,720 --> 00:34:09,560
+ja sa tõsiselt enda peas mõtled, et
+
+864
+00:34:09,560 --> 00:34:11,879
+okei, et lõpetame ära selle mängu.
+
+865
+00:34:11,879 --> 00:34:13,040
+>> Jah.
+
+866
+00:34:13,040 --> 00:34:14,359
+>> Millal see klikk käis?
+
+867
+00:34:14,359 --> 00:34:18,320
+>> Kus? 11. juuli 2023.
+
+868
+00:34:18,320 --> 00:34:22,879
+Ja ta on finitne, ta on lõplik, ta on
+
+869
+00:34:22,879 --> 00:34:25,399
+seal seal ei ole mingit pikka eelmängu.
+
+870
+00:34:25,399 --> 00:34:27,760
+>> See on see, mis selle asja niivõrd
+
+871
+00:34:27,760 --> 00:34:31,320
+kõledaks, aga niivõrd reaalseks teeb,
+
+872
+00:34:31,320 --> 00:34:34,720
+et ja ta tuleb
+
+873
+00:34:34,720 --> 00:34:37,280
+täpselt nii. Ta ta ei anna ta ei hüüa
+
+874
+00:34:37,280 --> 00:34:39,079
+tulles, ta ei saada sulle sõnumeid, et
+
+875
+00:34:39,079 --> 00:34:41,119
+peremees olen teel kuue minuti pärast.
+
+876
+00:34:41,119 --> 00:34:42,720
+Ei,
+
+877
+00:34:42,720 --> 00:34:45,200
+see võib juhtuda siis, kui sa oled
+
+878
+00:34:45,200 --> 00:34:49,000
+omadega tumedas kohas, pimedas toas. Aga
+
+879
+00:34:49,000 --> 00:34:50,639
+minul juhtus see päiksepaistelisel
+
+880
+00:34:50,639 --> 00:34:51,280
+päeval.
+
+881
+00:34:51,280 --> 00:34:51,679
+>> Mm.
+
+882
+00:34:51,679 --> 00:34:54,079
+>> Mitte miski minu mind ümbritsevas
+
+883
+00:34:54,079 --> 00:34:57,359
+aegruumis maailmas minu ümber [ohked]
+
+884
+00:34:57,359 --> 00:35:00,160
+ei viidanud sellele, et mul oleks mingit
+
+885
+00:35:00,160 --> 00:35:02,119
+põhjust
+
+886
+00:35:02,119 --> 00:35:03,960
+niimoodi mõelda.
+
+887
+00:35:03,960 --> 00:35:07,119
+väljas oli päikesepaiste ja linnulaul ja
+
+888
+00:35:07,119 --> 00:35:11,119
+kõik oli äge ja tore. Siin
+
+889
+00:35:11,119 --> 00:35:16,800
+Mordor või noh Nietzche see kurikuulus
+
+890
+00:35:16,800 --> 00:35:19,400
+tühisus [ohked] või sügavik, millesse
+
+891
+00:35:19,400 --> 00:35:22,839
+vaadates sügavik vaatab vastu. Ee noh
+
+892
+00:35:22,839 --> 00:35:25,560
+see klõks käis ära ja
+
+893
+00:35:25,560 --> 00:35:29,400
+hakkasid mingitest mingid käigud pihta,
+
+894
+00:35:29,400 --> 00:35:33,119
+kirjutad kirja, üritad seletada või noh.
+
+895
+00:35:33,119 --> 00:35:34,839
+Seal isegi seletamine, ma arvan, see on
+
+896
+00:35:34,839 --> 00:35:37,560
+põhimõtteliselt fakti konstateering, et
+
+897
+00:35:37,560 --> 00:35:39,440
+no sa sa ei seleta endale, sa ei seleta
+
+898
+00:35:39,440 --> 00:35:42,000
+teistele. Sa lihtsalt su keha paneb
+
+899
+00:35:42,000 --> 00:35:44,960
+kirja selle, mida su vaim talle ütleb,
+
+900
+00:35:44,960 --> 00:35:48,960
+et nüüd on kõik mulle aitab nagu mis
+
+901
+00:35:48,960 --> 00:35:52,000
+iganes see põhjus on. need põhjused,
+
+902
+00:35:52,000 --> 00:35:53,839
+vähemalt minu kogemus ütleb seda mulle,
+
+903
+00:35:53,839 --> 00:36:00,040
+et minu jaoks see nii-öelda viimane
+
+904
+00:36:00,040 --> 00:36:02,834
+õlekõrs, mis murdis kaamelja,
+
+905
+00:36:02,834 --> 00:36:03,599
+[ohked]
+
+906
+00:36:03,599 --> 00:36:06,680
+ee oli täiesti triviaalne.
+
+907
+00:36:06,680 --> 00:36:11,240
+Ma lihtsalt ee sain teada, et et ee üks
+
+908
+00:36:11,240 --> 00:36:13,920
+üks projekt, millega ma ei tegelenud, ma
+
+909
+00:36:13,920 --> 00:36:15,960
+ei jõudnud seda vedada. Ma arvasin, et
+
+910
+00:36:15,960 --> 00:36:18,000
+ma jõuan, aga minu depressioonis ju
+
+911
+00:36:18,000 --> 00:36:20,000
+lihtsalt kahmas asju kokku, et et leida
+
+912
+00:36:20,000 --> 00:36:22,079
+mingitki tegevust. et vältida selle
+
+913
+00:36:22,079 --> 00:36:23,839
+peale mõtlemist, et mul on vaja endaga
+
+914
+00:36:23,839 --> 00:36:27,040
+tegeleda, et mul on abi vaja. Ja mingi
+
+915
+00:36:27,040 --> 00:36:29,240
+hetk ma lihtsalt käis klõks ära ja ma
+
+916
+00:36:29,240 --> 00:36:30,760
+tundsin, et ma olen kõik alt vedanud. Ma
+
+917
+00:36:30,760 --> 00:36:32,880
+olen täiesti kasutu
+
+918
+00:36:32,880 --> 00:36:34,480
+ee [norsked]
+
+919
+00:36:34,480 --> 00:36:36,440
+hunnik sitta siin maailmas. Mind ei ole
+
+920
+00:36:36,440 --> 00:36:38,280
+mitte kellegile vaja. Ma olen kõigile
+
+921
+00:36:38,280 --> 00:36:43,640
+ees ja ilma minut on parem. Ja see see
+
+922
+00:36:43,640 --> 00:36:46,720
+otsus käis täpselt nii lihtsalt, et seal
+
+923
+00:36:46,720 --> 00:36:48,400
+ei olnud ei tekkinud mingit vaidlust
+
+924
+00:36:48,400 --> 00:36:49,960
+ingli ja kuradi vahel minu õlgadel. Ma
+
+925
+00:36:49,960 --> 00:36:53,720
+lihtsalt see lõplik otsus tuli, ma panin
+
+926
+00:36:53,720 --> 00:36:56,880
+ta kirja nii nagu ma oskasin ja siis
+
+927
+00:36:56,880 --> 00:36:58,680
+saabus selline huvitav hetk, kus ma
+
+928
+00:36:58,680 --> 00:37:01,640
+sõnaotses mõttes mu pea oli täiesti
+
+929
+00:37:01,640 --> 00:37:05,119
+tühi, mul ei olnud ühtegi mõtet.
+
+930
+00:37:05,119 --> 00:37:08,839
+Ma lihtsalt istusin ja põhimõtteliselt
+
+931
+00:37:08,839 --> 00:37:11,160
+vaatasin
+
+932
+00:37:11,160 --> 00:37:14,520
+enda ette maha, mõeldes, et mis siis
+
+933
+00:37:14,520 --> 00:37:17,280
+nüüd saab,
+
+934
+00:37:17,280 --> 00:37:19,640
+et et mis kumba me siis nüüd nagu teeme
+
+935
+00:37:19,640 --> 00:37:23,599
+nii-öelda. Aga
+
+936
+00:37:24,560 --> 00:37:26,319
+jäi lõpuni mõtlemata. see konkreetne
+
+937
+00:37:26,319 --> 00:37:30,040
+mõte jäi tegemata, et aga aga see klõks
+
+938
+00:37:30,040 --> 00:37:31,240
+ee
+
+939
+00:37:31,240 --> 00:37:32,880
+>> tuleb mulle vahepeal ikka meelde selles
+
+940
+00:37:32,880 --> 00:37:36,079
+mõttes, et just see sama, et et ee
+
+941
+00:37:36,079 --> 00:37:39,720
+nüüd ma lihtsalt olen rohkem teadlik
+
+942
+00:37:39,720 --> 00:37:41,440
+sellest,
+
+943
+00:37:41,440 --> 00:37:43,440
+mis on need
+
+944
+00:37:43,440 --> 00:37:45,560
+ohumärgid,
+
+945
+00:37:45,560 --> 00:37:49,760
+et see klõks võib käia.
+
+946
+00:37:49,920 --> 00:37:51,599
+Noh, hetkeseis, kui ma tahan öelda ja
+
+947
+00:37:51,599 --> 00:37:55,240
+ütlen, et ma olen sellest alast väljas,
+
+948
+00:37:55,240 --> 00:37:59,359
+kus selle nii-öelda mõtte naasmine
+
+949
+00:37:59,359 --> 00:38:03,079
+on ee silmapiiril.
+
+950
+00:38:03,079 --> 00:38:06,079
+Aga ma tean ka seda,
+
+951
+00:38:06,079 --> 00:38:10,680
+et kui ma ennast lõdvaks lasen ja ei
+
+952
+00:38:10,680 --> 00:38:13,280
+tegele nende
+
+953
+00:38:13,280 --> 00:38:16,240
+juurpõhjustega, mis selle mõtteeni ühe
+
+954
+00:38:16,240 --> 00:38:18,520
+korra viisid, siis ei saa kuidagi
+
+955
+00:38:18,520 --> 00:38:23,160
+välistada, et ta tagasi ei tule.
+
+956
+00:38:24,200 --> 00:38:26,560
+Filmidest igalt poolt olen näinud ka
+
+957
+00:38:26,560 --> 00:38:28,079
+sellist asja, et ütleme, et kui keegi
+
+958
+00:38:28,079 --> 00:38:30,560
+proovib enesetappu ja ja ta ära
+
+959
+00:38:30,560 --> 00:38:32,760
+päästetakse või on siuke luhta läinud
+
+960
+00:38:32,760 --> 00:38:34,480
+katse onj siis inimene ärkab üles ja
+
+961
+00:38:34,480 --> 00:38:36,760
+hakkab veel rohkem nutma ja muudub veel
+
+962
+00:38:36,760 --> 00:38:38,640
+rohkem läheb masendusse, et
+
+963
+00:38:38,640 --> 00:38:40,319
+põhimõtteliselt nagu näidatakse meile
+
+964
+00:38:40,319 --> 00:38:43,960
+seda mõtet, et et kuidas mõjub inimesele
+
+965
+00:38:43,960 --> 00:38:46,160
+see moment, et ta arvab, et ta nagu
+
+966
+00:38:46,160 --> 00:38:48,480
+sellega ei saa ka hakkama, et enda
+
+967
+00:38:48,480 --> 00:38:50,280
+tapmisega ei saa ka hakkama ja võib-olla
+
+968
+00:38:50,280 --> 00:38:52,760
+sinna selle klõksuni ongi viinud mingi
+
+969
+00:38:52,760 --> 00:38:54,480
+selline rütm, et noh ta ei saa mitte
+
+970
+00:38:54,480 --> 00:38:56,240
+millegagi elus hakkama, onju. Ja siis
+
+971
+00:38:56,240 --> 00:38:58,520
+kuidagi see viimane asi ka, et et ta ei
+
+972
+00:38:58,520 --> 00:39:00,520
+saa hakkama, et kui sa ikkagi otsustasid
+
+973
+00:39:00,520 --> 00:39:02,200
+mitte ennast ära tappa, et kas sul
+
+974
+00:39:02,200 --> 00:39:03,640
+mingid siuksed mõtted käisid ka peast
+
+975
+00:39:03,640 --> 00:39:04,079
+läbi?
+
+976
+00:39:04,079 --> 00:39:07,359
+>> Jaa, ikka ma tagant järgi
+
+977
+00:39:07,359 --> 00:39:11,520
+ee nutsin ja karjusin ja
+
+978
+00:39:11,520 --> 00:39:13,359
+tegin igasugu
+
+979
+00:39:13,359 --> 00:39:15,400
+trikke. Noh, selles mõttes, et mitte
+
+980
+00:39:15,400 --> 00:39:16,839
+midagi füüsilist. See oli pigem nagu
+
+981
+00:39:16,839 --> 00:39:19,560
+see, et et ee
+
+982
+00:39:19,560 --> 00:39:21,200
+esimene
+
+983
+00:39:21,200 --> 00:39:23,280
+reaktsioon oli täielik tühjus. See oli
+
+984
+00:39:23,280 --> 00:39:24,920
+lihtsalt noh see abatsus se
+
+985
+00:39:24,920 --> 00:39:26,319
+>> Mhm.
+
+986
+00:39:26,319 --> 00:39:28,319
+>> Ju no
+
+987
+00:39:28,319 --> 00:39:31,040
+ju siis mitte
+
+988
+00:39:31,040 --> 00:39:33,280
+oli mõte
+
+989
+00:39:33,280 --> 00:39:35,880
+tulemuseni jõudnud
+
+990
+00:39:35,880 --> 00:39:37,040
+luhtel ainult katse.
+
+991
+00:39:37,040 --> 00:39:37,319
+>> Jah.
+
+992
+00:39:37,319 --> 00:39:39,920
+>> Mis on mis selles konkreetses olukorras
+
+993
+00:39:39,920 --> 00:39:41,520
+on muidugi tundub, et positiivne nagu
+
+994
+00:39:41,520 --> 00:39:43,040
+saavutus. [ohked][ahhetused]
+
+995
+00:39:43,040 --> 00:39:47,680
+Ee aga jaa, saab tagantjärgi, kui need
+
+996
+00:39:47,680 --> 00:39:51,000
+noh see sama see niigi olematu
+
+997
+00:39:51,000 --> 00:39:52,760
+enesehinnang ütleb sulle veel, et no
+
+998
+00:39:52,760 --> 00:39:55,880
+tõsiselt nagu no kurat võta eks peremees
+
+999
+00:39:55,880 --> 00:39:58,680
+noh, et et ee tõmba normiks noh et
+
+1000
+00:39:58,680 --> 00:40:00,119
+kurat, et noh mis nüüd siis nagu
+
+1001
+00:40:00,119 --> 00:40:00,960
+>> tee midagigi ära
+
+1002
+00:40:00,960 --> 00:40:03,400
+>> midagigi jah täpselt, et noh et et need
+
+1003
+00:40:03,400 --> 00:40:05,440
+kuradi
+
+1004
+00:40:05,440 --> 00:40:08,040
+>> see ju kõik jõudis selleni sellepärast,
+
+1005
+00:40:08,040 --> 00:40:09,880
+et nii palju asju jäi tegemata ja nüüd
+
+1006
+00:40:09,880 --> 00:40:12,680
+siis see ka veel, et jaa
+
+1007
+00:40:12,680 --> 00:40:16,200
+Sa sa mõtled selle peale ka. Sa
+
+1008
+00:40:16,200 --> 00:40:20,000
+e oota, ma lugesin oma kirja pärast ja
+
+1009
+00:40:20,000 --> 00:40:21,640
+siis ma olin enda peal sellepärast kuri,
+
+1010
+00:40:21,640 --> 00:40:23,680
+kui sitasti see sõnastatud oli. Main
+
+1011
+00:40:23,680 --> 00:40:26,240
+nagu is kurat noh
+
+1012
+00:40:26,240 --> 00:40:28,599
+>> äsi see enne juba kurat oma kolme
+
+1013
+00:40:28,599 --> 00:40:30,319
+kõrgharidusega ei suuda neid normaalseid
+
+1014
+00:40:30,319 --> 00:40:32,560
+lauguseid ka moodustada. Võta noh
+
+1015
+00:40:32,560 --> 00:40:34,880
+piinlik ei ole.
+
+1016
+00:40:34,880 --> 00:40:37,079
+Jah. See see käib sul kõik peast läbi
+
+1017
+00:40:37,079 --> 00:40:39,520
+tagantjärgi, sest see on mulle tundub
+
+1018
+00:40:39,520 --> 00:40:42,760
+vähemalt, et see on üks viis.
+
+1019
+00:40:42,760 --> 00:40:45,760
+ee
+
+1020
+00:40:46,359 --> 00:40:49,728
+vaimul kehale kuidagi nii-öelda
+
+1021
+00:40:49,728 --> 00:40:50,960
+[norsked] omamoodi moraal noh kas
+
+1022
+00:40:50,960 --> 00:40:52,560
+moraaliloeng nüüd kõige õigem on, aga
+
+1023
+00:40:52,560 --> 00:40:56,079
+see minu jaoks kõig nagu tänase päevani
+
+1024
+00:40:56,079 --> 00:41:00,160
+selles mõttes õõvastavalt naljakas mõte
+
+1025
+00:41:00,160 --> 00:41:03,800
+on see, et et mul
+
+1026
+00:41:03,800 --> 00:41:05,640
+keha ja vaimum olid natuke omamoodi
+
+1027
+00:41:05,640 --> 00:41:08,068
+sellises noh samal ajal kui sa seda
+
+1028
+00:41:08,068 --> 00:41:08,839
+[ahhetused]
+
+1029
+00:41:08,839 --> 00:41:10,480
+minu minu näpud ei ole loodud kiiresti
+
+1030
+00:41:10,480 --> 00:41:12,040
+teksti trükkimiseks. Ni et minust kunagi
+
+1031
+00:41:12,040 --> 00:41:14,800
+väga produktiivset teksti jätta ei saa.
+
+1032
+00:41:14,800 --> 00:41:16,640
+Aga see kaklus autokorrektiga oli ka
+
+1033
+00:41:16,640 --> 00:41:18,920
+midagi omamoodi kino, et et sa nagu
+
+1034
+00:41:18,920 --> 00:41:20,240
+kirjutad seda kirja ja siis ta on see,
+
+1035
+00:41:20,240 --> 00:41:22,839
+et kas sa mõtlesid seda? Ära ära sega.
+
+1036
+00:41:22,839 --> 00:41:24,839
+Ei mõelnud. Ma mõtlesin täpselt seda,
+
+1037
+00:41:24,839 --> 00:41:26,720
+mis ma ütlesin. Ei ole seal mingid
+
+1038
+00:41:26,720 --> 00:41:29,720
+kunnid. Seal on hoopis teised asjad nagu
+
+1039
+00:41:29,720 --> 00:41:32,359
+las ma kirjutan ära. Aga lihtsalt see,
+
+1040
+00:41:32,359 --> 00:41:35,440
+kuidas su vaim noh paneb kehale puid
+
+1041
+00:41:35,440 --> 00:41:38,960
+alla geenius. Mis me nüü teeme?
+
+1042
+00:41:38,960 --> 00:41:43,359
+Valmis saime kirjutatud. Nii t edasi.
+
+1043
+00:41:43,359 --> 00:41:46,640
+>> Mhm. Ja sa oled seal see,
+
+1044
+00:41:46,640 --> 00:41:49,240
+kuhu ma lähen. Siis
+
+1045
+00:41:49,240 --> 00:41:52,560
+kuni see põtkumine toimus või mis
+
+1046
+00:41:52,560 --> 00:41:54,200
+põtkumine, mis ei õnnestunud, see oli
+
+1047
+00:41:54,200 --> 00:41:58,480
+üksteisest mööda rääkimine,
+
+1048
+00:41:59,400 --> 00:42:03,599
+see moment möödus ja
+
+1049
+00:42:03,599 --> 00:42:08,079
+siis tuli apaatsus ja siis tuli enese
+
+1050
+00:42:08,079 --> 00:42:10,720
+peale kuri olemine ja eneses järjekordne
+
+1051
+00:42:10,720 --> 00:42:13,720
+pettumine ja
+
+1052
+00:42:13,720 --> 00:42:17,760
+ravikuur ja nii-öelda siis selle
+
+1053
+00:42:17,760 --> 00:42:20,359
+mõttenivoo kuidagi liinile tagasi
+
+1054
+00:42:20,359 --> 00:42:23,520
+saamine, et et mis siis toimus, miks see
+
+1055
+00:42:23,520 --> 00:42:26,680
+toimus, mis selleni viis.
+
+1056
+00:42:26,680 --> 00:42:28,400
+ee
+
+1057
+00:42:28,400 --> 00:42:33,200
+silmitsi seismine nüüd juba siis
+
+1058
+00:42:33,200 --> 00:42:34,800
+teistkordselt,
+
+1059
+00:42:34,800 --> 00:42:37,200
+kümnendalt kordselt, mis iganes
+
+1060
+00:42:37,200 --> 00:42:39,599
+mõtetega, mis ennem lihtsalt hirmutasid
+
+1061
+00:42:39,599 --> 00:42:43,200
+sind, ajasid pimedasse nurka kägarasse,
+
+1062
+00:42:43,200 --> 00:42:45,599
+sa lihtsalt nagu lootsid, et nad lähevad
+
+1063
+00:42:45,599 --> 00:42:48,040
+ära. Me ei lähe kuskile.
+
+1064
+00:42:48,040 --> 00:42:50,240
+Sina oled siin, meie oleme siin, me kõik
+
+1065
+00:42:50,240 --> 00:42:52,640
+hängime siin. [norsked] Üüüri ei maksa,
+
+1066
+00:42:52,640 --> 00:42:55,839
+tuba ei korista, süüa ei tee.
+
+1067
+00:42:55,839 --> 00:42:59,599
+Lihtsalt nüüd seisis ees see võitlus, et
+
+1068
+00:42:59,599 --> 00:43:02,240
+sa vaatad neile otsa. Et noh selles
+
+1069
+00:43:02,240 --> 00:43:03,680
+mõttes Nietzsel oli see mõte ikka aus,
+
+1070
+00:43:03,680 --> 00:43:06,359
+et et ee kui liiga kaua vahtida, siis
+
+1071
+00:43:06,359 --> 00:43:08,520
+nad vaatavadki tagasi, aga nüüd sa pead
+
+1072
+00:43:08,520 --> 00:43:11,160
+lihtsalt ee seisma silmitsi sellega, et
+
+1073
+00:43:11,160 --> 00:43:14,599
+sa pead nende mõtetega ära tegelema.
+
+1074
+00:43:14,599 --> 00:43:17,559
+Osad neist
+
+1075
+00:43:17,559 --> 00:43:19,960
+lahkuvad või noh nii-öelda taanduvad
+
+1076
+00:43:19,960 --> 00:43:22,040
+tagaplaanile ja ei soovi tagasi tulla.
+
+1077
+00:43:22,040 --> 00:43:25,880
+Sa oled enda jaoks läbi mõelnud.
+
+1078
+00:43:25,880 --> 00:43:28,839
+Paljud neist jäävad sinuga, vahepeal
+
+1079
+00:43:28,839 --> 00:43:31,440
+annavad endast märku, mis mulle tundub
+
+1080
+00:43:31,440 --> 00:43:33,240
+on rohkem selline nii-öelda
+
+1081
+00:43:33,240 --> 00:43:34,760
+meeldetuletus,
+
+1082
+00:43:34,760 --> 00:43:38,480
+et kuule peremised,
+
+1083
+00:43:38,960 --> 00:43:42,359
+võta nüüd rahulikult, tõmba tagasi, et
+
+1084
+00:43:42,359 --> 00:43:45,000
+sa ju ei taha, et me koopast välja
+
+1085
+00:43:45,000 --> 00:43:46,599
+tuleme, et meil on seal praegu nagu
+
+1086
+00:43:46,599 --> 00:43:50,280
+chill. Lase meil olla, aga lase endal ka
+
+1087
+00:43:50,280 --> 00:43:52,800
+olla.
+
+1088
+00:43:52,800 --> 00:43:56,000
+Ja mulle tundub, et see see töö nagu on,
+
+1089
+00:43:56,000 --> 00:43:59,400
+et noh vahepeal
+
+1090
+00:44:00,920 --> 00:44:04,319
+kasvõi jalutus käikude ajal,
+
+1091
+00:44:04,319 --> 00:44:07,040
+kui need mõtted peaksid tagasi tulema,
+
+1092
+00:44:07,040 --> 00:44:09,280
+siis see on nagu see koht, kus ma olen
+
+1093
+00:44:09,280 --> 00:44:12,400
+iseendas kindlam, et ma ma saan endaga
+
+1094
+00:44:12,400 --> 00:44:15,319
+silmitsi seista, ma saan
+
+1095
+00:44:15,319 --> 00:44:16,960
+kuigi noh põhimõtteliselt iseendale ära
+
+1096
+00:44:16,960 --> 00:44:20,040
+argumenteerida, miks te mõttet
+
+1097
+00:44:20,040 --> 00:44:22,880
+on halvad mõtted. Mhm.
+
+1098
+00:44:22,880 --> 00:44:26,760
+>> Aga see kõik nõuab tööd. See kõik nõuab
+
+1099
+00:44:26,760 --> 00:44:30,480
+ee julgust ja
+
+1100
+00:44:30,480 --> 00:44:32,800
+minimaalset usku iseendasse, sest et
+
+1101
+00:44:32,800 --> 00:44:34,440
+sellest kõige keerulisem on sellest
+
+1102
+00:44:34,440 --> 00:44:37,280
+apaatsusest välja saamine, kus kus sul
+
+1103
+00:44:37,280 --> 00:44:39,119
+ei ole mitte ühtegi huvi ei füüsilist
+
+1104
+00:44:39,119 --> 00:44:41,839
+ega vaimset. Sa lihtsalt oled noh kõndiv
+
+1105
+00:44:41,839 --> 00:44:44,119
+korpus nagu selline programmeerimata
+
+1106
+00:44:44,119 --> 00:44:46,160
+robot. Nag ei tea ka mida teha. natuke
+
+1107
+00:44:46,160 --> 00:44:47,800
+vist võib-olla mingil määral
+
+1108
+00:44:47,800 --> 00:44:50,640
+Frankensteini koletis, et et sa nagu
+
+1109
+00:44:50,640 --> 00:44:52,640
+tahaks maailmas hakkama saada, aga aga
+
+1110
+00:44:52,640 --> 00:44:54,800
+sa ei oska, et sa otsid seda pidepunkti,
+
+1111
+00:44:54,800 --> 00:44:58,720
+mis õpetaks sind ee kuidas edasi ja kuhu
+
+1112
+00:44:58,720 --> 00:45:00,000
+edasi.
+
+1113
+00:45:00,000 --> 00:45:03,160
+Kas sa sellega oled nõus, et
+
+1114
+00:45:03,160 --> 00:45:06,520
+et enesetapjad on äärmiselt
+
+1115
+00:45:06,520 --> 00:45:09,599
+suured egoistid, et see tuleb kohast,
+
+1116
+00:45:09,599 --> 00:45:11,800
+kus kõik need mõtted, need tumedad
+
+1117
+00:45:11,800 --> 00:45:14,000
+mõtted põhimõtteliselt kõik on nagu
+
+1118
+00:45:14,000 --> 00:45:17,480
+mina, mina, et mul on halb, nii edasi
+
+1119
+00:45:17,480 --> 00:45:20,680
+või see või sa ei ole sellega nõus.
+
+1120
+00:45:20,680 --> 00:45:23,240
+kunagi olin enne, kui mul endal see
+
+1121
+00:45:23,240 --> 00:45:25,640
+klõks ära käis,
+
+1122
+00:45:25,640 --> 00:45:28,480
+et
+
+1123
+00:45:28,480 --> 00:45:30,119
+ma saan aru, kus kohas see mõtlemine
+
+1124
+00:45:30,119 --> 00:45:32,760
+tuleb. Ega selles mõttes ta see osa
+
+1125
+00:45:32,760 --> 00:45:35,880
+sellest, et ee see kõik keskendub meie
+
+1126
+00:45:35,880 --> 00:45:38,880
+mõttemaailmale
+
+1127
+00:45:39,720 --> 00:45:41,400
+kõverpeeglis
+
+1128
+00:45:41,400 --> 00:45:45,400
+selle kohta, et et jah, mina mina, aga
+
+1129
+00:45:45,400 --> 00:45:47,160
+see ei ole see, et mina mina kõige parem
+
+1130
+00:45:47,160 --> 00:45:48,680
+ja kõige toredam, vaid et ma lihtsalt
+
+1131
+00:45:48,680 --> 00:45:50,559
+olengi kõige halvem, kõige saamatum,
+
+1132
+00:45:50,559 --> 00:45:54,359
+kõige kõige sobimatum
+
+1133
+00:45:54,359 --> 00:45:58,720
+ja sellepärast see kõverpeeglis
+
+1134
+00:45:58,720 --> 00:46:00,680
+minapilt
+
+1135
+00:46:00,680 --> 00:46:03,920
+jõuab järelduseni, et et ee lõplik
+
+1136
+00:46:03,920 --> 00:46:05,400
+lahendus on kõige parem lahendus
+
+1137
+00:46:05,400 --> 00:46:07,000
+teistele.
+
+1138
+00:46:07,000 --> 00:46:07,280
+>> Mhm.
+
+1139
+00:46:07,280 --> 00:46:10,839
+>> Ja minu silmis see see mõte
+
+1140
+00:46:10,839 --> 00:46:13,280
+nullib selle egoismi selleks hetkeks
+
+1141
+00:46:13,280 --> 00:46:13,880
+ära.
+
+1142
+00:46:13,880 --> 00:46:15,520
+>> See oleks justkui jah siuke altruistlik
+
+1143
+00:46:15,520 --> 00:46:17,680
+vaade, et et ma teen teiste elu
+
+1144
+00:46:17,680 --> 00:46:20,640
+kergemaks. Onj. Noh, tegelikult ju
+
+1145
+00:46:20,640 --> 00:46:22,319
+>> korra loogiliselt hakkad mõtlema, siis
+
+1146
+00:46:22,319 --> 00:46:24,880
+sa teed ju noh sina jätad ju teistele
+
+1147
+00:46:24,880 --> 00:46:26,800
+selle taaga, onju, et nemad peavad
+
+1148
+00:46:26,800 --> 00:46:28,200
+sellega tegelema ja sina logid välja.
+
+1149
+00:46:28,200 --> 00:46:28,480
+Onj.
+
+1150
+00:46:28,480 --> 00:46:30,920
+>> Just. Aga kas sa sellele ka mõtlesid, et
+
+1151
+00:46:30,920 --> 00:46:32,880
+või kas sa jõudsid nii kaugele mõelda,
+
+1152
+00:46:32,880 --> 00:46:36,720
+et et huvitav, kui ma nüüd ära tapan
+
+1153
+00:46:36,720 --> 00:46:37,800
+ennast, et mis siis saab seal
+
+1154
+00:46:37,800 --> 00:46:39,880
+teistpoolsuses?
+
+1155
+00:46:39,880 --> 00:46:41,640
+>> Ei jõudnud nii kaugele mõelda, onju. Ja
+
+1156
+00:46:41,640 --> 00:46:44,599
+see tante tante ringides on seal eraldi
+
+1157
+00:46:44,599 --> 00:46:46,280
+koht neile isegi onju
+
+1158
+00:46:46,280 --> 00:46:48,480
+>> isegi mõeldud ja ja huvitav teooria,
+
+1159
+00:46:48,480 --> 00:46:50,680
+mida ma ka kuskilt kunagi lugesin, oli
+
+1160
+00:46:50,680 --> 00:46:53,920
+just selle viisi osas,
+
+1161
+00:46:53,920 --> 00:46:56,960
+et ee inimeses ka mingisuguse vana
+
+1162
+00:46:56,960 --> 00:46:59,240
+mõtleja teooria, et inimeses on nii
+
+1163
+00:46:59,240 --> 00:47:02,319
+eluisu kui surmaisu, onju mingid
+
+1164
+00:47:02,319 --> 00:47:05,440
+Taanatos ja Eeros olid vist need sõnad.
+
+1165
+00:47:05,440 --> 00:47:09,079
+Ja et need enesetapjad, kes sooritavad
+
+1166
+00:47:09,079 --> 00:47:11,760
+vägivaldse enesetapu, noh kuidagi siis
+
+1167
+00:47:11,760 --> 00:47:13,599
+kas poovad ennast üles või või tõesti
+
+1168
+00:47:13,599 --> 00:47:16,040
+lähevad uputavad ennast ära, et nendes
+
+1169
+00:47:16,040 --> 00:47:18,760
+inimestes on ikkagi surmaisu suurem. Aga
+
+1170
+00:47:18,760 --> 00:47:21,599
+need enesetapjad, kes siis ei julge seda
+
+1171
+00:47:21,599 --> 00:47:23,440
+teha, kas nad süstivad endale midagi või
+
+1172
+00:47:23,440 --> 00:47:25,680
+sövad tablette või nii edasi, et et neil
+
+1173
+00:47:25,680 --> 00:47:27,839
+on ikkagi eluisu suurem, ehkki nad on
+
+1174
+00:47:27,839 --> 00:47:30,359
+suitsiidsed inimesed, onju.
+
+1175
+00:47:30,359 --> 00:47:32,319
+Ja siis sellest lähtuvalt noh, mul on
+
+1176
+00:47:32,319 --> 00:47:34,720
+muidugi siin ärge soovitusi kuulda
+
+1177
+00:47:34,720 --> 00:47:36,839
+võtke, aga aga kuna ma vist jah, et mul
+
+1178
+00:47:36,839 --> 00:47:38,720
+on ka tumedaid mõtteid peas olnud, aga
+
+1179
+00:47:38,720 --> 00:47:40,160
+noh, ma saangi aru, kui ma räägin
+
+1180
+00:47:40,160 --> 00:47:42,800
+selliste inimestega nagu sina, et et noh
+
+1181
+00:47:42,800 --> 00:47:44,680
+tõesti nagu suitsiidseid mõtteid ei ole
+
+1182
+00:47:44,680 --> 00:47:47,559
+olnud, et ee et mina mõtlesin kunagi, et
+
+1183
+00:47:47,559 --> 00:47:49,680
+kui peaks nagu viisi valima, siis et
+
+1184
+00:47:49,680 --> 00:47:53,839
+olla 100% kindel, siis relv
+
+1185
+00:47:53,839 --> 00:47:57,280
+ja ee pilvelõhkuja ja sa hüppad alla, sa
+
+1186
+00:47:57,280 --> 00:47:59,200
+naudid seda lendu ja viimasel hetkel
+
+1187
+00:47:59,200 --> 00:48:00,640
+seda tõmbad endale kuuli ka veel pähe
+
+1188
+00:48:00,640 --> 00:48:02,640
+nagu enne kui sa hakkad asfaldisse onju
+
+1189
+00:48:02,640 --> 00:48:04,640
+ee asfaldisse kukkuma, et siis on nagu
+
+1190
+00:48:04,640 --> 00:48:08,480
+100% kindel, et et midagi ei juhtu.
+
+1191
+00:48:08,480 --> 00:48:11,920
+>> Noh, igaühel oma, ma arvan seal.
+
+1192
+00:48:11,920 --> 00:48:14,240
+>> Aga kust sul tuli näiteks see mõte, kui
+
+1193
+00:48:14,240 --> 00:48:16,319
+sa mõtlesid sellele viisile,
+
+1194
+00:48:16,319 --> 00:48:19,440
+>> et ee et minna merre või?
+
+1195
+00:48:19,440 --> 00:48:22,000
+>> Ma arvan, et ee
+
+1196
+00:48:22,000 --> 00:48:24,800
+see [köhatab] meri ee on see, et
+
+1197
+00:48:24,800 --> 00:48:26,720
+sellega, et ma lapsepõlves ma oleks
+
+1198
+00:48:26,720 --> 00:48:28,400
+napilt tiiki ära uppunud.
+
+1199
+00:48:28,400 --> 00:48:31,680
+>> Mm. mängisin nolli ja noh ujuda ka ei
+
+1200
+00:48:31,680 --> 00:48:35,079
+osanud, et ee sellega nagu läks hästi
+
+1201
+00:48:35,079 --> 00:48:36,880
+sugulan, et tassis välja.
+
+1202
+00:48:36,880 --> 00:48:39,119
+>> A siis sa tead ju seda tunnet, kui jube
+
+1203
+00:48:39,119 --> 00:48:41,440
+on see uppumise tunne, kui sa oled vee
+
+1204
+00:48:41,440 --> 00:48:42,400
+all ja noh
+
+1205
+00:48:42,400 --> 00:48:43,880
+>> ei saa õhku peale, vaid tuleb ainult
+
+1206
+00:48:43,880 --> 00:48:44,920
+vett sisse, onju.
+
+1207
+00:48:44,920 --> 00:48:48,400
+>> Jah. on siuke vastik ja ja
+
+1208
+00:48:48,400 --> 00:48:52,559
+selles mõttes nagu noh
+
+1209
+00:48:52,559 --> 00:48:55,839
+sa lõpuks ee [ohked]
+
+1210
+00:48:55,839 --> 00:48:57,799
+keha peab alla andma enne enne ei juhtu
+
+1211
+00:48:57,799 --> 00:49:00,160
+midagi. Aga mis rongidesse puutub, siis
+
+1212
+00:49:00,160 --> 00:49:03,440
+ee see on nüüd küll prouareen
+
+1213
+00:49:03,440 --> 00:49:04,960
+>> mhm. [köhatab]
+
+1214
+00:49:04,960 --> 00:49:07,119
+Jah, no selles ongi noh, [norsked] miks
+
+1215
+00:49:07,119 --> 00:49:09,720
+see teema inimesi tõmbab, et seal tõesti
+
+1216
+00:49:09,720 --> 00:49:12,280
+tegelikult on ka palju sellist
+
+1217
+00:49:12,280 --> 00:49:14,400
+kirjanduslikku romantiseerimist selles,
+
+1218
+00:49:14,400 --> 00:49:18,359
+onju, et ee või noh siuke klassikaline
+
+1219
+00:49:18,359 --> 00:49:20,920
+õnnetu armastus, et sa tõesti see tunne
+
+1220
+00:49:20,920 --> 00:49:24,240
+on niivõrd sügav ja puhas ja kui sa
+
+1221
+00:49:24,240 --> 00:49:26,000
+sellele tundele vastuseid ei leia või
+
+1222
+00:49:26,000 --> 00:49:27,520
+noh ei saa tagasi seda tunnet, onju,
+
+1223
+00:49:27,520 --> 00:49:29,559
+siis sa lihtsalt loobud, et see on nagu
+
+1224
+00:49:29,559 --> 00:49:31,480
+liiga suur asi sinu jaoks, et seal
+
+1225
+00:49:31,480 --> 00:49:33,480
+tõesti on ja ja noh igasugused
+
+1226
+00:49:33,480 --> 00:49:36,440
+kunstnikud ja muusikud, kes siin on,
+
+1227
+00:49:36,440 --> 00:49:39,119
+>> kes siin on niimoodi lahkunud, onju. Aga
+
+1228
+00:49:39,119 --> 00:49:41,599
+saan ma siis õigesti aru, et pärast seda
+
+1229
+00:49:41,599 --> 00:49:43,160
+ee
+
+1230
+00:49:43,160 --> 00:49:45,000
+võtsid nagu antidepressandid peale.
+
+1231
+00:49:45,000 --> 00:49:45,359
+>> Jah.
+
+1232
+00:49:45,359 --> 00:49:48,559
+>> Mhm. Ja tundsid sa ma ei tea kohe vahet,
+
+1233
+00:49:48,559 --> 00:49:50,880
+läks sinna aega. Ai ka aega läks. No
+
+1234
+00:49:50,880 --> 00:49:53,359
+selles mõttes, et selle kuuri algus mul
+
+1235
+00:49:53,359 --> 00:49:56,520
+oli selline,
+
+1236
+00:49:56,520 --> 00:49:58,640
+mul oli õnne. Ehk siis ma ma ei pidanud
+
+1237
+00:49:58,640 --> 00:50:01,319
+ravimeid vahetama. Ma ma sain kohe nagu
+
+1238
+00:50:01,319 --> 00:50:03,200
+see ravi, mis mulle välja kirjutati
+
+1239
+00:50:03,200 --> 00:50:05,599
+esimesena oli ka see, millega ma kuuri
+
+1240
+00:50:05,599 --> 00:50:08,000
+ära tegin.
+
+1241
+00:50:08,000 --> 00:50:09,960
+Esimesed
+
+1242
+00:50:09,960 --> 00:50:12,920
+paar nädalat ei saanud üldse midagi aru.
+
+1243
+00:50:12,920 --> 00:50:14,400
+Noh, tundus, et nagu
+
+1244
+00:50:14,400 --> 00:50:17,880
+>> ei tööta. Ei no jah, et et nagu et et
+
+1245
+00:50:17,880 --> 00:50:21,920
+sama jama teine päev, aga siis ee tuli
+
+1246
+00:50:21,920 --> 00:50:25,319
+see nii-öelda see see etapp, kus ee ma
+
+1247
+00:50:25,319 --> 00:50:28,400
+sain aru, et ikka kõik mõjuvad
+
+1248
+00:50:28,400 --> 00:50:34,599
+ja siis siis tuli see hetk, kus ee ee
+
+1249
+00:50:34,599 --> 00:50:37,760
+ma võtsin oma ravimeid. Ma ma mõistsin,
+
+1250
+00:50:37,760 --> 00:50:40,720
+et et nad mõjuvad mulle, et nad aitavad
+
+1251
+00:50:40,720 --> 00:50:43,640
+mul joonele tagasi saada, mu
+
+1252
+00:50:43,640 --> 00:50:47,240
+mõttemaailma kuidagi ühtlustada.
+
+1253
+00:50:47,240 --> 00:50:49,760
+et nii-öelda see
+
+1254
+00:50:49,760 --> 00:50:52,640
+pind, mille pealt mõtlema hakata muutus
+
+1255
+00:50:52,640 --> 00:50:55,920
+jälle ühtlaseks ja ja taseks. Ta ei
+
+1256
+00:50:55,920 --> 00:50:57,920
+olnud auklik, ta ei olnud käänuline, ta
+
+1257
+00:50:57,920 --> 00:51:02,160
+ei ta ei olnud täis ee ohte nii-öelda,
+
+1258
+00:51:02,160 --> 00:51:04,319
+et et ma enam ei käinud kuidagi siis ma
+
+1259
+00:51:04,319 --> 00:51:07,040
+ei kujuta ette nii-öelda köiel kahe kahe
+
+1260
+00:51:07,040 --> 00:51:08,559
+kahe pilvelõhkuja vahel, vaid mul oli
+
+1261
+00:51:08,559 --> 00:51:12,040
+lihtsalt nüüd oli võimalus
+
+1262
+00:51:12,040 --> 00:51:14,160
+kahe jalaga, noh, nii-öelda siis
+
+1263
+00:51:14,160 --> 00:51:18,680
+visuaalselt maa peal olles hakata uuesti
+
+1264
+00:51:18,680 --> 00:51:21,000
+kõndima.
+
+1265
+00:51:21,000 --> 00:51:26,280
+Samas mu aju
+
+1266
+00:51:26,280 --> 00:51:29,799
+tuvastas ka selle, et et
+
+1267
+00:51:29,799 --> 00:51:34,040
+nüüd see uus rada,
+
+1268
+00:51:34,040 --> 00:51:36,200
+mida ta on,
+
+1269
+00:51:36,200 --> 00:51:40,000
+peab kindlasti olema kantud
+
+1270
+00:51:40,000 --> 00:51:44,280
+meenutustest ja mälestustest sellest,
+
+1271
+00:51:44,280 --> 00:51:47,000
+mis juhtus eelmine kord.
+
+1272
+00:51:47,000 --> 00:51:48,520
+Aga
+
+1273
+00:51:48,520 --> 00:51:52,559
+ma hakkasin väga palju ka
+
+1274
+00:51:52,559 --> 00:51:55,920
+sellest mõtlema, et kui palju mul on
+
+1275
+00:51:55,920 --> 00:51:58,200
+õppida
+
+1276
+00:51:58,200 --> 00:52:00,960
+sellest, mis juhtus enne, mis viis
+
+1277
+00:52:00,960 --> 00:52:04,680
+sinna, kus kus tuli vajalikuks
+
+1278
+00:52:04,680 --> 00:52:06,400
+ee [ohked]
+
+1279
+00:52:06,400 --> 00:52:09,040
+meditsiiniline sekkumine.
+
+1280
+00:52:09,040 --> 00:52:12,599
+Et selles suhtes ee nagu
+
+1281
+00:52:12,599 --> 00:52:16,400
+noh tagantjärgi tarkus on noh [ohked]
+
+1282
+00:52:16,400 --> 00:52:18,920
+alati rohkem abiks võib-olla, et et ee
+
+1283
+00:52:18,920 --> 00:52:22,319
+tunduks ju, et ee teisipidi nagu nagu sa
+
+1284
+00:52:22,319 --> 00:52:25,520
+välja tõid, et ee
+
+1285
+00:52:25,520 --> 00:52:29,040
+hoiatusmärke või või selliseid ee
+
+1286
+00:52:29,040 --> 00:52:31,720
+omamoodi õpetusi on ju palju. see
+
+1287
+00:52:31,720 --> 00:52:33,359
+kirjanduslik romantiseerimine on tõesti
+
+1288
+00:52:33,359 --> 00:52:34,760
+üks üks nendest kohtadest, kus kui ma
+
+1289
+00:52:34,760 --> 00:52:36,839
+nüüd nagu selle peale mõtlen, siis
+
+1290
+00:52:36,839 --> 00:52:39,101
+hakkad vaatama, et nagu
+
+1291
+00:52:39,101 --> 00:52:39,760
+[ohked][ahhetused]
+
+1292
+00:52:39,760 --> 00:52:44,079
+see on jälle see oskus seda sellist seda
+
+1293
+00:52:44,079 --> 00:52:47,799
+laadi sisu tarbida
+
+1294
+00:52:47,799 --> 00:52:50,680
+ee on ikkagi väljakutse niimoodi, et sa
+
+1295
+00:52:50,680 --> 00:52:52,359
+noh [ohked]
+
+1296
+00:52:52,359 --> 00:52:54,440
+vaata mõtlen, et ee võib-olla on
+
+1297
+00:52:54,440 --> 00:52:56,160
+tudengitele ka kunagi nalja visanud, et
+
+1298
+00:52:56,160 --> 00:52:57,599
+kui tahate nagu hästi kiiresti ennast
+
+1299
+00:52:57,599 --> 00:52:58,799
+juba masendunult tunda, võtke
+
+1300
+00:52:58,799 --> 00:53:00,559
+Dostojevski kätte, seal ei ole nagu väga
+
+1301
+00:53:00,559 --> 00:53:03,760
+kaua kaua vaja tuleb kohe.
+
+1302
+00:53:03,760 --> 00:53:05,480
+Samas tagantjärgi ma mõtlen, et tema
+
+1303
+00:53:05,480 --> 00:53:08,280
+märkmeid põrandalt on mitte ainult
+
+1304
+00:53:08,280 --> 00:53:11,880
+nõmedalt depressiivne raamat, vaid ka
+
+1305
+00:53:11,880 --> 00:53:13,720
+selles mõttes noh kirjeldus sellest, et
+
+1306
+00:53:13,720 --> 00:53:16,760
+kuidas olla ülimahv inimeste vastu, sest
+
+1307
+00:53:16,760 --> 00:53:18,960
+selle raamatu peategelane on täpselt
+
+1308
+00:53:18,960 --> 00:53:21,280
+selline egoistlik minategelane, kes
+
+1309
+00:53:21,280 --> 00:53:24,160
+süüdistab kõiki teisi
+
+1310
+00:53:24,160 --> 00:53:27,000
+kõiges selles, mida tal ei ole kordagi
+
+1311
+00:53:27,000 --> 00:53:29,400
+küsimata endalt, et aga kas ma tegin
+
+1312
+00:53:29,400 --> 00:53:32,119
+midagi selle jaoks, et mul seda ei
+
+1313
+00:53:32,119 --> 00:53:32,960
+oleks?
+
+1314
+00:53:32,960 --> 00:53:35,960
+Noh, näiteks, et kas äkki põhjus selles,
+
+1315
+00:53:35,960 --> 00:53:39,680
+et minu kunagised ee sõbrad ja mu
+
+1316
+00:53:39,680 --> 00:53:41,920
+kursusekaaslased enam minuga ei suhtle,
+
+1317
+00:53:41,920 --> 00:53:43,839
+on selles, et ma olen nende selja taga
+
+1318
+00:53:43,839 --> 00:53:45,640
+aastaid
+
+1319
+00:53:45,640 --> 00:53:47,319
+neid maha teinud. Noh, et miks nad
+
+1320
+00:53:47,319 --> 00:53:49,000
+peaksid tahtma minuga soolda, kui ma
+
+1321
+00:53:49,000 --> 00:53:52,319
+olen teinud kõik selle jaoks.
+
+1322
+00:53:52,319 --> 00:53:54,839
+Aga [köhatab] nüüd ee vist ma arvan minu
+
+1323
+00:53:54,839 --> 00:53:58,720
+jaoks kõige suurem väljakutse on ee
+
+1324
+00:53:58,720 --> 00:54:02,880
+ee olnud leppida
+
+1325
+00:54:03,200 --> 00:54:05,920
+enda jaoks [köhatab] selle mõttega,
+
+1326
+00:54:05,920 --> 00:54:10,520
+et ee see kunagine iha kuuluda, olla
+
+1327
+00:54:10,520 --> 00:54:13,520
+millegi osa, olla mingis grupis, mingis
+
+1328
+00:54:13,520 --> 00:54:20,079
+gängis, olla äge, ee ei ole
+
+1329
+00:54:20,480 --> 00:54:24,680
+maailmas esik kohal, et ma saan
+
+1330
+00:54:24,680 --> 00:54:27,160
+ja julgen olla rohkem mina ise ja
+
+1331
+00:54:27,160 --> 00:54:31,280
+leppida sellega, et ee igale poole elus
+
+1332
+00:54:31,280 --> 00:54:36,000
+ei jõuagi, et ee et see iseendale vähem
+
+1333
+00:54:36,000 --> 00:54:38,000
+pinget
+
+1334
+00:54:38,000 --> 00:54:42,280
+peale panemine on on ee
+
+1335
+00:54:42,280 --> 00:54:43,839
+palju sõbralikum iseenda vastu ja palju
+
+1336
+00:54:43,839 --> 00:54:46,640
+tervislikum.
+
+1337
+00:54:46,720 --> 00:54:48,400
+Kas
+
+1338
+00:54:48,400 --> 00:54:50,079
+antidepressantidega sa tundsid ka
+
+1339
+00:54:50,079 --> 00:54:51,839
+sellist klassikalist arusaama sellest,
+
+1340
+00:54:51,839 --> 00:54:54,119
+et see muudab su zombiks? Et praegu ma
+
+1341
+00:54:54,119 --> 00:54:56,160
+just ee [ohked]
+
+1342
+00:54:56,160 --> 00:54:58,200
+ma just salvestasin üks päev
+
+1343
+00:54:58,200 --> 00:55:00,720
+muusikamiksi ja siis ma tegin talle
+
+1344
+00:55:00,720 --> 00:55:02,960
+pärast töötlesin seda natukene. tegin
+
+1345
+00:55:02,960 --> 00:55:05,119
+siukse asja nagu hard limiter, mis siis
+
+1346
+00:55:05,119 --> 00:55:06,799
+võtab need peigid ära, onju, et ta ei
+
+1347
+00:55:06,799 --> 00:55:08,880
+viska punasesse põhimõtteliselt, aga ta
+
+1348
+00:55:08,880 --> 00:55:11,119
+tõmbab kõik ühtlasemaks, onju, et ee ta
+
+1349
+00:55:11,119 --> 00:55:13,960
+on natuke noh mingisugusele väga heale
+
+1350
+00:55:13,960 --> 00:55:16,400
+kõrvale ta natuke on kõik summutatum,
+
+1351
+00:55:16,400 --> 00:55:17,839
+aga samas ta ei viska punasesse, kõik
+
+1352
+00:55:17,839 --> 00:55:20,280
+püsib onj rohelises. et kas sa seda
+
+1353
+00:55:20,280 --> 00:55:22,680
+mingisugust seda efekti tundsid, kui
+
+1354
+00:55:22,680 --> 00:55:24,760
+need ravimid tööle hakkasid?
+
+1355
+00:55:24,760 --> 00:55:26,359
+>> Ee
+
+1356
+00:55:26,359 --> 00:55:28,520
+mingil tasandil küll jah selles mõttes,
+
+1357
+00:55:28,520 --> 00:55:31,520
+et et ee alguses jah on see nii-öelda
+
+1358
+00:55:31,520 --> 00:55:35,559
+sai üldse midagi aru. Siis kui jõuab
+
+1359
+00:55:35,559 --> 00:55:39,599
+kohale adumine, et nad ikkagi töötavad,
+
+1360
+00:55:39,599 --> 00:55:41,960
+siis vahe noh mingi algusperiood oli
+
+1361
+00:55:41,960 --> 00:55:43,440
+selles mõttes minu jaoks natukene
+
+1362
+00:55:43,440 --> 00:55:46,880
+hirmutav, et mul tuli unenäod tagasi. Ma
+
+1363
+00:55:46,880 --> 00:55:49,480
+ei olnud aastaid und näinud. No selles
+
+1364
+00:55:49,480 --> 00:55:53,280
+mõttes nagu unenägude tasandil. Mul olid
+
+1365
+00:55:53,280 --> 00:55:55,640
+igasugused õudusunenäod perioodiliselt
+
+1366
+00:55:55,640 --> 00:55:58,599
+sellised mingid hästi [ohked][ahhetused]
+
+1367
+00:55:58,599 --> 00:56:01,039
+kõheda lõpuga
+
+1368
+00:56:01,039 --> 00:56:03,680
+seiklused. Ee minu peas. Mis ma
+
+1369
+00:56:03,680 --> 00:56:06,920
+tagantjärgi arvan, oli minu
+
+1370
+00:56:06,920 --> 00:56:09,000
+vaimuviis mulle märku anda, et midagi on
+
+1371
+00:56:09,000 --> 00:56:11,400
+väga-väga valesti, et peremees, et
+
+1372
+00:56:11,400 --> 00:56:14,480
+>> sa pead ikkagi võtma pausi ja järgi
+
+1373
+00:56:14,480 --> 00:56:16,520
+mõtlema, et noh, et et [ahhetused] kui
+
+1374
+00:56:16,520 --> 00:56:18,640
+sa niimoodi jätkad, siis võib midagi
+
+1375
+00:56:18,640 --> 00:56:21,720
+sellist juhtuda.
+
+1376
+00:56:21,720 --> 00:56:25,880
+Aga siis kui see nii-öelda nivoo hakkas
+
+1377
+00:56:25,880 --> 00:56:29,119
+paika minema, siis küll jah, siis mul
+
+1378
+00:56:29,119 --> 00:56:32,440
+mul oli kergem
+
+1379
+00:56:32,440 --> 00:56:35,400
+mõelda asjadest
+
+1380
+00:56:35,400 --> 00:56:37,240
+viisil, et see ei tõmmanud kohe
+
+1381
+00:56:37,240 --> 00:56:39,920
+negatiivsesse
+
+1382
+00:56:39,920 --> 00:56:41,839
+ja ta ei kukkunud ka sellesse
+
+1383
+00:56:41,839 --> 00:56:44,200
+apaatsusesse. Ehk siis mu aju hakkas
+
+1384
+00:56:44,200 --> 00:56:46,240
+samsammult töötama nii nagu ta kunagi
+
+1385
+00:56:46,240 --> 00:56:49,240
+töötas. Ehk siis et ta
+
+1386
+00:56:49,240 --> 00:56:51,520
+ta nägi plusse ja miinuseid. Ee ta
+
+1387
+00:56:51,520 --> 00:56:54,119
+tuvastas ta tuvastas värve. Ta andis
+
+1388
+00:56:54,119 --> 00:56:55,839
+mulle mõista, et et maailmas ei ole
+
+1389
+00:56:55,839 --> 00:56:58,319
+ainult hallid toonid, et et tegelt see
+
+1390
+00:56:58,319 --> 00:57:00,839
+on palju palju kirevam ja palju
+
+1391
+00:57:00,839 --> 00:57:04,839
+keerulisem ja seeläbi palju
+
+1392
+00:57:04,839 --> 00:57:08,200
+väljakutsuvam ja rõõmsam koht olemiseks,
+
+1393
+00:57:08,200 --> 00:57:11,319
+kui ma olin ennem arvanud. Et aga see
+
+1394
+00:57:11,319 --> 00:57:13,640
+algusmoment, see just see üleminek nagu
+
+1395
+00:57:13,640 --> 00:57:17,200
+ei tööta üldse, töötab. See vaheetapp
+
+1396
+00:57:17,200 --> 00:57:19,640
+minul oli küll nagu selles mõttes
+
+1397
+00:57:19,640 --> 00:57:21,680
+hirmutav, et ma ei olnud selleks valmis,
+
+1398
+00:57:21,680 --> 00:57:24,440
+et see kõik nii kiiresti tagasi tuleb.
+
+1399
+00:57:24,440 --> 00:57:26,000
+et kui sa oled aastaid, ei ole nagu und
+
+1400
+00:57:26,000 --> 00:57:27,440
+noh sinu jaoks magamine on lihtsalt
+
+1401
+00:57:27,440 --> 00:57:29,520
+selline füüsiline tegevus, keha
+
+1402
+00:57:29,520 --> 00:57:35,079
+laadimine ja siis järsku sa oled noh
+
+1403
+00:57:35,079 --> 00:57:38,799
+teistes maailmades ja sa mäletad seda ja
+
+1404
+00:57:38,799 --> 00:57:39,920
+tegelikult need ei ole halvad
+
+1405
+00:57:39,920 --> 00:57:44,480
+mälestused, vaid sa tõesti osati ee su
+
+1406
+00:57:44,480 --> 00:57:48,640
+aju mängib läbi asju, mis on juhtunud
+
+1407
+00:57:48,640 --> 00:57:51,680
+positiivsed või negatiivsed, [ahhetused]
+
+1408
+00:57:51,680 --> 00:57:55,039
+aga sul on parem parem võimekus seda
+
+1409
+00:57:55,039 --> 00:57:56,799
+analüüsida tagantjärgi, et no et et sa
+
+1410
+00:57:56,799 --> 00:57:59,520
+ei ehmata silmad lahti üles nagu ma noh
+
+1411
+00:57:59,520 --> 00:58:00,839
+ma ei julge neid uuesti kinni panna,
+
+1412
+00:58:00,839 --> 00:58:02,559
+sest et [ohked]
+
+1413
+00:58:02,559 --> 00:58:04,039
+unenägude mees on seal.
+
+1414
+00:58:04,039 --> 00:58:05,950
+>> Mhm.
+
+1415
+00:58:05,950 --> 00:58:06,640
+[norsked]
+
+1416
+00:58:06,640 --> 00:58:10,039
+Unenäod on ee suur infoväli minu arvates
+
+1417
+00:58:10,039 --> 00:58:13,400
+ka ja noh selle unenägude tõlgendamise
+
+1418
+00:58:13,400 --> 00:58:15,319
+küsimus on täiesti omaette küsimus ja
+
+1419
+00:58:15,319 --> 00:58:17,720
+mulle tundub, et ee et oma unenägusid
+
+1420
+00:58:17,720 --> 00:58:19,799
+saab lõplikult tõlgendada ainult inimene
+
+1421
+00:58:19,799 --> 00:58:21,240
+ise, et keegi ei saa sulle öelda, et
+
+1422
+00:58:21,240 --> 00:58:23,319
+näed, et see tähendab seda. Onj. või too
+
+1423
+00:58:23,319 --> 00:58:25,280
+tähendab seda, et see on niivõrd
+
+1424
+00:58:25,280 --> 00:58:27,640
+individuaalne ja iga inimese noh sinu
+
+1425
+00:58:27,640 --> 00:58:29,480
+alateadvusest need tulevad, sinu
+
+1426
+00:58:29,480 --> 00:58:33,240
+kogemused seda mõjutavad, onju. Aga
+
+1427
+00:58:33,240 --> 00:58:36,319
+räägi, mis sa praegu igapäevaselt teed,
+
+1428
+00:58:36,319 --> 00:58:38,160
+kuidas su kuidas su päev möödub, kui sa
+
+1429
+00:58:38,160 --> 00:58:40,039
+hommikul üles ärkad, siis mis saama
+
+1430
+00:58:40,039 --> 00:58:41,520
+hakkab?
+
+1431
+00:58:41,520 --> 00:58:43,480
+>> Ee no igapäevaselt ma [köhatab]
+
+1432
+00:58:43,480 --> 00:58:45,720
+enamasti, kui ma hommikul ärkan, ee siis
+
+1433
+00:58:45,720 --> 00:58:47,720
+ee nüüd ma olen hakanud tublisti
+
+1434
+00:58:47,720 --> 00:58:49,680
+hommikus sööma.
+
+1435
+00:58:49,680 --> 00:58:52,200
+pannan oma kehale märku, et tuleb
+
+1436
+00:58:52,200 --> 00:58:54,559
+nii-öelda siis protsessid käima lükata,
+
+1437
+00:58:54,559 --> 00:58:59,559
+et et uus päev, uus seiklus. Ee ma hoian
+
+1438
+00:58:59,559 --> 00:59:03,079
+oma oma trennirutiini, üritan ee iga
+
+1439
+00:59:03,079 --> 00:59:06,119
+päev ennast ikkagi noh jalutada ja siis
+
+1440
+00:59:06,119 --> 00:59:06,599
+ee
+
+1441
+00:59:06,599 --> 00:59:08,559
+>> aa hommikul teed kohe trenni vä?
+
+1442
+00:59:08,559 --> 00:59:11,200
+>> Ee kusjuures kuidas kunagi ma enamasti
+
+1443
+00:59:11,200 --> 00:59:14,200
+üritan ta hommikul jah ära teha, et et
+
+1444
+00:59:14,200 --> 00:59:17,039
+see tõmbab nagu keha käima. Kuigi mul on
+
+1445
+00:59:17,039 --> 00:59:19,839
+ka on päevi, kus ma jätan ta nii-öelda
+
+1446
+00:59:19,839 --> 00:59:23,319
+päeva teise poolde, et et parem, et üles
+
+1447
+00:59:23,319 --> 00:59:25,640
+ärgata selleks, sest et noh kohati on
+
+1448
+00:59:25,640 --> 00:59:27,319
+see täpselt selline, et kui ma tunnen,
+
+1449
+00:59:27,319 --> 00:59:30,400
+et ee mu vaim mulle väga vastu hakkab
+
+1450
+00:59:30,400 --> 00:59:32,839
+selle hommikuse trenniga,
+
+1451
+00:59:32,839 --> 00:59:36,599
+siis ee ma üritan teda küll veenda, et
+
+1452
+00:59:36,599 --> 00:59:38,839
+äkki teeme ära, aga ma olen nii palju
+
+1453
+00:59:38,839 --> 00:59:40,200
+õppinud, et ma enam ei peksa teda
+
+1454
+00:59:40,200 --> 00:59:42,119
+sellesse trenni, sest et siis ma noh
+
+1455
+00:59:42,119 --> 00:59:44,079
+teen endale rohkem liiga, kui see asi
+
+1456
+00:59:44,079 --> 00:59:45,599
+seda väärt on, et ma ikkagi saaks seda
+
+1457
+00:59:45,599 --> 00:59:47,960
+nagu nagu nautida seda protsessi, mitte
+
+1458
+00:59:47,960 --> 00:59:51,119
+tunda ennast orjana galeerile.
+
+1459
+00:59:51,119 --> 00:59:53,079
+Peame nüü ära ravistama, et et noh, sest
+
+1460
+00:59:53,079 --> 00:59:55,799
+siis tagant tagajärjed on ee vaimne
+
+1461
+00:59:55,799 --> 00:59:57,799
+loidumine mul, et et kui ma nagu sunnin
+
+1462
+00:59:57,799 --> 00:59:59,960
+ennast liiga aktiivselt seda asja mingit
+
+1463
+00:59:59,960 --> 01:00:02,200
+asja tegema, siis ma pärast olen enda
+
+1464
+01:00:02,200 --> 01:00:04,839
+peale marukuri ja ei saa aru, miks ma
+
+1465
+01:00:04,839 --> 01:00:06,119
+seda tegin, et ma oleks võinud jätta
+
+1466
+01:00:06,119 --> 01:00:09,440
+selle meeldivamasse keskkonda. Ee ja
+
+1467
+01:00:09,440 --> 01:00:12,680
+siis ma enamasti mõtlen oma oma komöödia
+
+1468
+01:00:12,680 --> 01:00:17,039
+peale ja loen oma raamatuid ja ja kui on
+
+1469
+01:00:17,039 --> 01:00:21,680
+ee on õnne vahepeal elus ee
+
+1470
+01:00:21,680 --> 01:00:24,000
+ee niivõrd kuivõrd külalisesinejana
+
+1471
+01:00:24,000 --> 01:00:26,280
+naasta akadeemilisse maailma, siis
+
+1472
+01:00:26,280 --> 01:00:29,160
+vahepeal käin võib-olla annan mõne mõne
+
+1473
+01:00:29,160 --> 01:00:31,880
+külalisloengu ja räägin mingitest
+
+1474
+01:00:31,880 --> 01:00:34,359
+südamelähedastest asjadest. Ee, mul on
+
+1475
+01:00:34,359 --> 01:00:36,319
+ee
+
+1476
+01:00:36,319 --> 01:00:40,200
+üks selline huvitav kõrvalnähtus ee
+
+1477
+01:00:40,200 --> 01:00:43,039
+sellest ee tumedast august välja
+
+1478
+01:00:43,039 --> 01:00:45,920
+tulemisega, see, et et mõnus on ee
+
+1479
+01:00:45,920 --> 01:00:48,039
+viimase aasta jooksul taas tekkinud
+
+1480
+01:00:48,039 --> 01:00:50,319
+mingi ma ei oska seda muud moodi
+
+1481
+01:00:50,319 --> 01:00:53,599
+seletada sügelus oma kunagi pooleli
+
+1482
+01:00:53,599 --> 01:00:57,640
+jäänud ee ee doktoriõpingutega võib-olla
+
+1483
+01:00:57,640 --> 01:00:59,400
+uuesti tegelema hakata. Ma ei ole lõpuni
+
+1484
+01:00:59,400 --> 01:01:00,640
+kindel, kas see nüü nagu hea mõte on
+
+1485
+01:01:00,640 --> 01:01:02,880
+selles mõttes, et ma kunagi proovisin
+
+1486
+01:01:02,880 --> 01:01:03,319
+>> Mhm.
+
+1487
+01:01:03,319 --> 01:01:04,960
+>> kirjutada doktoritööd, aga siis ma
+
+1488
+01:01:04,960 --> 01:01:07,359
+vajusin sinna sohu, tumedate mõtete sohu
+
+1489
+01:01:07,359 --> 01:01:11,280
+nii ära, et et see oli [ohked]
+
+1490
+01:01:11,280 --> 01:01:14,839
+üks nendest paljudest projektidest ee,
+
+1491
+01:01:14,839 --> 01:01:18,039
+mis selle
+
+1492
+01:01:18,039 --> 01:01:19,599
+klõksu ma arvan mingi hetk välja
+
+1493
+01:01:19,599 --> 01:01:23,240
+kukutsesid. Samas vahepeal, kui ma seda
+
+1494
+01:01:23,240 --> 01:01:25,520
+mustandit oma oma ekraani peal vaatan,
+
+1495
+01:01:25,520 --> 01:01:27,480
+noh, siis ma kohati leian kohti, kus ma
+
+1496
+01:01:27,480 --> 01:01:28,960
+tahaks peeglisse vaadata ja küsida
+
+1497
+01:01:28,960 --> 01:01:31,720
+endalt, et päriselt [naer] asja sa sinna
+
+1498
+01:01:31,720 --> 01:01:34,520
+kirjutasid nagu sõge oled peast. Aga
+
+1499
+01:01:34,520 --> 01:01:37,079
+teistpidi mul on kuidagi tekkinud see
+
+1500
+01:01:37,079 --> 01:01:40,240
+tahe tegeleda asjadega, mis mulle kunagi
+
+1501
+01:01:40,240 --> 01:01:43,880
+enne aastat 2010
+
+1502
+01:01:44,559 --> 01:01:46,200
+noh rõõmu pakkusid. See nii nii
+
+1503
+01:01:46,200 --> 01:01:47,880
+naljakas, kui see käib kõlama. Ma olen
+
+1504
+01:01:47,880 --> 01:01:50,280
+jõudnud tagasi sinna, et nüüd ma suudan
+
+1505
+01:01:50,280 --> 01:01:52,160
+hea meelega lugeda akadeemilist
+
+1506
+01:01:52,160 --> 01:01:54,119
+kirjandust niimoodi, et mul jälle on
+
+1507
+01:01:54,119 --> 01:01:55,400
+huvitav
+
+1508
+01:01:55,400 --> 01:01:58,720
+>> noh, et et ee omal ajal ma nagu sundisin
+
+1509
+01:01:58,720 --> 01:02:00,400
+ennast seda lugema, sest töö nõudis, aga
+
+1510
+01:02:00,400 --> 01:02:03,200
+aga nüüd ma vahepeal ikka täitsa käsi
+
+1511
+01:02:03,200 --> 01:02:06,240
+kogu ise rõõmuga haarab mõne
+
+1512
+01:02:06,240 --> 01:02:08,319
+akadeemilise raamatu järgi. Teistpidi ma
+
+1513
+01:02:08,319 --> 01:02:12,440
+olen jälle avastanud, et ee ahks neid et
+
+1514
+01:02:12,440 --> 01:02:14,160
+mul pole see hirm kuskile kadunud, et
+
+1515
+01:02:14,160 --> 01:02:16,119
+vahepeal ma vaatan mõnda akadeemilist
+
+1516
+01:02:16,119 --> 01:02:18,960
+traktaati, mis on mingi 1000 lehekülga
+
+1517
+01:02:18,960 --> 01:02:21,319
+pikk ja siis ikka küsid endalt, et oled
+
+1518
+01:02:21,319 --> 01:02:24,960
+sa kindel, et noh, et su maailm
+
+1519
+01:02:24,960 --> 01:02:28,160
+ei saa hakkama ilma, et sa noh tee
+
+1520
+01:02:28,160 --> 01:02:30,559
+trenni, sul on sangkommid kodus, et et
+
+1521
+01:02:30,559 --> 01:02:32,839
+möö sa selle tuhande leheküljelisega,
+
+1522
+01:02:32,839 --> 01:02:34,359
+aga siis ma ikka hakkan vaikselt otselt
+
+1523
+01:02:34,359 --> 01:02:35,119
+minema ja
+
+1524
+01:02:35,119 --> 01:02:39,119
+>> Mhm. Et selles mõttes mu päev on
+
+1525
+01:02:39,119 --> 01:02:41,799
+tänaseks päevaks ee rohkem
+
+1526
+01:02:41,799 --> 01:02:43,480
+struktureeritud kui ta varem oli. Ehk
+
+1527
+01:02:43,480 --> 01:02:45,559
+siis, et see on see, mis ma endale alati
+
+1528
+01:02:45,559 --> 01:02:47,599
+meelde tuletan, et see mingi
+
+1529
+01:02:47,599 --> 01:02:49,440
+rutiinilaadne toode on vajalik selle
+
+1530
+01:02:49,440 --> 01:02:52,760
+jaoks, et püsida selles
+
+1531
+01:02:52,760 --> 01:02:55,520
+omalaadses normaalsuse
+
+1532
+01:02:55,520 --> 01:02:59,480
+ee kuubikus, mis on äge, et noh, et et
+
+1533
+01:02:59,480 --> 01:03:00,559
+mitte, et ma nüüd ütleks, et kõik
+
+1534
+01:03:00,559 --> 01:03:03,359
+peaksid kastist väljamõtlemise
+
+1535
+01:03:03,359 --> 01:03:07,160
+ära lõpetama, aga ma koheti ma nõustun
+
+1536
+01:03:07,160 --> 01:03:09,240
+musaatiiriku Pill Maariga, et mõnel on
+
+1537
+01:03:09,240 --> 01:03:10,839
+kastis väga hea olla ja mina praegu
+
+1538
+01:03:10,839 --> 01:03:12,079
+tunnen ennast selles kastis väga
+
+1539
+01:03:12,079 --> 01:03:14,079
+mugavalt.
+
+1540
+01:03:14,079 --> 01:03:16,839
+Päevatööd ei peagi siis tegema. Kõlab
+
+1541
+01:03:16,839 --> 01:03:19,799
+väga ilusti su päev. Trenni, lugemist
+
+1542
+01:03:19,799 --> 01:03:21,520
+natukene.
+
+1543
+01:03:21,520 --> 01:03:24,283
+Täitsa nagu nagu mõne inimese puhkus.
+
+1544
+01:03:24,283 --> 01:03:25,440
+[norsked]
+
+1545
+01:03:25,440 --> 01:03:30,400
+>> Võimalik. Jah. Aga eks ma noh ee
+
+1546
+01:03:30,400 --> 01:03:32,799
+selle
+
+1547
+01:03:32,799 --> 01:03:35,000
+Palagani artisti ja ja sellise
+
+1548
+01:03:35,000 --> 01:03:38,200
+vabakutselise narrina, siis ee päeval ma
+
+1549
+01:03:38,200 --> 01:03:40,480
+jah satun satun vähem lavale, rohkem
+
+1550
+01:03:40,480 --> 01:03:44,039
+nagu õhtul, et et selles suhtes see
+
+1551
+01:03:44,039 --> 01:03:46,119
+>> selle päevarutiini võib-olla keerulisem
+
+1552
+01:03:46,119 --> 01:03:49,400
+osa on see, et et ee ma pean
+
+1553
+01:03:49,400 --> 01:03:52,839
+mul on ikka veel väljakutse see, et
+
+1554
+01:03:52,839 --> 01:03:56,359
+mm ee et saada kuidagi selle päeva
+
+1555
+01:03:56,359 --> 01:03:59,119
+mõistlikumal ajal õhtul, et ma olen ma
+
+1556
+01:03:59,119 --> 01:04:00,720
+olen muidugi läbi elu olnud selline
+
+1557
+01:04:00,720 --> 01:04:04,079
+suhteliselt öökull vaade ka, et aga aga
+
+1558
+01:04:04,079 --> 01:04:07,160
+nüüd on ta kuidagi selline
+
+1559
+01:04:07,160 --> 01:04:09,119
+ma ei tea, ma tunnen ennast öösel öösel
+
+1560
+01:04:09,119 --> 01:04:11,240
+vabamana, siis ma ma saan oma oma
+
+1561
+01:04:11,240 --> 01:04:13,119
+loometööga paremini tegeleda, et et
+
+1562
+01:04:13,119 --> 01:04:15,374
+päeval mul kuidagi tundub, et ma
+
+1563
+01:04:15,374 --> 01:04:16,119
+[ohked][ahhetused]
+
+1564
+01:04:16,119 --> 01:04:18,240
+>> olen osa kogu sellest mind ümbritsevast
+
+1565
+01:04:18,240 --> 01:04:20,920
+maailmasin ja
+
+1566
+01:04:20,920 --> 01:04:23,960
+ma oma peas
+
+1567
+01:04:23,960 --> 01:04:25,640
+lasen neil rahulikult oma asjad ära
+
+1568
+01:04:25,640 --> 01:04:27,799
+teha, et et siis kui teie olete seal
+
+1569
+01:04:27,799 --> 01:04:29,480
+maha rahunenud, et ma hakkan siis oma
+
+1570
+01:04:29,480 --> 01:04:31,749
+asja tegema, et siis ma ei ole teil ees.
+
+1571
+01:04:31,749 --> 01:04:32,640
+[norsked] Te saate seal vaikselt
+
+1572
+01:04:32,640 --> 01:04:35,119
+sumiseda. Aga ma tegelikult vahepeal
+
+1573
+01:04:35,119 --> 01:04:36,599
+mõtlen, et et ega selle päevatöö kui
+
+1574
+01:04:36,599 --> 01:04:38,920
+sellise puudumine [ohked][ahhetused]
+
+1575
+01:04:38,920 --> 01:04:40,720
+ee noh eks ta eks ta mingi raamistikku
+
+1576
+01:04:40,720 --> 01:04:42,880
+andis, aga aga hetkel ma naudin seda
+
+1577
+01:04:42,880 --> 01:04:45,119
+seda vabadust, mis mis see nii-öelda
+
+1578
+01:04:45,119 --> 01:04:46,760
+vabakutselise
+
+1579
+01:04:46,760 --> 01:04:49,160
+loometöötaja, kuigi töötaja on vist nagu
+
+1580
+01:04:49,160 --> 01:04:50,799
+natuke vale sõna, et selles mõttes, et
+
+1581
+01:04:50,799 --> 01:04:54,079
+ee aga aga vabakutselise elu mulle
+
+1582
+01:04:54,079 --> 01:04:56,440
+annab, et ee selles mõttes on sebimist
+
+1583
+01:04:56,440 --> 01:04:58,520
+rohkem, et et nüüd ma vastutan enda eest
+
+1584
+01:04:58,520 --> 01:05:01,920
+100%, et ee et mul küll vahepeal keegi
+
+1585
+01:05:01,920 --> 01:05:04,000
+ikka jälle viskab et oi nii hea on
+
+1586
+01:05:04,000 --> 01:05:06,119
+iseenda tööandja olla ja siis ma saan
+
+1587
+01:05:06,119 --> 01:05:08,640
+neile öelda, et jap, alati on äge ise
+
+1588
+01:05:08,640 --> 01:05:10,799
+maksudest mõelda. varem lasid kõigil
+
+1589
+01:05:10,799 --> 01:05:12,480
+teistel seda noh tööandjal seda
+
+1590
+01:05:12,480 --> 01:05:14,920
+probleemi mõelda ja tegid oma oma asi
+
+1591
+01:05:14,920 --> 01:05:17,160
+ära ja ootasid, et kuu lõpus siis
+
+1592
+01:05:17,160 --> 01:05:20,480
+nii-öelda ee pajuk üle tuleks. Aga nüüd
+
+1593
+01:05:20,480 --> 01:05:22,920
+on nüüd see lugu, et et teda ei tule,
+
+1594
+01:05:22,920 --> 01:05:24,599
+kui
+
+1595
+01:05:24,599 --> 01:05:26,319
+ma ise ei tee kõike selle jaoks, et ta
+
+1596
+01:05:26,319 --> 01:05:29,640
+tuleks. Et selles mõttes ma olen
+
+1597
+01:05:29,640 --> 01:05:32,010
+võib-olla sellise [ohked]
+
+1598
+01:05:32,010 --> 01:05:34,960
+[norsked] statsionaarse
+
+1599
+01:05:34,960 --> 01:05:37,920
+mm kindluse [köhatab] raamistiku
+
+1600
+01:05:37,920 --> 01:05:41,160
+asendanud ee omalaadse jah sellise
+
+1601
+01:05:41,160 --> 01:05:44,559
+ruumiga, milles ma pean nüüd ise hakkama
+
+1602
+01:05:44,559 --> 01:05:47,240
+saama. Aga siiamaani olen ma seda iga
+
+1603
+01:05:47,240 --> 01:05:50,920
+päev nautinud ja ja ma loodan, et ee et
+
+1604
+01:05:50,920 --> 01:05:53,520
+naudin edasi ka.
+
+1605
+01:05:53,520 --> 01:05:55,559
+Mulle meeldib, et sa oled hästi need
+
+1606
+01:05:55,559 --> 01:05:57,559
+enda teemonid ära isikustanud peas, et
+
+1607
+01:05:57,559 --> 01:05:59,520
+sa räägid neist nagu päris olenditest,
+
+1608
+01:05:59,520 --> 01:06:02,079
+et tehke seal toimetage ja vahepeal
+
+1609
+01:06:02,079 --> 01:06:04,160
+tuletage ennast meelde ja nii edasi.
+
+1610
+01:06:04,160 --> 01:06:04,799
+Onj.
+
+1611
+01:06:04,799 --> 01:06:09,920
+>> Aga kuidas sa tajud, et kui sa laval noh
+
+1612
+01:06:09,920 --> 01:06:11,559
+põhimõtteliselt nendest teemadest
+
+1613
+01:06:11,559 --> 01:06:14,279
+räägid, siis siis seda saab vist noh
+
+1614
+01:06:14,279 --> 01:06:15,799
+väga väga selgelt nimetada mustaks
+
+1615
+01:06:15,799 --> 01:06:17,760
+huumoriks, et kuidas inimesed sellele
+
+1616
+01:06:17,760 --> 01:06:19,319
+reageerivad.
+
+1617
+01:06:19,319 --> 01:06:24,480
+Ee no minu jaoks see minu eelmise aasta
+
+1618
+01:06:24,480 --> 01:06:27,440
+Edinbur of Ringi tund,
+
+1619
+01:06:27,440 --> 01:06:29,000
+mida ma eesti keelde olen tõlkinud, kui
+
+1620
+01:06:29,000 --> 01:06:31,799
+miks ma jäin, on täpselt see katse
+
+1621
+01:06:31,799 --> 01:06:33,680
+selliseks
+
+1622
+01:06:33,680 --> 01:06:35,279
+mustaks
+
+1623
+01:06:35,279 --> 01:06:38,559
+huumoriks ja selliseks tumeda loo
+
+1624
+01:06:38,559 --> 01:06:43,559
+vestmiseks. Et ee siiamaani ma olen
+
+1625
+01:06:43,559 --> 01:06:46,520
+nagu ise ka suure huviga kõrvalt
+
+1626
+01:06:46,520 --> 01:06:48,119
+jälginud seda asatsiaalset eksperimenti,
+
+1627
+01:06:48,119 --> 01:06:52,000
+mida ma korraldan, et ee eks need
+
+1628
+01:06:52,000 --> 01:06:54,119
+reaktsioonid ole erinevad mul siiamaani
+
+1629
+01:06:54,119 --> 01:06:56,920
+mõtlen selle peale, et ee kui ma
+
+1630
+01:06:56,920 --> 01:07:00,359
+Shotimaal esimest korda seda üks esimesi
+
+1631
+01:07:00,359 --> 01:07:02,960
+tund kordi, kui ma seda tundi tegin,
+
+1632
+01:07:02,960 --> 01:07:06,240
+siis see oli see oli reede õhtu ja ee ja
+
+1633
+01:07:06,240 --> 01:07:10,079
+ma ju flyerdasin enne oma showd Ja kaks
+
+1634
+01:07:10,079 --> 01:07:13,200
+sellist joviaalset ee meesterahvast
+
+1635
+01:07:13,200 --> 01:07:14,799
+tulid minu juurde, küsisid, et et mis
+
+1636
+01:07:14,799 --> 01:07:16,240
+värk on, siis ma noh üritasin
+
+1637
+01:07:16,240 --> 01:07:19,160
+kirjeldada, seletada, mis toimub ja
+
+1638
+01:07:19,160 --> 01:07:21,760
+kutid kuulsid sõnapaari mustumoril ja ja
+
+1639
+01:07:21,760 --> 01:07:23,319
+ja
+
+1640
+01:07:23,319 --> 01:07:25,440
+meile väga meeldib. Ma ma las ma lõpetan
+
+1641
+01:07:25,440 --> 01:07:29,279
+lause ära. Ei, me noh sold me me tuleme.
+
+1642
+01:07:29,279 --> 01:07:31,319
+Aga nad tulid koos abikaasadega, sest
+
+1643
+01:07:31,319 --> 01:07:33,760
+neil oli mingi double asi. Mhm. Ja see
+
+1644
+01:07:33,760 --> 01:07:35,559
+oli selles mõttes huvitav show algus, et
+
+1645
+01:07:35,559 --> 01:07:37,680
+ma jõudsin öelda esimese lause. Minu
+
+1646
+01:07:37,680 --> 01:07:39,279
+minu etendus algab sellega, et ma ütlen,
+
+1647
+01:07:39,279 --> 01:07:42,440
+et et 11. juuli 2023 ma kirjutasin
+
+1648
+01:07:42,440 --> 01:07:44,359
+kirja, mis millest pidi saama minu
+
+1649
+01:07:44,359 --> 01:07:45,920
+eluviimane.
+
+1650
+01:07:45,920 --> 01:07:47,960
+Ja ma jõudsin selle lausega lõpuni ja
+
+1651
+01:07:47,960 --> 01:07:51,079
+taga reast, kus siis need joviaalsed
+
+1652
+01:07:51,079 --> 01:07:54,760
+härrad oma prouadega istusid, kõlas
+
+1653
+01:07:54,760 --> 01:07:59,680
+kõrvu lukustav oh my god. Ja järgmine
+
+1654
+01:07:59,680 --> 01:08:03,520
+asi, mis ma nägin läbi tumeduse ja ja
+
+1655
+01:08:03,520 --> 01:08:05,480
+näkkupaistva
+
+1656
+01:08:05,480 --> 01:08:08,079
+ee valguse oli see, kuidas kahte tüüpi
+
+1657
+01:08:08,079 --> 01:08:10,200
+umbes kõrvupidi lohistati sealt ruumist
+
+1658
+01:08:10,200 --> 01:08:14,880
+toolide kukkudes koridori ee kus ee läbi
+
+1659
+01:08:14,880 --> 01:08:17,040
+kuna noh ust kui sellist on, et seal oli
+
+1660
+01:08:17,040 --> 01:08:19,199
+mingi vahekaardid, siis me kõik teised
+
+1661
+01:08:19,199 --> 01:08:20,600
+ruumis viibijad ja mina saime ära
+
+1662
+01:08:20,600 --> 01:08:22,679
+kuulata selle
+
+1663
+01:08:22,679 --> 01:08:25,040
+perekondliku loengu teemal, et meil pidi
+
+1664
+01:08:25,040 --> 01:08:26,120
+olema lõbus.
+
+1665
+01:08:26,120 --> 01:08:27,880
+>> Liiga must. liiga jah, et et kuhu te
+
+1666
+01:08:27,880 --> 01:08:31,040
+meid vedasite. Ee et aga siiamaani ma
+
+1667
+01:08:31,040 --> 01:08:32,799
+arvan, et see reaktsioon on rohkem see,
+
+1668
+01:08:32,799 --> 01:08:36,000
+et et inimesed ee
+
+1669
+01:08:36,000 --> 01:08:38,640
+kuulavad mu ära
+
+1670
+01:08:38,640 --> 01:08:41,640
+ja
+
+1671
+01:08:42,520 --> 01:08:44,040
+jäävad ise, ma arvan, mõttesse selle
+
+1672
+01:08:44,040 --> 01:08:46,520
+peale, et et ee mis mis see reaktsioon
+
+1673
+01:08:46,520 --> 01:08:50,040
+on, et kohati neil on ee
+
+1674
+01:08:50,040 --> 01:08:52,480
+ja ma saan sellest aru, miks ee et nad
+
+1675
+01:08:52,480 --> 01:08:54,440
+kardavad näiteks naerda kohtades, mis
+
+1676
+01:08:54,440 --> 01:08:55,880
+mina leian, et noh peaksid olema
+
+1677
+01:08:55,880 --> 01:08:58,960
+nii-öelda need naerukohad, et Et mina
+
+1678
+01:08:58,960 --> 01:09:02,400
+ise ütlen alati seda, et et ee ma teen
+
+1679
+01:09:02,400 --> 01:09:05,679
+seda nalja iseenda üle sellepärast, et
+
+1680
+01:09:05,679 --> 01:09:07,759
+see on aus. See oleks ebaaus, kui ma
+
+1681
+01:09:07,759 --> 01:09:10,319
+teeksin neid nalju kellegi teise üle. Ma
+
+1682
+01:09:10,319 --> 01:09:11,960
+räägin seda lugu naljakalt sellepärast,
+
+1683
+01:09:11,960 --> 01:09:14,799
+et ta on no minu peas
+
+1684
+01:09:14,799 --> 01:09:17,480
+hüsteeriliselt idiootselt naljakas.
+
+1685
+01:09:17,480 --> 01:09:19,000
+Kuigi tegelikult selles teemas ei ole
+
+1686
+01:09:19,000 --> 01:09:21,440
+mitte midagi naljakat. M seda see see
+
+1687
+01:09:21,440 --> 01:09:22,440
+teema
+
+1688
+01:09:22,440 --> 01:09:24,679
+>> ee ma olen rohkem kui kindel nii mõnegi
+
+1689
+01:09:24,679 --> 01:09:28,239
+inimese arvates peaks olema
+
+1690
+01:09:28,239 --> 01:09:30,159
+huumori mõistes või mingi naljatlemise
+
+1691
+01:09:30,159 --> 01:09:32,719
+mõistes tabuteema. Ee mina isiklikult
+
+1692
+01:09:32,719 --> 01:09:34,080
+sellega nõustun. Ma arvan, et nalja saab
+
+1693
+01:09:34,080 --> 01:09:38,000
+kõige üle teha. Ee ma arvan ka seda, et
+
+1694
+01:09:38,000 --> 01:09:39,400
+et kui sa ütled endale, et sa noh
+
+1695
+01:09:39,400 --> 01:09:41,719
+nii-öelda oled nõus kõige üle nalja
+
+1696
+01:09:41,719 --> 01:09:44,080
+tegema, siis mina alati mõtlen selle
+
+1697
+01:09:44,080 --> 01:09:45,560
+peale, et on kaks asja, millega ma pean
+
+1698
+01:09:45,560 --> 01:09:47,440
+kindlasti arvestama. Et üks on see, et
+
+1699
+01:09:47,440 --> 01:09:49,520
+et on neid, kellele see nali ei meeldi,
+
+1700
+01:09:49,520 --> 01:09:51,440
+ei sobi,
+
+1701
+01:09:51,440 --> 01:09:53,400
+nende arvates see ei ole naljakas ja see
+
+1702
+01:09:53,400 --> 01:09:56,280
+on okei, see on maailm. Ee ma pean siis
+
+1703
+01:09:56,280 --> 01:09:57,640
+selleks valmis olema, eks, kui keegi
+
+1704
+01:09:57,640 --> 01:09:59,280
+tuleb ja ütleb, et noh, ma olen ilge
+
+1705
+01:09:59,280 --> 01:10:00,640
+värdjas, sellepärast, et ma selle nalja
+
+1706
+01:10:00,640 --> 01:10:03,560
+teen. Noh, ju siis. Ja teine on see, et
+
+1707
+01:10:03,560 --> 01:10:07,040
+et ee ma pean olema lõpuni aus naljaga,
+
+1708
+01:10:07,040 --> 01:10:09,120
+et noh kui sa tõesti tahad öelda, ütled,
+
+1709
+01:10:09,120 --> 01:10:10,719
+et ma olen nõus kõigile nalja tegemist,
+
+1710
+01:10:10,719 --> 01:10:13,400
+sa pead s naljaga lõpuni ka minema.
+
+1711
+01:10:13,400 --> 01:10:14,920
+sellest poolel teel rege vahetada on
+
+1712
+01:10:14,920 --> 01:10:16,920
+juba hilja, sest et muidugi see noh
+
+1713
+01:10:16,920 --> 01:10:19,800
+näiteks, kui ma teeksin
+
+1714
+01:10:19,800 --> 01:10:21,640
+poolkõvana nalju selle üle, mis ma
+
+1715
+01:10:21,640 --> 01:10:24,440
+mõtlesin, siis nad
+
+1716
+01:10:24,440 --> 01:10:26,800
+esiteks tunduks mulle endale ja ma arvan
+
+1717
+01:10:26,800 --> 01:10:29,384
+ka publikule
+
+1718
+01:10:29,384 --> 01:10:32,600
+[köhatab] pastakest välja imetud ee
+
+1719
+01:10:32,600 --> 01:10:35,360
+mingi sellise nartsissismi vormina, et
+
+1720
+01:10:35,360 --> 01:10:37,159
+noh keegi üritab nii kõvatada siin mingi
+
+1721
+01:10:37,159 --> 01:10:38,760
+asjaga, et no mõtlesid, mõtlesid, no
+
+1722
+01:10:38,760 --> 01:10:40,120
+edasi eksju.
+
+1723
+01:10:40,120 --> 01:10:43,400
+Ee ja teiseks nad ei oleks siirad selles
+
+1724
+01:10:43,400 --> 01:10:45,360
+mõttes, et neil neil ei oleks mingit
+
+1725
+01:10:45,360 --> 01:10:47,120
+põhjust eksisteerida. Sellepärast neist
+
+1726
+01:10:47,120 --> 01:10:50,520
+puudub hingesiirus, mida ühe hea nalja
+
+1727
+01:10:50,520 --> 01:10:52,560
+eksisteerimiseks vaja on. Ja jah, nad on
+
+1728
+01:10:52,560 --> 01:10:54,440
+tumedad, nad on kurjad, aga minu jaoks
+
+1729
+01:10:54,440 --> 01:10:56,040
+on see kõige lihtsam viis mulle meelde
+
+1730
+01:10:56,040 --> 01:11:00,719
+tuletada, et kunagi ma olin kohas,
+
+1731
+01:11:00,719 --> 01:11:03,080
+kuhu ma loodan
+
+1732
+01:11:03,080 --> 01:11:05,400
+ja tahaks loota, et keegi kunagi ei
+
+1733
+01:11:05,400 --> 01:11:07,719
+jõua, aga ma saan ka väga hästi aru
+
+1734
+01:11:07,719 --> 01:11:09,159
+sellest, et mul puudub igasugune
+
+1735
+01:11:09,159 --> 01:11:11,199
+kontroll sellele,
+
+1736
+01:11:11,199 --> 01:11:13,320
+millest teised mõtlevad või kuhu nad oma
+
+1737
+01:11:13,320 --> 01:11:15,760
+mõtetega jõuavad. Küll, aga mida ma
+
+1738
+01:11:15,760 --> 01:11:18,320
+loodan on see, et et kui ma nüüd seda
+
+1739
+01:11:18,320 --> 01:11:21,239
+nalja teen ja nendest asjadest räägin,
+
+1740
+01:11:21,239 --> 01:11:23,440
+siis iseendale ma tuletan seda nii-öelda
+
+1741
+01:11:23,440 --> 01:11:26,600
+teraapiavormis kogu aeg meelde, et ma
+
+1742
+01:11:26,600 --> 01:11:29,320
+olen seal olnud ja ma olen kuskil edasi
+
+1743
+01:11:29,320 --> 01:11:31,000
+jõudnud.
+
+1744
+01:11:31,000 --> 01:11:33,080
+Ja teistele ma tahan sellega öelda seda,
+
+1745
+01:11:33,080 --> 01:11:37,960
+et selles ei ole mitte midagi piinlikku,
+
+1746
+01:11:37,960 --> 01:11:40,840
+et meil sellised mõtted on,
+
+1747
+01:11:40,840 --> 01:11:43,600
+vaid see julgus nendest rääkida on see,
+
+1748
+01:11:43,600 --> 01:11:45,800
+mis annab meile julguse lõpuks ka abi
+
+1749
+01:11:45,800 --> 01:11:48,400
+küsida, sest see on see kõige keerulisem
+
+1750
+01:11:48,400 --> 01:11:51,800
+koht, et nagu see, et saada üle sellest
+
+1751
+01:11:51,800 --> 01:11:53,440
+piinlikkusest,
+
+1752
+01:11:53,440 --> 01:11:57,199
+sellest ee lootusetuse tundest,
+
+1753
+01:11:57,199 --> 01:11:59,159
+et et mind ei ole kellegile vaja ja mida
+
+1754
+01:11:59,159 --> 01:12:00,719
+ma ikka seda abi küsin Sellepärast mind
+
+1755
+01:12:00,719 --> 01:12:02,520
+ju ei ole mitte kellegile vaja.
+
+1756
+01:12:02,520 --> 01:12:04,480
+Järelikult ei saagi ka mingit abi olla
+
+1757
+01:12:04,480 --> 01:12:07,000
+sellepärast, et mind noh, et see mõus
+
+1758
+01:12:07,000 --> 01:12:08,400
+tsükkel ei saagi mitte kunagi
+
+1759
+01:12:08,400 --> 01:12:08,920
+>> m
+
+1760
+01:12:08,920 --> 01:12:10,320
+>> ja eks omamoodi ma selle nalja
+
+1761
+01:12:10,320 --> 01:12:12,040
+rääkimisega olen nagu see maailmamadu
+
+1762
+01:12:12,040 --> 01:12:14,679
+joramurder, kes ennast või tuntud ka kui
+
+1763
+01:12:14,679 --> 01:12:16,440
+Eurooborus, kes ennast kogu aeg ise
+
+1764
+01:12:16,440 --> 01:12:17,719
+sööb, sellepärast, et ta ei suuda
+
+1765
+01:12:17,719 --> 01:12:20,199
+sellest ringist välja saada.
+
+1766
+01:12:20,199 --> 01:12:20,880
+>> Siin ta on.
+
+1767
+01:12:20,880 --> 01:12:22,199
+>> Siin ta on. Jah.
+
+1768
+01:12:22,199 --> 01:12:24,239
+>> Jah. Sinna ma oma küsimusega rihtisingi,
+
+1769
+01:12:24,239 --> 01:12:26,760
+et sa vastasid ka ära selle, et ee et ma
+
+1770
+01:12:26,760 --> 01:12:28,560
+arvasin ka, et inimestel võib tekkida
+
+1771
+01:12:28,560 --> 01:12:31,320
+selline asi, et ee et siin ee ma ei
+
+1772
+01:12:31,320 --> 01:12:33,159
+sööanda nagu naerta selle peale, kui
+
+1773
+01:12:33,159 --> 01:12:35,080
+inimene räägib, aga seal ongi suur vahe,
+
+1774
+01:12:35,080 --> 01:12:37,199
+et nali on
+
+1775
+01:12:37,199 --> 01:12:40,600
+no hinnangul ka ikkagi siuke
+
+1776
+01:12:40,600 --> 01:12:42,679
+liigse õhu väljalaskmine väga paljudest
+
+1777
+01:12:42,679 --> 01:12:46,639
+teemadest. ee siuke murdmine. Ma ise
+
+1778
+01:12:46,639 --> 01:12:50,440
+teen väga kohatutes kohtades nalja ja
+
+1779
+01:12:50,440 --> 01:12:52,280
+kui on mingid rasked momendid elus või
+
+1780
+01:12:52,280 --> 01:12:54,920
+mingid vestlused inimestega ja ja ma
+
+1781
+01:12:54,920 --> 01:12:56,480
+olen isegi vastu päid ja jalgu sellest
+
+1782
+01:12:56,480 --> 01:12:59,400
+saanud, aga see tuleb mul loomulikult,
+
+1783
+01:12:59,400 --> 01:13:02,520
+sest see tuleb nagu nagu ongi siukest
+
+1784
+01:13:02,520 --> 01:13:04,560
+ebamugavust välja lasta ja siis ma
+
+1785
+01:13:04,560 --> 01:13:06,400
+hakkan naerma kohas, kus võib-olla ei
+
+1786
+01:13:06,400 --> 01:13:08,520
+olegi ei oleks kohane naerda, onju. Aga
+
+1787
+01:13:08,520 --> 01:13:10,840
+ma saan aru, et inimestel on ju oma
+
+1788
+01:13:10,840 --> 01:13:14,239
+isiklikud kogemused sellega ja noh seal
+
+1789
+01:13:14,239 --> 01:13:16,560
+ongi hästi suur vahe on see, et ee kui
+
+1790
+01:13:16,560 --> 01:13:19,320
+sa teeks seda nalja nii-öelda
+
+1791
+01:13:19,320 --> 01:13:21,159
+ilukirjanduslikult, mitte enda kogemuse
+
+1792
+01:13:21,159 --> 01:13:22,760
+põhjal, siis oleks see hoopis teine asi,
+
+1793
+01:13:22,760 --> 01:13:24,520
+onju, täiesti teine asi, et see ausus ja
+
+1794
+01:13:24,520 --> 01:13:26,239
+autentsus on seal
+
+1795
+01:13:26,239 --> 01:13:28,159
+>> seal nagu see põhikomponent, et siis on
+
+1796
+01:13:28,159 --> 01:13:30,080
+sul justkui luba antud, et näed, tee,
+
+1797
+01:13:30,080 --> 01:13:34,159
+räägi, onju ja ilmselt jah väga
+
+1798
+01:13:34,159 --> 01:13:36,120
+paljudele tuleb see ikkagi kasuks, nagu
+
+1799
+01:13:36,120 --> 01:13:39,320
+sa rääkisid, et ee et sellest avalikult
+
+1800
+01:13:39,320 --> 01:13:41,320
+rääkimine, selle üle nalja heitmine ja
+
+1801
+01:13:41,320 --> 01:13:44,000
+noh huumor ikka abiks. Kuule, aga
+
+1802
+01:13:44,000 --> 01:13:46,639
+Aleksander, lõpetuseks, kus sind laval
+
+1803
+01:13:46,639 --> 01:13:48,520
+saab näha?
+
+1804
+01:13:48,520 --> 01:13:51,960
+>> Ee, no selle aastaga ee on nüüd
+
+1805
+01:13:51,960 --> 01:13:55,400
+niimoodi, et mul on veel ee [ohked]
+
+1806
+01:13:55,400 --> 01:13:58,199
+kolm etendust ee prügipedagoogi tuuri
+
+1807
+01:13:58,199 --> 01:14:00,560
+jäänud, millest üks toimub tänasel
+
+1808
+01:14:00,560 --> 01:14:03,239
+ilusal salvestamise päeval ee Arukülas,
+
+1809
+01:14:03,239 --> 01:14:06,000
+aga siis on ma olen Kärdlas ja Paides.
+
+1810
+01:14:06,000 --> 01:14:08,520
+Aga ma olen järgmine kevad tagasi ee ja
+
+1811
+01:14:08,520 --> 01:14:14,440
+ma loodan nüüd detsembrikuus ee
+
+1812
+01:14:14,440 --> 01:14:15,760
+hiljemalt või tegeltult ma tahaks
+
+1813
+01:14:15,760 --> 01:14:18,719
+novembri lõpus ee
+
+1814
+01:14:18,719 --> 01:14:20,920
+ühe korra veel vähemalt teha oma seda,
+
+1815
+01:14:20,920 --> 01:14:22,920
+miks ma jäin tundi. Nii et kui keegi
+
+1816
+01:14:22,920 --> 01:14:25,000
+tahab kuulda mind minu tumedatest
+
+1817
+01:14:25,000 --> 01:14:27,880
+mõtetest rääkimas, siis alexandrpopo.ee
+
+1818
+01:14:27,880 --> 01:14:30,639
+saab silma peal hoida. Aga kui ma
+
+1819
+01:14:30,639 --> 01:14:32,239
+parasjagu
+
+1820
+01:14:32,239 --> 01:14:36,120
+ei tuurita, siis ma üritan ikka avatud
+
+1821
+01:14:36,120 --> 01:14:37,760
+mikrofonidel käia, sest see on selline
+
+1822
+01:14:37,760 --> 01:14:40,120
+ilus, tore siiras koht, kus kus seda
+
+1823
+01:14:40,120 --> 01:14:42,480
+sama enesekaitsemehhanismi nimega huumor
+
+1824
+01:14:42,480 --> 01:14:45,199
+rakendada. Nii et ee ma hetkel ei oska
+
+1825
+01:14:45,199 --> 01:14:47,280
+vist võib-olla paremat vastust anda, kui
+
+1826
+01:14:47,280 --> 01:14:49,360
+vana hea aotsiaalmeedia
+
+1827
+01:14:49,360 --> 01:14:53,440
+avitab ja kui kõik väga hästi läheb,
+
+1828
+01:14:53,440 --> 01:14:56,400
+siis mind ei saa terve detsembri esimese
+
+1829
+01:14:56,400 --> 01:14:58,000
+nädala üldse mitte kuskil Eestis näha,
+
+1830
+01:14:58,000 --> 01:15:00,400
+sest siis ma võib-olla lähen ja proovin
+
+1831
+01:15:00,400 --> 01:15:02,880
+oma elu esimese puhkuse ära teha.
+
+1832
+01:15:02,880 --> 01:15:03,719
+>> Mhm.
+
+1833
+01:15:03,719 --> 01:15:06,199
+>> Vaatame, kuidas välja tuleb. Ma alati
+
+1834
+01:15:06,199 --> 01:15:08,920
+naeran, et mul on aastakümnete jooksul
+
+1835
+01:15:08,920 --> 01:15:10,960
+olnud erinevaid
+
+1836
+01:15:10,960 --> 01:15:12,679
+ee
+
+1837
+01:15:12,679 --> 01:15:15,719
+ametialaseid väljakutseid, aga ainult
+
+1838
+01:15:15,719 --> 01:15:18,239
+kaks korda olen ma olnud tööl
+
+1839
+01:15:18,239 --> 01:15:21,760
+töölepinguga, kus teoorias nagu oli
+
+1840
+01:15:21,760 --> 01:15:24,159
+puhkusaeg ette nähtud, aga siis mu suved
+
+1841
+01:15:24,159 --> 01:15:27,600
+möödasid ee lisaraha teenimise eesmärgil
+
+1842
+01:15:27,600 --> 01:15:29,400
+turvatöötajas.
+
+1843
+01:15:29,400 --> 01:15:33,400
+Ja siis ma mõtlesin, et nüüd 40id käies
+
+1844
+01:15:33,400 --> 01:15:34,960
+ja kuulates, kuidas kõik puhkamas
+
+1845
+01:15:34,960 --> 01:15:36,560
+käivad,
+
+1846
+01:15:36,560 --> 01:15:38,040
+võiks pulli pärast selle kogemusega ära
+
+1847
+01:15:38,040 --> 01:15:39,440
+proovida, et et mis tunne siis see on
+
+1848
+01:15:39,440 --> 01:15:42,080
+nagu päris puhkusel minna, aga see pole
+
+1849
+01:15:42,080 --> 01:15:44,719
+veel juhtunud, nii et ei tea, aga
+
+1850
+01:15:44,719 --> 01:15:48,719
+senikauaks jään ma oma liistude juurde
+
+1851
+01:15:48,719 --> 01:15:51,719
+ja üritan selle
+
+1852
+01:15:51,719 --> 01:15:53,920
+prügipedagoogi tuuri selleks aastaks
+
+1853
+01:15:53,920 --> 01:15:56,040
+niimoodi esimese poole ilusti joon alla
+
+1854
+01:15:56,040 --> 01:15:58,040
+tõmmata ja ja
+
+1855
+01:15:58,040 --> 01:16:00,480
+jõuluajal ee
+
+1856
+01:16:00,480 --> 01:16:02,360
+vahepeal ka Telliskivi komöödaklubis
+
+1857
+01:16:02,360 --> 01:16:05,480
+üles astuda erinevatel üritustel.
+
+1858
+01:16:05,480 --> 01:16:09,320
+See on suurt furoori tekitav vaidlus, et
+
+1859
+01:16:09,320 --> 01:16:12,239
+kuidas siis öelda, mitmekümnendaid sa
+
+1860
+01:16:12,239 --> 01:16:14,840
+käid? On koolkond, kes usub, et sa käid
+
+1861
+01:16:14,840 --> 01:16:17,520
+viendaid ja on koolkond, kes nimetab
+
+1862
+01:16:17,520 --> 01:16:17,760
+seda
+
+1863
+01:16:17,760 --> 01:16:18,440
+>> aa ja ja
+
+1864
+01:16:18,440 --> 01:16:20,880
+>> tead seda vaidlust ja ja jah jah jah,
+
+1865
+01:16:20,880 --> 01:16:24,520
+>> et ma ei teagi, mis see õige vastus on.
+
+1866
+01:16:24,520 --> 01:16:26,120
+>> Ma ei tea, ma küll mina
+
+1867
+01:16:26,120 --> 01:16:27,800
+>> tundub loogilisem ikkagi, et kui sa oled
+
+1868
+01:16:27,800 --> 01:16:31,239
+40 midagi, siis sa oled 40ates. Jah,
+
+1869
+01:16:31,239 --> 01:16:32,800
+>> aga jah, siis väidavad inimesed, et sa
+
+1870
+01:16:32,800 --> 01:16:35,080
+käid 50id justkui või noh mina ei tea.
+
+1871
+01:16:35,080 --> 01:16:37,120
+Ühesõnaga selle jätame siis publiku
+
+1872
+01:16:37,120 --> 01:16:37,880
+otsustada.
+
+1873
+01:16:37,880 --> 01:16:39,280
+>> Jah. Ja spetsialistid saavad meile
+
+1874
+01:16:39,280 --> 01:16:41,400
+vajada sulle vajadus kirjutada ja anda
+
+1875
+01:16:41,400 --> 01:16:42,440
+meile märku.
+
+1876
+01:16:42,440 --> 01:16:43,760
+>> Teada, kuidas on õige.
+
+1877
+01:16:43,760 --> 01:16:45,080
+>> Aga suur aitäh sulle, et tulid.
+
+1878
+01:16:45,080 --> 01:16:48,400
+>> Aitäh kutsumast.
+
+1879
+01:16:49,120 --> 01:16:51,000
+>> Eesti
+
+1880
+01:16:51,000 --> 01:16:53,218
+esu.
+
+1881
+01:16:53,218 --> 01:16:55,238
+[muusika]
+
+1882
+01:16:56,960 --> 01:16:59,000
+Bus bus,
+
+1883
+01:16:59,000 --> 01:17:00,880
+bus, bus, bus.
+
+1884
+01:17:00,880 --> 01:17:02,639
+Kasino [muusika]
+
+1885
+01:17:02,639 --> 01:17:05,239
+bu casino
+
+1886
+01:17:05,239 --> 01:17:06,973
+bu
+
+1887
+01:17:06,973 --> 01:17:08,993
+[muusika]
+
+1888
+01:17:09,199 --> 01:17:11,960
+kasino
+
+1889
+01:17:11,960 --> 01:17:14,600
+bu casino

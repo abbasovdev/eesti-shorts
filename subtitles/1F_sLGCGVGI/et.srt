@@ -1,0 +1,1779 @@
+1
+00:00:01,964 --> 00:00:03,984
+[muusika]
+
+2
+00:00:07,860 --> 00:00:09,880
+[muusika]
+
+3
+00:00:14,040 --> 00:00:16,520
+Tere jõudu. [norsked]
+
+4
+00:00:16,520 --> 00:00:21,279
+on mind kuulda on koppi
+
+5
+00:00:21,320 --> 00:00:23,439
+ee seis on siin kauni puldi taga täina
+
+6
+00:00:23,439 --> 00:00:26,560
+ja ja räägin teile ühe sellise loo, mis
+
+7
+00:00:26,560 --> 00:00:29,519
+peaks olema natukene inspireeriv ja ja
+
+8
+00:00:29,519 --> 00:00:32,599
+võib-olla natuke mõtlema panev
+
+9
+00:00:32,599 --> 00:00:35,559
+ja ja seal teema on siis ee nagu juba
+
+10
+00:00:35,559 --> 00:00:40,079
+öeldud aktsiatest kvantarvutiteni.
+
+11
+00:00:41,160 --> 00:00:46,120
+Ma olen eluaeg olnud väike mees,
+
+12
+00:00:46,120 --> 00:00:48,079
+aga mul on alati olnud suur huvi
+
+13
+00:00:48,079 --> 00:00:51,960
+loodusteaduste vastu,
+
+14
+00:00:52,000 --> 00:00:54,039
+selle vastu, kuidas maailm täna toimib
+
+15
+00:00:54,039 --> 00:00:58,600
+ja milleks ta homme on võimeline. Need,
+
+16
+00:00:58,600 --> 00:01:01,160
+kes mu eluroo raamatut on lugenud, seal
+
+17
+00:01:01,160 --> 00:01:04,720
+ukse taga müüakse seda, need teavad.
+
+18
+00:01:04,720 --> 00:01:09,240
+Õhtuti kodus enne AK-d istudes elutoa
+
+19
+00:01:09,240 --> 00:01:12,520
+diivanil mõtlen tihti, mis on olnud ja
+
+20
+00:01:12,520 --> 00:01:18,799
+mis on järgmine. What is next big thing?
+
+21
+00:01:18,799 --> 00:01:21,320
+Maailm on taas vahetamas ajastut ja
+
+22
+00:01:21,320 --> 00:01:24,000
+ajastute vahetused on need hetked, kus
+
+23
+00:01:24,000 --> 00:01:26,960
+sünnivad nii suured varandused
+
+24
+00:01:26,960 --> 00:01:30,400
+kui ka kallid eksimused.
+
+25
+00:01:30,400 --> 00:01:31,920
+Teate,
+
+26
+00:01:31,920 --> 00:01:34,240
+tegelikult olen ma üks paras nohik ja ma
+
+27
+00:01:34,240 --> 00:01:37,596
+tahaks teiega jagada ühte lugu.
+
+28
+00:01:37,596 --> 00:01:39,616
+[norsked]
+
+29
+00:01:40,119 --> 00:01:43,960
+Kas see läheb käima ka?
+
+30
+00:01:44,159 --> 00:01:46,719
+Ei lähe käima. Aga okei. Loen teile siis
+
+31
+00:01:46,719 --> 00:01:48,240
+selle ette. [norsked]
+
+32
+00:01:48,240 --> 00:01:51,119
+Päikese sügaval sisemuses sünnib footon.
+
+33
+00:01:51,119 --> 00:01:53,840
+Ta sünnib kaosest, survest ja
+
+34
+00:01:53,840 --> 00:01:56,840
+temperatuurist.
+
+35
+00:01:58,000 --> 00:02:00,159
+Ükski investor ei taha näha sellist
+
+36
+00:02:00,159 --> 00:02:03,399
+protsessi oma portfellis.
+
+37
+00:02:03,399 --> 00:02:05,399
+Ta ei tea, et ta on valgus. Ta ei tea,
+
+38
+00:02:05,399 --> 00:02:08,360
+et temast saab kunagi informatsioon ja
+
+39
+00:02:08,360 --> 00:02:11,160
+kindlasti ei tea ta, et temaga hakatakse
+
+40
+00:02:11,160 --> 00:02:13,800
+kunagi raha teenima.
+
+41
+00:02:13,800 --> 00:02:16,560
+Ta põrkab aatomilt aatomile
+
+42
+00:02:16,560 --> 00:02:19,040
+juhuslikult, kaootiliselt ja tal kulub
+
+43
+00:02:19,040 --> 00:02:22,440
+umbes 200 000 aastat, et jõuda päikese
+
+44
+00:02:22,440 --> 00:02:25,440
+pinnani.
+
+45
+00:02:27,400 --> 00:02:29,200
+Ta lendab sealt vaid kaheksa minutit,
+
+46
+00:02:29,200 --> 00:02:31,680
+kuni jõuabki maale.
+
+47
+00:02:31,680 --> 00:02:33,800
+Täpselt sama füüsika, mis seda footonit
+
+48
+00:02:33,800 --> 00:02:38,440
+juhib, on aluseks ka
+
+49
+00:02:38,640 --> 00:02:41,360
+kvantarvutitele.
+
+50
+00:02:41,360 --> 00:02:43,200
+Täna räägimegi sellest teekonnast,
+
+51
+00:02:43,200 --> 00:02:46,560
+kuidas me jõudsime AI aktsiateni. Miks
+
+52
+00:02:46,560 --> 00:02:50,400
+on see raha juba kohal ja miks järgmine
+
+53
+00:02:50,400 --> 00:02:53,000
+suur, kuid ebamugav võimalus võib
+
+54
+00:02:53,000 --> 00:02:57,159
+peituda just kvantarvutites.
+
+55
+00:02:58,920 --> 00:03:02,400
+Sissejuhatavaks näitan ma teile slaidi
+
+56
+00:03:02,400 --> 00:03:05,440
+ee, millesse ma olen kogunud erinevatest
+
+57
+00:03:05,440 --> 00:03:08,360
+portfellitest väljavõtted ee nendest
+
+58
+00:03:08,360 --> 00:03:12,879
+aktsiatest, millest me täna juttu teeme.
+
+59
+00:03:15,040 --> 00:03:17,799
+Ai kiibitootjad, andmekeskused,
+
+60
+00:03:17,799 --> 00:03:19,480
+kvantettevõtted.
+
+61
+00:03:19,480 --> 00:03:22,000
+Ühelt poolt on siin praegu suured AI
+
+62
+00:03:22,000 --> 00:03:24,640
+tegijad nagu Google, Meta, Apple,
+
+63
+00:03:24,640 --> 00:03:27,640
+Amazon.
+
+64
+00:03:28,319 --> 00:03:31,159
+See on pikaajaline raske kahurvägi minu
+
+65
+00:03:31,159 --> 00:03:32,680
+portfellis, nagu näete te ka
+
+66
+00:03:32,680 --> 00:03:35,000
+tootlustest.
+
+67
+00:03:35,000 --> 00:03:36,519
+Taiwansikonduktor
+
+68
+00:03:36,519 --> 00:03:40,080
+on puhas kiip ja veel näete te Macronit
+
+69
+00:03:40,080 --> 00:03:42,519
+päris kuuma sõda sõna või aktsiat
+
+70
+00:03:42,519 --> 00:03:45,080
+viimasel ajal. Ee see ei ole küll
+
+71
+00:03:45,080 --> 00:03:46,560
+kibivalmistaja, aga hoopiski
+
+72
+00:03:46,560 --> 00:03:50,360
+mäluseadmete tootja AI ettevõtetele.
+
+73
+00:03:50,360 --> 00:03:52,120
+Olen seda aktsiat ostnud ja müünud juba
+
+74
+00:03:52,120 --> 00:03:53,879
+üle kahe aasta.
+
+75
+00:03:53,879 --> 00:03:55,439
+realiseeritud kasumit on samas
+
+76
+00:03:55,439 --> 00:03:58,680
+suurusjärgus nagu praegu realiseerimata
+
+77
+00:03:58,680 --> 00:04:00,560
+kasum.
+
+78
+00:04:00,560 --> 00:04:02,480
+Ee siinkohal on hea paslik meenutada ka
+
+79
+00:04:02,480 --> 00:04:05,439
+eelmise aasta aprilli, kui kõik kartsid
+
+80
+00:04:05,439 --> 00:04:08,959
+ja põgenesid tänu Trumpi tarifi
+
+81
+00:04:08,959 --> 00:04:10,519
+elluviimisele.
+
+82
+00:04:10,519 --> 00:04:13,200
+Ee mina olin siis 70 dollari pealt
+
+83
+00:04:13,200 --> 00:04:15,760
+ostupoolel ja jätkan seda enam-vähem
+
+84
+00:04:15,760 --> 00:04:17,320
+siiamaani.
+
+85
+00:04:17,320 --> 00:04:18,919
+Siin on veel kaks väiksemat, aga väga
+
+86
+00:04:18,919 --> 00:04:20,600
+suure potentsiaaliga aktsiat. Üks on
+
+87
+00:04:20,600 --> 00:04:24,560
+Iren, teine on DVIV kvantum, mille
+
+88
+00:04:24,560 --> 00:04:27,880
+tikker on Cubits, nagu te näete sealt.
+
+89
+00:04:27,880 --> 00:04:30,840
+Ja ja see cubits on üks mitmest
+
+90
+00:04:30,840 --> 00:04:34,520
+kvantarvutite arendajast. Ee
+
+91
+00:04:34,520 --> 00:04:38,440
+Iren on andmekeskuse ettevõte ee ilma
+
+92
+00:04:38,440 --> 00:04:41,639
+milleta AI hakkama ei saa.
+
+93
+00:04:41,639 --> 00:04:43,919
+Ma olen 20 aastat kvantmasinate
+
+94
+00:04:43,919 --> 00:04:46,800
+tegemistega end kursis hoidnud alates
+
+95
+00:04:46,800 --> 00:04:51,520
+IBM-i esimestest katsetustest 2000
+
+96
+00:04:51,520 --> 00:04:54,479
+aastate sees lugenud palju selles selle
+
+97
+00:04:54,479 --> 00:04:57,840
+kohta ja olnud ootel. Ja need uudised on
+
+98
+00:04:57,840 --> 00:05:01,639
+aastalt aastast aast aastale läinud aina
+
+99
+00:05:01,639 --> 00:05:04,960
+huvitavamaks ja ja põnevamaks.
+
+100
+00:05:04,960 --> 00:05:07,680
+Eelmisel aastal tundsingi, et hetk võiks
+
+101
+00:05:07,680 --> 00:05:10,600
+olla õige, et valdkonda siseneda.
+
+102
+00:05:10,600 --> 00:05:13,000
+Ee Cubitsi aktsiaid ehk Divõive
+
+103
+00:05:13,000 --> 00:05:18,199
+kvantumit ma ostsin aasta lõpus. ee
+
+104
+00:05:18,199 --> 00:05:21,639
+realiseerisin selle portfelli umbes
+
+105
+00:05:21,639 --> 00:05:25,479
+sellise 150 eurose, vabandust 150%endise
+
+106
+00:05:25,479 --> 00:05:28,440
+kasumiga, aga siis läksin uuesti tagasi,
+
+107
+00:05:28,440 --> 00:05:30,600
+ostsin natukene odavamalt uuesti
+
+108
+00:05:30,600 --> 00:05:33,360
+portfelli sisse ja nüüd see väike punane
+
+109
+00:05:33,360 --> 00:05:35,800
+seal mind väga ei morjenda. Eilegi
+
+110
+00:05:35,800 --> 00:05:38,800
+ostsin.
+
+111
+00:05:42,520 --> 00:05:45,080
+Miks see teema on oluline? Kui ajastu
+
+112
+00:05:45,080 --> 00:05:48,280
+vahetub, siis raha ei liigu ühtlaselt.
+
+113
+00:05:48,280 --> 00:05:50,160
+Raha jookseb.
+
+114
+00:05:50,160 --> 00:05:52,319
+Ta jookseb sinna, kus on lugu, kus on
+
+115
+00:05:52,319 --> 00:05:56,880
+lubadus ja kus on hirm hiljaks jääda.
+
+116
+00:05:56,880 --> 00:05:59,240
+Ai-ga on see juba juhtunud.
+
+117
+00:05:59,240 --> 00:06:01,319
+Täna ei vaidleme enam selle üle, kas
+
+118
+00:06:01,319 --> 00:06:03,960
+tehisintellekt töötab,
+
+119
+00:06:03,960 --> 00:06:06,319
+vaid me vaidleme selle üle, kui kalliks
+
+120
+00:06:06,319 --> 00:06:09,599
+see on müüdud.
+
+121
+00:06:11,120 --> 00:06:15,639
+Chat, GPT, Crock, Cloud, Perplexity,
+
+122
+00:06:15,639 --> 00:06:19,479
+Gemini ja veel loetlle kahe käe sõrmedel
+
+123
+00:06:19,479 --> 00:06:22,599
+juurde. Need on
+
+124
+00:06:22,599 --> 00:06:24,280
+need ei ole enam katsetused. Need on
+
+125
+00:06:24,280 --> 00:06:27,120
+juba elus asjad. Me kasutame neid kõiki
+
+126
+00:06:27,120 --> 00:06:28,639
+iga päev.
+
+127
+00:06:28,639 --> 00:06:31,240
+NVIDIA ei müü visiooni,
+
+128
+00:06:31,240 --> 00:06:33,759
+ta müüb kiipe.
+
+129
+00:06:33,759 --> 00:06:36,800
+Microsoft ei müü lootust, aga ta müüb
+
+130
+00:06:36,800 --> 00:06:38,639
+pilve.
+
+131
+00:06:38,639 --> 00:06:41,919
+Ai on täna seal, kus raha on juba kohal
+
+132
+00:06:41,919 --> 00:06:46,160
+ja me näeme seda iseenda portfellitest.
+
+133
+00:06:46,400 --> 00:06:50,160
+Mis on järgmine üllatus?
+
+134
+00:06:52,479 --> 00:06:56,319
+Kantarvuti on selline huvitav asi.
+
+135
+00:06:56,319 --> 00:06:58,599
+Tavaline arvuti mõtleb pittides ja
+
+136
+00:06:58,599 --> 00:07:01,319
+paitides. Kas keegi mäletab, mitu bitti
+
+137
+00:07:01,319 --> 00:07:05,039
+on ühes paidis? [norsked]
+
+138
+00:07:05,039 --> 00:07:07,720
+Kaheksa.
+
+139
+00:07:07,720 --> 00:07:10,319
+Tavaline arvuti mõtleb kas null või üks.
+
+140
+00:07:10,319 --> 00:07:12,319
+Lülitija on kas sisse lülitatud või
+
+141
+00:07:12,319 --> 00:07:15,240
+välja lülitatud. Uks on kas lahti või
+
+142
+00:07:15,240 --> 00:07:19,039
+kinni. Kvantarvuti seevastu kasutab
+
+143
+00:07:19,039 --> 00:07:21,360
+kuubite
+
+144
+00:07:21,360 --> 00:07:25,199
+ja kuubit võib olla korraga nii null kui
+
+145
+00:07:25,199 --> 00:07:27,879
+ka üks.
+
+146
+00:07:27,879 --> 00:07:30,360
+Nagu keerlev münt laual. Ta ei ole veel
+
+147
+00:07:30,360 --> 00:07:33,759
+kuld ega kiri. Ta on sel hetkel mõlemad,
+
+148
+00:07:33,759 --> 00:07:36,280
+kui ta keerleb. Kuniks keegi selle
+
+149
+00:07:36,280 --> 00:07:39,240
+pöördlemise lõpetab.
+
+150
+00:07:39,240 --> 00:07:41,879
+või nagu Šrödingeri kass, kes on korraga
+
+151
+00:07:41,879 --> 00:07:45,120
+surnud ja samal ajal ka elus.
+
+152
+00:07:45,120 --> 00:07:47,360
+Ebamugav, aga matemaatiliselt väga
+
+153
+00:07:47,360 --> 00:07:49,400
+kasulik kombinatsioon.
+
+154
+00:07:49,400 --> 00:07:51,360
+Kvantarvuti on korraga nii elus kui
+
+155
+00:07:51,360 --> 00:07:56,440
+surnud, nii jaot kui ka pankrott.
+
+156
+00:08:01,080 --> 00:08:03,960
+Kvantarvutid ei ole kiiremad, kui on
+
+157
+00:08:03,960 --> 00:08:06,960
+Excel. Ta teeb hoopiski asju, mida me
+
+158
+00:08:06,960 --> 00:08:10,960
+täna üldse teha ei oska. Näiteks keemias
+
+159
+00:08:10,960 --> 00:08:14,720
+molekulide täpne arvutamine, logistikas
+
+160
+00:08:14,720 --> 00:08:16,720
+optimaalne lahendus miljardite
+
+161
+00:08:16,720 --> 00:08:19,400
+kombinatsioonide seast
+
+162
+00:08:19,400 --> 00:08:22,319
+ja krüptograafia. Seda on peetud
+
+163
+00:08:22,319 --> 00:08:24,840
+praktiliselt murdmatuks.
+
+164
+00:08:24,840 --> 00:08:27,199
+Ja mis juhtub?
+
+165
+00:08:27,199 --> 00:08:30,199
+256 bitise krüpteeringu lahti muukimine
+
+166
+00:08:30,199 --> 00:08:32,839
+võtaks klassikalisel arvutil
+
+167
+00:08:32,839 --> 00:08:35,839
+aega kauem, kui kogu universum on
+
+168
+00:08:35,839 --> 00:08:37,919
+eksisteerinud. Ehk siis te võite
+
+169
+00:08:37,919 --> 00:08:40,240
+rahulikult oma oma
+
+170
+00:08:40,240 --> 00:08:42,719
+ee paroole ja pinkoode kasutada, kui te
+
+171
+00:08:42,719 --> 00:08:45,040
+neid ise välja ei jaga ja keegi neid
+
+172
+00:08:45,040 --> 00:08:46,626
+lahti ei murra.
+
+173
+00:08:46,626 --> 00:08:47,279
+>> [norsked]
+
+174
+00:08:47,279 --> 00:08:49,640
+>> Teoreetilisel kvantarvutil on see
+
+175
+00:08:49,640 --> 00:08:54,120
+päevade või tundide küsimus.
+
+176
+00:08:54,160 --> 00:08:55,600
+Ja siin on üks väga oluline, kuid
+
+177
+00:08:55,600 --> 00:08:59,200
+ebamugav mõte, kui me räägime päris
+
+178
+00:08:59,200 --> 00:09:00,839
+tehisintellektist,
+
+179
+00:09:00,839 --> 00:09:03,399
+mitte jutuurobotist,
+
+180
+00:09:03,399 --> 00:09:06,320
+mitte assistendist, kes teil Amazonis
+
+181
+00:09:06,320 --> 00:09:09,399
+kaupu ostab teie eest, vaid süsteemist,
+
+182
+00:09:09,399 --> 00:09:12,279
+mis suudab mõista maailma ühe korraga ja
+
+183
+00:09:12,279 --> 00:09:14,200
+samal ajal.
+
+184
+00:09:14,200 --> 00:09:16,040
+Siis digitaalarvutite peal me sinna
+
+185
+00:09:16,040 --> 00:09:19,200
+kunagi ei jõua.
+
+186
+00:09:19,200 --> 00:09:21,279
+Klassikaline arvuti käib kõik võimalused
+
+187
+00:09:21,279 --> 00:09:24,240
+läbi järjekorras ja väga kiiresti, aga
+
+188
+00:09:24,240 --> 00:09:27,240
+siiski üks haaval.
+
+189
+00:09:27,240 --> 00:09:29,399
+Kantarvutis ei tööta järjekorras. Ta
+
+190
+00:09:29,399 --> 00:09:32,360
+töötab kõikides olekutes korraga ja
+
+191
+00:09:32,360 --> 00:09:34,000
+sellepärast on täiesti võimalik, et
+
+192
+00:09:34,000 --> 00:09:37,959
+digimasinate ajastul jääb AI vaid heaks
+
+193
+00:09:37,959 --> 00:09:40,079
+keelemudeliks.
+
+194
+00:09:40,079 --> 00:09:42,120
+Kuid tõeline üldtehiseintellekti
+
+195
+00:09:42,120 --> 00:09:44,000
+loomine, mis viib tehnoloogilise
+
+196
+00:09:44,000 --> 00:09:46,680
+singulaarsuseni,
+
+197
+00:09:46,680 --> 00:09:48,680
+on võimalik [norsked] vaid kvantmasinate
+
+198
+00:09:48,680 --> 00:09:50,320
+näol.
+
+199
+00:09:50,320 --> 00:09:52,000
+Ja siis on muidugi meil probleem, kas me
+
+200
+00:09:52,000 --> 00:09:55,120
+jääme ellu või ei jää. Meenutagem
+
+201
+00:09:55,120 --> 00:09:58,120
+terminaatorit.
+
+202
+00:09:58,160 --> 00:10:01,519
+See aga ei tähenda, et see juhtub homme,
+
+203
+00:10:01,519 --> 00:10:03,640
+kui see kuid see tähendab, et see kui
+
+204
+00:10:03,640 --> 00:10:05,760
+see üldse juhtub, siis mitte lihtsalt
+
+205
+00:10:05,760 --> 00:10:07,680
+sellepärast, et serveriparki ostetakse
+
+206
+00:10:07,680 --> 00:10:10,680
+juurde.
+
+207
+00:10:16,000 --> 00:10:18,000
+Ja nüüd on reaalsus. Kvantarvutid on
+
+208
+00:10:18,000 --> 00:10:20,680
+täna väga aeglased,
+
+209
+00:10:20,680 --> 00:10:23,880
+vigased ja loomulikult kallid.
+
+210
+00:10:23,880 --> 00:10:28,120
+Iga kuubit eksib. Müra on kõikjel. Me
+
+211
+00:10:28,120 --> 00:10:31,560
+oleme laboris, mitte tehases.
+
+212
+00:10:31,560 --> 00:10:34,120
+Oleme kvantarvutite varajases
+
+213
+00:10:34,120 --> 00:10:36,279
+arengujärgus.
+
+214
+00:10:36,279 --> 00:10:38,680
+Tehnoloogia võimekus on juba näha, kuid
+
+215
+00:10:38,680 --> 00:10:41,639
+masinad teevad veel väga palju vigu.
+
+216
+00:10:41,639 --> 00:10:45,880
+Seega meil on vaja kannatust.
+
+217
+00:10:48,399 --> 00:10:50,959
+Tehnoloogia ei küsi, millal investor
+
+218
+00:10:50,959 --> 00:10:54,160
+tahab tootlust. On teaduseeg, on
+
+219
+00:10:54,160 --> 00:10:55,720
+inseneeriaeg.
+
+220
+00:10:55,720 --> 00:10:58,760
+Ja alles siis on rahaaeg. Kvantarvutid
+
+221
+00:10:58,760 --> 00:11:01,480
+ei ole täna veel tööstuslik lahendus,
+
+222
+00:11:01,480 --> 00:11:04,959
+aga nad ei ole enam ka puhas teooria.
+
+223
+00:11:04,959 --> 00:11:07,079
+Praegu oleme me faasis, kus masinad on
+
+224
+00:11:07,079 --> 00:11:09,560
+mürarikkad ja veaohtlikud,
+
+225
+00:11:09,560 --> 00:11:13,279
+nagu öeldud laboris, aga mitte tehases.
+
+226
+00:11:13,279 --> 00:11:15,839
+Järgmine suur murdepunkt on veaparandus,
+
+227
+00:11:15,839 --> 00:11:19,920
+mida oodatakse kuskil 2730. aasta kandis
+
+228
+00:11:19,920 --> 00:11:23,120
+ja sealt algab päris praktiline kasum.
+
+229
+00:11:23,120 --> 00:11:26,279
+Sinna oleme me hetkel teel. Alates
+
+230
+00:11:26,279 --> 00:11:29,680
+aastast 2030 räägime me juba olukorrast,
+
+231
+00:11:29,680 --> 00:11:32,360
+kus kvant edestab klassikalist arvutit
+
+232
+00:11:32,360 --> 00:11:35,360
+teatud ülesannetes.
+
+233
+00:11:35,360 --> 00:11:39,440
+Ja alates aastast 2035 ei räägi enam
+
+234
+00:11:39,440 --> 00:11:41,600
+ainult masinatest,
+
+235
+00:11:41,600 --> 00:11:44,000
+vaid me räägime võrkudest,
+
+236
+00:11:44,000 --> 00:11:45,839
+kvantnetist,
+
+237
+00:11:45,839 --> 00:11:48,680
+mis muudab andmesidet, krüptograafiat ja
+
+238
+00:11:48,680 --> 00:11:53,160
+hajutatud arvutust ennast.
+
+239
+00:11:56,578 --> 00:11:57,959
+>> [köhatab]
+
+240
+00:11:57,959 --> 00:12:00,360
+>> Siin on üks väga oluline vahe, mida
+
+241
+00:12:00,360 --> 00:12:04,079
+investor kipub sageli segamini ajama.
+
+242
+00:12:04,079 --> 00:12:05,880
+Suured tehnoloogiafirmad ei panusta
+
+243
+00:12:05,880 --> 00:12:08,920
+kvanti selleks, et aktsia homme tõuseks
+
+244
+00:12:08,920 --> 00:12:11,720
+või et järgmises kvartalis tulemus parem
+
+245
+00:12:11,720 --> 00:12:13,480
+oleks.
+
+246
+00:12:13,480 --> 00:12:15,959
+Emad ehitavad infrastruktuuri,
+
+247
+00:12:15,959 --> 00:12:19,079
+nad ostavad tuleviku kindlustust.
+
+248
+00:12:19,079 --> 00:12:21,279
+Kui kvant ühel päeval tööle hakkab, siis
+
+249
+00:12:21,279 --> 00:12:24,959
+ei taha Google, Microsoft või NVIDIA
+
+250
+00:12:24,959 --> 00:12:27,240
+olla olukorras, kus nad peavad seda
+
+251
+00:12:27,240 --> 00:12:30,800
+kelleltki teiselt rentima.
+
+252
+00:12:30,800 --> 00:12:33,920
+Ja väikesed,
+
+253
+00:12:34,639 --> 00:12:37,199
+nemad on hoopis teises olukorras.
+
+254
+00:12:37,199 --> 00:12:39,199
+Nemad ei müü valmist toodet. Nemad
+
+255
+00:12:39,199 --> 00:12:42,680
+müüvad ajajoont, nemad müüvad lubadust
+
+256
+00:12:42,680 --> 00:12:45,279
+ja väga sageli ka lootust, et füüsika
+
+257
+00:12:45,279 --> 00:12:48,199
+jõuab turuootustele järgi. See ei ole
+
+258
+00:12:48,199 --> 00:12:49,880
+halb, aga see on täiesti teine
+
+259
+00:12:49,880 --> 00:12:52,040
+investeerimisrisk.
+
+260
+00:12:52,040 --> 00:12:53,839
+Ja siin peab investor olema enda vastu
+
+261
+00:12:53,839 --> 00:12:56,519
+aus, kas ta ostab täna infrastruktuuri
+
+262
+00:12:56,519 --> 00:13:01,160
+või ostab ta optsiooni tuleviku peale,
+
+263
+00:13:01,160 --> 00:13:03,040
+sest lõpuks kehtib üks reegel, mis ei
+
+264
+00:13:03,040 --> 00:13:05,079
+muutu ka kõige ilusama narratiivi
+
+265
+00:13:05,079 --> 00:13:11,480
+juures. Füüsika ei küsi aktsia hinda.
+
+266
+00:13:12,839 --> 00:13:16,360
+Ja räägime ausalt ka investorile.
+
+267
+00:13:16,360 --> 00:13:19,160
+Kvantarvutid ei ole portfellundament.
+
+268
+00:13:19,160 --> 00:13:22,240
+Nad ei ole pension ega rahulikuni.
+
+269
+00:13:22,240 --> 00:13:26,199
+Nad on teadlik loteriipilet,
+
+270
+00:13:26,199 --> 00:13:29,120
+väike positsioon, pikk vaade ja
+
+271
+00:13:29,120 --> 00:13:31,760
+valmisolek kaotada.
+
+272
+00:13:31,760 --> 00:13:33,760
+Ja veelkord, kvantarvuti on korraga
+
+273
+00:13:33,760 --> 00:13:36,560
+jackpot ja pankrott, nii nagu
+
+274
+00:13:36,560 --> 00:13:40,199
+Schrödingeri kass.
+
+275
+00:13:42,689 --> 00:13:43,399
+[norsked]
+
+276
+00:13:43,399 --> 00:13:46,079
+Alguses oli internet väga kaua aeglane
+
+277
+00:13:46,079 --> 00:13:48,360
+ja ja selline tilluke ja piiratud.
+
+278
+00:13:48,360 --> 00:13:51,519
+öeldi, et sellest ei saa kunagi järv
+
+279
+00:13:51,519 --> 00:13:54,920
+oli ebaturvaline.
+
+280
+00:13:55,639 --> 00:13:57,320
+Öeldi, et keegi ei anna oma andmeid
+
+281
+00:13:57,320 --> 00:14:01,440
+mingisse kellegi teise arvutisse.
+
+282
+00:14:01,440 --> 00:14:02,959
+Amazon oli lihtsalt üks imelik
+
+283
+00:14:02,959 --> 00:14:04,880
+veebiraamatupood
+
+284
+00:14:04,880 --> 00:14:07,160
+ja täiesti loogiline küsimus oli, kes
+
+285
+00:14:07,160 --> 00:14:08,839
+üldse tahab raamatuid internetis
+
+286
+00:14:08,839 --> 00:14:11,839
+tellida.
+
+287
+00:14:12,279 --> 00:14:14,360
+Steve Jobs ütles kunagi, et punkte saab
+
+288
+00:14:14,360 --> 00:14:17,639
+ühendada ainult tagasi vaadates.
+
+289
+00:14:17,639 --> 00:14:19,399
+Ja kui me täna tagasi vaatame, siis me
+
+290
+00:14:19,399 --> 00:14:21,519
+näeme, et paljud ideed, mis omal ajal
+
+291
+00:14:21,519 --> 00:14:25,040
+tundusid ülehinnatud, maehullused või
+
+292
+00:14:25,040 --> 00:14:27,480
+lihtsalt julged, kasvasid lõpuks
+
+293
+00:14:27,480 --> 00:14:29,639
+edukateks ärimudeliteks
+
+294
+00:14:29,639 --> 00:14:31,720
+ja mõnel juhul täiesti absurdseteks
+
+295
+00:14:31,720 --> 00:14:34,199
+kasumiteks.
+
+296
+00:14:34,199 --> 00:14:36,120
+No mul ei ole vist tegelikult mingit
+
+297
+00:14:36,120 --> 00:14:38,399
+mõtet seista siin laval täna ja öelda
+
+298
+00:14:38,399 --> 00:14:40,920
+teile, et kui te oleksite 97. aastal
+
+299
+00:14:40,920 --> 00:14:42,639
+pannud 10 000 dollarit Amazoni
+
+300
+00:14:42,639 --> 00:14:45,360
+aktsiasse, siis oleks teil täna kontol
+
+301
+00:14:45,360 --> 00:14:49,600
+üle 26 miljoni dollari.
+
+302
+00:14:49,600 --> 00:14:52,880
+Kummaline, eks?
+
+303
+00:14:52,880 --> 00:14:54,759
+Sest me ei tea, me ei tea, mis oleks
+
+304
+00:14:54,759 --> 00:14:56,839
+vahepeal juhtunud. Me ei tea, kas te
+
+305
+00:14:56,839 --> 00:15:01,199
+oleksite 2001. aasta paanikas müünud. Me
+
+306
+00:15:01,199 --> 00:15:04,600
+ei tea, kas te oleksite 2008. aastal
+
+307
+00:15:04,600 --> 00:15:07,560
+alla andnud.
+
+308
+00:15:07,560 --> 00:15:09,600
+Mida me aga teame on see, et suure
+
+309
+00:15:09,600 --> 00:15:11,639
+potentsiaaliga tehnoloogiatega käib
+
+310
+00:15:11,639 --> 00:15:14,759
+alati kaasas väga suur risk. Nii oli
+
+311
+00:15:14,759 --> 00:15:18,000
+90date lõpus ja täpselt samamoodi on see
+
+312
+00:15:18,000 --> 00:15:21,199
+täna kvantarvutite maailmas.
+
+313
+00:15:21,199 --> 00:15:23,800
+Aasta oli 98 ja minul oli väga suur
+
+314
+00:15:23,800 --> 00:15:25,880
+hirm.
+
+315
+00:15:25,880 --> 00:15:28,199
+Olin ostnud umbes 1000 dollari eest
+
+316
+00:15:28,199 --> 00:15:30,959
+Amazoni aktsiaid ja ma ei julgenud
+
+317
+00:15:30,959 --> 00:15:33,079
+juurde osta,
+
+318
+00:15:33,079 --> 00:15:34,600
+sest
+
+319
+00:15:34,600 --> 00:15:38,920
+raha oli vähe ja volatiivsus ikkagi
+
+320
+00:15:38,920 --> 00:15:40,959
+hirmutas. Kui üks päev on aktsiaind 15
+
+321
+00:15:40,959 --> 00:15:42,839
+dollarit ja järgmine päev 5 dollarit,
+
+322
+00:15:42,839 --> 00:15:45,720
+siis see [köhatab] ei lase magada, onju?
+
+323
+00:15:45,720 --> 00:15:47,839
+Me teame seda.
+
+324
+00:15:47,839 --> 00:15:49,319
+Kuigi sisetunne ütles, et siin on
+
+325
+00:15:49,319 --> 00:15:51,639
+tulemas midagi suurt ja 10 aastat hiljem
+
+326
+00:15:51,639 --> 00:15:54,120
+oli mul ka õigus, aga teadmatus oli
+
+327
+00:15:54,120 --> 00:15:57,480
+suurem kui julgus ja teadmatus tekitab
+
+328
+00:15:57,480 --> 00:15:59,000
+alati
+
+329
+00:15:59,000 --> 00:16:01,560
+deemoneid.
+
+330
+00:16:01,560 --> 00:16:03,759
+Kui sa lähed öösel tualetti näiteks,
+
+331
+00:16:03,759 --> 00:16:06,680
+siis seal nurgas istub keegi, onju,
+
+332
+00:16:06,680 --> 00:16:09,440
+selleks, et sa ei näe teda. Aga kui sa
+
+333
+00:16:09,440 --> 00:16:13,720
+paned tule põlema, siis see on teadmine
+
+334
+00:16:13,720 --> 00:16:15,961
+ja siis sa oled tark.
+
+335
+00:16:15,961 --> 00:16:18,800
+[norsked] Täpselt sama tunne on paljudel
+
+336
+00:16:18,800 --> 00:16:20,759
+ka täna kvantarvutite suhtes.
+
+337
+00:16:20,759 --> 00:16:22,880
+Potentsiaal on olemas, aga kindlust ei
+
+338
+00:16:22,880 --> 00:16:25,880
+ole. Ja need punktid saame me ühendada
+
+339
+00:16:25,880 --> 00:16:29,279
+alles hiljem.
+
+340
+00:16:29,920 --> 00:16:34,240
+veel paar slaidi ja ma lõpetan.
+
+341
+00:16:34,240 --> 00:16:36,120
+Kui see kõik korraks kokku võtta, siis
+
+342
+00:16:36,120 --> 00:16:37,399
+tegelikult ei ole küsimusi ei
+
+343
+00:16:37,399 --> 00:16:39,399
+kvantarvutites ega isegi mitte
+
+344
+00:16:39,399 --> 00:16:41,440
+tehisintellektis.
+
+345
+00:16:41,440 --> 00:16:44,399
+Küsimus on ajastuses, rollis, milles
+
+346
+00:16:44,399 --> 00:16:47,600
+mille investor iseendale valib. Täna on
+
+347
+00:16:47,600 --> 00:16:50,959
+AI päris raha. Me näeme seda. Ta on
+
+348
+00:16:50,959 --> 00:16:54,079
+kasumlik, ta on kallis ja ta on enamikel
+
+349
+00:16:54,079 --> 00:16:56,639
+meil juba portfellites olemas, kas
+
+350
+00:16:56,639 --> 00:16:59,560
+teadlikult või indeksite kaudu.
+
+351
+00:16:59,560 --> 00:17:02,000
+Kvantarvutus on midagi muud. See ei ole
+
+352
+00:17:02,000 --> 00:17:05,600
+tänane raha. See on võimalik homne. Ja
+
+353
+00:17:05,600 --> 00:17:08,360
+siin ei ole ühte õiget vastust.
+
+354
+00:17:08,360 --> 00:17:10,319
+Üks investor tahab istuda suure laua
+
+355
+00:17:10,319 --> 00:17:13,240
+ääres, kus mängib mäng käib aeglaselt,
+
+356
+00:17:13,240 --> 00:17:16,000
+aga reeglid on ette teada.
+
+357
+00:17:16,000 --> 00:17:17,839
+Teine tahab võtta väikese koha lauas
+
+358
+00:17:17,839 --> 00:17:20,919
+servas, teades, et see võib olla kas
+
+359
+00:17:20,919 --> 00:17:23,959
+täiesti väärtusetu või ühel hetkel ainus
+
+360
+00:17:23,959 --> 00:17:26,280
+koht saalis.
+
+361
+00:17:26,280 --> 00:17:29,160
+Investor ei pea kvantiarvest armastama.
+
+362
+00:17:29,160 --> 00:17:30,799
+Investor ei pea üldse uusi ideid
+
+363
+00:17:30,799 --> 00:17:32,520
+armastama.
+
+364
+00:17:32,520 --> 00:17:35,400
+Ta ei pea isegi nendesse uskuma.
+
+365
+00:17:35,400 --> 00:17:37,600
+Piisab sellest, kui ta teab, miks ta kas
+
+366
+00:17:37,600 --> 00:17:40,400
+panustab või miks ta teadlikult ei
+
+367
+00:17:40,400 --> 00:17:43,400
+panusta.
+
+368
+00:17:46,720 --> 00:17:49,280
+Kui kvant tööle hakkab, siis ei muuda ta
+
+369
+00:17:49,280 --> 00:17:51,480
+ühte sektorit.
+
+370
+00:17:51,480 --> 00:17:53,480
+Ta muudab reegleid
+
+371
+00:17:53,480 --> 00:17:56,919
+teaduses, rahas, panganduses, energias,
+
+372
+00:17:56,919 --> 00:17:58,799
+turvalisuses.
+
+373
+00:17:58,799 --> 00:18:00,559
+Ja siin on üks füüsikaseadus ka veel
+
+374
+00:18:00,559 --> 00:18:04,039
+ligi, mis kehtib nii tehnoloogias
+
+375
+00:18:04,039 --> 00:18:07,480
+kui ka meie investeerimisportfellites.
+
+376
+00:18:07,480 --> 00:18:10,159
+Termodünaamika teine seadus
+
+377
+00:18:10,159 --> 00:18:12,480
+ütleb, et kord ei teki kunagi
+
+378
+00:18:12,480 --> 00:18:14,320
+iseenesest.
+
+379
+00:18:14,320 --> 00:18:16,440
+Iga süsteem liigub loomulikult hoopiski
+
+380
+00:18:16,440 --> 00:18:18,679
+suurema kaose suunas.
+
+381
+00:18:18,679 --> 00:18:21,000
+Korrasteemid nõuavad aga energiat,
+
+382
+00:18:21,000 --> 00:18:25,320
+pingutust ja teadlikku sekkumist.
+
+383
+00:18:25,320 --> 00:18:27,520
+Sinu portfell ei muutu iseenesest
+
+384
+00:18:27,520 --> 00:18:29,320
+targaks
+
+385
+00:18:29,320 --> 00:18:32,200
+ja ka tulevik ei jaga ennast õiglaselt
+
+386
+00:18:32,200 --> 00:18:34,159
+sinu jaoks.
+
+387
+00:18:34,159 --> 00:18:36,799
+Investor ei pea ennustama tulevikku, aga
+
+388
+00:18:36,799 --> 00:18:38,360
+investor peab otsustama, kas ta on
+
+389
+00:18:38,360 --> 00:18:41,679
+selleks valmis.
+
+390
+00:18:46,159 --> 00:18:50,720
+>> Tänan. See oli minu ettekanne.
+
+391
+00:18:53,818 --> 00:18:55,838
+[aplaus]
+
+392
+00:18:56,880 --> 00:18:59,280
+>> Suur aitäh. Võtame küsimusi.
+
+393
+00:18:59,280 --> 00:19:01,039
+>> Võtame saalist ühe küsimuse. Kui näen
+
+394
+00:19:01,039 --> 00:19:02,880
+ühte kätt,
+
+395
+00:19:02,880 --> 00:19:06,120
+>> siis mikrofon liigub. Vahepeal üks
+
+396
+00:19:06,120 --> 00:19:08,080
+workshopi küsimus ka, et kui täna peaks
+
+397
+00:19:08,080 --> 00:19:10,760
+tegema ühe kvantinvesteeringu 10 pluss
+
+398
+00:19:10,760 --> 00:19:12,960
+aastaks, siis [norsked] mis sinu
+
+399
+00:19:12,960 --> 00:19:14,480
+eelistus oleks?
+
+400
+00:19:14,480 --> 00:19:18,440
+>> Ee minul minul on se sama eBay kvantum
+
+401
+00:19:18,440 --> 00:19:20,039
+praegult, aga neid on seal veel paar
+
+402
+00:19:20,039 --> 00:19:21,840
+kolm suuremat tegijat, nii et et leidke
+
+403
+00:19:21,840 --> 00:19:24,520
+need ise enda jaoks, mis on teie jaoks
+
+404
+00:19:24,520 --> 00:19:26,919
+õige hinnaga, õige õige tulevikuga, aga
+
+405
+00:19:26,919 --> 00:19:30,559
+aga me ei tea, mis saab. Nii et et ma ma
+
+406
+00:19:30,559 --> 00:19:33,000
+ei saa teile soovitada mitte midagi.
+
+407
+00:19:33,000 --> 00:19:36,280
+>> Kas mikrofon on on liikunud? On on
+
+408
+00:19:36,280 --> 00:19:37,600
+küsimusi saalis seal taga. Näen ühte
+
+409
+00:19:37,600 --> 00:19:39,360
+kätt.
+
+410
+00:19:39,360 --> 00:19:42,840
+Mikrofon liigub. Anna veel käega märku.
+
+411
+00:19:42,840 --> 00:19:44,159
+Aitäh.
+
+412
+00:19:44,159 --> 00:19:47,440
+>> Jaa, suur aitäh. Minu küsimus on see, et
+
+413
+00:19:47,440 --> 00:19:49,919
+vaadates täna seda AI maailma, siis
+
+414
+00:19:49,919 --> 00:19:52,360
+sinna liigub praegu meeletuskogusraha ja
+
+415
+00:19:52,360 --> 00:19:55,000
+on ka palju räägitud, et see sama raha
+
+416
+00:19:55,000 --> 00:19:57,000
+ringleb nende samade ettevõtete vahel,
+
+417
+00:19:57,000 --> 00:19:59,919
+et natukene selline muljeolukord, et ee
+
+418
+00:19:59,919 --> 00:20:01,960
+mis teie arvate
+
+419
+00:20:01,960 --> 00:20:03,520
+ega seal kvantarvutisõ või või
+
+420
+00:20:03,520 --> 00:20:05,159
+kvantarvuti maailmas ei teki see sama
+
+421
+00:20:05,159 --> 00:20:07,120
+probleem, et meil tegelt see progress
+
+422
+00:20:07,120 --> 00:20:09,000
+jääb kinni. No nüüd on need keelemudelid
+
+423
+00:20:09,000 --> 00:20:10,400
+käes ja tegelikult meil pole mõnda aega
+
+424
+00:20:10,400 --> 00:20:12,720
+juba midagi uut toimunud, aga samas raha
+
+425
+00:20:12,720 --> 00:20:14,159
+muudkui liigub palju, tsoonid liiguvad
+
+426
+00:20:14,159 --> 00:20:15,320
+kõrgemale. Noh, muidugi tulevad ka
+
+427
+00:20:15,320 --> 00:20:16,919
+kasumid järgi, aga et kuidas seal
+
+428
+00:20:16,919 --> 00:20:19,280
+kvantarvutide maailmas seda vältida või
+
+429
+00:20:19,280 --> 00:20:21,159
+või kas see sama me ei saa me ei saa
+
+430
+00:20:21,159 --> 00:20:22,679
+neid omavahel võrrelda. See
+
+431
+00:20:22,679 --> 00:20:24,919
+ringmajandus, mis praegult tõesti toimub
+
+432
+00:20:24,919 --> 00:20:27,679
+ja see kohati tundub natuke kummaline,
+
+433
+00:20:27,679 --> 00:20:30,039
+ee see on nagu üks pool asjast.
+
+434
+00:20:30,039 --> 00:20:32,000
+Kvantmasinate puhul me räägime hoopis
+
+435
+00:20:32,000 --> 00:20:33,799
+teisest tehnoloogiast, hoopis teisest
+
+436
+00:20:33,799 --> 00:20:36,159
+maailmast. Kui me proovime seda
+
+437
+00:20:36,159 --> 00:20:38,600
+tasandada nüüd majanduse peale, siis
+
+438
+00:20:38,600 --> 00:20:40,440
+loomulikult me ei saa välistada, et ka
+
+439
+00:20:40,440 --> 00:20:43,559
+seal maailmas tekib ühenduslülisid, aga
+
+440
+00:20:43,559 --> 00:20:45,320
+see on täpselt sama nagu digimasinate
+
+441
+00:20:45,320 --> 00:20:47,320
+puhul tänapäeval. Me võime seal näha
+
+442
+00:20:47,320 --> 00:20:49,760
+ringmajandust, aga me ka seda ei näe.
+
+443
+00:20:49,760 --> 00:20:52,679
+Nii et et kas on või ei ole nagu kondile
+
+444
+00:20:52,679 --> 00:20:55,240
+kohale.
+
+445
+00:20:55,240 --> 00:20:59,679
+Suur aitäh. Suur aplaus Raivo Hein.

@@ -1,14 +1,113 @@
 {
   "sliceSeconds": 60,
-  "videos": [
-    {
-      "id": "pIs_fQAv_mk",
-      "channel": {
-        "handle": "@TEEMA-tv",
-        "id": "UChWmeIc6QG-V1RU3ugKW4Tg",
-        "logo": "https://yt3.ggpht.com/gS1kiC7WxzhsolAgIm2YGDFAfzfzVr6VAlkTtPflxKCcwjrEdDFNUk62PtDjbFY-Kpg0hfDFCQ=s96-c-k-c0x00ffffff-no-rj",
-        "logoFallback": "https://yt3.googleusercontent.com/gS1kiC7WxzhsolAgIm2YGDFAfzfzVr6VAlkTtPflxKCcwjrEdDFNUk62PtDjbFY-Kpg0hfDFCQ=s96-c-k-c0x00ffffff-no-rj"
-      }
+  "channels": {
+    "@TEEMA-tv": {
+      "id": "UChWmeIc6QG-V1RU3ugKW4Tg",
+      "logo": "https://yt3.ggpht.com/gS1kiC7WxzhsolAgIm2YGDFAfzfzVr6VAlkTtPflxKCcwjrEdDFNUk62PtDjbFY-Kpg0hfDFCQ=s96-c-k-c0x00ffffff-no-rj",
+      "logoFallback": "https://yt3.googleusercontent.com/gS1kiC7WxzhsolAgIm2YGDFAfzfzVr6VAlkTtPflxKCcwjrEdDFNUk62PtDjbFY-Kpg0hfDFCQ=s96-c-k-c0x00ffffff-no-rj"
+    },
+    "@tanelrentik9624": {
+      "id": "UCE1kIh3bIvcdUlBngVvknhA",
+      "logo": "https://yt3.ggpht.com/xw7DfKGrOv_NJKYnsNslH2gZC39XTnTpjurHKtcga0-awCSMFtFisXpT_ct0jopVCpLw6d8qfzI=s96-c-k-c0x00ffffff-no-rj",
+      "logoFallback": "https://yt3.googleusercontent.com/xw7DfKGrOv_NJKYnsNslH2gZC39XTnTpjurHKtcga0-awCSMFtFisXpT_ct0jopVCpLw6d8qfzI=s96-c-k-c0x00ffffff-no-rj"
+    },
+    "@kanal2estonia": {
+      "id": "UCL-rTfzrpQq9hjIrufLY6ug",
+      "logo": "https://yt3.ggpht.com/VKytEVX0UStx9LUUUxI_XOmztCtGNtNITYQ_tCbZRmxbs5PDb_tpS26287oL70n_N6vCjuM=s96-c-k-c0x00ffffff-no-rj",
+      "logoFallback": "https://yt3.googleusercontent.com/VKytEVX0UStx9LUUUxI_XOmztCtGNtNITYQ_tCbZRmxbs5PDb_tpS26287oL70n_N6vCjuM=s96-c-k-c0x00ffffff-no-rj"
+    },
+    "@auto24tv": {
+      "id": "UCMAd6e8gGE9WyzVYPEUe6jA",
+      "logo": "https://yt3.ggpht.com/ytc/AIdro_mIlGH1U4h1blchJKObwLIq8EepPjDw_7E9orTT_lhRRLc=s96-c-k-c0x00ffffff-no-rj",
+      "logoFallback": "https://yt3.googleusercontent.com/ytc/AIdro_mIlGH1U4h1blchJKObwLIq8EepPjDw_7E9orTT_lhRRLc=s96-c-k-c0x00ffffff-no-rj"
+    },
+    "@eestieso": {
+      "id": "UCU-yXIwHe_C3iSHyhjSTg9g",
+      "logo": "https://yt3.ggpht.com/g2SNw_SaKsbEyW7ru51HDaleehu1xw_RsnAyL_CykYyop9f6kX3KStq-YMoYxzTSPV3uP_oOgg=s96-c-k-c0x00ffffff-no-rj",
+      "logoFallback": "https://yt3.googleusercontent.com/g2SNw_SaKsbEyW7ru51HDaleehu1xw_RsnAyL_CykYyop9f6kX3KStq-YMoYxzTSPV3uP_oOgg=s96-c-k-c0x00ffffff-no-rj"
+    },
+    "@ssidni": {
+      "id": "UCXXDJxaDIEN8u2sl4t2b_bg",
+      "logo": "https://yt3.ggpht.com/RhxCz4bkOt-SWtQvJjXw7xCD3JhFoeJSCK3dQa8iuXuj5aDS7GEOex1T86X8l6jY1sBd8x2yz_4=s96-c-k-c0x00ffffff-no-rj",
+      "logoFallback": "https://yt3.googleusercontent.com/RhxCz4bkOt-SWtQvJjXw7xCD3JhFoeJSCK3dQa8iuXuj5aDS7GEOex1T86X8l6jY1sBd8x2yz_4=s96-c-k-c0x00ffffff-no-rj"
+    },
+    "@tuuliklementa": {
+      "id": "UCfVo1kLGy4G-Qs1EodyWllw",
+      "logo": "https://yt3.ggpht.com/yiozZBtDRwnN6jYjQuTNFbDtlAY_9sRHxx54Vk2Db4JSku2yD9Mv8KGs5Y3Cr7zvggiaTzY8=s96-c-k-c0x00ffffff-no-rj",
+      "logoFallback": "https://yt3.googleusercontent.com/yiozZBtDRwnN6jYjQuTNFbDtlAY_9sRHxx54Vk2Db4JSku2yD9Mv8KGs5Y3Cr7zvggiaTzY8=s96-c-k-c0x00ffffff-no-rj"
+    },
+    "@Salajutud": {
+      "id": "UChFABws-S4K8de_KzGegpaA",
+      "logo": "https://yt3.ggpht.com/frPp-nb4TXapq81HymOq9oaiUfj8vYzt-fKz7XL6cdeC-DiLEM8IEPL1p6Z24Y19eUMp8C-rgQ=s96-c-k-c0x00ffffff-no-rj",
+      "logoFallback": "https://yt3.googleusercontent.com/frPp-nb4TXapq81HymOq9oaiUfj8vYzt-fKz7XL6cdeC-DiLEM8IEPL1p6Z24Y19eUMp8C-rgQ=s96-c-k-c0x00ffffff-no-rj"
+    },
+    "@ohtulehtonline": {
+      "id": "UClKnTy_OtVeuGJ0pByLzFBg",
+      "logo": "https://yt3.ggpht.com/t6mH4Gd4tNJEiOMGo5AyDuiZv6Norya11n2DsO-czytkaBmWkaOYRL6m2BhiFqrvAem9J93H=s96-c-k-c0x00ffffff-no-rj",
+      "logoFallback": "https://yt3.googleusercontent.com/t6mH4Gd4tNJEiOMGo5AyDuiZv6Norya11n2DsO-czytkaBmWkaOYRL6m2BhiFqrvAem9J93H=s96-c-k-c0x00ffffff-no-rj"
+    },
+    "@InvesteerimisklubiEesti": {
+      "id": "UCnzGWk91vHAoUU9VcyysU5g",
+      "logo": "https://yt3.ggpht.com/8xozFzvzdcIv6dge7oWe8n0jFD_6u5huatVWRbE89R2CoZspRVpYV2PBsGKVLjWgDj3CsrUakQ=s96-c-k-c0x00ffffff-no-rj",
+      "logoFallback": "https://yt3.googleusercontent.com/8xozFzvzdcIv6dge7oWe8n0jFD_6u5huatVWRbE89R2CoZspRVpYV2PBsGKVLjWgDj3CsrUakQ=s96-c-k-c0x00ffffff-no-rj"
+    },
+    "@wampiiroja": {
+      "id": "UCp76bRMQdwu74u6VD7eHqrA",
+      "logo": "https://yt3.ggpht.com/ytc/AIdro_lZ7xRn9k1GgQ2pwW_so3kCnJaRlBjSLkljFnH9BD3doQs=s96-c-k-c0x00ffffff-no-rj",
+      "logoFallback": "https://yt3.googleusercontent.com/ytc/AIdro_lZ7xRn9k1GgQ2pwW_so3kCnJaRlBjSLkljFnH9BD3doQs=s96-c-k-c0x00ffffff-no-rj"
     }
+  },
+  "videos": [
+    {"id": "pIs_fQAv_mk", "channel": "@TEEMA-tv"},
+    {"id": "KKZtU2DSB10", "channel": "@tanelrentik9624"},
+    {"id": "E8LxGEmSwPE", "channel": "@kanal2estonia"},
+    {"id": "WNFMy0w6b2A", "channel": "@auto24tv"},
+    {"id": "qDXnk8q7ExI", "channel": "@eestieso"},
+    {"id": "gU51rDp1vtQ", "channel": "@ssidni"},
+    {"id": "EEugihhx15Q", "channel": "@tuuliklementa"},
+    {"id": "ttAZX6JcWV0", "channel": "@Salajutud"},
+    {"id": "tYiMK52idmQ", "channel": "@ohtulehtonline"},
+    {"id": "1F_sLGCGVGI", "channel": "@InvesteerimisklubiEesti"},
+    {"id": "xXUMlU3qmY4", "channel": "@wampiiroja"},
+    {"id": "yDoVCG2zAfs", "channel": "@tanelrentik9624"},
+    {"id": "PjmMPW70_Nw", "channel": "@kanal2estonia"},
+    {"id": "hc5ivF33t8E", "channel": "@auto24tv"},
+    {"id": "uLu1ZS7LuDE", "channel": "@eestieso"},
+    {"id": "4fGxBgHNq4g", "channel": "@ssidni"},
+    {"id": "9KlL86qbPk4", "channel": "@tuuliklementa"},
+    {"id": "UDhKvlqJ-JE", "channel": "@Salajutud"},
+    {"id": "0wM9gUDrOW0", "channel": "@ohtulehtonline"},
+    {"id": "6nEKKRtWwCI", "channel": "@InvesteerimisklubiEesti"},
+    {"id": "i2iZ5xhc7gU", "channel": "@wampiiroja"},
+    {"id": "RCDzmfhoaHQ", "channel": "@tanelrentik9624"},
+    {"id": "37Gf5E5dM08", "channel": "@kanal2estonia"},
+    {"id": "YZS20EhpLJU", "channel": "@auto24tv"},
+    {"id": "A5Csbnm93bQ", "channel": "@eestieso"},
+    {"id": "h_hNmmfDxK8", "channel": "@ssidni"},
+    {"id": "fPGPFa2LHB8", "channel": "@tuuliklementa"},
+    {"id": "DpygMhULOZU", "channel": "@Salajutud"},
+    {"id": "XQALRQFzTD4", "channel": "@ohtulehtonline"},
+    {"id": "D05C6zWa61U", "channel": "@InvesteerimisklubiEesti"},
+    {"id": "0p2l9A6_PdY", "channel": "@wampiiroja"},
+    {"id": "N_TIsXNhpa0", "channel": "@tanelrentik9624"},
+    {"id": "mnYKVIXdqEI", "channel": "@kanal2estonia"},
+    {"id": "3EXxtPjI7oA", "channel": "@auto24tv"},
+    {"id": "FUNODB5OFdA", "channel": "@eestieso"},
+    {"id": "7kr-STXLDyY", "channel": "@ssidni"},
+    {"id": "XxgHOskRDMI", "channel": "@tuuliklementa"},
+    {"id": "-_vIyYElAbw", "channel": "@Salajutud"},
+    {"id": "_5rrVCKWps8", "channel": "@ohtulehtonline"},
+    {"id": "vPoSO2ZqwVs", "channel": "@InvesteerimisklubiEesti"},
+    {"id": "MusrQPnWK44", "channel": "@wampiiroja"},
+    {"id": "LErPBOQaa5A", "channel": "@tanelrentik9624"},
+    {"id": "DOHZqvKWxgY", "channel": "@kanal2estonia"},
+    {"id": "3fqphitj_RE", "channel": "@auto24tv"},
+    {"id": "LQ9yx2EO9Ek", "channel": "@eestieso"},
+    {"id": "g99NP0NPVCA", "channel": "@ssidni"},
+    {"id": "wRk9b4ntzL0", "channel": "@tuuliklementa"},
+    {"id": "mtaU_fe2jis", "channel": "@Salajutud"},
+    {"id": "gek2SwjWfCw", "channel": "@ohtulehtonline"},
+    {"id": "dSGBmAp9oxc", "channel": "@InvesteerimisklubiEesti"},
+    {"id": "v9KdDWxHnYQ", "channel": "@wampiiroja"}
   ]
 }

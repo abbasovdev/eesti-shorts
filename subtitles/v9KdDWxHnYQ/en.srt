@@ -1,0 +1,4571 @@
+1
+00:00:00,799 --> 00:00:04,560
+This video's sponsor is Raha 24,
+
+2
+00:00:04,560 --> 00:00:07,839
+so it's an exciting episode, and Defender still
+
+3
+00:00:07,839 --> 00:00:11,240
+doesn't stop surprising us. And actually,
+
+4
+00:00:11,240 --> 00:00:14,000
+here comes a kind of engine-side
+
+5
+00:00:14,000 --> 00:00:15,839
+surprise that nobody could have
+
+6
+00:00:15,839 --> 00:00:18,560
+seen. So don't go anywhere, and let's go
+
+7
+00:00:18,560 --> 00:00:21,519
+on from where we left off last time
+
+8
+00:00:21,519 --> 00:00:23,640
+. Actually, I already did a bit
+
+9
+00:00:23,640 --> 00:00:27,000
+here too, so uh, let's take a bit of
+
+10
+00:00:27,000 --> 00:00:28,519
+moly oil from the shelf,
+
+11
+00:00:28,519 --> 00:00:31,160
+which goes into the diff. Ah, I put this
+
+12
+00:00:31,160 --> 00:00:34,840
+diff cover back on with MB Quality
+
+13
+00:00:34,840 --> 00:00:38,079
+silicone, nicely mortared it, glued it,
+
+14
+00:00:38,079 --> 00:00:40,640
+reminded myself of Christmas. Soon we can
+
+15
+00:00:40,640 --> 00:00:44,160
+start criticizing the gingerbread and the bung
+
+16
+00:00:44,160 --> 00:00:47,879
+I also found here. A bit high with the magnet,
+
+17
+00:00:47,879 --> 00:00:50,640
+but well, the beam is probably like it was before.
+
+18
+00:00:50,640 --> 00:00:52,960
+And now we need to get this oil in here
+
+19
+00:00:52,960 --> 00:00:56,680
+. See, we're using 75W-90
+
+20
+00:00:56,680 --> 00:00:58,519
+gear oil 45. That's what it recommends, and
+
+21
+00:00:58,519 --> 00:01:00,879
+supposedly here it depends on the
+
+22
+00:01:00,879 --> 00:01:02,640
+gearbox model or the diff
+
+23
+00:01:02,640 --> 00:01:07,119
+type, it's around 2.3 to 2.7 liters. And
+
+24
+00:01:07,119 --> 00:01:09,479
+these, uh, fill plugs are really
+
+25
+00:01:09,479 --> 00:01:12,280
+handy. Look, you don't even need a wrench, just
+
+26
+00:01:12,280 --> 00:01:14,439
+you put it right on here.
+
+27
+00:01:14,439 --> 00:01:16,680
+the fool, the big fool, go on the end. Pretty
+
+28
+00:01:16,680 --> 00:01:19,840
+good. So now this oil needs to get in here
+
+29
+00:01:19,840 --> 00:01:22,000
+. And look, these are such good
+
+30
+00:01:22,000 --> 00:01:24,320
+bottles, liquid moly,
+
+31
+00:01:24,320 --> 00:01:28,600
+see, here's a straw included. Really good and
+
+32
+00:01:28,600 --> 00:01:30,720
+convenient. Look, now this car has so
+
+33
+00:01:30,720 --> 00:01:34,119
+much room too, so you can just stick the bottle
+
+34
+00:01:34,119 --> 00:01:36,520
+in here upside down and just let it go.
+
+35
+00:01:36,520 --> 00:01:39,000
+Just squeeze and hope the silicone
+
+36
+00:01:39,000 --> 00:01:41,280
+held. So it gets everywhere,
+
+37
+00:01:41,280 --> 00:01:43,720
+enough, so if it pushes a little out,
+
+38
+00:01:43,720 --> 00:01:46,159
+then it's ideal. If you put in too much,
+
+39
+00:01:46,159 --> 00:01:47,799
+then bits might go somewhere inside.
+
+40
+00:01:47,799 --> 00:01:49,560
+That's bad.
+
+41
+00:01:49,560 --> 00:01:53,119
+Drain the gearbox oil, and the front and rear axle
+
+42
+00:01:53,119 --> 00:01:55,960
+same goes for the engine oil, it goes in.
+
+43
+00:01:55,960 --> 00:01:58,560
+You'll probably end up changing it a lot,
+
+44
+00:01:58,560 --> 00:02:00,520
+if water gets in. If the, uh, seals
+
+45
+00:02:00,520 --> 00:02:01,719
+are done well, then maybe you don't have to
+
+46
+00:02:01,719 --> 00:02:04,719
+change them.
+
+47
+00:02:04,799 --> 00:02:09,360
+Bleeding, huh? Look, it's dripping, damn. Ah. Damn,
+
+48
+00:02:09,360 --> 00:02:11,000
+this water waste. The holes got too
+
+49
+00:02:11,000 --> 00:02:12,480
+big. [laughs]
+
+50
+00:02:12,480 --> 00:02:14,640
+Don't waste it, that's enough.
+
+51
+00:02:14,640 --> 00:02:16,840
+>> And the three hose clamps are small, damn.
+
+52
+00:02:16,840 --> 00:02:17,959
+>> Can't put in the bigger one.
+
+53
+00:02:17,959 --> 00:02:19,920
+>> Can't put it in. Look
+
+54
+00:02:19,920 --> 00:02:20,800
+>> a little bit, you can.
+
+55
+00:02:20,800 --> 00:02:21,680
+>> Can't.
+
+56
+00:02:21,680 --> 00:02:24,519
+>> Damn, just the spot, they wear out, damn.
+
+57
+00:02:24,519 --> 00:02:26,160
+>> Now, damn, honestly, these rods are
+
+58
+00:02:26,160 --> 00:02:27,319
+need to order new ones. These are worn
+
+59
+00:02:27,319 --> 00:02:29,480
+damn.
+
+60
+00:02:29,480 --> 00:02:32,319
+Wait, let's turn this music off. Let's talk
+
+61
+00:02:32,319 --> 00:02:33,680
+here about what's happened here in the meantime.
+
+62
+00:02:33,680 --> 00:02:35,640
+A lot has happened, so there's a lot of chaos
+
+63
+00:02:35,640 --> 00:02:40,480
+going on. Here, I nearly set the car on fire.
+
+64
+00:02:40,480 --> 00:02:42,680
+>> Tried all kinds of stuff here.
+
+65
+00:02:42,680 --> 00:02:45,440
+>> The glass got cleaned. Karel fixed
+
+66
+00:02:45,440 --> 00:02:47,599
+the hose clamps there like this, so that
+
+67
+00:02:47,599 --> 00:02:49,120
+the hoses are too. Then it's needed here
+
+68
+00:02:49,120 --> 00:02:51,280
+to put on still. Fine, you feel. A lot
+
+69
+00:02:51,280 --> 00:02:53,560
+the long hose, we made holes on the side.
+
+70
+00:02:53,560 --> 00:02:55,040
+Don't know if this is on purpose or everyone
+
+71
+00:02:55,040 --> 00:02:57,519
+does it like this. And here there are more things
+
+72
+00:02:57,519 --> 00:03:02,920
+happened. Loggers, or those, uh, mudflaps
+
+73
+00:03:02,920 --> 00:03:04,519
+loggers, yes, and the logger extensions are
+
+74
+00:03:04,519 --> 00:03:06,360
+attached. I don't know where that last
+
+75
+00:03:06,360 --> 00:03:07,680
+time left off again. I've got
+
+76
+00:03:07,680 --> 00:03:11,680
+damn all this so hectic here. But
+
+77
+00:03:11,680 --> 00:03:14,959
+the dashboard's lit up too. Some bombs,
+
+78
+00:03:14,959 --> 00:03:18,080
+bombs running there. Huh, it's yellow.
+
+79
+00:03:18,080 --> 00:03:19,120
+All
+
+80
+00:03:19,120 --> 00:03:20,400
+>> Not all of it.
+
+81
+00:03:20,400 --> 00:03:22,040
+>> And this console is also about to be finished
+
+82
+00:03:22,040 --> 00:03:25,280
+there. Final efforts
+
+83
+00:03:25,280 --> 00:03:26,680
+>> the wires get covered up, and then when it
+
+84
+00:03:26,680 --> 00:03:27,959
+gets put in place there, then we'll show it
+
+85
+00:03:27,959 --> 00:03:30,680
+nice thing.
+
+86
+00:03:30,680 --> 00:03:33,200
+Oh listen, show the light from back here too.
+
+87
+00:03:33,200 --> 00:03:36,280
+The brake is on.
+
+88
+00:03:36,280 --> 00:03:40,799
+Oh, the brake is on. Turn signals.
+
+89
+00:03:40,879 --> 00:03:45,599
+Oh, reverse is on. Fog light is on. Reverse. Put it in,
+
+90
+00:03:45,599 --> 00:03:47,239
+do it.
+
+91
+00:03:47,239 --> 00:03:48,799
+Listen, the inspection is going to get pushed back
+
+92
+00:03:48,799 --> 00:03:50,280
+. Don't know if the convertible will even pass
+
+93
+00:03:50,280 --> 00:03:52,480
+inspection if we don't put the roof on
+
+94
+00:03:52,480 --> 00:03:55,920
+actually. Listen, they've had trouble with those before.
+
+95
+00:03:55,920 --> 00:03:57,767
+Listen,
+
+96
+00:03:57,767 --> 00:04:01,480
+[laughter] it's starting again. In front
+
+97
+00:04:01,480 --> 00:04:03,159
+regular.
+
+98
+00:04:03,159 --> 00:04:06,360
+What are those? Daytime running lights, full ones?
+
+99
+00:04:06,360 --> 00:04:06,920
+>> Those are full.
+
+100
+00:04:06,920 --> 00:04:09,000
+>> Those are full. Right. What else is there here?
+
+101
+00:04:09,000 --> 00:04:11,879
+What are those parking lights?
+
+102
+00:04:11,879 --> 00:04:13,680
+Can't make any sense of it. This is the parking light.
+
+103
+00:04:13,680 --> 00:04:15,920
+But the parking light has to be together with the daytime light. Ah
+
+104
+00:04:15,920 --> 00:04:17,440
+now it's
+
+105
+00:04:17,440 --> 00:04:20,560
+>> and the mouth, mouth, full light and turn signal.
+
+106
+00:04:20,560 --> 00:04:24,280
+>> Whoa. Everything's there. The horns are there. Horn
+
+107
+00:04:24,280 --> 00:04:27,600
+was there. Let the horn go too.
+
+108
+00:04:27,600 --> 00:04:30,440
+Oh, that's also manly. So it's starting to
+
+109
+00:04:30,440 --> 00:04:32,400
+look like something. Listen, today we get the roof on and
+
+110
+00:04:32,400 --> 00:04:34,919
+maybe the doors go on too.
+
+111
+00:04:34,919 --> 00:04:38,680
+>> Got the mirror on. Hello, mirror.
+
+112
+00:04:38,680 --> 00:04:40,880
+What's up with you? The handbrake light is on. Will
+
+113
+00:04:40,880 --> 00:04:42,680
+the trailer light come on too?
+
+114
+00:04:42,680 --> 00:04:45,720
+>> No, the trailer light won't come on. You've got this
+
+115
+00:04:45,720 --> 00:04:48,720
+uh, differential is going to light up
+
+116
+00:04:48,720 --> 00:04:50,039
+>> then you need coolant.
+
+117
+00:04:50,039 --> 00:04:51,280
+>> Then yeah, you need coolant.
+
+118
+00:04:51,280 --> 00:04:54,800
+>> Got a hack like that done. But for example this
+
+119
+00:04:54,800 --> 00:04:56,560
+air compressor doesn't make a single beep there.
+
+120
+00:04:56,560 --> 00:04:58,960
+For example, you can't even try the locks. Damn
+
+121
+00:04:58,960 --> 00:05:00,880
+you have to diagnose it, whether it's actually
+
+122
+00:05:00,880 --> 00:05:02,199
+dead, drowned, or I don't know what
+
+123
+00:05:02,199 --> 00:05:04,759
+is wrong with it. And the doors are also then
+
+124
+00:05:04,759 --> 00:05:07,440
+painted. These temporary doors are waiting
+
+125
+00:05:07,440 --> 00:05:10,039
+here. So today we'll put these on too.
+
+126
+00:05:10,039 --> 00:05:11,759
+Then you'll see the car for the first time
+
+127
+00:05:11,759 --> 00:05:14,360
+assembled. And if the stars all line up
+
+128
+00:05:14,360 --> 00:05:16,960
+is right, then tomorrow the plan is to go
+
+129
+00:05:16,960 --> 00:05:17,680
+for inspection.
+
+130
+00:05:17,680 --> 00:05:19,400
+>> No, if the stars line up and then
+
+131
+00:05:19,400 --> 00:05:22,319
+let's go fill up. Fill up, huh? Today?
+
+132
+00:05:22,319 --> 00:05:23,840
+we'll finish the second laps around the house. Yeah.
+
+133
+00:05:23,840 --> 00:05:26,280
+Get the insurance done and
+
+134
+00:05:26,280 --> 00:05:27,880
+let's see whether that thing moves or not
+
+135
+00:05:27,880 --> 00:05:30,240
+or it's stuck. Well then, we've
+
+136
+00:05:30,240 --> 00:05:32,880
+reached the point where this
+
+137
+00:05:32,880 --> 00:05:35,759
+spaceship, this damn center console is also
+
+138
+00:05:35,759 --> 00:05:37,280
+finished now.
+
+139
+00:05:37,280 --> 00:05:39,520
+>> Yeah. So what buttons are these?
+
+140
+00:05:39,520 --> 00:05:42,479
+>> Well, the top buttons, you see
+
+141
+00:05:42,479 --> 00:05:46,360
+the compressor, with your foot, music
+
+142
+00:05:46,680 --> 00:05:49,160
+with the, uh, thingy
+
+143
+00:05:49,160 --> 00:05:51,400
+compressor. Then the joke compressor, still
+
+144
+00:05:51,400 --> 00:05:52,919
+compressor.
+
+145
+00:05:52,919 --> 00:05:55,319
+Brother, in and out, we don't know which way round
+
+146
+00:05:55,319 --> 00:05:57,160
+this switch is. Let's see.
+
+147
+00:05:57,160 --> 00:05:58,800
+>> You can turn this knob 180 degrees
+
+148
+00:05:58,800 --> 00:05:59,639
+later if needed.
+
+149
+00:05:59,639 --> 00:06:02,919
+>> Uh, raise it one... But is it like, is it
+
+150
+00:06:02,919 --> 00:06:05,039
+the car forward or the winch further away?
+
+151
+00:06:05,039 --> 00:06:05,880
+>> Which one is right?
+
+152
+00:06:05,880 --> 00:06:08,680
+>> I don't know. [laughs] Which one's right, dude.
+
+153
+00:06:08,680 --> 00:06:10,599
+>> Like this, it's like out, and so
+
+154
+00:06:10,599 --> 00:06:12,880
+in, like down... yeah, out and in.
+
+155
+00:06:12,880 --> 00:06:13,960
+Seems logical.
+
+156
+00:06:13,960 --> 00:06:15,440
+>> Yeah. So it's like winch further and
+
+157
+00:06:15,440 --> 00:06:16,440
+winch closer and
+
+158
+00:06:16,440 --> 00:06:16,800
+>> aha.
+
+159
+00:06:16,800 --> 00:06:19,840
+>> Or the winch head further and closer
+
+160
+00:06:19,840 --> 00:06:22,479
+we'll find out. Wait, but turn the lights on too.
+
+161
+00:06:22,479 --> 00:06:24,199
+lights on and look. Yeah. You see
+
+162
+00:06:24,199 --> 00:06:26,360
+>> shows there's power. It's not even
+
+163
+00:06:26,360 --> 00:06:28,280
+run empty in the meantime. Then you can
+
+164
+00:06:28,280 --> 00:06:29,680
+switch it on with the ignition. They'll still
+
+165
+00:06:29,680 --> 00:06:31,720
+lights on.
+
+166
+00:06:31,720 --> 00:06:33,199
+And then these, these can be switched
+
+167
+00:06:33,199 --> 00:06:35,720
+too, huh? They're not loose, right, Karl
+
+168
+00:06:35,720 --> 00:06:38,120
+>> could be the fuse blown, if you see.
+
+169
+00:06:38,120 --> 00:06:41,160
+>> You can see with the indicator that it's good it's on.
+
+170
+00:06:41,160 --> 00:06:42,840
+They're all the same. Then I don't know what
+
+171
+00:06:42,840 --> 00:06:45,479
+it does, you know, like you're playing
+
+172
+00:06:45,479 --> 00:06:47,160
+with the lights there, the boost gauge is upside down
+
+173
+00:06:47,160 --> 00:06:48,919
+it's supposed to be like that. It's on purpose.
+
+174
+00:06:48,919 --> 00:06:51,280
+Don't start commenting on it, because uh
+
+175
+00:06:51,280 --> 00:06:52,759
+from that angle, how it looks.
+
+176
+00:06:52,759 --> 00:06:54,199
+>> Yeah, you can see it exactly here. If it's up
+
+177
+00:06:54,199 --> 00:06:56,360
+then you can't see it. Yeah.
+
+178
+00:06:56,360 --> 00:06:59,080
+>> And then there's EGT. But it seems like it
+
+179
+00:06:59,080 --> 00:07:00,080
+is in those damn
+
+180
+00:07:00,080 --> 00:07:02,280
+>> right. Yeah. 5F.
+
+181
+00:07:02,280 --> 00:07:04,000
+>> Wait, but that normal one can't be put,
+
+182
+00:07:04,000 --> 00:07:05,560
+you mean, huh?
+
+183
+00:07:05,560 --> 00:07:06,360
+>> I don't know.
+
+184
+00:07:06,360 --> 00:07:08,120
+>> I can't put it in degrees. You mean to say
+
+185
+00:07:08,120 --> 00:07:11,680
+huh? Don't. Did I order some
+
+186
+00:07:11,680 --> 00:07:14,360
+damn junk again, huh? You'll start knowing
+
+187
+00:07:14,360 --> 00:07:15,000
+start, huh?
+
+188
+00:07:15,000 --> 00:07:16,080
+>> Yeah.
+
+189
+00:07:16,080 --> 00:07:16,960
+>> That's definitely wrong again.
+
+190
+00:07:16,960 --> 00:07:18,360
+>> You need to know one thing, what this, what this
+
+191
+00:07:18,360 --> 00:07:19,840
+highest one is, what it is and what over
+
+192
+00:07:19,840 --> 00:07:20,400
+should be, and
+
+193
+00:07:20,400 --> 00:07:21,879
+>> well, and you can convert it and put
+
+194
+00:07:21,879 --> 00:07:25,240
+that thing then. Yeah. Here you can put
+
+195
+00:07:25,240 --> 00:07:27,759
+a ring too, then. And then there's the cabin screw.
+
+196
+00:07:27,759 --> 00:07:30,919
+Oh, wood.
+
+197
+00:07:30,919 --> 00:07:32,120
+And then there are those holes.
+
+198
+00:07:32,120 --> 00:07:35,520
+>> Holes. Yeah. Then here are the big ones
+
+199
+00:07:35,520 --> 00:07:38,919
+first ones, the brothers. Office,
+
+200
+00:07:38,919 --> 00:07:40,720
+automation,
+
+201
+00:07:40,720 --> 00:07:42,960
+sound.
+
+202
+00:07:42,960 --> 00:07:47,520
+It works. Yeah. Damn, that's awesome. Pretty good
+
+203
+00:07:47,520 --> 00:07:50,280
+right. Such a clean-up, for sure.
+
+204
+00:07:50,280 --> 00:07:51,919
+And then here comes the
+
+205
+00:07:51,919 --> 00:07:53,639
+navigation computer
+
+206
+00:07:53,639 --> 00:07:55,440
+or something, so we look from here. From here,
+
+207
+00:07:55,440 --> 00:07:56,800
+the dash was already cut away earlier
+
+208
+00:07:56,800 --> 00:07:58,400
+cut. Let's see how we
+
+209
+00:07:58,400 --> 00:08:01,440
+extend and restore it from here.
+
+210
+00:08:01,440 --> 00:08:04,080
+>> But like this journey has been full of surprises
+
+211
+00:08:04,080 --> 00:08:06,000
+every single thing you touch or
+
+212
+00:08:06,000 --> 00:08:08,720
+mess with, some kind of surprise comes.
+
+213
+00:08:08,720 --> 00:08:12,560
+Now the next surprise is coming too.
+
+214
+00:08:12,560 --> 00:08:14,960
+Let's see when we put this roof up here
+
+215
+00:08:14,960 --> 00:08:18,039
+on, what surprises will
+
+216
+00:08:18,039 --> 00:08:20,400
+be waiting for us around the corner here again? Will there be
+
+217
+00:08:20,400 --> 00:08:21,879
+some surprise? What do you think?
+
+218
+00:08:21,879 --> 00:08:23,240
+>> Definitely.
+
+219
+00:08:23,240 --> 00:08:25,960
+>> Oh boy. Which one did you start, huh?
+
+220
+00:08:25,960 --> 00:08:29,280
+>> You turned it the wrong way, huh? Zhiguli, man.
+
+221
+00:08:29,280 --> 00:08:30,199
+>> Exactly. Exactly.
+
+222
+00:08:30,199 --> 00:08:31,960
+>> I don't even know. Damn, is it a Porsche or
+
+223
+00:08:31,960 --> 00:08:34,360
+a Lada, I don't even know which it is, but
+
+224
+00:08:34,360 --> 00:08:37,039
+the ignition key is, damn, yeah. And in that
+
+225
+00:08:37,039 --> 00:08:38,279
+sense it's [coughs] the right way round, so you
+
+226
+00:08:38,279 --> 00:08:39,880
+turn it on, but you're used to, look,
+
+227
+00:08:39,880 --> 00:08:41,680
+always turning it toward yourself from the column, and
+
+228
+00:08:41,680 --> 00:08:41,839
+>> yeah
+
+229
+00:08:41,839 --> 00:08:43,919
+>> like turning it down with that hand.
+
+230
+00:08:43,919 --> 00:08:45,120
+>> Well, no it isn't. At least the engine runs too
+
+231
+00:08:45,120 --> 00:08:46,040
+around.
+
+232
+00:08:46,040 --> 00:08:48,880
+>> Could loosen the screw. What is that?
+
+233
+00:08:48,880 --> 00:08:49,880
+>> That's the other
+
+234
+00:08:49,880 --> 00:08:53,080
+>> other screw, huh? Okay. And then
+
+235
+00:08:53,080 --> 00:08:54,880
+at the inspection you can roughly tell the car's
+
+236
+00:08:54,880 --> 00:08:57,959
+weight, where we'll land weight-wise and what
+
+237
+00:08:57,959 --> 00:09:00,519
+we're aiming for here. Well, probably
+
+238
+00:09:00,519 --> 00:09:02,079
+we still have to go to that Big Boy
+
+239
+00:09:02,079 --> 00:09:03,800
+league, to see what we can do with this baby ride here
+
+240
+00:09:03,800 --> 00:09:05,160
+anyway.
+
+241
+00:09:05,160 --> 00:09:06,760
+I can't get through listening to this while eating
+
+242
+00:09:06,760 --> 00:09:08,160
+except that this little wheel isn't any good
+
+243
+00:09:08,160 --> 00:09:10,040
+for anything.
+
+244
+00:09:10,040 --> 00:09:11,480
+>> So where is it good for?
+
+245
+00:09:11,480 --> 00:09:15,800
+>> Well, this little wheel is good for the street.
+
+246
+00:09:15,800 --> 00:09:17,760
+Right. How light is it?
+
+247
+00:09:17,760 --> 00:09:18,640
+>> Well, it's
+
+248
+00:09:18,640 --> 00:09:21,839
+>> it's, uh,
+
+249
+00:09:22,480 --> 00:09:25,720
+out of the dust. At least it's black.
+
+250
+00:09:25,720 --> 00:09:28,480
+I guess you can't
+
+251
+00:09:28,480 --> 00:09:31,640
+tweak it. Ugh. Who's playing that anthem?
+
+252
+00:09:31,640 --> 00:09:35,079
+Where does this even go?
+
+253
+00:09:35,079 --> 00:09:38,480
+It's going pretty well, really. Totally like
+
+254
+00:09:38,480 --> 00:09:40,320
+a damn new car has appeared here
+
+255
+00:09:40,320 --> 00:09:40,600
+right?
+
+256
+00:09:40,600 --> 00:09:42,399
+>> It's really cramped in the car.
+
+257
+00:09:42,399 --> 00:09:45,560
+>> It's cramped. Yeah. Oh, damn. These
+
+258
+00:09:45,560 --> 00:09:47,240
+seats don't move forward, you know, nor do they want to
+
+259
+00:09:47,240 --> 00:09:48,000
+you know.
+
+260
+00:09:48,000 --> 00:09:50,800
+>> These are already pulled forward now.
+
+261
+00:09:50,800 --> 00:09:53,360
+>> Ah, this thing goes like this. Yeah. And
+
+262
+00:09:53,360 --> 00:09:55,680
+>> yeah. We checked. There's room here. Ah,
+
+263
+00:09:55,680 --> 00:09:57,760
+actually there's even a bit more. And a bit
+
+264
+00:09:57,760 --> 00:10:00,680
+goes backward a bit
+
+265
+00:10:00,680 --> 00:10:03,320
+how does it feel? The bolt itself, just
+
+266
+00:10:03,320 --> 00:10:06,240
+>> already pulls tension? Maybe it has to
+
+267
+00:10:06,240 --> 00:10:07,519
+put the bolt in from back here first
+
+268
+00:10:07,519 --> 00:10:09,959
+somewhere. I can't imagine. There's some
+
+269
+00:10:09,959 --> 00:10:11,839
+gap inside, for sure. Yeah, you can hear
+
+270
+00:10:11,839 --> 00:10:13,040
+a seal is missing.
+
+271
+00:10:13,040 --> 00:10:15,640
+>> There should be a seal here too. Yeah.
+
+272
+00:10:15,640 --> 00:10:17,000
+And the best part is, look, that you
+
+273
+00:10:17,000 --> 00:10:18,839
+tightened the front screen now. Now
+
+274
+00:10:18,839 --> 00:10:23,560
+the front screen has to be loosened, because uh
+
+275
+00:10:23,560 --> 00:10:26,880
+it's a bit too far in. It has to be
+
+276
+00:10:26,880 --> 00:10:27,959
+outside it.
+
+277
+00:10:27,959 --> 00:10:29,200
+>> Well then it has to be unscrewed, but what
+
+278
+00:10:29,200 --> 00:10:32,360
+the heck, whatever.
+
+279
+00:10:32,800 --> 00:10:34,760
+Ah [laughs] well.
+
+280
+00:10:34,760 --> 00:10:37,560
+>> Pretty much screwed, right.
+
+281
+00:10:37,560 --> 00:10:38,399
+>> Well, yeah.
+
+282
+00:10:38,399 --> 00:10:38,720
+>> Ah,
+
+283
+00:10:38,720 --> 00:10:41,639
+>> you've got that pekkis thing.
+
+284
+00:10:41,639 --> 00:10:42,519
+>> This is the [norsked] maximum.
+
+285
+00:10:42,519 --> 00:10:43,399
+>> It's pretty funny, right.
+
+286
+00:10:43,399 --> 00:10:45,560
+>> This is the maximum.
+
+287
+00:10:45,560 --> 00:10:46,639
+>> Oh listen, it's like this. Well,
+
+288
+00:10:46,639 --> 00:10:47,959
+>> it's like this, even more or less.
+
+289
+00:10:47,959 --> 00:10:49,440
+More or less.
+
+290
+00:10:49,440 --> 00:10:50,440
+>> Ah, the helmet's still pretty crisp.
+
+291
+00:10:50,440 --> 00:10:53,120
+>> Wait, I'm going to try my spot. Listen,
+
+292
+00:10:53,120 --> 00:10:55,959
+I've got a bit more room here. Take
+
+293
+00:10:55,959 --> 00:11:00,247
+sure, you could lie back from there.
+
+294
+00:11:00,247 --> 00:11:02,267
+[laughs]
+
+295
+00:11:02,639 --> 00:11:05,279
+>> Well there. It won't fit between the steering wheel.
+
+296
+00:11:05,279 --> 00:11:07,920
+>> It really is tight in here, huh. Now it
+
+297
+00:11:07,920 --> 00:11:10,600
+really went like... Listen, shall we still drive
+
+298
+00:11:10,600 --> 00:11:14,120
+with the convertible, maybe?
+
+299
+00:11:15,000 --> 00:11:15,639
+Well,
+
+300
+00:11:15,639 --> 00:11:17,320
+>> it's a weird feeling. Let's say that. The doors
+
+301
+00:11:17,320 --> 00:11:19,120
+aren't on yet either. The doors too, then
+
+302
+00:11:19,120 --> 00:11:22,079
+you're basically sitting in a damn cave. Well,
+
+303
+00:11:22,079 --> 00:11:24,160
+>> Ah listen, now we can get that mood
+
+304
+00:11:24,160 --> 00:11:26,279
+lighting done too. Listen, I already see
+
+305
+00:11:26,279 --> 00:11:29,279
+a chance.
+
+306
+00:11:29,800 --> 00:11:30,120
+>> Look,
+
+307
+00:11:30,120 --> 00:11:31,720
+>> thankfully the helmets aren't very big.
+
+308
+00:11:31,720 --> 00:11:33,959
+Look, we've got those damn ski-mountain
+
+309
+00:11:33,959 --> 00:11:34,399
+helmets, huh?
+
+310
+00:11:34,399 --> 00:11:35,399
+>> You
+
+311
+00:11:35,399 --> 00:11:37,000
+>> listen, look, here you can put that
+
+312
+00:11:37,000 --> 00:11:38,279
+hidden LED light
+
+313
+00:11:38,279 --> 00:11:39,839
+>> and yeah, you can. Si
+
+314
+00:11:39,839 --> 00:11:41,959
+>> it glows up, look. Glows up. Romantic.
+
+315
+00:11:41,959 --> 00:11:42,823
+Romantic.
+
+316
+00:11:42,823 --> 00:11:43,720
+>> [laughs]
+
+317
+00:11:43,720 --> 00:11:45,279
+>> Ah damn, look, here you can also put an armrest
+
+318
+00:11:45,279 --> 00:11:45,959
+still fit. Well,
+
+319
+00:11:45,959 --> 00:11:47,560
+>> this definitely has to do something here
+
+320
+00:11:47,560 --> 00:11:48,240
+>> something has to. Yeah,
+
+321
+00:11:48,240 --> 00:11:50,079
+>> because we need some stuff with us too
+
+322
+00:11:50,079 --> 00:11:50,600
+to haul around.
+
+323
+00:11:50,600 --> 00:11:52,440
+>> We need to build some kind of box here.
+
+324
+00:11:52,440 --> 00:11:53,959
+>> You want to make a box?
+
+325
+00:11:53,959 --> 00:11:57,279
+>> Well, pretty tight, yeah. Well, let's
+
+326
+00:11:57,279 --> 00:11:59,320
+open it up and tweak it, and we don't have to
+
+327
+00:11:59,320 --> 00:12:00,639
+get it all together today so the doors
+
+328
+00:12:00,639 --> 00:12:01,279
+can be fitted, so that
+
+329
+00:12:01,279 --> 00:12:01,839
+>> yeah,
+
+330
+00:12:01,839 --> 00:12:03,519
+>> we'll do its inspection and then it's
+
+331
+00:12:03,519 --> 00:12:06,120
+like, super quick and done.
+
+332
+00:12:06,120 --> 00:12:06,839
+>> We'll go for a drive soon.
+
+333
+00:12:06,839 --> 00:12:09,200
+>> We'll seal it up. Not really in that respect
+
+334
+00:12:09,200 --> 00:12:10,000
+drive. Let's go for a drive.
+
+335
+00:12:10,000 --> 00:12:11,480
+>> We still have to get the speedometer working
+
+336
+00:12:11,480 --> 00:12:12,760
+and test it.
+
+337
+00:12:12,760 --> 00:12:14,120
+>> Yeah. Going for a drive anyway.
+
+338
+00:12:14,120 --> 00:12:16,883
+>> We can choose our own mileage.
+
+339
+00:12:16,883 --> 00:12:18,040
+[laughs] You
+
+340
+00:12:18,040 --> 00:12:20,519
+>> the mileage can be checked on carVertical.
+
+341
+00:12:20,519 --> 00:12:23,120
+>> Has your car been rolled back too? Because here
+
+342
+00:12:23,120 --> 00:12:24,040
+you can roll back the mileage on a car.
+
+343
+00:12:24,040 --> 00:12:26,079
+>> Here you can set whatever you want.
+
+344
+00:12:26,079 --> 00:12:28,680
+>> And it's true. Actually, cars' mileage can
+
+345
+00:12:28,680 --> 00:12:30,920
+be tampered with, and this
+
+346
+00:12:30,920 --> 00:12:32,920
+can be checked on carVertical. We
+
+347
+00:12:32,920 --> 00:12:36,800
+have a nice Mercedes-Benz GL Coupe here
+
+348
+00:12:36,800 --> 00:12:40,880
+350, and here there are all sorts of, uh, so to speak
+
+349
+00:12:40,880 --> 00:12:42,600
+notices that should draw attention
+
+350
+00:12:42,600 --> 00:12:44,600
+to. One is the mileage. If we go here
+
+351
+00:12:44,600 --> 00:12:46,720
+to the mileage, then we can see that
+
+352
+00:12:46,720 --> 00:12:50,240
+the car once drove 520,000 and
+
+353
+00:12:50,240 --> 00:12:53,839
+magically it's down to 122
+
+354
+00:12:53,839 --> 00:12:57,760
+000. So, once upon a time it was fashionable,
+
+355
+00:12:57,760 --> 00:13:01,240
+like, they did it, cars were
+
+356
+00:13:01,240 --> 00:13:03,279
+rolled back so they'd look newer.
+
+357
+00:13:03,279 --> 00:13:05,800
+Nowadays I think this maybe
+
+358
+00:13:05,800 --> 00:13:08,240
+is less common, but it still gets done
+
+359
+00:13:08,240 --> 00:13:09,639
+and it's maybe a bit harder
+
+360
+00:13:09,639 --> 00:13:11,279
+to do than back then, because
+
+361
+00:13:11,279 --> 00:13:13,240
+the car's odometer is actually hidden very
+
+362
+00:13:13,240 --> 00:13:15,560
+in many of the car's computers and modules, uh
+
+363
+00:13:15,560 --> 00:13:17,399
+certain guys can definitely
+
+364
+00:13:17,399 --> 00:13:19,839
+do it so no traces are left. But
+
+365
+00:13:19,839 --> 00:13:21,440
+in that sense, if the car has
+
+366
+00:13:21,440 --> 00:13:24,240
+gone through inspections and somewhere in servicing
+
+367
+00:13:24,240 --> 00:13:25,760
+and stuff, and Carvertical has
+
+368
+00:13:25,760 --> 00:13:28,240
+a mileage record for it, then you can
+
+369
+00:13:28,240 --> 00:13:30,160
+based on that, actually check the car's mileage
+
+370
+00:13:30,160 --> 00:13:31,440
+and if it has magically
+
+371
+00:13:31,440 --> 00:13:33,720
+disappeared, something's off. So it's worth
+
+372
+00:13:33,720 --> 00:13:36,160
+digging into it, use the Vampire discount code.
+
+373
+00:13:36,160 --> 00:13:38,000
+All the links are below too, so there's
+
+374
+00:13:38,000 --> 00:13:40,760
+a lot of useful info about the car
+
+375
+00:13:40,760 --> 00:13:43,959
+you're about to buy. It's good to
+
+376
+00:13:43,959 --> 00:13:46,839
+still know the car's history. Anyway, open the
+
+377
+00:13:46,839 --> 00:13:49,839
+that's why
+
+378
+00:13:49,880 --> 00:13:52,320
+>> let's look at the body line.
+
+379
+00:13:52,320 --> 00:13:55,160
+This line, you can pretty much say, you can
+
+380
+00:13:55,160 --> 00:13:55,880
+be happy with.
+
+381
+00:13:55,880 --> 00:13:57,279
+>> This one here is better.
+
+382
+00:13:57,279 --> 00:13:59,120
+>> Ah, it shows this line, right?
+
+383
+00:13:59,120 --> 00:14:00,199
+>> No, look from here
+
+384
+00:14:00,199 --> 00:14:03,120
+>> Right. The thumb gets narrower.
+
+385
+00:14:03,120 --> 00:14:05,199
+Oh, whose fingers? Tickle tickle tickle.
+
+386
+00:14:05,199 --> 00:14:07,560
+>> Can you lift the back a bit.
+
+387
+00:14:07,560 --> 00:14:08,560
+>> As much as you can get. Yeah.
+
+388
+00:14:08,560 --> 00:14:11,320
+>> Well, hold it.
+
+389
+00:14:11,320 --> 00:14:13,880
+Now it's good, right? I don't know.
+
+390
+00:14:13,880 --> 00:14:19,959
+>> See, it's locked. You press the magic button,
+
+391
+00:14:20,120 --> 00:14:22,920
+then the door opens.
+
+392
+00:14:22,920 --> 00:14:25,079
+Wow, so nice. Look how much the door
+
+393
+00:14:25,079 --> 00:14:27,399
+moves. Look, it's going to scrape the paint
+
+394
+00:14:27,399 --> 00:14:27,680
+starts.
+
+395
+00:14:27,680 --> 00:14:29,519
+>> It won't even go up. Through this
+
+396
+00:14:29,519 --> 00:14:30,959
+>> the mirror hits it, right? Ah, from here it goes
+
+397
+00:14:30,959 --> 00:14:31,839
+together with each other. J
+
+398
+00:14:31,839 --> 00:14:34,000
+>> yeah, damn, it's rough on that side, right.
+
+399
+00:14:34,000 --> 00:14:34,600
+>> Mhm.
+
+400
+00:14:34,600 --> 00:14:38,360
+>> It opens the other way too, right. Ah, and these doors then
+
+401
+00:14:38,360 --> 00:14:40,000
+we're starting to close it very quietly
+
+402
+00:14:40,000 --> 00:14:45,160
+right? Oh wow, it's a soft close, you know. [laughs]
+
+403
+00:14:45,160 --> 00:14:47,720
+Damn, that's better than the other stuff, you know. Own
+
+404
+00:14:47,720 --> 00:14:50,839
+strength, it closes by itself, you know.
+
+405
+00:14:50,839 --> 00:14:52,199
+I meant, I was joking that here there's a soft
+
+406
+00:14:52,199 --> 00:14:53,880
+close. I guess there's no difference at all.
+
+407
+00:14:53,880 --> 00:14:54,440
+Look, the end.
+
+408
+00:14:54,440 --> 00:14:57,320
+>> Well, there's no seal. Yeah. Oh, that's bad.
+
+409
+00:14:57,320 --> 00:14:58,800
+Actually, these start working like this
+
+410
+00:14:58,800 --> 00:15:00,759
+or
+
+411
+00:15:00,759 --> 00:15:03,160
+>> yeah [laughs]
+
+412
+00:15:03,160 --> 00:15:07,000
+>> damn board doors, still a pain.
+
+413
+00:15:07,399 --> 00:15:08,959
+What are you drilling there? What do you think,
+
+414
+00:15:08,959 --> 00:15:09,600
+water doesn't come in from there
+
+415
+00:15:09,600 --> 00:15:10,600
+>> a hole in the roof?
+
+416
+00:15:10,600 --> 00:15:11,680
+>> What do you think, water comes in from there
+
+417
+00:15:11,680 --> 00:15:12,360
+through there otherwise, right?
+
+418
+00:15:12,360 --> 00:15:14,120
+>> No, water goes out faster through the roof
+
+419
+00:15:14,120 --> 00:15:16,959
+then. You can still get in from above. One door
+
+420
+00:15:16,959 --> 00:15:18,440
+is fixed, and with that it went, like
+
+421
+00:15:18,440 --> 00:15:21,279
+time now, but the other doors are coming, and
+
+422
+00:15:21,279 --> 00:15:23,199
+with them it should hopefully be much easier
+
+423
+00:15:23,199 --> 00:15:24,600
+to be. This one also got a bit dented
+
+424
+00:15:24,600 --> 00:15:27,600
+this one.
+
+425
+00:15:28,199 --> 00:15:30,160
+Listen, you have much nicer door lines.
+
+426
+00:15:30,160 --> 00:15:31,959
+>> Yeah.
+
+427
+00:15:31,959 --> 00:15:33,920
+>> So keep this in mind, okay?
+
+428
+00:15:33,920 --> 00:15:37,639
+>> Uh yeah. The door closes very quietly. Please
+
+429
+00:15:37,639 --> 00:15:41,279
+so remember that and not like
+
+430
+00:15:41,279 --> 00:15:44,120
+slamming like with board doors. And yeah,
+
+431
+00:15:44,120 --> 00:15:46,519
+>> well, this is, this is a euro-board in that
+
+432
+00:15:46,519 --> 00:15:49,800
+sense, that here they have different customs.
+
+433
+00:15:49,800 --> 00:15:52,639
+The euro requirements are here. [laughs]
+
+434
+00:15:52,639 --> 00:15:54,920
+Also about the degrees
+
+435
+00:15:54,920 --> 00:15:55,959
+>> degrees. Fahrenheit
+
+436
+00:15:55,959 --> 00:15:57,759
+>> degrees, right? Are these really
+
+437
+00:15:57,759 --> 00:15:59,880
+degrees, not Fahrenheit? Damn, [laughs]
+
+438
+00:15:59,880 --> 00:16:01,680
+>> the display shows degrees. 25 degrees and
+
+439
+00:16:01,680 --> 00:16:02,639
+>> 25 degrees, right?
+
+440
+00:16:02,639 --> 00:16:03,160
+>> right now
+
+441
+00:16:03,160 --> 00:16:05,199
+>> Nice and sweet, once more, right?
+
+442
+00:16:05,199 --> 00:16:07,440
+>> I'm just looking for the button underneath
+
+443
+00:16:07,440 --> 00:16:08,759
+>> Guess I've got to read the manual again, yeah
+
+444
+00:16:08,759 --> 00:16:09,920
+>> Yeah, well, you were underneath, look
+
+445
+00:16:09,920 --> 00:16:11,480
+>> 25 degrees seems right for now
+
+446
+00:16:11,480 --> 00:16:12,120
+in the engine, yeah
+
+447
+00:16:12,120 --> 00:16:13,680
+>> Yeah, US
+
+448
+00:16:13,680 --> 00:16:15,560
+>> Oh no, don't, put it, yeah
+
+449
+00:16:15,560 --> 00:16:19,120
+>> But how many degrees on diesel, 600 euros
+
+450
+00:16:19,120 --> 00:16:21,160
+>> 600 euros, yeah, put 600 then, right now, yeah
+
+451
+00:16:21,160 --> 00:16:22,880
+>> Right now it's
+
+452
+00:16:22,880 --> 00:16:25,519
+>> It's gonna get loud, dude
+
+453
+00:16:25,519 --> 00:16:27,120
+>> Wait, let's see if this software works too
+
+454
+00:16:27,120 --> 00:16:28,720
+here
+
+455
+00:16:28,720 --> 00:16:31,680
+wait, it went too fast.
+
+456
+00:16:31,920 --> 00:16:35,079
+Ouch, there's a bit of a louder bang here, damn.
+
+457
+00:16:35,079 --> 00:16:36,839
+Oh, it works.
+
+458
+00:16:36,839 --> 00:16:40,160
+So how does the new home feel? [laughs]
+
+459
+00:16:40,160 --> 00:16:41,480
+>> I'm putting lights in at home.
+
+460
+00:16:41,480 --> 00:16:43,040
+>> You're putting lights in at home, right?
+
+461
+00:16:43,040 --> 00:16:43,560
+>> Yeah,
+
+462
+00:16:43,560 --> 00:16:45,920
+>> Damn these wires, though.
+
+463
+00:16:45,920 --> 00:16:48,279
+>> Yeah, well. Hey, but wait, you could also maybe
+
+464
+00:16:48,279 --> 00:16:49,360
+put on top, damn. Then it kind of looks like
+
+465
+00:16:49,360 --> 00:16:50,600
+a real car already, right? Oh, here
+
+466
+00:16:50,600 --> 00:16:52,399
+put it on the coolant.
+
+467
+00:16:52,399 --> 00:16:54,079
+>> Let's go warm it up. Hey
+
+468
+00:16:54,079 --> 00:16:56,639
+>> Make that sound too. Hey, look where the sound
+
+469
+00:16:56,639 --> 00:16:59,920
+the wind makes. Wait, put it in there and
+
+470
+00:16:59,920 --> 00:17:02,959
+put it in there and
+
+471
+00:17:02,959 --> 00:17:05,959
+it worked
+
+472
+00:17:06,079 --> 00:17:08,039
+Nice, that's good.
+
+473
+00:17:08,039 --> 00:17:10,160
+The temporary fix also has a cone filter
+
+474
+00:17:10,160 --> 00:17:12,319
+there, so you can get through inspection
+
+475
+00:17:12,319 --> 00:17:14,439
+that's why I can't make the proper one right now.
+
+476
+00:17:14,439 --> 00:17:17,240
+and fun fact, now at inspection
+
+477
+00:17:17,240 --> 00:17:19,760
+a cone filter is supposedly allowed, so that it
+
+478
+00:17:19,760 --> 00:17:23,039
+isn't some banned stuff anymore. You can
+
+479
+00:17:23,039 --> 00:17:25,000
+put the filter on yourself if you want, but I
+
+480
+00:17:25,000 --> 00:17:28,039
+wouldn't recommend pulling in warm air from under the hood with it.
+
+481
+00:17:28,039 --> 00:17:31,600
+to put on. Well, tough, right? [laughs]
+
+482
+00:17:31,600 --> 00:17:32,880
+>> It's a big drop-off.
+
+483
+00:17:32,880 --> 00:17:34,760
+>> A big drop.
+
+484
+00:17:34,760 --> 00:17:36,559
+Oh, well, the pull is getting damn hard. And
+
+485
+00:17:36,559 --> 00:17:38,160
+the lights need to be adjusted outside.
+
+486
+00:17:38,160 --> 00:17:38,720
+It's dark, after all.
+
+487
+00:17:38,720 --> 00:17:39,880
+>> Today we have to do the caps.
+
+488
+00:17:39,880 --> 00:17:41,480
+>> Doing the caps. Let's see if this mesh
+
+489
+00:17:41,480 --> 00:17:42,280
+also moves. Huh. I
+
+490
+00:17:42,280 --> 00:17:43,559
+>> am putting them in here, warm.
+
+491
+00:17:43,559 --> 00:17:44,679
+>> Wait. We don't have to leave right away. You can
+
+492
+00:17:44,679 --> 00:17:45,960
+finish up still. Ah no,
+
+493
+00:17:45,960 --> 00:17:47,240
+>> it'll take a bit of time, I guess, right?
+
+494
+00:17:47,240 --> 00:17:49,360
+>> Ah, no, this takes time here with the weather and
+
+495
+00:17:49,360 --> 00:17:50,240
+doing stuff,
+
+496
+00:17:50,240 --> 00:17:53,919
+>> so we're still heading out, right?
+
+497
+00:17:54,760 --> 00:17:55,919
+>> Well,
+
+498
+00:17:55,919 --> 00:17:58,320
+>> how's the left one now?
+
+499
+00:17:58,320 --> 00:17:59,400
+>> Oh, you haven't driven with it?
+
+500
+00:17:59,400 --> 00:18:01,039
+>> I haven't gotten to drive one like it.
+
+501
+00:18:01,039 --> 00:18:02,880
+>> They're in a tight little room here too.
+
+502
+00:18:02,880 --> 00:18:04,200
+>> So, how does this work then?
+
+503
+00:18:04,200 --> 00:18:04,720
+>> Mass in.
+
+504
+00:18:04,720 --> 00:18:07,200
+>> Oh, the mass is, like, not one-handed. Ah,
+
+505
+00:18:07,200 --> 00:18:08,799
+>> so the ignition went too.
+
+506
+00:18:08,799 --> 00:18:10,120
+>> Parking
+
+507
+00:18:10,120 --> 00:18:14,000
+>> it works in every position. The difference
+
+508
+00:18:14,000 --> 00:18:16,159
+damn rattling, this doesn't hold.
+
+509
+00:18:16,159 --> 00:18:18,720
+>> Is it on neutral?
+
+510
+00:18:18,720 --> 00:18:21,520
+>> Ah, what's the difference? Where's it supposed to be?
+
+511
+00:18:21,520 --> 00:18:24,440
+>> Not halfway, anywhere in the middle.
+
+512
+00:18:24,440 --> 00:18:25,840
+>> Uh, diff lock.
+
+513
+00:18:25,840 --> 00:18:26,799
+>> No lock needed.
+
+514
+00:18:26,799 --> 00:18:29,039
+>> No lock needed. So there's no lock, right?
+
+515
+00:18:29,039 --> 00:18:30,080
+>> There's no lock
+
+516
+00:18:30,080 --> 00:18:32,200
+>> and we'll put it in high.
+
+517
+00:18:32,200 --> 00:18:34,000
+>> Yeah.
+
+518
+00:18:34,000 --> 00:18:36,080
+It won't stay. It might need to go once
+
+519
+00:18:36,080 --> 00:18:39,840
+>> has to move. Maybe a bit.
+
+520
+00:18:44,760 --> 00:18:47,760
+>> Terrible.
+
+521
+00:18:48,559 --> 00:18:49,520
+>> Well then.
+
+522
+00:18:49,520 --> 00:18:49,720
+>> Yeah.
+
+523
+00:18:49,720 --> 00:18:51,039
+>> I suggest we start going faster,
+
+524
+00:18:51,039 --> 00:18:55,200
+going, because it's really shaking from behind.
+
+525
+00:18:55,600 --> 00:18:59,000
+>> Oh, that's how you find out what's going on inside.
+
+526
+00:18:59,000 --> 00:19:03,240
+>> The warning light must be on too. Bulbs
+
+527
+00:19:03,240 --> 00:19:06,200
+and it runs against that. Yeah,
+
+528
+00:19:06,200 --> 00:19:06,720
+trouble.
+
+529
+00:19:06,720 --> 00:19:10,640
+>> Ah, I can drive over it from there.
+
+530
+00:19:16,880 --> 00:19:18,679
+>> Can you see anything in the mirror from there?
+
+531
+00:19:18,679 --> 00:19:21,840
+>> No, I can't see anything from there.
+
+532
+00:19:21,840 --> 00:19:25,679
+>> The rear light is still locked, though.
+
+533
+00:19:25,679 --> 00:19:28,919
+>> Well, I can't see anything from there. No, yeah. Where
+
+534
+00:19:28,919 --> 00:19:30,360
+which way do you want to go?
+
+535
+00:19:30,360 --> 00:19:34,520
+>> Still a bit more, a bit more. Oh, that's it
+
+536
+00:19:34,520 --> 00:19:39,159
+>> yeah, yeah, that too
+
+537
+00:19:41,919 --> 00:19:43,120
+>> you know, it's going to rain outside.
+
+538
+00:19:43,120 --> 00:19:46,760
+>> It's going to rain outside. Yeah.
+
+539
+00:19:47,039 --> 00:19:48,760
+>> The light's on too.
+
+540
+00:19:48,760 --> 00:19:49,440
+>> Mine are running.
+
+541
+00:19:49,440 --> 00:19:51,880
+>> That's the little bar there. Yeah. The very
+
+542
+00:19:51,880 --> 00:19:54,320
+front little bar. Yeah.
+
+543
+00:19:54,320 --> 00:19:55,760
+>> The very front.
+
+544
+00:19:55,760 --> 00:19:57,480
+>> Yeah. Aha.
+
+545
+00:19:57,480 --> 00:19:59,240
+>> So what does this say here? Pump.
+
+546
+00:19:59,240 --> 00:20:03,280
+>> Yeah. I don't know.
+
+547
+00:20:07,520 --> 00:20:10,080
+>> The clock on the wood doesn't fill anything. Where's the light
+
+548
+00:20:10,080 --> 00:20:11,559
+on?
+
+549
+00:20:11,559 --> 00:20:12,640
+>> No idea. Have to check.
+
+550
+00:20:12,640 --> 00:20:14,000
+>> Did you do the underside?
+
+551
+00:20:14,000 --> 00:20:15,280
+>> There are three of them there.
+
+552
+00:20:15,280 --> 00:20:18,280
+>> Oh listen, bo is coming
+
+553
+00:20:18,280 --> 00:20:21,960
+for sure. Blows, huh
+
+554
+00:20:23,440 --> 00:20:25,520
+on the spot like that,
+
+555
+00:20:25,520 --> 00:20:29,320
+on the spot, half a pair of boost already, damn
+
+556
+00:20:29,320 --> 00:20:31,360
+what, passes to drive
+
+557
+00:20:31,360 --> 00:20:32,240
+>> on the
+
+558
+00:20:32,240 --> 00:20:35,520
+>> speed
+
+559
+00:20:39,960 --> 00:20:45,200
+>> it's good, right, good times, yeah
+
+560
+00:20:45,360 --> 00:20:48,480
+so much it costs, pem
+
+561
+00:20:49,039 --> 00:20:50,679
+Unfortunately, I have to admit that less than
+
+562
+00:20:50,679 --> 00:20:53,000
+a bit. It would have been fine, though.
+
+563
+00:20:53,000 --> 00:20:56,240
+>> I've got to get used to these things.
+
+564
+00:20:56,240 --> 00:21:00,000
+Well, that's crap. Where's the sport mode?
+
+565
+00:21:00,000 --> 00:21:03,320
+>> Oh, before.
+
+566
+00:21:03,480 --> 00:21:04,960
+>> It's on slow right now, though. What
+
+567
+00:21:04,960 --> 00:21:06,480
+is this thing? So slow.
+
+568
+00:21:06,480 --> 00:21:08,280
+>> Oh, it's on low, right.
+
+569
+00:21:08,280 --> 00:21:12,200
+>> Yeah, it's on low, right.
+
+570
+00:21:13,279 --> 00:21:15,520
+Let's see, but it won't work like that.
+
+571
+00:21:15,520 --> 00:21:20,640
+Oh, there we go, now it's on high.
+
+572
+00:21:24,600 --> 00:21:26,480
+>> Is the brake on too, huh?
+
+573
+00:21:26,480 --> 00:21:26,960
+>> It is,
+
+574
+00:21:26,960 --> 00:21:29,960
+>> yeah.
+
+575
+00:21:31,760 --> 00:21:34,000
+Oh my God,
+
+576
+00:21:34,000 --> 00:21:38,080
+listen. The lights are showing something.
+
+577
+00:21:41,159 --> 00:21:45,480
+Very weird [laughs], yeah
+
+578
+00:21:47,400 --> 00:21:49,720
+>> the other one's coming on right away.
+
+579
+00:21:49,720 --> 00:21:50,279
+It's not coming on, huh?
+
+580
+00:21:50,279 --> 00:21:53,840
+>> It never did. Changing to second gear
+
+581
+00:21:53,840 --> 00:21:55,880
+already went over, damn, it was over 400 degrees
+
+582
+00:21:55,880 --> 00:21:58,880
+crap.
+
+583
+00:22:03,600 --> 00:22:04,799
+Yeah.
+
+584
+00:22:04,799 --> 00:22:09,520
+Pravi, full throttle too, full
+
+585
+00:22:09,520 --> 00:22:10,320
+full
+
+586
+00:22:10,320 --> 00:22:13,480
+>> it's just, well, ahead
+
+587
+00:22:13,480 --> 00:22:14,200
+something's there
+
+588
+00:22:14,200 --> 00:22:17,799
+>> there's something, yeah
+
+589
+00:22:19,320 --> 00:22:21,840
+but I don't know, it definitely isn't moving forward
+
+590
+00:22:21,840 --> 00:22:24,120
+>> so I told you
+
+591
+00:22:24,120 --> 00:22:26,760
+>> so why didn't it, like, change gear, huh
+
+592
+00:22:26,760 --> 00:22:29,279
+>> you've still got it on drive, or
+
+593
+00:22:29,279 --> 00:22:30,159
+>> well, it's on free
+
+594
+00:22:30,159 --> 00:22:31,679
+>> well, talk
+
+595
+00:22:31,679 --> 00:22:33,799
+>> no, before it was on low, or I put it on high
+
+596
+00:22:33,799 --> 00:22:38,080
+after. But wait, it's in reverse, like this
+
+597
+00:22:38,080 --> 00:22:39,600
+neutral
+
+598
+00:22:39,600 --> 00:22:40,159
+>> drive.
+
+599
+00:22:40,159 --> 00:22:41,880
+>> Yeah, it's on drive. Maybe like second gear
+
+600
+00:22:41,880 --> 00:22:42,760
+didn't change at all, huh?
+
+601
+00:22:42,760 --> 00:22:43,960
+>> Yeah, drive didn't shift.
+
+602
+00:22:43,960 --> 00:22:44,919
+>> Or can I get it back on, huh?
+
+603
+00:22:44,919 --> 00:22:48,159
+>> Well, let's go and do a bit more
+
+604
+00:22:48,159 --> 00:22:49,840
+>> Just a second
+
+605
+00:22:49,840 --> 00:22:52,840
+>> at the bottom
+
+606
+00:22:57,039 --> 00:22:59,919
+400 degrees. Listen, the pump needs tuning.
+
+607
+00:22:59,919 --> 00:23:03,400
+still a pain in the ass, I reckon.
+
+608
+00:23:05,000 --> 00:23:06,960
+You've got to press it right here.
+
+609
+00:23:06,960 --> 00:23:10,919
+Then maybe you'll get second too.
+
+610
+00:23:14,520 --> 00:23:16,440
+>> Weird.
+
+611
+00:23:16,440 --> 00:23:18,760
+Temp is going up really high too
+
+612
+00:23:18,760 --> 00:23:20,240
+already. Damn, it starts to matter at three.
+
+613
+00:23:20,240 --> 00:23:23,200
+500, the damn thing's spitting. Oh, what color is it from behind
+
+614
+00:23:23,200 --> 00:23:25,720
+is it spitting at all? White?
+
+615
+00:23:25,720 --> 00:23:27,760
+I don't know.
+
+616
+00:23:27,760 --> 00:23:32,679
+>> And the engine's been running warm for a while. Yeah
+
+617
+00:23:36,440 --> 00:23:39,120
+does it spit black too, huh?
+
+618
+00:23:39,120 --> 00:23:41,039
+>> No, from the back it's dark too. Right now
+
+619
+00:23:41,039 --> 00:23:42,000
+can't really see,
+
+620
+00:23:42,000 --> 00:23:43,880
+>> but, well, it was almost 550 degrees.
+
+621
+00:23:43,880 --> 00:23:44,960
+>> That's normal.
+
+622
+00:23:44,960 --> 00:23:45,760
+>> It's not, is it
+
+623
+00:23:45,760 --> 00:23:46,000
+>> still
+
+624
+00:23:46,000 --> 00:23:47,840
+>> Hey, it won't move. What? Why is it so
+
+625
+00:23:47,840 --> 00:23:48,919
+much? Wait, wait, wait.
+
+626
+00:23:48,919 --> 00:23:50,840
+>> Whoa.
+
+627
+00:23:50,840 --> 00:23:52,840
+>> Oh, it showed the mileage.
+
+628
+00:23:52,840 --> 00:23:53,960
+>> Oh, it definitely didn't go into second gear.
+
+629
+00:23:53,960 --> 00:23:55,960
+>> Oh, the odometer came up. Yeah. And, uh, no
+
+630
+00:23:55,960 --> 00:23:59,200
+describe then, maybe it manages to
+
+631
+00:23:59,200 --> 00:24:01,720
+respond yet. Put the pedal down and
+
+632
+00:24:01,720 --> 00:24:03,200
+describe it.
+
+633
+00:24:03,200 --> 00:24:03,720
+>> Right, but
+
+634
+00:24:03,720 --> 00:24:05,279
+>> because we swapped when we were trying here
+
+635
+00:24:05,279 --> 00:24:07,159
+so we tested it out.
+
+636
+00:24:07,159 --> 00:24:11,520
+>> But now it's just that reverse
+
+637
+00:24:11,559 --> 00:24:14,559
+is neutral, then you can put it
+
+638
+00:24:14,559 --> 00:24:14,880
+>> wants
+
+639
+00:24:14,880 --> 00:24:16,520
+>> put it in drive
+
+640
+00:24:16,520 --> 00:24:18,720
+>> into drive and let it roll slowly, or whatever.
+
+641
+00:24:18,720 --> 00:24:21,039
+some kind of trap. Interesting that it came earlier
+
+642
+00:24:21,039 --> 00:24:23,880
+like
+
+643
+00:24:23,880 --> 00:24:27,440
+went. Yeah, now it went
+
+644
+00:24:27,440 --> 00:24:30,440
+so
+
+645
+00:24:33,120 --> 00:24:35,320
+well.
+
+646
+00:24:35,320 --> 00:24:37,320
+>> And now it shifts gear. Yeah,
+
+647
+00:24:37,320 --> 00:24:38,159
+>> pretty abrupt, all of it.
+
+648
+00:24:38,159 --> 00:24:39,840
+>> But damn, now it's like a lot
+
+649
+00:24:39,840 --> 00:24:41,840
+more abrupt. Yeah. Interesting why it's driving
+
+650
+00:24:41,840 --> 00:24:45,399
+and it's not shifting gears like this.
+
+651
+00:24:49,520 --> 00:24:51,159
+>> Your speed was low, huh?
+
+652
+00:24:51,159 --> 00:24:52,039
+>> The speed was low, huh?
+
+653
+00:24:52,039 --> 00:24:52,960
+>> It shows the speed too. Still
+
+654
+00:24:52,960 --> 00:24:56,000
+>> it shows the speed too, yeah. Wait.
+
+655
+00:24:56,000 --> 00:24:59,760
+The gear change can be seen.
+
+656
+00:25:00,520 --> 00:25:01,880
+>> Ah, again it doesn't shift.
+
+657
+00:25:01,880 --> 00:25:05,600
+>> Ah, it's at the bottom, suddenly
+
+658
+00:25:05,600 --> 00:25:07,760
+it shifts halfway through the gear with gas, but
+
+659
+00:25:07,760 --> 00:25:10,399
+at the bottom it doesn't shift with gas. Interesting. Some
+
+660
+00:25:10,399 --> 00:25:10,840
+thing.
+
+661
+00:25:10,840 --> 00:25:12,360
+>> Some thing, huh? Well, something needs
+
+662
+00:25:12,360 --> 00:25:13,360
+adjusting.
+
+663
+00:25:13,360 --> 00:25:17,440
+>> Something needs to be adjusted. Damn,
+
+664
+00:25:20,039 --> 00:25:22,760
+>> well, it's cool to drive your own car, right? Isn't it
+
+665
+00:25:22,760 --> 00:25:24,840
+damn terrible and crazy. But I don't know.
+
+666
+00:25:24,840 --> 00:25:26,799
+The gear thing is weird. Yeah, interesting.
+
+667
+00:25:26,799 --> 00:25:28,279
+On low, it also moves pretty fast.
+
+668
+00:25:28,279 --> 00:25:31,159
+Actually it's not slow, I'd say. Ah,
+
+669
+00:25:31,159 --> 00:25:32,559
+it probably gets through all the gears
+
+670
+00:25:32,559 --> 00:25:36,440
+to shift. Yeah.
+
+671
+00:25:42,159 --> 00:25:45,162
+It's kicking in, huh?
+
+672
+00:25:45,162 --> 00:25:47,182
+[music]
+
+673
+00:25:50,679 --> 00:25:53,200
+>> You took the weight out, huh?
+
+674
+00:25:53,200 --> 00:25:55,440
+What am I taking out of the mass? One cylinder
+
+675
+00:25:55,440 --> 00:25:57,720
+disappeared, huh? Rev it up, speed it up here.
+
+676
+00:25:57,720 --> 00:25:59,679
+Splat, splat, splat, yeah. Well listen, this
+
+677
+00:25:59,679 --> 00:26:01,880
+thermostat didn't get to open, right. Yeah
+
+678
+00:26:01,880 --> 00:26:05,360
+it's all cold, right. It's cold. Yeah.
+
+679
+00:26:05,360 --> 00:26:07,279
+It's cold outside too. Yeah. It's cold too, right.
+
+680
+00:26:07,279 --> 00:26:09,159
+It didn't get to do anything at all, right. What
+
+681
+00:26:09,159 --> 00:26:12,919
+is it here? Well, listen, this is barely
+
+682
+00:26:12,919 --> 00:26:15,320
+warm, you know. This damn thing won't even get warm
+
+683
+00:26:15,320 --> 00:26:15,640
+huh?
+
+684
+00:26:15,640 --> 00:26:18,480
+>> It's warm, you know. It's nothing, you know
+
+685
+00:26:18,480 --> 00:26:23,000
+>> but it's just making a bad noise.
+
+686
+00:26:23,000 --> 00:26:24,360
+>> Did you hear the noise?
+
+687
+00:26:24,360 --> 00:26:26,279
+>> Like there's no cylinder, you know. One
+
+688
+00:26:26,279 --> 00:26:29,880
+cylinder isn't there at the back.
+
+689
+00:26:30,240 --> 00:26:33,320
+>> Yeah. It's rattling. Let it
+
+690
+00:26:33,320 --> 00:26:35,360
+start up
+
+691
+00:26:35,360 --> 00:26:36,399
+put the mask on.
+
+692
+00:26:36,399 --> 00:26:38,360
+>> Do the same thing, take it out [laughs]
+
+693
+00:26:38,360 --> 00:26:42,399
+>> I said so. I didn't take it out like that.
+
+694
+00:26:42,880 --> 00:26:45,880
+yeah.
+
+695
+00:26:49,353 --> 00:26:51,240
+[music]
+
+696
+00:26:51,240 --> 00:26:53,720
+>> Let's see how the valves move up and down.
+
+697
+00:26:53,720 --> 00:26:54,919
+>> It got boring.
+
+698
+00:26:54,919 --> 00:26:56,279
+>> Well, it got really boring. And
+
+699
+00:26:56,279 --> 00:26:57,880
+>> it started to get finished.
+
+700
+00:26:57,880 --> 00:27:01,440
+>> It started, it started to get finished. I, my
+
+701
+00:27:01,440 --> 00:27:05,320
+part, we're together, such contact
+
+702
+00:27:12,279 --> 00:27:13,320
+>> now it ran.
+
+703
+00:27:13,320 --> 00:27:15,840
+>> Mhm.
+
+704
+00:27:15,840 --> 00:27:19,799
+>> How is that even possible? Now it ran
+
+705
+00:27:19,799 --> 00:27:21,960
+again. Yeah.
+
+706
+00:27:21,960 --> 00:27:23,559
+>> Before it went tuh tuh tuh.
+
+707
+00:27:23,559 --> 00:27:24,760
+>> It ran fine before.
+
+708
+00:27:24,760 --> 00:27:26,840
+>> some valves stuck shut.
+
+709
+00:27:26,840 --> 00:27:28,640
+>> Is it some valve stuck shut, or or 11
+
+710
+00:27:28,640 --> 00:27:31,640
+might have gotten stuck below? Look. What's the option?
+
+711
+00:27:31,640 --> 00:27:33,880
+>> Damn, scared the old guy off.
+
+712
+00:27:33,880 --> 00:27:36,640
+>> You should look around the house on a tour.
+
+713
+00:27:36,640 --> 00:27:39,200
+>> Right, makes sense.
+
+714
+00:27:39,200 --> 00:27:41,480
+>> It was running calmly in operation, you know. He
+
+715
+00:27:41,480 --> 00:27:42,960
+had time to adjust here, sure.
+
+716
+00:27:42,960 --> 00:27:43,360
+>> Huh.
+
+717
+00:27:43,360 --> 00:27:44,880
+>> He knows what. He has to know what his
+
+718
+00:27:44,880 --> 00:27:46,080
+future is.
+
+719
+00:27:46,080 --> 00:27:47,480
+>> So what, let's put it back together and try it again.
+
+720
+00:27:47,480 --> 00:27:48,360
+try.
+
+721
+00:27:48,360 --> 00:27:50,960
+>> Yeah. Well,
+
+722
+00:27:50,960 --> 00:27:51,720
+>> if it's not a problem.
+
+723
+00:27:51,720 --> 00:27:53,399
+>> Well, we still have to scrap it. What
+
+724
+00:27:53,399 --> 00:27:54,360
+so what's here then?
+
+725
+00:27:54,360 --> 00:27:56,679
+>> Well, luckily there's another angle to take. Want
+
+726
+00:27:56,679 --> 00:27:56,799
+>> uh
+
+727
+00:27:56,799 --> 00:27:58,519
+>> we put it back together. Let's try again. Want
+
+728
+00:27:58,519 --> 00:28:00,200
+to go to the inspection like this, so we don't [laughs]
+
+729
+00:28:00,200 --> 00:28:00,720
+pass.
+
+730
+00:28:00,720 --> 00:28:02,320
+>> No, listen, let's not even take it for a spin. Let's go.
+
+731
+00:28:02,320 --> 00:28:03,600
+We'll quietly drive it to that inspection.
+
+732
+00:28:03,600 --> 00:28:05,760
+No, no, no. Let's do it, yeah. Let's go take it for a spin
+
+733
+00:28:05,760 --> 00:28:07,640
+anyway.
+
+734
+00:28:07,640 --> 00:28:12,080
+>> But think, we still have to go there off the dirt road
+
+735
+00:28:12,080 --> 00:28:12,640
+>> go.
+
+736
+00:28:12,640 --> 00:28:14,720
+>> To explore the terrain and fix it.
+
+737
+00:28:14,720 --> 00:28:16,519
+>> It would have made a mess of the engine there,
+
+738
+00:28:16,519 --> 00:28:17,440
+mud.
+
+739
+00:28:17,440 --> 00:28:20,039
+Yeah, because at some point you look in here,
+
+740
+00:28:20,039 --> 00:28:21,760
+think, what is that? What's here? What's that
+
+741
+00:28:21,760 --> 00:28:24,880
+is? What is it? Well damn, someone's been in here
+
+742
+00:28:24,880 --> 00:28:27,080
+working on the engine and
+
+743
+00:28:27,080 --> 00:28:30,080
+left some important bolts not installed, and
+
+744
+00:28:30,080 --> 00:28:33,440
+it makes me nervous, nuts not installed.
+
+745
+00:28:33,440 --> 00:28:36,519
+Like, if you remove the valve chamber cover,
+
+746
+00:28:36,519 --> 00:28:39,840
+then here are separately these, uh, mounting
+
+747
+00:28:39,840 --> 00:28:42,200
+rocker arm ones, and we took them off, and
+
+748
+00:28:42,200 --> 00:28:43,559
+then I moved it and then it
+
+749
+00:28:43,559 --> 00:28:46,159
+like three times more, shaking. And
+
+750
+00:28:46,159 --> 00:28:47,600
+then at first Magnus thought too, that
+
+751
+00:28:47,600 --> 00:28:50,000
+the rocker cover holds it in place itself, that
+
+752
+00:28:50,000 --> 00:28:52,039
+>> here are the bushings, but here there aren't
+
+753
+00:28:52,039 --> 00:28:53,279
+>> there are no bushings here and it's not
+
+754
+00:28:53,279 --> 00:28:55,000
+logical. No car maker would make
+
+755
+00:28:55,000 --> 00:28:56,919
+such a thing, that if you take— No,
+
+756
+00:28:56,919 --> 00:28:59,679
+they do, but not on such an old car, that you
+
+757
+00:28:59,679 --> 00:29:01,519
+take the valve chamber cover off and you
+
+758
+00:29:01,519 --> 00:29:03,559
+the rockers want to fall off.
+
+759
+00:29:03,559 --> 00:29:03,880
+>> Yep.
+
+760
+00:29:03,880 --> 00:29:06,600
+>> Maybe someone who's worked on this engine
+
+761
+00:29:06,600 --> 00:29:08,120
+...repaired it and forgot to put some
+
+762
+00:29:08,120 --> 00:29:09,080
+things back in here.
+
+763
+00:29:09,080 --> 00:29:10,320
+>> Someone's messed with it. Shit,
+
+764
+00:29:10,320 --> 00:29:12,799
+>> that's not good. I just get
+
+765
+00:29:12,799 --> 00:29:14,799
+a question of what else might be a bit
+
+766
+00:29:14,799 --> 00:29:17,000
+wrong here.
+
+767
+00:29:17,000 --> 00:29:18,760
+>> A bit wrong, and that's why it was
+
+768
+00:29:18,760 --> 00:29:20,279
+weird that we looked, like, okay, we
+
+769
+00:29:20,279 --> 00:29:22,320
+tighten the bolts here, like
+
+770
+00:29:22,320 --> 00:29:24,120
+the valve cover was on, and we started the car
+
+771
+00:29:24,120 --> 00:29:26,000
+and, like you saw, it ran
+
+772
+00:29:26,000 --> 00:29:28,519
+like clockwork. It wasn't a mess anymore.
+
+773
+00:29:28,519 --> 00:29:30,200
+>> Now we put the nuts in, the ones that
+
+774
+00:29:30,200 --> 00:29:33,039
+have to work here, we put it back together and
+
+775
+00:29:33,039 --> 00:29:36,200
+keep going.
+
+776
+00:29:36,200 --> 00:29:38,200
+Let's go driving again. Maybe now it'll
+
+777
+00:29:38,200 --> 00:29:40,440
+have some power too.
+
+778
+00:29:40,440 --> 00:29:41,279
+Wait,
+
+779
+00:29:41,279 --> 00:29:43,039
+>> wait. You know, I'll do one, one thing
+
+780
+00:29:43,039 --> 00:29:44,320
+check first. Let's see if
+
+781
+00:29:44,320 --> 00:29:46,760
+the needle also moves there, eh. One thing
+
+782
+00:29:46,760 --> 00:29:48,480
+is actually a simple check too. Let's do that
+
+783
+00:29:48,480 --> 00:29:49,360
+as well, as long as you're putting it
+
+784
+00:29:49,360 --> 00:29:53,720
+together. Test number two or three, huh?
+
+785
+00:29:53,720 --> 00:29:56,080
+You went driving, I went driving.
+
+786
+00:29:56,080 --> 00:29:58,640
+We've all broken something
+
+787
+00:29:58,640 --> 00:29:59,120
+>> and
+
+788
+00:29:59,120 --> 00:30:01,000
+>> I haven't, though. What is there to explain?
+
+789
+00:30:01,000 --> 00:30:03,080
+>> You're going into the car, Karel. Kar, Karli.
+
+790
+00:30:03,080 --> 00:30:04,559
+>> You drove so fast that the axle oil
+
+791
+00:30:04,559 --> 00:30:05,320
+went missing.
+
+792
+00:30:05,320 --> 00:30:06,039
+>> Yeah.
+
+793
+00:30:06,039 --> 00:30:08,399
+>> Axle oil and that slowness, that
+
+794
+00:30:08,399 --> 00:30:09,960
+>> yeah. See, you broke it. Yeah, see, I
+
+795
+00:30:09,960 --> 00:30:11,799
+said something, was
+
+796
+00:30:11,799 --> 00:30:12,399
+>> right
+
+797
+00:30:12,399 --> 00:30:13,799
+>> I, I wanted to fight back, started
+
+798
+00:30:13,799 --> 00:30:15,320
+I remember, yeah, it was.
+
+799
+00:30:15,320 --> 00:30:17,720
+>> What's next? Ah, look at this lever
+
+800
+00:30:17,720 --> 00:30:20,440
+mustn't be jerked around. Seems like, uh, if it
+
+801
+00:30:20,440 --> 00:30:21,880
+somehow have to release the tension
+
+802
+00:30:21,880 --> 00:30:22,519
+come out.
+
+803
+00:30:22,519 --> 00:30:22,760
+>> Yeah.
+
+804
+00:30:22,760 --> 00:30:24,519
+>> Look, the next one was probably tense too
+
+805
+00:30:24,519 --> 00:30:25,760
+hit a bit harder and there was a bit
+
+806
+00:30:25,760 --> 00:30:27,559
+worn part already. And
+
+807
+00:30:27,559 --> 00:30:28,960
+>> maybe a little, well, quiet
+
+808
+00:30:28,960 --> 00:30:31,039
+got, yeah. Because I didn't really like
+
+809
+00:30:31,039 --> 00:30:31,960
+>> didn't hit with force
+
+810
+00:30:31,960 --> 00:30:33,200
+>> and yeah, well, you could see that it was
+
+811
+00:30:33,200 --> 00:30:34,320
+already halfway.
+
+812
+00:30:34,320 --> 00:30:36,679
+>> Then you upgrade right away. But where the hell now
+
+813
+00:30:36,679 --> 00:30:39,559
+did you get scared? But such a flaw, that well
+
+814
+00:30:39,559 --> 00:30:41,799
+damn, I don't even know how to write a film
+
+815
+00:30:41,799 --> 00:30:43,320
+script myself, to make it like this
+
+816
+00:30:43,320 --> 00:30:46,240
+do. The car creates content itself.
+
+817
+00:30:46,240 --> 00:30:48,519
+>> In one way very cool, in another
+
+818
+00:30:48,519 --> 00:30:50,840
+damn stressful.
+
+819
+00:30:50,840 --> 00:30:52,120
+>> Would've been a party if the instrument were ready. It would've been
+
+820
+00:30:52,120 --> 00:30:53,679
+much cooler and easier, too.
+
+821
+00:30:53,679 --> 00:30:54,640
+>> You've already driven
+
+822
+00:30:54,640 --> 00:30:56,039
+>> No. How would that be cooler?
+
+823
+00:30:56,039 --> 00:30:57,480
+>> It wouldn't have been cooler. It would've been easier
+
+824
+00:30:57,480 --> 00:30:59,320
+have been. It would've been easier, betting against the way
+
+825
+00:30:59,320 --> 00:30:59,960
+to go against it.
+
+826
+00:30:59,960 --> 00:31:02,279
+>> Then you could have put it somewhere else. Well
+
+827
+00:31:02,279 --> 00:31:03,799
+definitely nothing happened with this one either
+
+828
+00:31:03,799 --> 00:31:04,760
+happened, and and
+
+829
+00:31:04,760 --> 00:31:06,039
+>> some upgrades and stuff and such
+
+830
+00:31:06,039 --> 00:31:08,399
+>> damn, look at that bastard over there
+
+831
+00:31:08,399 --> 00:31:10,399
+but Karl gets the boost light sorted too
+
+832
+00:31:10,399 --> 00:31:12,720
+then right away, see, in the dark, good
+
+833
+00:31:12,720 --> 00:31:14,600
+to test right away, you could see one clock doesn't
+
+834
+00:31:14,600 --> 00:31:15,039
+work.
+
+835
+00:31:15,039 --> 00:31:17,639
+>> mhm, the cabin light is also, the cabin
+
+836
+00:31:17,639 --> 00:31:19,039
+light, we'll have to buy LEDs
+
+837
+00:31:19,039 --> 00:31:20,919
+>> we'll buy LEDs for that
+
+838
+00:31:20,919 --> 00:31:22,720
+>> and we'll do test number two, maybe it'll start
+
+839
+00:31:22,720 --> 00:31:24,480
+now moving like an animal too, that's why
+
+840
+00:31:24,480 --> 00:31:26,679
+pretty much fried, anyway. It made like a noise.
+
+841
+00:31:26,679 --> 00:31:28,399
+It did something, but didn't move on.
+
+842
+00:31:28,399 --> 00:31:31,399
+>> Contact.
+
+843
+00:31:35,159 --> 00:31:37,440
+>> Some contact isn't working.
+
+844
+00:31:37,440 --> 00:31:41,159
+Now it's a total wreck.
+
+845
+00:31:54,559 --> 00:31:56,960
+>> Yeah. A fault on the oil pump side.
+
+846
+00:31:56,960 --> 00:32:00,320
+>> Oh damn. Uh,
+
+847
+00:32:00,320 --> 00:32:02,240
+what did you do? You turned the pump again
+
+848
+00:32:02,240 --> 00:32:04,080
+huh? Maybe
+
+849
+00:32:04,080 --> 00:32:06,200
+>> I checked it a little.
+
+850
+00:32:06,200 --> 00:32:08,480
+>> Maybe that lower one is still wrong
+
+851
+00:32:08,480 --> 00:32:09,519
+that one.
+
+852
+00:32:09,519 --> 00:32:10,639
+>> No, the lower one can't be affected.
+
+853
+00:32:10,639 --> 00:32:13,840
+>> I mean this shaft, this one on top, in place
+
+854
+00:32:13,840 --> 00:32:16,799
+maybe it's still this one
+
+855
+00:32:16,799 --> 00:32:19,240
+maybe it's just too bad.
+
+856
+00:32:19,240 --> 00:32:19,600
+>> Look.
+
+857
+00:32:19,600 --> 00:32:20,320
+>> Can't be.
+
+858
+00:32:20,320 --> 00:32:21,519
+>> It's the nut, I mean.
+
+859
+00:32:21,519 --> 00:32:23,159
+>> Ah, with the nut, the nut could be wrong
+
+860
+00:32:23,159 --> 00:32:24,840
+>> yeah. So look, right now it feels a bit like
+
+861
+00:32:24,840 --> 00:32:25,600
+look
+
+862
+00:32:25,600 --> 00:32:26,880
+>> but I'll floor the gas once. Let's see,
+
+863
+00:32:26,880 --> 00:32:28,279
+what the bottom does
+
+864
+00:32:28,279 --> 00:32:29,480
+>> I'll start it and the gas
+
+865
+00:32:29,480 --> 00:32:32,480
+>> yeah.
+
+866
+00:32:34,600 --> 00:32:39,039
+>> Ah, it's at the bottom. Go
+
+867
+00:32:40,240 --> 00:32:43,600
+down to the bottom
+
+868
+00:32:51,720 --> 00:32:54,240
+it should move, yeah.
+
+869
+00:32:54,240 --> 00:32:54,480
+Hey,
+
+870
+00:32:54,480 --> 00:32:56,399
+>> wait, but actually look, maybe
+
+871
+00:32:56,399 --> 00:32:59,360
+the pump is also in place like that. Oh crap,
+
+872
+00:32:59,360 --> 00:33:00,600
+maybe the pump is also out of place
+
+873
+00:33:00,600 --> 00:33:02,039
+turned, so maybe now there are some new
+
+874
+00:33:02,039 --> 00:33:05,880
+problems. That's why I didn't really touch the fuel
+
+875
+00:33:05,880 --> 00:33:07,480
+amount screw, but maybe it did
+
+876
+00:33:07,480 --> 00:33:08,880
+the shaft wrong anyway, huh?
+
+877
+00:33:08,880 --> 00:33:13,440
+>> Yeah, because it changes the fuel amount.
+
+878
+00:33:13,440 --> 00:33:15,679
+>> It does, yeah. But
+
+879
+00:33:15,679 --> 00:33:17,080
+>> how much do you need
+
+880
+00:33:17,080 --> 00:33:19,080
+>> YouTube video and
+
+881
+00:33:19,080 --> 00:33:20,720
+>> Well, how will we know what the zero position is
+
+882
+00:33:20,720 --> 00:33:22,600
+is? Yeah.
+
+883
+00:33:22,600 --> 00:33:24,880
+uh, we take it apart and then we'll see how
+
+884
+00:33:24,880 --> 00:33:28,240
+much it gets. How many letters will it get?
+
+885
+00:33:28,240 --> 00:33:31,720
+We'll be right back.
+
+886
+00:33:31,760 --> 00:33:34,039
+>> Well, sir.
+
+887
+00:33:34,039 --> 00:33:34,919
+Uh, no comment.
+
+888
+00:33:34,919 --> 00:33:36,200
+>> What now?
+
+889
+00:33:36,200 --> 00:33:37,840
+>> I don't know. Let's see what it does now. We
+
+890
+00:33:37,840 --> 00:33:41,799
+then we've still managed
+
+891
+00:33:41,799 --> 00:33:43,519
+to break this thing once, even. Well,
+
+892
+00:33:43,519 --> 00:33:46,679
+okay. It wanted to go into orbit, but we
+
+893
+00:33:46,679 --> 00:33:48,159
+caught it. Before. We got it by the tail
+
+894
+00:33:48,159 --> 00:33:50,279
+Got it. I don't know. Let's start it. Let's see
+
+895
+00:33:50,279 --> 00:33:53,120
+what it does then.
+
+896
+00:33:53,880 --> 00:33:58,240
+At half the revs, huh?
+
+897
+00:34:13,480 --> 00:34:15,839
+Seems more sensible.
+
+898
+00:34:15,839 --> 00:34:18,119
+Seems sensible. Let's check the gearbox
+
+899
+00:34:18,119 --> 00:34:21,359
+oil level. We can look at that. I
+
+900
+00:34:21,359 --> 00:34:24,520
+will go get you some paper.
+
+901
+00:34:24,520 --> 00:34:27,560
+Oh, what's coming now.
+
+902
+00:34:27,560 --> 00:34:29,000
+Look how well it runs. In my opinion it didn't
+
+903
+00:34:29,000 --> 00:34:31,560
+run well. Well, it couldn't run,
+
+904
+00:34:31,560 --> 00:34:33,159
+if the goddamn rockers aren't in the right
+
+905
+00:34:33,159 --> 00:34:36,399
+place. Magnus and Karl already looked
+
+906
+00:34:36,399 --> 00:34:38,520
+at the valves too. They can be adjusted
+
+907
+00:34:38,520 --> 00:34:41,000
+like usual, but the valve cover was off.
+
+908
+00:34:41,000 --> 00:34:45,079
+That's what I forgot to say earlier.
+
+909
+00:34:55,159 --> 00:34:56,919
+No, nothing to add, add
+
+910
+00:34:56,919 --> 00:34:57,839
+>> add.
+
+911
+00:34:57,839 --> 00:35:00,440
+>> No, wait, add this
+
+912
+00:35:00,440 --> 00:35:02,480
+>> add it, otherwise it won't get that hot
+
+913
+00:35:02,480 --> 00:35:06,079
+everything here, ah, same rubber mallet, yeah
+
+914
+00:35:06,079 --> 00:35:08,320
+>> with a rubber mallet, yeah, look how
+
+915
+00:35:08,320 --> 00:35:10,599
+damn good thing it is. It's universal
+
+916
+00:35:10,599 --> 00:35:12,079
+tool. Automatic gearbox oil
+
+917
+00:35:12,079 --> 00:35:13,680
+adding
+
+918
+00:35:13,680 --> 00:35:14,880
+listen, you can put that liter in too
+
+919
+00:35:14,880 --> 00:35:15,280
+probably right away
+
+920
+00:35:15,280 --> 00:35:17,400
+>> you dropped something
+
+921
+00:35:17,400 --> 00:35:20,000
+>> there, that thing, uh, didn't come out, oh, ah
+
+922
+00:35:20,000 --> 00:35:21,440
+you can just put it in with that, right
+
+923
+00:35:21,440 --> 00:35:22,160
+>> yeah
+
+924
+00:35:22,160 --> 00:35:24,640
+>> it's going to be a long evening, what time is it
+
+925
+00:35:24,640 --> 00:35:26,280
+it's pretty late for us
+
+926
+00:35:26,280 --> 00:35:28,839
+>> one, one, don't repeat it
+
+927
+00:35:28,839 --> 00:35:29,119
+haven't in a while
+
+928
+00:35:29,119 --> 00:35:30,400
+>> a normal Friday night
+
+929
+00:35:30,400 --> 00:35:31,800
+>> haven't done such a long night in ages, right
+
+930
+00:35:31,800 --> 00:35:34,000
+>> hell, no, it isn't, but man, it surprises you
+
+931
+00:35:34,000 --> 00:35:36,079
+>> but tomorrow, to make up for it, tomorrow
+
+932
+00:35:36,079 --> 00:35:38,760
+>> tomorrow, tomorrow we go up the white hill
+
+933
+00:35:38,760 --> 00:35:41,119
+to climb somewhere, a punishment for someone, you idiot.
+
+934
+00:35:41,119 --> 00:35:43,200
+>> Hey, let's go to a party tonight with it
+
+935
+00:35:43,200 --> 00:35:47,280
+>> let's go drown it right now. All done,
+
+936
+00:35:47,280 --> 00:35:49,040
+forgot about that offroad. It went so fast
+
+937
+00:35:49,040 --> 00:35:49,680
+went by.
+
+938
+00:35:49,680 --> 00:35:51,720
+>> Let's go to Karli's party tonight with it.
+
+939
+00:35:51,720 --> 00:35:53,640
+>> Oh, to Karli's party, we'll take the whole box.
+
+940
+00:35:53,640 --> 00:35:54,599
+>> But let's go across the field.
+
+941
+00:35:54,599 --> 00:35:56,599
+>> There, close by, there's a forest where
+
+942
+00:35:56,599 --> 00:35:58,200
+where you can drive, uh, [coughs], look
+
+943
+00:35:58,200 --> 00:35:59,560
+you're not allowed with it. You're not allowed to drive anywhere
+
+944
+00:35:59,560 --> 00:36:01,000
+private land and in the forest. Look, someone
+
+945
+00:36:01,000 --> 00:36:01,599
+gets mad, you know.
+
+946
+00:36:01,599 --> 00:36:03,040
+>> There's, like, that shit
+
+947
+00:36:03,040 --> 00:36:04,319
+>> the permits, you studied.
+
+948
+00:36:04,319 --> 00:36:06,720
+>> There are some acquaintances there who have land
+
+949
+00:36:06,720 --> 00:36:07,280
+forests. M-
+
+950
+00:36:07,280 --> 00:36:10,280
+>> you have acquaintances. Well, tomorrow let's just go for it.
+
+951
+00:36:10,280 --> 00:36:13,560
+>> Shall we go, uh? Listen, listen, those, those
+
+952
+00:36:13,560 --> 00:36:16,680
+we need those pants. You know those pants
+
+953
+00:36:16,680 --> 00:36:19,480
+already, right now you can wash them in wash water. We
+
+954
+00:36:19,480 --> 00:36:21,040
+have to buy one washing machine here,
+
+955
+00:36:21,040 --> 00:36:23,640
+that washes especially dirty clothes.
+
+956
+00:36:23,640 --> 00:36:26,319
+That, some '97 Upo washing machine
+
+957
+00:36:26,319 --> 00:36:26,680
+is what we need.
+
+958
+00:36:26,680 --> 00:36:28,119
+>> Then you can finally take the wash home.
+
+959
+00:36:28,119 --> 00:36:30,920
+>> Yeah. That one, which lasts from generation to generation, once
+
+960
+00:36:30,920 --> 00:36:31,920
+up.
+
+961
+00:36:31,920 --> 00:36:35,880
+>> No. Okay. Let's get it going.
+
+962
+00:36:42,520 --> 00:36:46,319
+well, okay, give it a go
+
+963
+00:36:50,079 --> 00:36:53,599
+>> they're too many, like, this is the one that's
+
+964
+00:36:53,599 --> 00:36:55,359
+on the rod, it can be like that
+
+965
+00:36:55,359 --> 00:36:56,599
+>> ketsi, huh?
+
+966
+00:36:56,599 --> 00:36:58,079
+>> it's raining, we can't go, let's try one more
+
+967
+00:36:58,079 --> 00:37:00,200
+to go around
+
+968
+00:37:00,200 --> 00:37:04,599
+>> yeah, ah, look, nice loading. Well, you see,
+
+969
+00:37:04,599 --> 00:37:05,880
+it doesn't jump off the tree either.
+
+970
+00:37:05,880 --> 00:37:08,880
+>> Aha.
+
+971
+00:37:09,560 --> 00:37:13,839
+Well, what was that now?
+
+972
+00:37:14,319 --> 00:37:17,560
+I don't know.
+
+973
+00:37:18,000 --> 00:37:21,920
+Something got stuck in the pos, huh?
+
+974
+00:37:24,710 --> 00:37:25,720
+[laughs]
+
+975
+00:37:25,720 --> 00:37:27,000
+It's not like that. Well,
+
+976
+00:37:27,000 --> 00:37:28,359
+>> listen, something went between the brake.
+
+977
+00:37:28,359 --> 00:37:31,960
+maybe some kind of bolt, huh
+
+978
+00:37:35,846 --> 00:37:37,866
+[laughs]
+
+979
+00:37:46,119 --> 00:37:47,800
+>> well
+
+980
+00:37:47,800 --> 00:37:50,240
+>> something's between the wheel now, ah, some kind of wrench
+
+981
+00:37:50,240 --> 00:37:52,359
+fell in there, huh? Fell, fell, huh?
+
+982
+00:37:52,359 --> 00:37:55,599
+>> No, I don't...
+
+983
+00:37:55,599 --> 00:37:58,599
+>> something's between the brake
+
+984
+00:38:01,520 --> 00:38:04,960
+That same wrench fell in there, damn.
+
+985
+00:38:04,960 --> 00:38:06,319
+>> We lost a wrench. It went
+
+986
+00:38:06,319 --> 00:38:08,480
+in between the brake for sure.
+
+987
+00:38:08,480 --> 00:38:10,359
+>> Judging by the sound, it really seems so.
+
+988
+00:38:10,359 --> 00:38:11,640
+>> Ah, on an off-road car there shouldn't be anything
+
+989
+00:38:11,640 --> 00:38:12,839
+to do, right.
+
+990
+00:38:12,839 --> 00:38:14,640
+>> You've got to go through there.
+
+991
+00:38:14,640 --> 00:38:17,040
+>> Well, it would easily go in between there. The brake.
+
+992
+00:38:17,040 --> 00:38:18,240
+>> The wrench went in the brake. Maybe.
+
+993
+00:38:18,240 --> 00:38:22,359
+>> No, it's right here on the edge.
+
+994
+00:38:25,200 --> 00:38:28,960
+turn the wheel left once and
+
+995
+00:38:28,960 --> 00:38:31,839
+move really slowly
+
+996
+00:38:31,839 --> 00:38:35,680
+>> yeah, yeah
+
+997
+00:38:39,079 --> 00:38:42,880
+>> well, something's between the brake
+
+998
+00:38:46,119 --> 00:38:48,200
+>> well, wait, maybe we can get it back into that groove
+
+999
+00:38:48,200 --> 00:38:51,760
+again, try 48, something's between the brake
+
+1000
+00:38:51,760 --> 00:38:53,920
+but I'll try to drive it back in, well
+
+1001
+00:38:53,920 --> 00:38:55,560
+look, at first he didn't do it like
+
+1002
+00:38:55,560 --> 00:38:58,640
+that's where it started to show.
+
+1003
+00:38:58,640 --> 00:39:00,119
+>> Ah, is there a gap inside or what?
+
+1004
+00:39:00,119 --> 00:39:01,680
+>> I don't know. Wait, I don't dare press it.
+
+1005
+00:39:01,680 --> 00:39:05,599
+There were some strange sounds in between.
+
+1006
+00:39:09,760 --> 00:39:12,839
+>> Oh, hey, it did move. 650, the temp.
+
+1007
+00:39:12,839 --> 00:39:16,880
+>> Look, what a cloud was left behind too.
+
+1008
+00:39:17,960 --> 00:39:19,400
+>> No, it's definitely moving better. I'd say that
+
+1009
+00:39:19,400 --> 00:39:21,319
+it's moving. Or even I could still tell that
+
+1010
+00:39:21,319 --> 00:39:22,000
+>> that it's moving at all, pr
+
+1011
+00:39:22,000 --> 00:39:23,200
+>> it gave a little jerk.
+
+1012
+00:39:23,200 --> 00:39:25,359
+>> Ah, the pump was probably running too high. Yeah. Well
+
+1013
+00:39:25,359 --> 00:39:28,520
+>> and still
+
+1014
+00:39:32,640 --> 00:39:35,760
+didn't say it's moving at all.
+
+1015
+00:39:35,760 --> 00:39:39,880
+There wasn't as much black smoke anymore either.
+
+1016
+00:39:42,800 --> 00:39:45,480
+>> Still a bit of smoke.
+
+1017
+00:39:45,480 --> 00:39:48,079
+Something's not right.
+
+1018
+00:39:48,079 --> 00:39:49,960
+>> Yeah.
+
+1019
+00:39:49,960 --> 00:39:51,640
+And there were still surprises under the hood
+
+1020
+00:39:51,640 --> 00:39:53,960
+this didn't end, in fact here
+
+1021
+00:39:53,960 --> 00:39:55,400
+a lot of work has been done on the outside of the carb
+
+1022
+00:39:55,400 --> 00:39:58,760
+and this car, still when accelerating,
+
+1023
+00:39:58,760 --> 00:40:01,040
+like at the start it ran normally and then
+
+1024
+00:40:01,040 --> 00:40:02,920
+it started sputtering, like it had been left
+
+1025
+00:40:02,920 --> 00:40:05,680
+in a fuel shortage and so on, so that
+
+1026
+00:40:05,680 --> 00:40:07,040
+the fuel filter and all those things got
+
+1027
+00:40:07,040 --> 00:40:10,560
+replaced, right. And actually here is then
+
+1028
+00:40:10,560 --> 00:40:14,720
+before the fuel filter there's the fuel pump
+
+1029
+00:40:14,720 --> 00:40:18,079
+uh, this mechanical one, and some pumps run
+
+1030
+00:40:18,079 --> 00:40:20,599
+really separately, and there's also a separate
+
+1031
+00:40:20,599 --> 00:40:22,640
+filter. I'll now put a picture of it
+
+1032
+00:40:22,640 --> 00:40:25,119
+here, how this filter looked. This
+
+1033
+00:40:25,119 --> 00:40:27,200
+is absolutely awful. Fuel couldn't
+
+1034
+00:40:27,200 --> 00:40:30,800
+even get through there, and this car just, uh,
+
+1035
+00:40:30,800 --> 00:40:33,480
+was left starving for fuel, and it was very hard
+
+1036
+00:40:33,480 --> 00:40:35,040
+to diagnose what's wrong with it. So we were
+
+1037
+00:40:35,040 --> 00:40:36,079
+pretty much already done with
+
+1038
+00:40:36,079 --> 00:40:38,640
+checking everything. This one got
+
+1039
+00:40:38,640 --> 00:40:42,240
+cleaned again, and now it's also been driven here a bit
+
+1040
+00:40:42,240 --> 00:40:44,599
+for a while, right, and then this filter is
+
+1041
+00:40:44,599 --> 00:40:47,240
+taken out again, and it's once more
+
+1042
+00:40:47,240 --> 00:40:52,200
+a bit full of sludge, so, uh, whether
+
+1043
+00:40:52,200 --> 00:40:54,240
+we should put another filter in before the pump
+
+1044
+00:40:54,240 --> 00:40:56,440
+or it actually already has one too, right
+
+1045
+00:40:56,440 --> 00:40:59,480
+the debris catcher maybe should be put back
+
+1046
+00:40:59,480 --> 00:41:01,119
+in the tank, we did here back at the start
+
+1047
+00:41:01,119 --> 00:41:02,920
+we cleaned it, but still some more comes out of there
+
+1048
+00:41:02,920 --> 00:41:05,480
+a bit of gunk, but it's good that this filter is
+
+1049
+00:41:05,480 --> 00:41:07,960
+before the fuel pump. That's why many
+
+1050
+00:41:07,960 --> 00:41:09,359
+so-called mechanical fuel pumps are
+
+1051
+00:41:09,359 --> 00:41:11,640
+sealed, and basically you can't
+
+1052
+00:41:11,640 --> 00:41:14,520
+clean them, so that would leave
+
+1053
+00:41:14,520 --> 00:41:16,720
+all that dirt in between the diaphragms
+
+1054
+00:41:16,720 --> 00:41:18,720
+stuck there, and then only the next step would be
+
+1055
+00:41:18,720 --> 00:41:20,880
+for a proper filter to catch it.
+
+1056
+00:41:20,880 --> 00:41:23,160
+New day, new challenges. Look,
+
+1057
+00:41:23,160 --> 00:41:25,920
+Mari has seen this car as ugly, and
+
+1058
+00:41:25,920 --> 00:41:27,480
+then she said, what a junk heap I
+
+1059
+00:41:27,480 --> 00:41:29,640
+bought, now that it's been made pretty.
+
+1060
+00:41:29,640 --> 00:41:31,240
+Come on, I can take you out today in such a
+
+1061
+00:41:31,240 --> 00:41:34,839
+beauty ride. First reaction
+
+1062
+00:41:34,839 --> 00:41:36,319
+fancy
+
+1063
+00:41:36,319 --> 00:41:37,400
+>> it's prettier now, huh?
+
+1064
+00:41:37,400 --> 00:41:38,960
+>> Well, it's just the paint
+
+1065
+00:41:38,960 --> 00:41:41,040
+>> Paint, huh? I did it just for you. You
+
+1066
+00:41:41,040 --> 00:41:42,880
+are going to go off-roading instead.
+
+1067
+00:41:42,880 --> 00:41:44,680
+>> I kind of made it for a cabrio. Look
+
+1068
+00:41:44,680 --> 00:41:46,200
+>> what cabrio. It was a cabrio before, and now it
+
+1069
+00:41:46,200 --> 00:41:46,680
+has a roof.
+
+1070
+00:41:46,680 --> 00:41:48,880
+>> No, this roof is dark in that sense
+
+1071
+00:41:48,880 --> 00:41:50,720
+from afar it's like a cabrio.
+
+1072
+00:41:50,720 --> 00:41:52,720
+>> Uh, by the way, on the registration it's actually open
+
+1073
+00:41:52,720 --> 00:41:54,040
+in the papers like this, so I could have gone
+
+1074
+00:41:54,040 --> 00:41:55,560
+without a roof to the inspection. Only
+
+1075
+00:41:55,560 --> 00:41:57,119
+the doors would have had to be put in front. Today I
+
+1076
+00:41:57,119 --> 00:41:58,240
+discovered this this morning, when I
+
+1077
+00:41:58,240 --> 00:42:00,000
+looked at the technical passport. Well, with this
+
+1078
+00:42:00,000 --> 00:42:00,960
+there'll still be adventures. We have to
+
+1079
+00:42:00,960 --> 00:42:02,800
+go to the Road Administration too, to the hangar there,
+
+1080
+00:42:02,800 --> 00:42:04,359
+to show it, so that its heights are
+
+1081
+00:42:04,359 --> 00:42:06,440
+they'd measure it, weigh it and get everything sorted
+
+1082
+00:42:06,440 --> 00:42:09,520
+and some modifications are made,
+
+1083
+00:42:09,520 --> 00:42:11,680
+passport and so on, so everything is then
+
+1084
+00:42:11,680 --> 00:42:14,520
+compliant with off-road rules.
+
+1085
+00:42:14,520 --> 00:42:16,119
+Should we take it into the forest, huh?
+
+1086
+00:42:16,119 --> 00:42:18,800
+>> Well, let's go. [laughter]
+
+1087
+00:42:18,800 --> 00:42:21,240
+>> Uh, if anyone wants to see the off-roader
+
+1088
+00:42:21,240 --> 00:42:24,200
+driving in the forest, then hit
+
+1089
+00:42:24,200 --> 00:42:26,680
+like. Let's take it there, the tourist class,
+
+1090
+00:42:26,680 --> 00:42:29,000
+like we did, since we don't have to race.
+
+1091
+00:42:29,000 --> 00:42:31,520
+We'll just go to the forest for mushrooms and
+
+1092
+00:42:31,520 --> 00:42:35,480
+blueberries and strawberries picking.
+
+1093
+00:42:35,480 --> 00:42:37,804
+That's where we'll stay then.
+
+1094
+00:42:37,804 --> 00:42:39,824
+[music]
+
+1095
+00:42:44,354 --> 00:42:45,440
+[music]
+
+1096
+00:42:45,440 --> 00:42:48,440
+Hey!
+
+1097
+00:42:51,559 --> 00:42:53,579
+[music]
+
+1098
+00:42:56,799 --> 00:42:58,819
+[music]
+
+1099
+00:43:04,659 --> 00:43:06,679
+[music]
+
+1100
+00:43:12,519 --> 00:43:14,539
+[music]
+
+1101
+00:43:34,800 --> 00:43:37,400
+Well, so these are interesting stories, uh,
+
+1102
+00:43:37,400 --> 00:43:40,599
+this time in this episode, that uh, got
+
+1103
+00:43:40,599 --> 00:43:42,800
+driven it a little here too, that uh,
+
+1104
+00:43:42,800 --> 00:43:44,960
+it drives pretty much okay. Uh, well, there's
+
+1105
+00:43:44,960 --> 00:43:47,599
+still need to fine-tune the engine stuff
+
+1106
+00:43:47,599 --> 00:43:50,319
+there, so if anyone is uh, a fuel pump
+
+1107
+00:43:50,319 --> 00:43:52,880
+specialist uh, who knows how to set them well
+
+1108
+00:43:52,880 --> 00:43:55,040
+adjust them, then you can write, maybe
+
+1109
+00:43:55,040 --> 00:43:57,400
+can sort it out. that here there've been
+
+1110
+00:43:57,400 --> 00:44:01,160
+all kinds of faults, which like didn't
+
+1111
+00:44:01,160 --> 00:44:03,079
+help it, like fuel starvation
+
+1112
+00:44:03,079 --> 00:44:05,079
+and all that stuff, right. And this pump has
+
+1113
+00:44:05,079 --> 00:44:07,280
+already been fiddled with before, on one and
+
+1114
+00:44:07,280 --> 00:44:09,680
+the other side, so maybe it would need
+
+1115
+00:44:09,680 --> 00:44:11,800
+to do do this reset, so to speak, and
+
+1116
+00:44:11,800 --> 00:44:14,079
+start from scratch, but how this
+
+1117
+00:44:14,079 --> 00:44:15,880
+all works, I don't know exactly. I've
+
+1118
+00:44:15,880 --> 00:44:17,400
+read a lot of info and material about
+
+1119
+00:44:17,400 --> 00:44:20,400
+it, but well, the thing is that
+
+1120
+00:44:20,400 --> 00:44:22,400
+maybe those who have dealt with them
+
+1121
+00:44:22,400 --> 00:44:25,079
+more, uh, know the shortcut and can
+
+1122
+00:44:25,079 --> 00:44:26,880
+do it more simply. There's still work
+
+1123
+00:44:26,880 --> 00:44:28,599
+quite a bit, and actually in the next
+
+1124
+00:44:28,599 --> 00:44:30,480
+episode we're already heading to Harju
+
+1125
+00:44:30,480 --> 00:44:34,119
+and we'll start building a roll cage here around the car
+
+1126
+00:44:34,119 --> 00:44:36,680
+building. So, uh, the to-do list is
+
+1127
+00:44:36,680 --> 00:44:39,200
+still really long in the sense that
+
+1128
+00:44:39,200 --> 00:44:41,200
+uh, after the first test drive here there's also
+
+1129
+00:44:41,200 --> 00:44:43,559
+oil leaks that have appeared, which can be fixed
+
+1130
+00:44:43,559 --> 00:44:48,319
+and, and brakes and so on, so, uh, we don't
+
+1131
+00:44:48,319 --> 00:44:51,000
+have to rush the trip into the forest yet,
+
+1132
+00:44:51,000 --> 00:44:52,960
+because if we make it muddy
+
+1133
+00:44:52,960 --> 00:44:56,160
+then it's, uh, much harder, like
+
+1134
+00:44:56,160 --> 00:44:57,960
+to repair, since right now it's more or less
+
+1135
+00:44:57,960 --> 00:45:00,640
+clean, but let's get all the essential
+
+1136
+00:45:00,640 --> 00:45:02,720
+stuff done. Well, it's better to fix it in the forest
+
+1137
+00:45:02,720 --> 00:45:04,119
+there's nowhere better to repair it later, when
+
+1138
+00:45:04,119 --> 00:45:06,559
+some things come out, so but this
+
+1139
+00:45:06,559 --> 00:45:08,839
+year, in the number, we'd still like to reach
+
+1140
+00:45:08,839 --> 00:45:11,440
+somewhere in the mud. So don't go anywhere
+
+1141
+00:45:11,440 --> 00:45:13,280
+disappear, hit like, subscribe,
+
+1142
+00:45:13,280 --> 00:45:16,559
+comment, and see you soon with new
+
+1143
+00:45:16,559 --> 00:45:20,301
+Defender adventures. [music]

@@ -1,0 +1,5363 @@
+1
+00:00:01,309 --> 00:00:02,120
+[muusika]
+
+2
+00:00:02,120 --> 00:00:05,399
+Bus bu busino
+
+3
+00:00:07,799 --> 00:00:10,400
+busino [muusika]
+
+4
+00:00:10,400 --> 00:00:13,100
+bus bu
+
+5
+00:00:13,100 --> 00:00:14,360
+[muusika]
+
+6
+00:00:14,360 --> 00:00:17,080
+kasino. Kasino
+
+7
+00:00:17,080 --> 00:00:20,080
+>> busino
+
+8
+00:00:20,960 --> 00:00:22,980
+[muusika]
+
+9
+00:00:23,359 --> 00:00:25,240
+>> Eesti
+
+10
+00:00:25,240 --> 00:00:26,199
+Esu
+
+11
+00:00:26,199 --> 00:00:28,119
+>> saadet toetabust
+
+12
+00:00:28,119 --> 00:00:29,880
+Casiino. Tere head Eesti vaatajad ja
+
+13
+00:00:29,880 --> 00:00:31,560
+kuulajad. Tere Maria Vaino.
+
+14
+00:00:31,560 --> 00:00:32,960
+>> Tervist.
+
+15
+00:00:32,960 --> 00:00:36,079
+>> Tõde ja õigus. Meie tuumteos või kuidas
+
+16
+00:00:36,079 --> 00:00:37,200
+öeldaksegi
+
+17
+00:00:37,200 --> 00:00:38,879
+>> tüvitekst. Aastekst jah
+
+18
+00:00:38,879 --> 00:00:41,600
+>> tüst. Jah. Sai 100aastaseks siis. Ja
+
+19
+00:00:41,600 --> 00:00:43,920
+Maaria, sina oled Tammsaare kõige suurem
+
+20
+00:00:43,920 --> 00:00:45,719
+ekspert.
+
+21
+00:00:45,719 --> 00:00:47,920
+Ma lugesin nüüd, et ee see
+
+22
+00:00:47,920 --> 00:00:51,090
+kirjutamisprotsess Tammsaarel ei olnudki
+
+23
+00:00:51,090 --> 00:00:52,680
+[norsked] ei olnudki selline, nagu ma
+
+24
+00:00:52,680 --> 00:00:54,879
+arvasin. See oli üsna üle kivide ja
+
+25
+00:00:54,879 --> 00:00:58,399
+kändude. Kuidas Tammsaare selle raamatu
+
+26
+00:00:58,399 --> 00:01:00,160
+valmis kirjutas?
+
+27
+00:01:00,160 --> 00:01:01,640
+>> Iseenesest oleks huvitav teada, kuidas
+
+28
+00:01:01,640 --> 00:01:04,159
+sa seda ette kujutasid. Ee aga
+
+29
+00:01:04,159 --> 00:01:07,000
+Tammsaarel oli tõesti niimoodi, et kuigi
+
+30
+00:01:07,000 --> 00:01:08,680
+võib-olla tundub, et see tõde ja õigus
+
+31
+00:01:08,680 --> 00:01:12,200
+on tema selline esikteos ja ja justkui
+
+32
+00:01:12,200 --> 00:01:13,880
+ta oleks alati ise teadnud, et ta selle
+
+33
+00:01:13,880 --> 00:01:17,159
+kirjutab, siis tõesti tal niisugune mõte
+
+34
+00:01:17,159 --> 00:01:19,439
+hakkas idanema, et eesti keeles võiks
+
+35
+00:01:19,439 --> 00:01:23,400
+olla samamoodi selline suur ee väga
+
+36
+00:01:23,400 --> 00:01:26,400
+sügavuti ja laiuti minev teos, mille
+
+37
+00:01:26,400 --> 00:01:28,479
+niisuguseks tema enda mõtteliseks
+
+38
+00:01:28,479 --> 00:01:30,079
+eeskujuks oli tegelikult Dostojevski
+
+39
+00:01:30,079 --> 00:01:32,159
+kuritöö karistus, et kui ta seda luges
+
+40
+00:01:32,159 --> 00:01:33,720
+sellise kesk keskkooli poisina Trefneri
+
+41
+00:01:33,720 --> 00:01:37,280
+gümnaasiumis õppides, siis ta on
+
+42
+00:01:37,280 --> 00:01:40,399
+meenutanud, et see mõjus talle nii
+
+43
+00:01:40,399 --> 00:01:43,960
+rängalt või kuidagi nii tugevalt, et ta
+
+44
+00:01:43,960 --> 00:01:46,600
+viibis ööd ja päevad selle raamatu mõju
+
+45
+00:01:46,600 --> 00:01:47,960
+all, et ta nagu ei näinudki seda
+
+46
+00:01:47,960 --> 00:01:49,840
+ümbrust, mis ta ümber päriselt oli, vaid
+
+47
+00:01:49,840 --> 00:01:51,759
+ta nägi igal pool justkui seda raamatut
+
+48
+00:01:51,759 --> 00:01:54,479
+ainult ja ja siis hakkaski mõtlema, et
+
+49
+00:01:54,479 --> 00:01:56,719
+kus on meie kirjanduses sellised teosed
+
+50
+00:01:56,719 --> 00:01:58,759
+ja hakkas ju mõnes mõttes juba toona
+
+51
+00:01:58,759 --> 00:02:02,759
+sellise noh natukene pealt 20 noormehena
+
+52
+00:02:02,759 --> 00:02:05,360
+mõtlema, et et peaks sellise raamatu
+
+53
+00:02:05,360 --> 00:02:07,399
+kirjutama, aga ta sai toonaga ise aru,
+
+54
+00:02:07,399 --> 00:02:08,959
+et ta ei suuda tegelikult sellist
+
+55
+00:02:08,959 --> 00:02:10,959
+raamatut veel kirjutada. Nii et tõesti
+
+56
+00:02:10,959 --> 00:02:13,680
+tal tuli elada veel ligi paarkümmend
+
+57
+00:02:13,680 --> 00:02:17,760
+aastat, ee elada läbi mitmesugused väga
+
+58
+00:02:17,760 --> 00:02:20,000
+tõsised tervisekriisid,
+
+59
+00:02:20,000 --> 00:02:22,400
+abielluda, kirjutada ennem seda veel ka
+
+60
+00:02:22,400 --> 00:02:24,480
+oma esimene romaan Kõrbe peremees. Ja
+
+61
+00:02:24,480 --> 00:02:26,280
+siis ühel hetkel ta tundis, et nüüd ta
+
+62
+00:02:26,280 --> 00:02:28,280
+on valmis ja siis ta tõesti kirjutas
+
+63
+00:02:28,280 --> 00:02:30,280
+selle raamatu paari kuuga.
+
+64
+00:02:30,280 --> 00:02:32,160
+Ma vist arvasingi, et ta kirjutas selle
+
+65
+00:02:32,160 --> 00:02:33,800
+natuke nooremalt, kui ta tegelikult
+
+66
+00:02:33,800 --> 00:02:36,800
+kirjutas ja see tuli ka üllatus on, et
+
+67
+00:02:36,800 --> 00:02:40,519
+et tal tõesti 20 aastat see idee siis
+
+68
+00:02:40,519 --> 00:02:43,720
+peas idanes, onju. Ja kui mina seda tõde
+
+69
+00:02:43,720 --> 00:02:45,440
+ja õigust lugesin toona kõiki neid
+
+70
+00:02:45,440 --> 00:02:48,000
+raamatuid, siis mul oli samamoodi, et ma
+
+71
+00:02:48,000 --> 00:02:50,599
+kuidagi olin täiesti täiesti selles
+
+72
+00:02:50,599 --> 00:02:52,319
+sees, et ma niimoodi järjest lugesin ta
+
+73
+00:02:52,319 --> 00:02:55,560
+kõik läbi. Aga
+
+74
+00:02:55,560 --> 00:02:57,040
+kui vanalt ta siis kirjutas valmis
+
+75
+00:02:57,040 --> 00:02:58,200
+selle? [ohked]
+
+76
+00:02:58,200 --> 00:03:03,040
+>> No ilmus 26 ja Tamsaare sündis 1878,
+
+77
+00:03:03,040 --> 00:03:05,040
+nii et ta oli siis 48aastane.
+
+78
+00:03:05,040 --> 00:03:06,519
+>> Mhm.
+
+79
+00:03:06,519 --> 00:03:10,080
+Et põhimõtteliselt kas sina usud, et ee
+
+80
+00:03:10,080 --> 00:03:13,200
+kirjanikel on selline
+
+81
+00:03:13,200 --> 00:03:15,319
+tippaeg nagu sportlastel on?
+
+82
+00:03:15,319 --> 00:03:18,000
+>> Jaa, vaieldamatult. Kusjuures huvitav
+
+83
+00:03:18,000 --> 00:03:21,440
+nähtus on ju ka see, et väga head luulet
+
+84
+00:03:21,440 --> 00:03:24,159
+kirjutavad sageli pigem noored inimesed
+
+85
+00:03:24,159 --> 00:03:27,000
+ja häid romaane kirjutatakse pigem
+
+86
+00:03:27,000 --> 00:03:29,799
+küpsemas, et et see romaan ikkagi on
+
+87
+00:03:29,799 --> 00:03:32,040
+nõudlikum žanr selles mõttes, et ta
+
+88
+00:03:32,040 --> 00:03:33,680
+eeldab mingit elukogemust, et sa ei
+
+89
+00:03:33,680 --> 00:03:35,799
+kirjuta ainult seda lugu, vaid sa suudad
+
+90
+00:03:35,799 --> 00:03:37,480
+selle ümber ehitadagi mingisugusegi
+
+91
+00:03:37,480 --> 00:03:40,000
+maailma. Ja see maailma ehitamine sinna
+
+92
+00:03:40,000 --> 00:03:42,200
+ümber tähendabki seda, et et sa oled
+
+93
+00:03:42,200 --> 00:03:43,920
+selle elu läbi tunnetanud nagu väga
+
+94
+00:03:43,920 --> 00:03:46,280
+paljudes erinevates nanssides, mitte
+
+95
+00:03:46,280 --> 00:03:49,000
+lihtsalt mingi ühe lihtsa narratiivina.
+
+96
+00:03:49,000 --> 00:03:52,000
+>> Selles mõttes ta oli ikkagi äärmiselt
+
+97
+00:03:52,000 --> 00:03:54,720
+objektiivselt ee enesekriitiline siis,
+
+98
+00:03:54,720 --> 00:03:56,560
+et ma ei ole praegu valmis. Mul veel 20
+
+99
+00:03:56,560 --> 00:03:58,439
+aastat läheb veel aega enne, kui ma seda
+
+100
+00:03:58,439 --> 00:03:59,840
+teost hakkan kirjutama, et mõni
+
+101
+00:03:59,840 --> 00:04:02,480
+võib-olla impulsiivsem inimene oleks
+
+102
+00:04:02,480 --> 00:04:04,120
+kohe hakanud üritama ja meil ei olekski
+
+103
+00:04:04,120 --> 00:04:06,319
+sellist tõde jaõigust nagu praegu on.
+
+104
+00:04:06,319 --> 00:04:08,400
+>> Jah, seda on huvitav jälgida, mismoodi
+
+105
+00:04:08,400 --> 00:04:10,159
+Tamsari kirjanikuna on arenenud, et ta
+
+106
+00:04:10,159 --> 00:04:12,480
+ju alustas tõesti selliste küljuttudega
+
+107
+00:04:12,480 --> 00:04:14,360
+ja need küllajutud omas ajas isegi
+
+108
+00:04:14,360 --> 00:04:16,120
+torkasid ka silma sellepärast, et me
+
+109
+00:04:16,120 --> 00:04:17,959
+ikkagi peame mõtlema, et see 19. sajandi
+
+110
+00:04:17,959 --> 00:04:20,600
+lõpu, 20. sajandi algus Eesti kirjandus
+
+111
+00:04:20,600 --> 00:04:23,520
+oli ju veel küllaltki žanrivaene ja ja
+
+112
+00:04:23,520 --> 00:04:26,759
+ta ei olnud veel eriti jõudnud avastada
+
+113
+00:04:26,759 --> 00:04:29,039
+väga palju erinevaid ee valdkondi, et
+
+114
+00:04:29,039 --> 00:04:31,440
+meil oli tõesti olemas juba küll ka
+
+115
+00:04:31,440 --> 00:04:34,280
+e-pos ja Kalevipoeg, aga väga palju
+
+116
+00:04:34,280 --> 00:04:36,440
+kirjandust oli jätkuvalt tõlkekirjandus,
+
+117
+00:04:36,440 --> 00:04:38,400
+mitte alati kõige parem, selline
+
+118
+00:04:38,400 --> 00:04:40,600
+kvaliteetsem tõlkekirjandus, et inimesed
+
+119
+00:04:40,600 --> 00:04:43,720
+ikkagi lugesid väga palju ka võõrkeeltes
+
+120
+00:04:43,720 --> 00:04:46,800
+lugemus oli selles mõttes nagu hea, aga
+
+121
+00:04:46,800 --> 00:04:49,520
+eestikeelset oma algupärast kirjandust
+
+122
+00:04:49,520 --> 00:04:52,280
+oli sageli nagu sellist just ee ütleme
+
+123
+00:04:52,280 --> 00:04:55,360
+siis Dostojevski mõõtu ju vähe võitu ja
+
+124
+00:04:55,360 --> 00:04:58,639
+ja siis tuli muidugi enne veel noor
+
+125
+00:04:58,639 --> 00:05:00,919
+Eesti ja kogu see Eesti kunstimaitse
+
+126
+00:05:00,919 --> 00:05:03,400
+hakkaski ju väga tormiliselt just seal
+
+127
+00:05:03,400 --> 00:05:06,120
+20. sajandi alguses arenema ja Tamsare
+
+128
+00:05:06,120 --> 00:05:08,560
+ka katsetas, et ee tema niisuguste
+
+129
+00:05:08,560 --> 00:05:11,759
+katsetuste hulka kindlasti kuulub ee
+
+130
+00:05:11,759 --> 00:05:14,680
+väga huvitav novellikogu pöialpoiss, kus
+
+131
+00:05:14,680 --> 00:05:17,960
+ta on katsetanud minu meelest sellist ee
+
+132
+00:05:17,960 --> 00:05:22,520
+Edgar Allan põuliku õhustiku loomise ee
+
+133
+00:05:22,520 --> 00:05:25,560
+erinevaid võimalusi, et et ta tahab seal
+
+134
+00:05:25,560 --> 00:05:28,720
+luua tegelikult sellist natukene õudsat
+
+135
+00:05:28,720 --> 00:05:32,960
+ja natukene õõvastavat õhustikku,
+
+136
+00:05:32,960 --> 00:05:34,680
+mida võib olla me ei seostu üldse
+
+137
+00:05:34,680 --> 00:05:36,639
+Tammsaarega, et me me nagu ei arva, et
+
+138
+00:05:36,639 --> 00:05:38,199
+oleks võinud väga palju sellist
+
+139
+00:05:38,199 --> 00:05:39,720
+müstilist kirjandust kirjutada, et teda
+
+140
+00:05:39,720 --> 00:05:41,479
+sageli seostatakse nagu realismiga
+
+141
+00:05:41,479 --> 00:05:44,360
+rohkem. Samuti ta katsetas miniatuure,
+
+142
+00:05:44,360 --> 00:05:47,919
+et kuidas panna mingisugunegi väga suur
+
+143
+00:05:47,919 --> 00:05:50,880
+mõte väga väiksesse vormi, väga
+
+144
+00:05:50,880 --> 00:05:53,479
+lihtsasse vormi ja ise ta on öelnud
+
+145
+00:05:53,479 --> 00:05:56,479
+mingil hetkel, et ee alguses ta tahtis
+
+146
+00:05:56,479 --> 00:05:58,199
+üleüldse saada näitekirjanikuks,
+
+147
+00:05:58,199 --> 00:06:00,280
+sellepärast, et ee näidend on mõnes
+
+148
+00:06:00,280 --> 00:06:01,880
+mõttes ju ka väga nõudlik šand, kus sa
+
+149
+00:06:01,880 --> 00:06:04,919
+pead andma dialoogis edasi väga palju.
+
+150
+00:06:04,919 --> 00:06:06,759
+romaanis sa saad seda rohkem jutustada,
+
+151
+00:06:06,759 --> 00:06:08,560
+aga aga näidendis peab dialoog kandma
+
+152
+00:06:08,560 --> 00:06:10,400
+nagu edasi seda. Nii et ta katsetas
+
+153
+00:06:10,400 --> 00:06:11,759
+tegelikult päris palju, et ei olnud
+
+154
+00:06:11,759 --> 00:06:13,639
+niimoodi, et et Tamsara sündis, sai
+
+155
+00:06:13,639 --> 00:06:16,039
+umbes 20aastaseks ja siis oligi kirjanik
+
+156
+00:06:16,039 --> 00:06:18,360
+ja ja elas ülejäänud oma elu sellise
+
+157
+00:06:18,360 --> 00:06:20,440
+valmiskirjanikuna.
+
+158
+00:06:20,440 --> 00:06:22,319
+>> Mis sa ütleksid, mis teeb tõesti
+
+159
+00:06:22,319 --> 00:06:25,120
+õigusest meie tüviteksti? Miks ta nii
+
+160
+00:06:25,120 --> 00:06:27,400
+hea on ja miks ta niimoodi mõjunud on
+
+161
+00:06:27,400 --> 00:06:28,520
+meile?
+
+162
+00:06:28,520 --> 00:06:30,120
+>> Ma arvan, et esimene põhjus on ikkagi
+
+163
+00:06:30,120 --> 00:06:31,639
+see, et ta on lihtsalt kaasa haaravalt
+
+164
+00:06:31,639 --> 00:06:33,199
+kirjutatud. Tamsare oli ennekõike
+
+165
+00:06:33,199 --> 00:06:35,919
+lihtsalt väga hea kirjanik, et sa hakkad
+
+166
+00:06:35,919 --> 00:06:38,880
+lugema ja sa jääd lugema. No siis tuleb
+
+167
+00:06:38,880 --> 00:06:42,080
+sinna hulka veel terve hulk erinevaid ee
+
+168
+00:06:42,080 --> 00:06:44,639
+põhjuseid. Ee üks põhjus ongi see, et
+
+169
+00:06:44,639 --> 00:06:46,599
+lisaks nüüd nendele tavaljatele, kes
+
+170
+00:06:46,599 --> 00:06:49,880
+raamatu üles leidsid, hakkas raamat kohe
+
+171
+00:06:49,880 --> 00:06:52,280
+huvi pakkuma ka uurijatele. Võib-olla
+
+172
+00:06:52,280 --> 00:06:54,759
+seal Tamsaare eluajal alustati rohkem
+
+173
+00:06:54,759 --> 00:06:57,000
+sellisest prototüüpide uurimisest, mis
+
+174
+00:06:57,000 --> 00:07:00,160
+toona pakkus suurt huvi. Aga kui üks
+
+175
+00:07:00,160 --> 00:07:03,160
+raamat on 100 aastat pidanud uurimisele
+
+176
+00:07:03,160 --> 00:07:06,000
+vastu, ütleme niimoodi, et ee et igas
+
+177
+00:07:06,000 --> 00:07:08,280
+põlvkonnas on leitud jälle mingi asi, et
+
+178
+00:07:08,280 --> 00:07:10,160
+aga seda ei ole ju veel üldse uuritud
+
+179
+00:07:10,160 --> 00:07:11,680
+või sellel ei olegi selles romaanis
+
+180
+00:07:11,680 --> 00:07:13,840
+tähelepanu juhitud, siis see näitab, et
+
+181
+00:07:13,840 --> 00:07:17,000
+su romaan on sisult noh meeletult rikas.
+
+182
+00:07:17,000 --> 00:07:18,319
+Ja ma arvan, et Tammsare üks selline
+
+183
+00:07:18,319 --> 00:07:20,000
+eripära oligi see, et nagu öeldud, ta
+
+184
+00:07:20,000 --> 00:07:22,879
+oli ise väga suure lugemusega, et teda
+
+185
+00:07:22,879 --> 00:07:24,560
+ei huvitanud mitte ainult lihtsalt
+
+186
+00:07:24,560 --> 00:07:27,240
+ilukirjandus ee ja ka see, et mismoodi
+
+187
+00:07:27,240 --> 00:07:28,759
+see ilukirjandus võib-olla on
+
+188
+00:07:28,759 --> 00:07:31,199
+kirjutatud, nii et et ta sulle mõjub.
+
+189
+00:07:31,199 --> 00:07:33,479
+vaid ta luges ju erinevates keeltes ka
+
+190
+00:07:33,479 --> 00:07:37,039
+hästi palju sellist aimekirjandust,
+
+191
+00:07:37,039 --> 00:07:39,199
+tehnoloogilist kirjandust, filosoofilist
+
+192
+00:07:39,199 --> 00:07:42,599
+kirjandust ja ja ta mõtles kõige selle
+
+193
+00:07:42,599 --> 00:07:45,360
+üle, et mis kindlasti on Tamsare eripära
+
+194
+00:07:45,360 --> 00:07:47,800
+kirjanikuna ja millega ta eristus ka
+
+195
+00:07:47,800 --> 00:07:51,280
+toona oligi see, et et tema teosed on
+
+196
+00:07:51,280 --> 00:07:53,120
+alati ka selline natuke mõttekirjandus
+
+197
+00:07:53,120 --> 00:07:56,080
+või, et ee et ta on sinna sisse pannud
+
+198
+00:07:56,080 --> 00:07:59,280
+tohutul hulgal selliseid küsimusi,
+
+199
+00:07:59,280 --> 00:08:01,120
+millele ta ei paku alati vastu. vastust.
+
+200
+00:08:01,120 --> 00:08:03,360
+Sagedamini ei pakugi vastust ja ja see
+
+201
+00:08:03,360 --> 00:08:06,159
+jääb nagu lugeja natukene painama, et
+
+202
+00:08:06,159 --> 00:08:08,919
+kuidas siis nii ja mis siis ikkagi oleks
+
+203
+00:08:08,919 --> 00:08:10,599
+võinud teisiti minna või mis siis oleks
+
+204
+00:08:10,599 --> 00:08:14,039
+võinud saada ja ja
+
+205
+00:08:14,039 --> 00:08:16,840
+need mõttekäigud, mida ta sageli esitab
+
+206
+00:08:16,840 --> 00:08:19,759
+kas sellise jutlustaja häälena või
+
+207
+00:08:19,759 --> 00:08:22,400
+tegelaste mõttekäikudena, on sageli nii
+
+208
+00:08:22,400 --> 00:08:25,919
+ootamatud, et ee nad lugejana rabavadki
+
+209
+00:08:25,919 --> 00:08:28,159
+sind kuidagi viisi, et et sa loed sa
+
+210
+00:08:28,159 --> 00:08:29,919
+saad nagu pidevalt natuke nagu puuga
+
+211
+00:08:29,919 --> 00:08:33,680
+pähe. et et ta suudab sulle mõjuda ja ja
+
+212
+00:08:33,680 --> 00:08:35,240
+eks see ongi mingil määral ka kindlasti
+
+213
+00:08:35,240 --> 00:08:38,320
+see, mida ta noh katsetas, et et kuidas
+
+214
+00:08:38,320 --> 00:08:40,839
+kuidas kirjutada nii, et sa ühest
+
+215
+00:08:40,839 --> 00:08:43,120
+küljest loed nagu seda lugu, sest et see
+
+216
+00:08:43,120 --> 00:08:45,040
+lugu on iseenesest nagu põnev, aga
+
+217
+00:08:45,040 --> 00:08:46,680
+teisest küljest sa loed kogu aeg nagu
+
+218
+00:08:46,680 --> 00:08:50,240
+midagi muud hoopis. Ja ja see miski muu,
+
+219
+00:08:50,240 --> 00:08:52,839
+mis sinna romaani on peidetud, ee sellel
+
+220
+00:08:52,839 --> 00:08:54,040
+on omakorda nii palju erinevaid
+
+221
+00:08:54,040 --> 00:08:56,080
+tasandeid, et väga eritüüpi lugejad
+
+222
+00:08:56,080 --> 00:08:57,640
+leiavad sealt selle, mis just neile
+
+223
+00:08:57,640 --> 00:09:00,480
+mõjub. Sest et noh, kui nii paljudele
+
+224
+00:09:00,480 --> 00:09:02,760
+inimestele ta kuidagi korda läheb nii
+
+225
+00:09:02,760 --> 00:09:06,480
+paljudes eri ajastustes ajastutel, siis
+
+226
+00:09:06,480 --> 00:09:09,200
+seal peab olema rohkem kui mõned asjad,
+
+227
+00:09:09,200 --> 00:09:11,800
+millega kuidagi samastuda või mis huvi
+
+228
+00:09:11,800 --> 00:09:13,240
+pakuvad.
+
+229
+00:09:13,240 --> 00:09:15,800
+Seal on tunda jah sellist ee hästi
+
+230
+00:09:15,800 --> 00:09:18,720
+erinevaid kihte just, et esiteks on väga
+
+231
+00:09:18,720 --> 00:09:20,959
+realistlikult tegelaskujud onju ja
+
+232
+00:09:20,959 --> 00:09:23,000
+sellised
+
+233
+00:09:23,000 --> 00:09:25,360
+mingis mõttes nagu kuulikindlad
+
+234
+00:09:25,360 --> 00:09:28,040
+tegelaskujud ee minu hinnangul, et kes
+
+235
+00:09:28,040 --> 00:09:31,120
+on kellel ei saa või noh ütleme, et kui
+
+236
+00:09:31,120 --> 00:09:32,800
+ta ühel leheküljel räägib ühte juttu,
+
+237
+00:09:32,800 --> 00:09:34,959
+siis ei saa eeldada, et ta kümne
+
+238
+00:09:34,959 --> 00:09:36,760
+lehekülje pärast on keegi mingi täiesti
+
+239
+00:09:36,760 --> 00:09:39,720
+muu. Onj. Et tihtipeale mingisuguseid
+
+240
+00:09:39,720 --> 00:09:41,480
+modernsemaid raamatuid lugedes minul
+
+241
+00:09:41,480 --> 00:09:43,720
+tekib tunne, et ee kui pannakse
+
+242
+00:09:43,720 --> 00:09:45,760
+tegelased rääkima just dialoogi
+
+243
+00:09:45,760 --> 00:09:48,279
+kirjutades, siis kõik räägivad ühe
+
+244
+00:09:48,279 --> 00:09:50,839
+häälega, et kõik tegelaskujud just see
+
+245
+00:09:50,839 --> 00:09:52,800
+dialoogi kirjutamine, mis ma olen tähele
+
+246
+00:09:52,800 --> 00:09:53,839
+pannud, onju,
+
+247
+00:09:53,839 --> 00:09:56,079
+>> et seal proovitakse tegelasele
+
+248
+00:09:56,079 --> 00:09:57,920
+mingisuguseid tüüpsõnu või mingit
+
+249
+00:09:57,920 --> 00:09:59,600
+murrakut või asja juurde panna, et seda
+
+250
+00:09:59,600 --> 00:10:02,000
+eristada, onju, aga tihtipeale ma ei jää
+
+251
+00:10:02,000 --> 00:10:04,720
+nagu seda uskuma. Aga et Tammsaare need
+
+252
+00:10:04,720 --> 00:10:06,399
+tegelaskujud on noh nii selliselt
+
+253
+00:10:06,399 --> 00:10:09,120
+kuulikindlalt valmis ehitatud onju, et
+
+254
+00:10:09,120 --> 00:10:11,480
+kas tal sellele Andresele ja Pearule oli
+
+255
+00:10:11,480 --> 00:10:13,680
+siis enda elust mingi prototüüp ka
+
+256
+00:10:13,680 --> 00:10:14,760
+olemas?
+
+257
+00:10:14,760 --> 00:10:16,120
+>> Jaa, need prototüübid olid, aga ma
+
+258
+00:10:16,120 --> 00:10:18,399
+ütleksin, et noh prototüübid on mõnes
+
+259
+00:10:18,399 --> 00:10:20,120
+mõttes tõeigusega täitsa eraldi teema,
+
+260
+00:10:20,120 --> 00:10:21,920
+sellepärast, et kuna neid on nii palju
+
+261
+00:10:21,920 --> 00:10:23,800
+uuritud ja kuna nendega on nii palju
+
+262
+00:10:23,800 --> 00:10:26,560
+kaasnenud, siis noh see on see kihistus,
+
+263
+00:10:26,560 --> 00:10:28,839
+mida ei saa selle romaaniga ee sellest
+
+264
+00:10:28,839 --> 00:10:30,640
+romaanist rääkides üldse kõrvale jätta.
+
+265
+00:10:30,640 --> 00:10:33,240
+Aga ee oluline on siiski see, et kuidas
+
+266
+00:10:33,240 --> 00:10:34,760
+Tamsal need karakterid on ise üles
+
+267
+00:10:34,760 --> 00:10:36,839
+ehitanud. Ja tõepoolest tuleb öelda, et
+
+268
+00:10:36,839 --> 00:10:39,040
+kui me mõtleme Eesti kirjanduse peale,
+
+269
+00:10:39,040 --> 00:10:42,120
+siis kõige rohkem tuntud karakterid ongi
+
+270
+00:10:42,120 --> 00:10:43,680
+loonud just Tammsaare, et Andres ja
+
+271
+00:10:43,680 --> 00:10:45,399
+Pearu niikuinii, aga võtame sinna
+
+272
+00:10:45,399 --> 00:10:47,040
+kõrvale ikkagi Indrek ja Kaarin, härra
+
+273
+00:10:47,040 --> 00:10:50,360
+Maurus, põrgupõhja Jürka, et neid tuntud
+
+274
+00:10:50,360 --> 00:10:54,399
+tegelasi ee noh Rudolf ja Irma eks ole
+
+275
+00:10:54,399 --> 00:10:57,440
+on ta on osanud need inimtüübid luua ja
+
+276
+00:10:57,440 --> 00:10:59,480
+ta on nende inimtüüpidega midagi hästi
+
+277
+00:10:59,480 --> 00:11:01,959
+olemuslikku ja arhetüüpset ära tabanud.
+
+278
+00:11:01,959 --> 00:11:04,240
+Ja toona, kui ilmus just see tõelu
+
+279
+00:11:04,240 --> 00:11:06,079
+esimene osa, siis nendes Andreses ja
+
+280
+00:11:06,079 --> 00:11:07,639
+Pearus muidugi tunti ennast kõige
+
+281
+00:11:07,639 --> 00:11:09,839
+lihtsamal tasandil ka ära, sest Eesti
+
+282
+00:11:09,839 --> 00:11:11,440
+ühiskond Toona oli ikkagi ennekõike
+
+283
+00:11:11,440 --> 00:11:15,040
+talupoja ühiskond. Ja mis oli väga
+
+284
+00:11:15,040 --> 00:11:16,440
+oluline oli see, et et need Andres ja
+
+285
+00:11:16,440 --> 00:11:18,240
+Pearu ei käinud lihtsalt kohut ja ei
+
+286
+00:11:18,240 --> 00:11:19,920
+kraagelnud seal nagu naabrid, millest
+
+287
+00:11:19,920 --> 00:11:21,720
+tunti ennast ka võib-olla kõige noh
+
+288
+00:11:21,720 --> 00:11:26,120
+rohkem ära. Aga neile oli omistatud ka
+
+289
+00:11:26,120 --> 00:11:28,200
+selline, ütleme, eksistentsiaalne
+
+290
+00:11:28,200 --> 00:11:31,360
+tasand, et kui meil siiamaani oli
+
+291
+00:11:31,360 --> 00:11:33,519
+talupoeg, tõesti ta oli Mats, eks ole,
+
+292
+00:11:33,519 --> 00:11:35,720
+ta oli selline
+
+293
+00:11:35,720 --> 00:11:37,399
+noh, tal ei olnudki õigeid nagu tundeid,
+
+294
+00:11:37,399 --> 00:11:39,279
+soove, unistusi ja mõtteid, siis nüüd
+
+295
+00:11:39,279 --> 00:11:40,839
+äkitselt see talupoeg oli tegelikult
+
+296
+00:11:40,839 --> 00:11:44,480
+tõstetud e selliste kultuurrahvaste
+
+297
+00:11:44,480 --> 00:11:47,040
+parimate esindajate hulka, et ta ei
+
+298
+00:11:47,040 --> 00:11:49,000
+olnud enam mingi madalam inimtüüp või
+
+299
+00:11:49,000 --> 00:11:52,000
+mingisugunegi kultuuritu mats, et ee et
+
+300
+00:11:52,000 --> 00:11:55,399
+ta oli talupoeg, kes kandis oma kultuuri
+
+301
+00:11:55,399 --> 00:11:59,160
+ja kellel olid täpselt ee sama suured ee
+
+302
+00:11:59,160 --> 00:12:01,760
+ja ja olemuslikud mõtted nagu ütleme
+
+303
+00:12:01,760 --> 00:12:03,399
+seal Kööte Faustil, kes võib-olla oli
+
+304
+00:12:03,399 --> 00:12:05,720
+justkui nagu mingisugunegi kõrgkultuuri
+
+305
+00:12:05,720 --> 00:12:09,399
+esindaja. Nii et ee et see nagu oli ka
+
+306
+00:12:09,399 --> 00:12:11,040
+kindlasti üks nagu hästi oluline aspekt,
+
+307
+00:12:11,040 --> 00:12:12,639
+mida see tõdeigus tegi, et ta avardas
+
+308
+00:12:12,639 --> 00:12:15,720
+nagu seda Eesti ee talupoja maailma
+
+309
+00:12:15,720 --> 00:12:19,800
+sellise ee noh meie oma kultuuri ee
+
+310
+00:12:19,800 --> 00:12:22,160
+väärtusena tõstis nagu esile. Aga jaa,
+
+311
+00:12:22,160 --> 00:12:23,680
+et ma arvan, et lugejatel ennekõike
+
+312
+00:12:23,680 --> 00:12:25,720
+ikkagi läks korda kõigepealt see, et et
+
+313
+00:12:25,720 --> 00:12:27,399
+nad nägid ära, et et jaa, et mina olen
+
+314
+00:12:27,399 --> 00:12:29,480
+ka kas see Andres või või et mina olen
+
+315
+00:12:29,480 --> 00:12:31,040
+pigem nagu see Pearu, et Pearu oli ju
+
+316
+00:12:31,040 --> 00:12:32,560
+hoopis hästi normaalne mees, et et
+
+317
+00:12:32,560 --> 00:12:34,480
+lihtsalt Andres nagu kogu aeg ei lasknud
+
+318
+00:12:34,480 --> 00:12:36,399
+tal normaalselt oma asju ajada, eks ole.
+
+319
+00:12:36,399 --> 00:12:37,760
+Ja et ühesõnaga, et seal tekkis
+
+320
+00:12:37,760 --> 00:12:40,199
+kindlasti kohe seda sama, mida me
+
+321
+00:12:40,199 --> 00:12:41,680
+praeguses ühiskonnas näeme, et et
+
+322
+00:12:41,680 --> 00:12:44,360
+inimesed leidsid ee kellel on õigus,
+
+323
+00:12:44,360 --> 00:12:46,320
+kellel ei ole õigus. Ja kui me vaatame
+
+324
+00:12:46,320 --> 00:12:47,720
+oma praegust ühiskonda, siis ausalt
+
+325
+00:12:47,720 --> 00:12:49,680
+öeldes iga päev uudistest loed, kes on
+
+326
+00:12:49,680 --> 00:12:51,639
+kelle kohtusse kaevanud. Ja et see
+
+327
+00:12:51,639 --> 00:12:54,399
+niisugune omavaheline
+
+328
+00:12:54,399 --> 00:12:56,959
+mingisugunegi naabrite vaheline tüli või
+
+329
+00:12:56,959 --> 00:13:00,240
+selline omavaheline lõhe või vaen, et
+
+330
+00:13:00,240 --> 00:13:02,000
+oli olemas. Toona on olemas praegu ja
+
+331
+00:13:02,000 --> 00:13:03,560
+võib-olla selles on midagi lootusetult
+
+332
+00:13:03,560 --> 00:13:05,440
+eestlaslikku.
+
+333
+00:13:05,440 --> 00:13:07,040
+>> Jah. See kihistus ongi huvitav, et seal
+
+334
+00:13:07,040 --> 00:13:09,639
+on jah kaks hästi tõetruud tegelaskuju,
+
+335
+00:13:09,639 --> 00:13:11,959
+aga mida siis nende võitlus suuremalt
+
+336
+00:13:11,959 --> 00:13:15,079
+sümboliseerib ja ja selline vastas
+
+337
+00:13:15,079 --> 00:13:17,000
+vastasseis onju, [norsked] et
+
+338
+00:13:17,000 --> 00:13:19,120
+kirjandusklassikut. Mulle tundub, et
+
+339
+00:13:19,120 --> 00:13:22,240
+klassikaks saabki asi siis, kui kirjanik
+
+340
+00:13:22,240 --> 00:13:25,800
+on jube hea inimhingundja nagu noh
+
+341
+00:13:25,800 --> 00:13:28,160
+Dostojevski asjad onju, et sa
+
+342
+00:13:28,160 --> 00:13:31,639
+põhimõtteliselt me ju enamasti enam ee
+
+343
+00:13:31,639 --> 00:13:34,800
+siin kraavi pärast ei võitle noh otseses
+
+344
+00:13:34,800 --> 00:13:38,199
+mõttes onju, et ee aga siiamaani on see
+
+345
+00:13:38,199 --> 00:13:40,160
+teos justkui
+
+346
+00:13:40,160 --> 00:13:42,600
+päevakajaline, et siis ee et kas sa oled
+
+347
+00:13:42,600 --> 00:13:45,079
+nõus sellega, et et siuke klassikaks
+
+348
+00:13:45,079 --> 00:13:47,199
+saab hoolimata ajastust, hoolimata
+
+349
+00:13:47,199 --> 00:13:49,160
+tehnoloogiast, mis oli hoopis teist
+
+350
+00:13:49,160 --> 00:13:52,079
+teistsugune siis onju, et ee inimene
+
+351
+00:13:52,079 --> 00:13:54,360
+ikkagi nii kiirelt ei muutu.
+
+352
+00:13:54,360 --> 00:13:56,639
+>> Jaa, see on loomulikult ee romaani võti
+
+353
+00:13:56,639 --> 00:13:58,560
+ja Tamsaare ise ütles ka, et et seda
+
+354
+00:13:58,560 --> 00:14:00,120
+raamatut tuleks ennekõike lugeda kui
+
+355
+00:14:00,120 --> 00:14:02,639
+psühholoogilist romaani, et oluline ei
+
+356
+00:14:02,639 --> 00:14:04,360
+ole mitte see keskkond, milles need
+
+357
+00:14:04,360 --> 00:14:06,199
+tegelased tegutsevad, vaid olulised on
+
+358
+00:14:06,199 --> 00:14:09,800
+need tegelased ise. Ja kõik see, millega
+
+359
+00:14:09,800 --> 00:14:12,000
+need tegelased kokku puutuvad, ei ole
+
+360
+00:14:12,000 --> 00:14:14,120
+muutunud. et kõik see, millega meie
+
+361
+00:14:14,120 --> 00:14:17,360
+tänapäeval nii-öelda rinda pistame, on
+
+362
+00:14:17,360 --> 00:14:20,759
+ju täpselt se sama, et ee et üks
+
+363
+00:14:20,759 --> 00:14:22,519
+niisugune ka võib-olla väga lihtne
+
+364
+00:14:22,519 --> 00:14:24,360
+tõlgendusvõimalus tõel õigusel on see,
+
+365
+00:14:24,360 --> 00:14:27,079
+et miks Andres ja Pearu omavahel ee
+
+366
+00:14:27,079 --> 00:14:29,480
+lepitamatult kuidagi tülli läksid. ee
+
+367
+00:14:29,480 --> 00:14:32,199
+põhjus oli väga lihtne, oli krõõt, et ee
+
+368
+00:14:32,199 --> 00:14:37,360
+et see noh kõik need ee samad inimeste
+
+369
+00:14:37,360 --> 00:14:40,320
+igapäeva elu määravad ee tunded nagu
+
+370
+00:14:40,320 --> 00:14:44,079
+armastus, vihkamine, unistused ee ee
+
+371
+00:14:44,079 --> 00:14:48,000
+ahnus, kadedus, kõik see, et et see on
+
+372
+00:14:48,000 --> 00:14:50,079
+ju täpselt samamoodi olemas ja ja selle
+
+373
+00:14:50,079 --> 00:14:52,759
+on tõesti Tammsaare osanud hiilgavalt
+
+374
+00:14:52,759 --> 00:14:55,440
+kirja panna just nii, et tal ei ole
+
+375
+00:14:55,440 --> 00:14:58,399
+otseselt tegelasi, kes oleks nüüd ee
+
+376
+00:14:58,399 --> 00:14:59,560
+lihtsalt halv
+
+377
+00:14:59,560 --> 00:15:01,800
+või lihtsalt head, vaid tal ongi
+
+378
+00:15:01,800 --> 00:15:03,800
+tegelased, kes püüavad aru saada,
+
+379
+00:15:03,800 --> 00:15:07,440
+mismoodi peaks üldse elama, et sa selle
+
+380
+00:15:07,440 --> 00:15:09,480
+eluga kuidagi hakkama saaksid. ja nad
+
+381
+00:15:09,480 --> 00:15:13,600
+kõik eksivad ja kõigil neil aegalt on ka
+
+382
+00:15:13,600 --> 00:15:16,399
+läheb hästi. Aga üldiselt see Indrek
+
+383
+00:15:16,399 --> 00:15:17,920
+Baasi tegelaskuju, kes tegelikult ju
+
+384
+00:15:17,920 --> 00:15:20,000
+saab seal järgmistes tõeiguse osades
+
+385
+00:15:20,000 --> 00:15:21,519
+määravaks,
+
+386
+00:15:21,519 --> 00:15:23,440
+noh, tema võib-olla esindab kõige
+
+387
+00:15:23,440 --> 00:15:26,920
+paremini seda tunnetust, et ee et
+
+388
+00:15:26,920 --> 00:15:29,079
+inimene on natukene jah siin maailmas
+
+389
+00:15:29,079 --> 00:15:32,440
+niimoodi üksi ja püüab välja mõelda,
+
+390
+00:15:32,440 --> 00:15:35,880
+kuidas peaks õigesti elama ja tal on
+
+391
+00:15:35,880 --> 00:15:37,160
+kogu aeg suuri raskusi sellest
+
+392
+00:15:37,160 --> 00:15:38,920
+arusaamisega.
+
+393
+00:15:38,920 --> 00:15:41,839
+Ilukirjanduse puhul on huvitav see fakt,
+
+394
+00:15:41,839 --> 00:15:44,880
+et et ilukirjandus
+
+395
+00:15:44,880 --> 00:15:47,199
+siuke väga pealiskaudselt vaadates, et
+
+396
+00:15:47,199 --> 00:15:48,920
+mis see siis on, need on muinasjutud,
+
+397
+00:15:48,920 --> 00:15:51,279
+välja mõeldud lood onju, mis ei vasta
+
+398
+00:15:51,279 --> 00:15:54,079
+tegelikkusele. Aga kuskilt ma kunagi
+
+399
+00:15:54,079 --> 00:15:56,920
+kuulsin, et ee et kui ilukirjandus,
+
+400
+00:15:56,920 --> 00:15:59,240
+ütleme see Andres on mingisuguste
+
+401
+00:15:59,240 --> 00:16:02,759
+inimtüüpide selline kogum, et siis saab
+
+402
+00:16:02,759 --> 00:16:05,440
+ilukirjanduslik teos justkui reaalsemaks
+
+403
+00:16:05,440 --> 00:16:08,000
+kui reaalsus ise. Et ee see on nagu
+
+404
+00:16:08,000 --> 00:16:09,519
+selline
+
+405
+00:16:09,519 --> 00:16:11,600
+no umbes öelda, et ütleme Eesti mehe
+
+406
+00:16:11,600 --> 00:16:15,920
+keskmine pikkus on näiteks 175 cm,
+
+407
+00:16:15,920 --> 00:16:17,800
+aga kui palju on selliseid mehi, kes on
+
+408
+00:16:17,800 --> 00:16:20,560
+täpselt 175 cm, et enamus nagu kaldub
+
+409
+00:16:20,560 --> 00:16:22,600
+onju kuhugi, aga see on selline keskmine
+
+410
+00:16:22,600 --> 00:16:25,399
+ja ja siis noh, aga see on ju väga väga
+
+411
+00:16:25,399 --> 00:16:27,440
+reaalne arv, et et keskmine on võimalik
+
+412
+00:16:27,440 --> 00:16:29,240
+välja arvutada. Et ilukirjanduse puhul
+
+413
+00:16:29,240 --> 00:16:32,399
+mulle tundub samamoodi, et et selline
+
+414
+00:16:32,399 --> 00:16:34,880
+jah arhetüüp, et sa saad sellele nagu
+
+415
+00:16:34,880 --> 00:16:38,399
+pihta ja siis see teos mingil
+
+416
+00:16:38,399 --> 00:16:40,319
+metatasandil muutub reaalsemaks kui
+
+417
+00:16:40,319 --> 00:16:42,720
+reaalsus ise. Ja kindlasti inimesed
+
+418
+00:16:42,720 --> 00:16:44,920
+peavad ennast ära tundma ja ma arvan, et
+
+419
+00:16:44,920 --> 00:16:46,800
+eks praegu ikkagi tunnevad ka päris
+
+420
+00:16:46,800 --> 00:16:48,959
+paljud Eesti mehed ennast selles
+
+421
+00:16:48,959 --> 00:16:51,480
+Andreses ära just selles mõttes, et nad
+
+422
+00:16:51,480 --> 00:16:54,360
+ee jätkuvalt ju rügavad tööd teha
+
+423
+00:16:54,360 --> 00:16:56,720
+selleks, et nende perel oleks parem ja
+
+424
+00:16:56,720 --> 00:16:58,279
+jätkuvalt kindlasti unustavad selle
+
+425
+00:16:58,279 --> 00:17:00,800
+käigus natuke selle perekonna unarusse
+
+426
+00:17:00,800 --> 00:17:04,480
+ja ja jätkuvalt ee mõtlevad pärast, et
+
+427
+00:17:04,480 --> 00:17:06,919
+ee kuidas ma siis nagu seda kõike ei
+
+428
+00:17:06,919 --> 00:17:09,919
+märganud. Kuigi justkui see kõik on
+
+429
+00:17:09,919 --> 00:17:11,439
+olnud seal olemas ja justkui võiks ju
+
+430
+00:17:11,439 --> 00:17:13,799
+seda Vargame Andrestki lugeda ja selle
+
+431
+00:17:13,799 --> 00:17:15,799
+nagu sellest aru saada, et mulle
+
+432
+00:17:15,799 --> 00:17:17,439
+meeldis, kui kui Tanel Toom tegi seda
+
+433
+00:17:17,439 --> 00:17:19,480
+tõeiguse filmi, et siis ta ütles, et ta
+
+434
+00:17:19,480 --> 00:17:21,360
+tegi sellest tegelaskujust filmi ja ta
+
+435
+00:17:21,360 --> 00:17:22,360
+sai ju väga hästi aru, mida see
+
+436
+00:17:22,360 --> 00:17:25,400
+tegelaskuju ee natukene ka nagu valesti
+
+437
+00:17:25,400 --> 00:17:27,160
+teeb, aga et ta sai ka aru, et ta ise
+
+438
+00:17:27,160 --> 00:17:29,240
+käib täpselt seda sama rada, et et ega
+
+439
+00:17:29,240 --> 00:17:31,960
+ta nagu väga palju ei erine ja ja see
+
+440
+00:17:31,960 --> 00:17:34,440
+Andresesse pandud niisugune meeletu
+
+441
+00:17:34,440 --> 00:17:37,240
+eneseteostamise tahe on ju väga praegu
+
+442
+00:17:37,240 --> 00:17:40,679
+praegusele ajale iseloomulik, et sa pead
+
+443
+00:17:40,679 --> 00:17:42,320
+midagi looma, sa pead rajama, sa pead
+
+444
+00:17:42,320 --> 00:17:44,360
+midagi saavutama, et see et see
+
+445
+00:17:44,360 --> 00:17:47,240
+niisugune saavutusvajadus on ee ma
+
+446
+00:17:47,240 --> 00:17:50,320
+ütleksin võib-olla isegi euroopalik.
+
+447
+00:17:50,320 --> 00:17:52,520
+Seda toodi esile ka toona, kui tõe ja
+
+448
+00:17:52,520 --> 00:17:55,679
+õiguse esimene osa ilmus, et ee seal on
+
+449
+00:17:55,679 --> 00:17:59,320
+selliseid Osvald Schpengleri mõjutusi ja
+
+450
+00:17:59,320 --> 00:18:01,240
+Schengler nägi ju justnimelt seda
+
+451
+00:18:01,240 --> 00:18:03,679
+Euroopa kultuuri faustilisena ehk siis
+
+452
+00:18:03,679 --> 00:18:06,320
+kogu aeg lõpmatusse püüdlevana. Ja
+
+453
+00:18:06,320 --> 00:18:07,880
+Vargame Andres sellest vaatest on
+
+454
+00:18:07,880 --> 00:18:09,280
+kindlasti selline faustiline
+
+455
+00:18:09,280 --> 00:18:11,120
+tegelaskuju, kes ei rahuldu
+
+456
+00:18:11,120 --> 00:18:13,320
+olemasolevaga, kes kogu aeg tahab
+
+457
+00:18:13,320 --> 00:18:17,200
+saavutada enamat, tahab liikuda kuhugile
+
+458
+00:18:17,200 --> 00:18:20,320
+ee mingi sellise nähtamatu terendava
+
+459
+00:18:20,320 --> 00:18:24,200
+unistuse suunas ja ja võibki juhtuda nii
+
+460
+00:18:24,200 --> 00:18:26,600
+jah nagu selles Tammsaare miniatuuris
+
+461
+00:18:26,600 --> 00:18:28,280
+poisse liblikas, et seda liblikat püüdes
+
+462
+00:18:28,280 --> 00:18:31,480
+tallab natukene lilli maha
+
+463
+00:18:31,480 --> 00:18:34,760
+>> selles mõttes. et ee sellist eestlase
+
+464
+00:18:34,760 --> 00:18:38,080
+loomust tabavaks ee seda teost peetakse
+
+465
+00:18:38,080 --> 00:18:41,960
+ja Andres selline ütleme tagasihoidliku
+
+466
+00:18:41,960 --> 00:18:44,200
+eestlasena seal allpulbitsev ikkagi
+
+467
+00:18:44,200 --> 00:18:47,520
+tohutu selline ambitsioon onju mis on ka
+
+468
+00:18:47,520 --> 00:18:51,760
+tänapäeval hästi äratuntav. Kas e Tamsa
+
+469
+00:18:51,760 --> 00:18:55,039
+ise oli religioosne? Sest mul on meelde
+
+470
+00:18:55,039 --> 00:18:58,919
+jäänud ikkagi tõesti õigusest ka selline
+
+471
+00:18:58,919 --> 00:19:00,840
+selline noh see, kuidas ta
+
+472
+00:19:00,840 --> 00:19:03,760
+põhimõtteliselt kirjutas Andrese
+
+473
+00:19:03,760 --> 00:19:06,679
+Piiblist segi lugema lugemas ennast,
+
+474
+00:19:06,679 --> 00:19:09,679
+onju, et ee kas see oli kuidagi võitlus
+
+475
+00:19:09,679 --> 00:19:11,600
+selle vastu või kuidas ta suhtus ise
+
+476
+00:19:11,600 --> 00:19:14,080
+Jumalasse ja usku?
+
+477
+00:19:14,080 --> 00:19:16,520
+>> Ee see on jah üks hästi suur ja oluline
+
+478
+00:19:16,520 --> 00:19:18,520
+teema, sest et Tammsaaret üldiselt
+
+479
+00:19:18,520 --> 00:19:21,760
+peetakse ate ateistiks. Aga see ei ole
+
+480
+00:19:21,760 --> 00:19:27,000
+tõsi, sest et Tammsaare mm oli ennekõike
+
+481
+00:19:27,000 --> 00:19:29,280
+kiriku kriitiline, kiriku institutsiooni
+
+482
+00:19:29,280 --> 00:19:32,480
+kriitiline. Ta kirjutas 20atel kaks üsna
+
+483
+00:19:32,480 --> 00:19:34,760
+kriitilist artiklit just selle osas, et
+
+484
+00:19:34,760 --> 00:19:36,840
+missugune on olnud kiriku ajalugu. et
+
+485
+00:19:36,840 --> 00:19:38,440
+kiriku ajalugu, mis on pidanud
+
+486
+00:19:38,440 --> 00:19:40,799
+jutlustama armastust, halastust ja
+
+487
+00:19:40,799 --> 00:19:43,240
+lunastust, on ise korda saatnud
+
+488
+00:19:43,240 --> 00:19:46,520
+inkvisitsioone ja ja igasuguseid muid
+
+489
+00:19:46,520 --> 00:19:49,320
+koledusi ja ja sageli ka see eestlase
+
+490
+00:19:49,320 --> 00:19:52,400
+kogemus selle saksa pastoriga ei olnud
+
+491
+00:19:52,400 --> 00:19:56,120
+see, et et see oleks olnud halastav. Ja
+
+492
+00:19:56,120 --> 00:19:58,440
+ja meil on nüüd ilmunud tõeiguse esimese
+
+493
+00:19:58,440 --> 00:20:00,919
+osa kommenteeritud väljaanne, kus Jaan
+
+494
+00:20:00,919 --> 00:20:03,559
+Lahe on kommenteerinud just seda
+
+495
+00:20:03,559 --> 00:20:05,240
+niisugust noh kiriklikku või
+
+496
+00:20:05,240 --> 00:20:07,400
+religioosset tasandit. Ja väga
+
+497
+00:20:07,400 --> 00:20:09,320
+huvitavalt on seal välja tulnud see, et
+
+498
+00:20:09,320 --> 00:20:11,960
+ee Piibli viiteid, mida tões õiguses on
+
+499
+00:20:11,960 --> 00:20:15,559
+väga palju, ee need on kõige sagedamini
+
+500
+00:20:15,559 --> 00:20:18,039
+just kas Pauluse kirjadele või
+
+501
+00:20:18,039 --> 00:20:19,480
+mingisugustelegi sellistele
+
+502
+00:20:19,480 --> 00:20:21,640
+piiblikohtadele, mis justnimelt
+
+503
+00:20:21,640 --> 00:20:26,120
+jutlustavad armastust ja halastust. Ja
+
+504
+00:20:26,120 --> 00:20:27,400
+nüüd tulebki selle juurde tulla, et
+
+505
+00:20:27,400 --> 00:20:28,960
+kuidas see Tamsarate ateistikuvand on
+
+506
+00:20:28,960 --> 00:20:31,799
+tekkinud. See tekkis väga selgelt 40atel
+
+507
+00:20:31,799 --> 00:20:33,880
+aastatel Nõukogude esimese okupatsiooni
+
+508
+00:20:33,880 --> 00:20:37,880
+ajal. Ma olen isegi välja uurinud, kes
+
+509
+00:20:37,880 --> 00:20:39,600
+olid esimesed, kes sellest kirjutama
+
+510
+00:20:39,600 --> 00:20:40,960
+hakkasid.
+
+511
+00:20:40,960 --> 00:20:44,840
+Loomulikult seda võib-olla tehti hea
+
+512
+00:20:44,840 --> 00:20:48,159
+nagu tahtega, et tuua Tamsare nagu
+
+513
+00:20:48,159 --> 00:20:50,159
+sellest keelatud kirjanduse ohust välja,
+
+514
+00:20:50,159 --> 00:20:51,720
+et näidata, et ja jaa, et vaadake, et ta
+
+515
+00:20:51,720 --> 00:20:53,880
+sobib meile, et et tema ju ka oli kiriku
+
+516
+00:20:53,880 --> 00:20:55,760
+kriitiline ja ja et nimetame ta
+
+517
+00:20:55,760 --> 00:20:58,159
+ateistiks. Aga see jäi muidugi hästi
+
+518
+00:20:58,159 --> 00:21:00,400
+pikkadeks aastateks käibele ja seda on
+
+519
+00:21:00,400 --> 00:21:02,320
+siiamaani üsna üsna keeruline ümber
+
+520
+00:21:02,320 --> 00:21:04,600
+lükata. Tegelikult on Tamsaare ääretult
+
+521
+00:21:04,600 --> 00:21:07,559
+religioosne kirjanik. Tema teosed on
+
+522
+00:21:07,559 --> 00:21:10,320
+läbi ja lõhki tegelevad hästi paljude
+
+523
+00:21:10,320 --> 00:21:11,840
+noh lausa ma ütleksin teoloogiliste
+
+524
+00:21:11,840 --> 00:21:13,919
+küsimustega. Ennekõike tema viimane
+
+525
+00:21:13,919 --> 00:21:16,799
+romaan Põrgupõhja uus vanapagan. Aga ka
+
+526
+00:21:16,799 --> 00:21:18,760
+nagu juba öeldud tõesi, õiguses on hästi
+
+527
+00:21:18,760 --> 00:21:22,159
+palju viiteid Piiblile, hästi palju
+
+528
+00:21:22,159 --> 00:21:25,600
+juurdlemist selliste kristliku kultuuri
+
+529
+00:21:25,600 --> 00:21:28,960
+selliste võib-olla sõlmküsimuste üle. ee
+
+530
+00:21:28,960 --> 00:21:32,799
+tõepoolest, et mis mastus
+
+531
+00:21:32,799 --> 00:21:35,520
+või mis on ka kiusatus või või või mis
+
+532
+00:21:35,520 --> 00:21:37,120
+on olulisem, kas see, kuidas inimene
+
+533
+00:21:37,120 --> 00:21:39,400
+käitub või see missugune on tema
+
+534
+00:21:39,400 --> 00:21:42,720
+taotlus, kui ta midagi teeb. Ee see, kas
+
+535
+00:21:42,720 --> 00:21:45,480
+enesetappijad peaks matma kirikuia taha
+
+536
+00:21:45,480 --> 00:21:46,960
+või mitte.
+
+537
+00:21:46,960 --> 00:21:48,760
+Ja kui me vaatame muide kirikuõpetajaid,
+
+538
+00:21:48,760 --> 00:21:50,000
+siis kirikuõpetajad on Tamsaare
+
+539
+00:21:50,000 --> 00:21:52,720
+loomingus üldiselt täiesti kas
+
+540
+00:21:52,720 --> 00:21:54,039
+neutraalsed või isegi positiivsed
+
+541
+00:21:54,039 --> 00:21:56,000
+tegelased. Et ka seal samas esimeses
+
+542
+00:21:56,000 --> 00:22:00,720
+osas, kui ee Mari on juba lapsejootel ee
+
+543
+00:22:00,720 --> 00:22:03,720
+ja nad lähevad Andresega kirikuõpetaja
+
+544
+00:22:03,720 --> 00:22:06,720
+juurde ja paluvad ennast baari panna, et
+
+545
+00:22:06,720 --> 00:22:10,720
+ee et päästa siis Mari häbist, siis ju
+
+546
+00:22:10,720 --> 00:22:13,600
+kirikuõpetaja teeb seda. ee ta küll
+
+547
+00:22:13,600 --> 00:22:15,200
+annab neile mingisugusegi noh
+
+548
+00:22:15,200 --> 00:22:17,320
+loomulikult on seal omad sellised
+
+549
+00:22:17,320 --> 00:22:19,360
+rituaalid, mis tuleb ennem läbi käia,
+
+550
+00:22:19,360 --> 00:22:22,720
+aga ta ei ee naeluta neid häbiposti või
+
+551
+00:22:22,720 --> 00:22:24,520
+ei kihuta neid minema, vaid vaid ta
+
+552
+00:22:24,520 --> 00:22:28,000
+tegelikult ee natukene manitseb neid
+
+553
+00:22:28,000 --> 00:22:29,919
+manitseb ka Andrest, et ära ole siis nii
+
+554
+00:22:29,919 --> 00:22:31,520
+kõva südamega ja ära võitle oma
+
+555
+00:22:31,520 --> 00:22:33,240
+naabriga, et et ikka jälle jutlustab
+
+556
+00:22:33,240 --> 00:22:36,039
+seda niisugust nagu halastust. Ja mis
+
+557
+00:22:36,039 --> 00:22:38,000
+puudutab nüüd seda Tammsaare või
+
+558
+00:22:38,000 --> 00:22:39,279
+vabandust Vargema Andrese
+
+559
+00:22:39,279 --> 00:22:40,960
+piiblilugemist,
+
+560
+00:22:40,960 --> 00:22:43,279
+siis siin tuleb jällegi rääkida sellest,
+
+561
+00:22:43,279 --> 00:22:46,720
+et tõde õigus on viieosaline romaan, et
+
+562
+00:22:46,720 --> 00:22:49,919
+seal ei ole esimest osa, vaid seal on
+
+563
+00:22:49,919 --> 00:22:52,440
+viis osa. Ja Vargame Andres nendes viies
+
+564
+00:22:52,440 --> 00:22:54,840
+osas jõuab läbi käia päris pika
+
+565
+00:22:54,840 --> 00:22:56,799
+teekonna, et kuigi järgmistes osades
+
+566
+00:22:56,799 --> 00:22:59,760
+võib-olla ennekõike on peategelane m
+
+567
+00:22:59,760 --> 00:23:03,480
+Indrek Paas, tema poeg, aga kolmandas
+
+568
+00:23:03,480 --> 00:23:05,720
+osas ee kui nüüd esimese osa Andres
+
+569
+00:23:05,720 --> 00:23:09,200
+tõsti, see lõppeb ee see on tohutult lai
+
+570
+00:23:09,200 --> 00:23:10,720
+teema, meil ei ole nii palju aega, aga
+
+571
+00:23:10,720 --> 00:23:12,840
+ma lihtsalt mainin, et esimeses osas on
+
+572
+00:23:12,840 --> 00:23:14,520
+oluline see, et kui Vargam Andres
+
+573
+00:23:14,520 --> 00:23:16,640
+Piiblit loeb, siis ta kõige sagedamini
+
+574
+00:23:16,640 --> 00:23:19,000
+loeb Iobi raamatut. Ja kui meenutame
+
+575
+00:23:19,000 --> 00:23:22,039
+seda Iiobi lugu, siis Iiob oli ju
+
+576
+00:23:22,039 --> 00:23:24,880
+ääretult jumalakartlik mees, kes tegi
+
+577
+00:23:24,880 --> 00:23:27,880
+kõike nii-öelda Jumala tahte kohaselt ja
+
+578
+00:23:27,880 --> 00:23:29,640
+ja
+
+579
+00:23:29,640 --> 00:23:31,520
+Jumal oli temaga väga rahul. Ja siis
+
+580
+00:23:31,520 --> 00:23:34,120
+tuli saatan ja ütles Jumalale, et aga et
+
+581
+00:23:34,120 --> 00:23:36,400
+loomulikult ta on see Iob on sinu suhtes
+
+582
+00:23:36,400 --> 00:23:37,960
+nagu väga kuulekas ja tubli, sest et ta
+
+583
+00:23:37,960 --> 00:23:39,600
+ei kannata kunagi, et et sest et sa pole
+
+584
+00:23:39,600 --> 00:23:40,880
+lasknud tal kannatada, sest et ta on nii
+
+585
+00:23:40,880 --> 00:23:42,559
+kuulekas, aga et vaata, kas ta jääb
+
+586
+00:23:42,559 --> 00:23:44,039
+sulle truuks ka siis, kui ta peab
+
+587
+00:23:44,039 --> 00:23:46,080
+kannatama ja siis Jumal saadab Iobile
+
+588
+00:23:46,080 --> 00:23:47,919
+järjest katsumused, et et ee ta
+
+589
+00:23:47,919 --> 00:23:49,559
+kariloomad seal surevad ära ja lapsed
+
+590
+00:23:49,559 --> 00:23:51,200
+jäävad haigeks ja ta ise jääb haigeks ja
+
+591
+00:23:51,200 --> 00:23:54,880
+ühesõnaga ta vaesub ee ta perekonda
+
+592
+00:23:54,880 --> 00:23:56,840
+tabavad tragöödiat, teda ennast tabavad
+
+593
+00:23:56,840 --> 00:23:59,799
+tragöödiat ja
+
+594
+00:23:59,799 --> 00:24:02,039
+ja Iiob justkui jääb jääb vankumatuks ja
+
+595
+00:24:02,039 --> 00:24:05,200
+ja lõpuks siis noh ta saab kõik justkui
+
+596
+00:24:05,200 --> 00:24:07,000
+tagasi selle õnne, et et sellepärast, et
+
+597
+00:24:07,000 --> 00:24:10,159
+tema usk ei vankunud ja tõenäoliselt
+
+598
+00:24:10,159 --> 00:24:11,600
+vargem Andres natukene samastab ennast
+
+599
+00:24:11,600 --> 00:24:13,080
+selle Iiobiga, et et talle tundub, et ka
+
+600
+00:24:13,080 --> 00:24:14,720
+tema teeb kõike õigesti,
+
+601
+00:24:14,720 --> 00:24:17,520
+>> aga teda tabavad ka pidevalt ülekohtused
+
+602
+00:24:17,520 --> 00:24:20,000
+hädad. Algu siis Pearu või olgu selleks
+
+603
+00:24:20,000 --> 00:24:22,240
+siis kasvõi see Vargamäe Kivine Põld või
+
+604
+00:24:22,240 --> 00:24:24,840
+halb ilm või Krõõda.
+
+605
+00:24:24,840 --> 00:24:27,279
+Ja nüüd tõeiguse kolmandas osas, kui
+
+606
+00:24:27,279 --> 00:24:30,320
+Varkamäe Andres saab
+
+607
+00:24:30,320 --> 00:24:33,159
+mõisa taga peksa selle eest, et tema üks
+
+608
+00:24:33,159 --> 00:24:35,960
+poegadest on noh mängu käigus loonud
+
+609
+00:24:35,960 --> 00:24:38,240
+sellise asja nagu Vargamäe Vabariik
+
+610
+00:24:38,240 --> 00:24:40,919
+1905. aasta revolutsiooni niisuguse
+
+611
+00:24:40,919 --> 00:24:43,640
+kontekstis. ee ja teda peetakse siis
+
+612
+00:24:43,640 --> 00:24:46,559
+nagu riigireeturiks. See poeg saab
+
+613
+00:24:46,559 --> 00:24:48,240
+surma, ta lastakse maha, kui ta püüab
+
+614
+00:24:48,240 --> 00:24:51,760
+põgeneda arreteerimisel. Ja ja Andresele
+
+615
+00:24:51,760 --> 00:24:54,000
+antakse, ma ei mäleta mitu kepihooppi.
+
+616
+00:24:54,000 --> 00:24:55,880
+Ja need kepihoobid ei ole küll talle
+
+617
+00:24:55,880 --> 00:24:58,120
+väga valusad, aga need alandavad teda,
+
+618
+00:24:58,120 --> 00:24:59,840
+et terve tee, kui teda sinna on
+
+619
+00:24:59,840 --> 00:25:02,000
+mõisatalli taha saadetakse peksmisele,
+
+620
+00:25:02,000 --> 00:25:04,159
+ta palub Jumalat, et ära lase sellel
+
+621
+00:25:04,159 --> 00:25:07,279
+alandusel mulle osaks saada, aga see
+
+622
+00:25:07,279 --> 00:25:09,159
+saab. Ja siis Vargamäe Andres vihastab
+
+623
+00:25:09,159 --> 00:25:12,320
+nii pööraselt, et ta kihutab
+
+624
+00:25:12,320 --> 00:25:14,720
+tohutult mitu lehekülge siuke monoloog,
+
+625
+00:25:14,720 --> 00:25:16,440
+siuke väga iioblik monoloog on seal
+
+626
+00:25:16,440 --> 00:25:18,279
+kolmandas osas ja ta kihutab Jumala
+
+627
+00:25:18,279 --> 00:25:19,880
+vargamelt minema. Et see on siuke
+
+628
+00:25:19,880 --> 00:25:21,279
+tõeline Jumala mäss, mis toimub
+
+629
+00:25:21,279 --> 00:25:24,760
+kolmandas osas. Ja nüüd viiendas osas,
+
+630
+00:25:24,760 --> 00:25:26,720
+kui Indrek läheb siis ee tagasi
+
+631
+00:25:26,720 --> 00:25:29,520
+Vargamäele ja leiab oma isa elamas
+
+632
+00:25:29,520 --> 00:25:33,159
+Vargamäe saunast, on Vargamäe Andres
+
+633
+00:25:33,159 --> 00:25:34,880
+juba kolmandat moodi Vargameäe Andres.
+
+634
+00:25:34,880 --> 00:25:36,240
+et kui ta esimeses oli, siis see väga
+
+635
+00:25:36,240 --> 00:25:39,600
+usklik ee väga püüdlik, kolmandas osas
+
+636
+00:25:39,600 --> 00:25:41,760
+tõstis Jumala vastu mässu, siis seal
+
+637
+00:25:41,760 --> 00:25:44,440
+viiendas osas on ta jõudnud järeldusele,
+
+638
+00:25:44,440 --> 00:25:47,159
+et ee ta on kogu aeg kõigest valesti aru
+
+639
+00:25:47,159 --> 00:25:50,520
+saanud, et tema on ajanud algusest
+
+640
+00:25:50,520 --> 00:25:54,120
+saadik taga inimese õigust, aga ta ei
+
+641
+00:25:54,120 --> 00:25:56,399
+ole kunagi aktsepteerinud jumalikku
+
+642
+00:25:56,399 --> 00:25:57,919
+õigust või mingisugustki jumalikku
+
+643
+00:25:57,919 --> 00:26:01,520
+maailmapilti, et ee tema on lugenud ee
+
+644
+00:26:01,520 --> 00:26:05,159
+ka Piiblit kui inimese sõna ja võtnud
+
+645
+00:26:05,159 --> 00:26:08,600
+kõike sellena, mis justkui tõestaks tema
+
+646
+00:26:08,600 --> 00:26:10,679
+inimese õigust. Ja siis on tal seal väga
+
+647
+00:26:10,679 --> 00:26:13,880
+ilus kraavilabida filosoofia, kus ta
+
+648
+00:26:13,880 --> 00:26:16,640
+ütleb, et et ta on aru saanud, et
+
+649
+00:26:16,640 --> 00:26:19,520
+inimene on Jumala jaoks samasugune
+
+650
+00:26:19,520 --> 00:26:22,440
+tööriist nagu labidas on inimese jaoks.
+
+651
+00:26:22,440 --> 00:26:25,440
+Ja et ega labidas ee või inimene ei küsi
+
+652
+00:26:25,440 --> 00:26:28,320
+labida käest, kas ee
+
+653
+00:26:28,320 --> 00:26:29,760
+labidale meeldib, et temaga kraavi
+
+654
+00:26:29,760 --> 00:26:31,360
+kaevatakse või labidale meeldib, et
+
+655
+00:26:31,360 --> 00:26:33,600
+temaga nagu kive veeretatakse või
+
+656
+00:26:33,600 --> 00:26:36,360
+ükskõik, vaid labidas peab leppima
+
+657
+00:26:36,360 --> 00:26:38,640
+sellega, mida inimene temaga teeb. Ja
+
+658
+00:26:38,640 --> 00:26:40,600
+nii peab ka inimene tegelikult leppima
+
+659
+00:26:40,600 --> 00:26:42,520
+sellega, mida Jumal temaga teeb. Ja ta
+
+660
+00:26:42,520 --> 00:26:45,039
+ei tea seda alati. Ja sellepärast on tal
+
+661
+00:26:45,039 --> 00:26:49,240
+ka mõttetu ee püüda sellest täpselt aru
+
+662
+00:26:49,240 --> 00:26:51,279
+saada ja selle vastu võidelda. Ühesõnaga
+
+663
+00:26:51,279 --> 00:26:54,799
+need Vargamäe, Andrese Jumala otsingud
+
+664
+00:26:54,799 --> 00:26:57,240
+on tegelikult ee palju mitmekülgsemad,
+
+665
+00:26:57,240 --> 00:26:58,640
+kui see, mis on sealt esimesest osast
+
+666
+00:26:58,640 --> 00:27:00,720
+kõlama jäänud, et et see Piibel on talle
+
+667
+00:27:00,720 --> 00:27:02,840
+nagu piiritus, et ta on liiga kange ja
+
+668
+00:27:02,840 --> 00:27:05,559
+ta on ta kuidagi viisi ära rikkunud.
+
+669
+00:27:05,559 --> 00:27:07,760
+>> Mhm. Nüüd kui sa räägid, siis mul tuleb
+
+670
+00:27:07,760 --> 00:27:10,399
+see lugu meelde. Jah, see piitsalugu ka
+
+671
+00:27:10,399 --> 00:27:13,399
+eriti. Ma ei tea, kas see nagu kõditab
+
+672
+00:27:13,399 --> 00:27:16,919
+ka ütleme lugejas või eestlases sellist
+
+673
+00:27:16,919 --> 00:27:19,720
+kohta, mis on siin
+
+674
+00:27:19,720 --> 00:27:21,559
+noh aastatuhandeid meid saatnud, et me
+
+675
+00:27:21,559 --> 00:27:24,000
+oleme ikkagi metsausku rahvas ja
+
+676
+00:27:24,000 --> 00:27:26,559
+ristiusk või selline
+
+677
+00:27:26,559 --> 00:27:28,600
+piibel ja üleüldse selline on ikkagi
+
+678
+00:27:28,600 --> 00:27:31,440
+midagi, mis on meile siin mõõgaga peale
+
+679
+00:27:31,440 --> 00:27:33,640
+surutud ja toodud. Onj. et ee see on
+
+680
+00:27:33,640 --> 00:27:36,000
+selline suur üldine teema, mis on noh
+
+681
+00:27:36,000 --> 00:27:37,440
+ikkagi käib kuidagi meiega minu arust
+
+682
+00:27:37,440 --> 00:27:38,360
+kogu aeg kaasas.
+
+683
+00:27:38,360 --> 00:27:39,919
+>> Käib, käib. See on hästi huvitav teema
+
+684
+00:27:39,919 --> 00:27:42,279
+sellepärast, et ee mulle tundub, et ka
+
+685
+00:27:42,279 --> 00:27:44,120
+praegu on meie hulgas terve hulk
+
+686
+00:27:44,120 --> 00:27:46,120
+inimesi, kes käituvad nii nagu see
+
+687
+00:27:46,120 --> 00:27:48,360
+ristiustamine oleks toimunud alles eile
+
+688
+00:27:48,360 --> 00:27:50,320
+ja see püha viha selle vastu on ikkagi
+
+689
+00:27:50,320 --> 00:27:53,519
+väga ehe ja ja eks see ikkagi näitab
+
+690
+00:27:53,519 --> 00:27:56,159
+seda, kui sügav trauma see mõnes mõttes
+
+691
+00:27:56,159 --> 00:27:58,559
+ikkagi oli, et et ee et selle üle on ju
+
+692
+00:27:58,559 --> 00:28:00,559
+ka palju arutletud, et et kui ristiusk
+
+693
+00:28:00,559 --> 00:28:04,320
+oleks tulnud ee niimoodi vaikselt ee
+
+694
+00:28:04,320 --> 00:28:05,799
+loomulikult nagu ta tegelikult oli
+
+695
+00:28:05,799 --> 00:28:07,760
+hakanud tulema, et siis võib-olla oleks
+
+696
+00:28:07,760 --> 00:28:09,480
+meist saanud kristlikult ilma igasuguse
+
+697
+00:28:09,480 --> 00:28:12,039
+kristlased, ilma igasuguse traumata, aga
+
+698
+00:28:12,039 --> 00:28:14,080
+et ta toodi jah mõnes mõttes
+
+699
+00:28:14,080 --> 00:28:15,760
+territoriaalse vallutuse eesmärgil
+
+700
+00:28:15,760 --> 00:28:17,960
+niimoodi vägisi, et siis on see
+
+701
+00:28:17,960 --> 00:28:20,559
+vastasseis ikkagi tugev.
+
+702
+00:28:20,559 --> 00:28:22,039
+>> No 1000 aastat hiljem on ikka tugev
+
+703
+00:28:22,039 --> 00:28:23,720
+>> tuhat täpselt 1000 aastat hiljem ikka
+
+704
+00:28:23,720 --> 00:28:26,840
+veel on oleme vihased siin. Et e ma
+
+705
+00:28:26,840 --> 00:28:28,200
+ütleks, et Tamsaarel tegelikult seda
+
+706
+00:28:28,200 --> 00:28:30,360
+vastasseisu ei ole. ee ta ikkagi tajub
+
+707
+00:28:30,360 --> 00:28:32,000
+väga selgelt, et me oleme selle Euroopa
+
+708
+00:28:32,000 --> 00:28:36,360
+kultuuri ruumi osad ja et need samad ee
+
+709
+00:28:36,360 --> 00:28:38,279
+Piiblis olevad küsimused on ju mõnes
+
+710
+00:28:38,279 --> 00:28:39,960
+mõttes
+
+711
+00:28:39,960 --> 00:28:41,320
+antiigis samamoodi olemas lihtsalt
+
+712
+00:28:41,320 --> 00:28:43,480
+filosoofiliselt, et need on tegelikult
+
+713
+00:28:43,480 --> 00:28:45,360
+küsimused inimeseks olemisest ja ka
+
+714
+00:28:45,360 --> 00:28:47,760
+sellest esiteks, kuidas üksikisik
+
+715
+00:28:47,760 --> 00:28:49,799
+iseennast mõtestab selles maailmas ja
+
+716
+00:28:49,799 --> 00:28:52,679
+kuidas ta ee kõik ee küsimused iseenda
+
+717
+00:28:52,679 --> 00:28:55,120
+jaoks lahendab ja ja teiseks ka see, et
+
+718
+00:28:55,120 --> 00:28:58,000
+kuidas see ühiskond üldse saab toimida,
+
+719
+00:28:58,000 --> 00:28:59,360
+kui ei ole mingis mingisuguseidki
+
+720
+00:28:59,360 --> 00:29:02,039
+ühendavaid ee kas eetilisi ja moraalseid
+
+721
+00:29:02,039 --> 00:29:03,919
+norme või mingisuguseidki muid väärtusi.
+
+722
+00:29:03,919 --> 00:29:05,080
+Sellepärast, et noh väärtustest
+
+723
+00:29:05,080 --> 00:29:06,679
+tänapäeval räägitakse hästi palju, aga
+
+724
+00:29:06,679 --> 00:29:08,120
+see on täiesti ära kulunud sõna, et
+
+725
+00:29:08,120 --> 00:29:09,360
+keegi ei tea enam, mis need väärtused
+
+726
+00:29:09,360 --> 00:29:11,159
+on. Toona oli see natuke lihtsam, et
+
+727
+00:29:11,159 --> 00:29:12,760
+toona oli see, et et väärtused
+
+728
+00:29:12,760 --> 00:29:14,919
+tähendasid, et sa vähemalt lähtud
+
+729
+00:29:14,919 --> 00:29:16,760
+kümnest käsust, et et et see oli
+
+730
+00:29:16,760 --> 00:29:18,600
+vähemalt selge, et sa püüad nende järgi
+
+731
+00:29:18,600 --> 00:29:20,919
+elada. Aga samal ajal mulle tundubki, et
+
+732
+00:29:20,919 --> 00:29:23,320
+Tamsare looming hästi palju pidevalt
+
+733
+00:29:23,320 --> 00:29:25,760
+seab küsimuse alla selle, kas inimesel
+
+734
+00:29:25,760 --> 00:29:27,440
+tegelikult on võimalik nende järgi
+
+735
+00:29:27,440 --> 00:29:29,559
+elada, et või ta on lihtsalt lootusetult
+
+736
+00:29:29,559 --> 00:29:32,000
+ekslik.
+
+737
+00:29:32,000 --> 00:29:33,880
+>> Seda ta teeb tõesti meisterlikult, et
+
+738
+00:29:33,880 --> 00:29:37,159
+justkui ikkagi läbi selle Andrese siis
+
+739
+00:29:37,159 --> 00:29:40,120
+heitluse jumalaga, ta ikkagi ju
+
+740
+00:29:40,120 --> 00:29:42,880
+väljendab noh iseenda mõtteid ja väga
+
+741
+00:29:42,880 --> 00:29:45,960
+usutavalt n paneb need kuidagi karakteri
+
+742
+00:29:45,960 --> 00:29:48,760
+arengusse ja nii edasi. Noh, mis ee mis
+
+743
+00:29:48,760 --> 00:29:50,399
+ostu mulle küsimusega, et kas kirjanik
+
+744
+00:29:50,399 --> 00:29:53,919
+kirjutab iseendast või ta mõtleb täiesti
+
+745
+00:29:53,919 --> 00:29:55,679
+väljamõeldud loo ja teeb mingi
+
+746
+00:29:55,679 --> 00:29:57,519
+muinasjutu, millel ei ole absoluutselt
+
+747
+00:29:57,519 --> 00:29:59,159
+mitte mingisugust seost tema endaga,
+
+748
+00:29:59,159 --> 00:30:01,600
+onju, et see küsimus on ilmselge, et
+
+749
+00:30:01,600 --> 00:30:04,120
+kirjanik ee kirjutab enda kogemuse
+
+750
+00:30:04,120 --> 00:30:06,360
+põhjal asju, onju.
+
+751
+00:30:06,360 --> 00:30:09,679
+kuidas Tammsaare seda raamatut kirjutas.
+
+752
+00:30:09,679 --> 00:30:11,519
+Et nii palju kui ma praegu lugesin, siis
+
+753
+00:30:11,519 --> 00:30:14,720
+oli see ikkagi üsna selline romantiline
+
+754
+00:30:14,720 --> 00:30:18,080
+pilt kirjanikust, kes kirjutab 15 tundi
+
+755
+00:30:18,080 --> 00:30:20,840
+päevas kuskil ärkli toas, väga ei söö,
+
+756
+00:30:20,840 --> 00:30:23,120
+ei joo, midagi muud ta ei tee. Et
+
+757
+00:30:23,120 --> 00:30:25,440
+milline see kirjutamisprotsess tal oli?
+
+758
+00:30:25,440 --> 00:30:27,760
+>> See oligi nii, et ee me oleme siin ka
+
+759
+00:30:27,760 --> 00:30:29,919
+praegu novembrikuus. Me teame, et ühes
+
+760
+00:30:29,919 --> 00:30:31,960
+intervjuus ta on öelnud, et ta alustas
+
+761
+00:30:31,960 --> 00:30:36,200
+tõeiguse kirjutamist 24. novembril 1925
+
+762
+00:30:36,200 --> 00:30:39,120
+ee selleks ta tõesti üüris ühe väikese
+
+763
+00:30:39,120 --> 00:30:43,000
+ärkli toa ee praeguse keskhaigla ütleme
+
+764
+00:30:43,000 --> 00:30:44,360
+siis territooriumil. Praegu on seal see
+
+765
+00:30:44,360 --> 00:30:45,720
+lastepolikliinik, selle koha peal see
+
+766
+00:30:45,720 --> 00:30:49,320
+maja pole säilinud ja järklitoa üüris ta
+
+767
+00:30:49,320 --> 00:30:50,360
+muidugi sellepärast, et see oli kõige
+
+768
+00:30:50,360 --> 00:30:52,399
+odavam ja see oli ühes suvilas, see oli
+
+769
+00:30:52,399 --> 00:30:55,720
+ka väga külm. Ja kui ta kirjutama asus,
+
+770
+00:30:55,720 --> 00:30:57,919
+siis tõesti ee peab võib-olla lihtsalt
+
+771
+00:30:57,919 --> 00:30:59,000
+siia juurde ka ütlema seda, et et
+
+772
+00:30:59,000 --> 00:31:01,360
+Tammsaare kirjanikuna oli seda tüüpi, et
+
+773
+00:31:01,360 --> 00:31:02,799
+me teame, et kirjanikke on erinevaid, et
+
+774
+00:31:02,799 --> 00:31:04,360
+kes tõuseb hommikul üles, kirjutab alati
+
+775
+00:31:04,360 --> 00:31:06,360
+kaheksa lehekülge või või kes kirjutab
+
+776
+00:31:06,360 --> 00:31:08,120
+alati öösiti või. Ühesõnaga need
+
+777
+00:31:08,120 --> 00:31:10,279
+rituaalid on erinevad. Tamamsaare jaoks
+
+778
+00:31:10,279 --> 00:31:12,519
+oli oluline, et et see asi, mida ta
+
+779
+00:31:12,519 --> 00:31:15,240
+kirjutama asub, saab tema peas valmis.
+
+780
+00:31:15,240 --> 00:31:17,000
+Ja selleks ta tegi sageli hästi pikki
+
+781
+00:31:17,000 --> 00:31:18,960
+jalutuskäike, vahel siukseid 30
+
+782
+00:31:18,960 --> 00:31:21,679
+ketriseid päevas. Ja kui see kõik oli
+
+783
+00:31:21,679 --> 00:31:24,080
+tema peas kuidagi viisi valmis saanud,
+
+784
+00:31:24,080 --> 00:31:27,080
+laias laastus, siis ta istus maha ja
+
+785
+00:31:27,080 --> 00:31:29,240
+nagu kirjutas selle oma peast maha. M
+
+786
+00:31:29,240 --> 00:31:32,080
+>> ja see tähendaski seda, et et tal läks
+
+787
+00:31:32,080 --> 00:31:33,679
+kirjutamisega kiireks, sest seda see
+
+788
+00:31:33,679 --> 00:31:35,919
+kõik tahtis tohutult temast välja tulla
+
+789
+00:31:35,919 --> 00:31:38,000
+ja ja need 15 tunnised tööpäevad ta
+
+790
+00:31:38,000 --> 00:31:39,760
+tõesti on mitmes kohas öelnud, et ta
+
+791
+00:31:39,760 --> 00:31:41,519
+lõpetas ainult sellepärast, et ta käsi
+
+792
+00:31:41,519 --> 00:31:43,000
+tõmbus krampi ta kirjutas tindi ja
+
+793
+00:31:43,000 --> 00:31:45,000
+sulega, et ta ta ei suutnud enam
+
+794
+00:31:45,000 --> 00:31:48,240
+kirjutada füüsiliselt ja ja justnimelt
+
+795
+00:31:48,240 --> 00:31:50,880
+see söömata jätmine ja see tohutu
+
+796
+00:31:50,880 --> 00:31:53,279
+pingutus viisidki selleni ja ilmselt ka
+
+797
+00:31:53,279 --> 00:31:56,440
+see aina jahedamaks minev ilm ja ja jahe
+
+798
+00:31:56,440 --> 00:31:58,360
+ärärklituba, et ta jäi päris raskelt
+
+799
+00:31:58,360 --> 00:31:59,760
+haigeks.
+
+800
+00:31:59,760 --> 00:32:02,559
+Ja ja siis ta pidi paar nädalat ennast
+
+801
+00:32:02,559 --> 00:32:05,600
+ravima. Ee kui ta uuesti tagasi läks
+
+802
+00:32:05,600 --> 00:32:07,840
+kirjutama seal uue aasta alguses, 26.
+
+803
+00:32:07,840 --> 00:32:09,720
+aasta alguses, siis abikaasa Keete oli
+
+804
+00:32:09,720 --> 00:32:13,120
+talle õmmelnud sellise toreda e nagu
+
+805
+00:32:13,120 --> 00:32:15,559
+seest sooja nagu koti, et sellise natuke
+
+806
+00:32:15,559 --> 00:32:17,200
+nagu magamiskoti, mille nenda rinnuni
+
+807
+00:32:17,200 --> 00:32:20,039
+sai nagu endale ee üles tõmmata, et
+
+808
+00:32:20,039 --> 00:32:22,960
+istus nagu selle koti sees ja siis seal
+
+809
+00:32:22,960 --> 00:32:25,159
+kotis kirjutas siis selle tõe ja õiguse
+
+810
+00:32:25,159 --> 00:32:27,880
+ülejäänud osa valmis. Nii et ee et see
+
+811
+00:32:27,880 --> 00:32:30,480
+intensiivne kirjutamine jätkus ja ta on
+
+812
+00:32:30,480 --> 00:32:33,519
+ee jällegi paaris intervjuus avanud
+
+813
+00:32:33,519 --> 00:32:37,080
+seda, et et kui see kirjutamine toimub
+
+814
+00:32:37,080 --> 00:32:40,120
+tema jaoks, et ee Miga Valdaril on üks
+
+815
+00:32:40,120 --> 00:32:41,919
+tore raamat Neli päeva loojakut, kus ta
+
+816
+00:32:41,919 --> 00:32:44,200
+kirjeldab seda, kuidas ta kirjutas sinu
+
+817
+00:32:44,200 --> 00:32:46,200
+ja tema ütleb seal samamoodi, et et kui
+
+818
+00:32:46,200 --> 00:32:48,919
+ta seal ee istus ja laua taga kirjutas,
+
+819
+00:32:48,919 --> 00:32:50,559
+et siis kõik need egiptlased olid temaga
+
+820
+00:32:50,559 --> 00:32:52,440
+seal samas ruumis ja päriselt, mitte
+
+821
+00:32:52,440 --> 00:32:54,000
+niimoodi, et noh nagu metafoorselt või
+
+822
+00:32:54,000 --> 00:32:56,039
+ülekantud tähenduses. Ja Tamsa ei on
+
+823
+00:32:56,039 --> 00:32:58,399
+midagi sarnast öelnud, et et see kõik on
+
+824
+00:32:58,399 --> 00:33:00,320
+tema jaoks reaalsus, kui ta kirjutab, et
+
+825
+00:33:00,320 --> 00:33:03,159
+ta võib ise kõva häälega naerda, ta võib
+
+826
+00:33:03,159 --> 00:33:06,399
+vaielda ise oma tegelastega ja ja et see
+
+827
+00:33:06,399 --> 00:33:09,919
+kõik ee ühesõnaga sulandub kokku, et et
+
+828
+00:33:09,919 --> 00:33:12,720
+kui ta unes näeb midagi, siis on see
+
+829
+00:33:12,720 --> 00:33:14,799
+selle romaaniga seotud, et kõik kõik
+
+830
+00:33:14,799 --> 00:33:16,880
+kõik on selle romaaniga seotud, et et
+
+831
+00:33:16,880 --> 00:33:19,760
+ühesõnaga ta elaski täielikult seda
+
+832
+00:33:19,760 --> 00:33:21,880
+romaani ise läbi, kui ta kirjutas. Ja ma
+
+833
+00:33:21,880 --> 00:33:23,120
+arvan, et see on üks põhjus, et kui me
+
+834
+00:33:23,120 --> 00:33:24,720
+seda loeme, siis me lähme samamoodi
+
+835
+00:33:24,720 --> 00:33:27,120
+sinna sisse, sest et jah, tal oli
+
+836
+00:33:27,120 --> 00:33:28,960
+selline tore väljend, et südame verega
+
+837
+00:33:28,960 --> 00:33:30,720
+kirjutamine, et see on tal tõesti
+
+838
+00:33:30,720 --> 00:33:33,519
+niimoodi südame verega kirjutatud.
+
+839
+00:33:33,519 --> 00:33:35,399
+Siit võib tõmmata huvitava paralleeli,
+
+840
+00:33:35,399 --> 00:33:37,480
+et kui võrrelda kirjanike jooksjatega,
+
+841
+00:33:37,480 --> 00:33:39,000
+onj, et kes on sprinter ja kes on
+
+842
+00:33:39,000 --> 00:33:42,320
+maratoni jooksja, siis
+
+843
+00:33:42,320 --> 00:33:44,600
+äkki võib võrrelda ka nende kirjutatud
+
+844
+00:33:44,600 --> 00:33:47,760
+teoseid siis e pealtvaatajatega, et
+
+845
+00:33:47,760 --> 00:33:50,399
+ütleme 100 meetri sprinti, mis kestab
+
+846
+00:33:50,399 --> 00:33:53,320
+siis 10 sekundit on ju umbes. Selleks
+
+847
+00:33:53,320 --> 00:33:54,840
+pealtvaataja
+
+848
+00:33:54,840 --> 00:33:56,720
+saavutab noh täieliku fookuse. Ta ei
+
+849
+00:33:56,720 --> 00:33:58,240
+maga mitte ühtegi sekundit sellest
+
+850
+00:33:58,240 --> 00:33:59,960
+jooksust maha, onju. Aga kui sa jooksed
+
+851
+00:33:59,960 --> 00:34:02,320
+42 km, siis sa võib vahepeal minna
+
+852
+00:34:02,320 --> 00:34:05,120
+võileiba sööma ja tulla tagasi ja noh,
+
+853
+00:34:05,120 --> 00:34:06,760
+sa oled ikkagi kursis, mis seal toimub,
+
+854
+00:34:06,760 --> 00:34:09,599
+onju. Et ee võib-olla sprinterkirjanikud
+
+855
+00:34:09,599 --> 00:34:11,960
+jah nii-öelda siis oksendavad kõik selle
+
+856
+00:34:11,960 --> 00:34:13,599
+hästi kiirelt välja, mis neil peas on
+
+857
+00:34:13,599 --> 00:34:15,040
+valmis mõeldud.
+
+858
+00:34:15,040 --> 00:34:17,480
+Ja lugejana võib-olla ongi siis jah see
+
+859
+00:34:17,480 --> 00:34:19,879
+fokuseeritus on võib-olla või noh ma ei
+
+860
+00:34:19,879 --> 00:34:21,720
+tea, võib-olla peaks seda uurima, et et
+
+861
+00:34:21,720 --> 00:34:22,440
+kuidas see on
+
+862
+00:34:22,440 --> 00:34:24,480
+>> ja ei, see on absoluutselt kindlasti on
+
+863
+00:34:24,480 --> 00:34:26,800
+need kirjanikutüübid väga erinevad ja ma
+
+864
+00:34:26,800 --> 00:34:28,480
+arvan, et see ikkagi mõjutab ka seda
+
+865
+00:34:28,480 --> 00:34:30,399
+jah, kuidas sa seda teksti vastu võtad
+
+866
+00:34:30,399 --> 00:34:32,359
+ja muidugi see näitab ka midagi sellest
+
+867
+00:34:32,359 --> 00:34:34,520
+kirjaniku karakterist. Me teame seda, et
+
+868
+00:34:34,520 --> 00:34:37,560
+näiteks Tuglas ju oli see, kes lõputult
+
+869
+00:34:37,560 --> 00:34:40,040
+oma teoseid ümberkirjutas või redigeeris
+
+870
+00:34:40,040 --> 00:34:42,839
+või täpsustas ja toimetas. Tamsaare
+
+871
+00:34:42,839 --> 00:34:45,720
+üldiselt kirjutas oma romaanid
+
+872
+00:34:45,720 --> 00:34:48,399
+valmis. Ta tegi sellesse samasse
+
+873
+00:34:48,399 --> 00:34:51,040
+esimesse käsikirja mõningaid täpsustusi
+
+874
+00:34:51,040 --> 00:34:53,599
+ja see sama käsikiri läks trükikotta. Ta
+
+875
+00:34:53,599 --> 00:34:55,679
+ei kirjutanud seda isegi ümber. ta tegi
+
+876
+00:34:55,679 --> 00:34:58,800
+ülivähe toimetajalikke parandusi ja
+
+877
+00:34:58,800 --> 00:35:01,079
+üldiselt ka kui oli tekstide
+
+878
+00:35:01,079 --> 00:35:02,839
+redigeerimine või mingid kordustrükid,
+
+879
+00:35:02,839 --> 00:35:04,560
+ega ta väga palju parandusi ei teinud,
+
+880
+00:35:04,560 --> 00:35:06,000
+et ta kuidagi oli selle teksti endast
+
+881
+00:35:06,000 --> 00:35:08,720
+välja andnud ja ta ei see oli tema jaoks
+
+882
+00:35:08,720 --> 00:35:10,320
+läinud, et ta ei tegelenud tegelikult
+
+883
+00:35:10,320 --> 00:35:12,119
+sellega enam väga palju ja küll, et meil
+
+884
+00:35:12,119 --> 00:35:14,000
+on seal mõned teostest mingisuguseid
+
+885
+00:35:14,000 --> 00:35:16,320
+erivariante, mida ta on tõlki noh
+
+886
+00:35:16,320 --> 00:35:18,079
+tõlgete jaoks nagu kohendanud, et
+
+887
+00:35:18,079 --> 00:35:19,440
+mõeldes siis vastavalt sellele, et kas
+
+888
+00:35:19,440 --> 00:35:21,760
+läheb saksa keelde või läti keelde, aga
+
+889
+00:35:21,760 --> 00:35:24,640
+aga üldiselt ee üldiselt ta jah kuidagi
+
+890
+00:35:24,640 --> 00:35:27,240
+kuidagi tundub, et kirjutas valmis ja ta
+
+891
+00:35:27,240 --> 00:35:28,760
+ise ka enam ei tahtnud enam sellega
+
+892
+00:35:28,760 --> 00:35:30,440
+tegeleda, et et siis see läks juba
+
+893
+00:35:30,440 --> 00:35:32,599
+lugejatele ja siis see polnud nagu
+
+894
+00:35:32,599 --> 00:35:35,160
+otseses mõttes tema asi enam.
+
+895
+00:35:35,160 --> 00:35:36,359
+>> Ja sellega mul tuleb meelde, ma ei tea,
+
+896
+00:35:36,359 --> 00:35:38,440
+kas see lugu tõele vastab, aga see Jack
+
+897
+00:35:38,440 --> 00:35:41,040
+Keroaki teelromaan, et selle ta pani ka
+
+898
+00:35:41,040 --> 00:35:43,119
+ühele poogna paberile kirja vist
+
+899
+00:35:43,119 --> 00:35:45,960
+mingisugune kolm nädalat on mul meeles,
+
+900
+00:35:45,960 --> 00:35:48,400
+et ta, et ta ka nagu oksendas selle
+
+901
+00:35:48,400 --> 00:35:50,839
+välja, onju. Aga siis kui ta
+
+902
+00:35:50,839 --> 00:35:53,800
+põhimõtteliselt novembris 25. aastal
+
+903
+00:35:53,800 --> 00:35:57,520
+hakkas kirjutama, siis ee novembris 26.
+
+904
+00:35:57,520 --> 00:35:59,760
+aastal see ilmus. oktoobri lõpus ilmus,
+
+905
+00:35:59,760 --> 00:36:02,280
+aga ta kirjutas selle valmis umbes nelja
+
+906
+00:36:02,280 --> 00:36:06,480
+kuuga tegelikult ja ja 26 suvel ta pigem
+
+907
+00:36:06,480 --> 00:36:07,960
+kirjutas seda ümber, sest et nüüd see
+
+908
+00:36:07,960 --> 00:36:12,359
+tõeiguse esimene osa on vist ainus teos,
+
+909
+00:36:12,359 --> 00:36:15,040
+mille ta on ee ikkagi täielikult ümber
+
+910
+00:36:15,040 --> 00:36:17,040
+kirjutanud, sest ta ütles, et seal oli
+
+911
+00:36:17,040 --> 00:36:19,960
+nii palju vahelekirjutusi ja nii palju
+
+912
+00:36:19,960 --> 00:36:22,599
+sellist segast, et ta oli ainus, kes
+
+913
+00:36:22,599 --> 00:36:25,079
+sellest algkäsikirjast aru sai. ee et ta
+
+914
+00:36:25,079 --> 00:36:26,839
+kirjutas selle ikkagi puhtandiks ümber
+
+915
+00:36:26,839 --> 00:36:29,920
+ja siis selle algkäsikirja ta saatis ee
+
+916
+00:36:29,920 --> 00:36:31,800
+andis oma ühe sõbra kätte, kes pani
+
+917
+00:36:31,800 --> 00:36:34,599
+selle seifi ee selleks ajaks, kuni siis
+
+918
+00:36:34,599 --> 00:36:36,760
+see ee puhtaks kirjutatud käsikiri
+
+919
+00:36:36,760 --> 00:36:39,240
+jõudis trükikotta ja oli ära laotud ja
+
+920
+00:36:39,240 --> 00:36:40,440
+oli kindel, et see romaan on nüüd
+
+921
+00:36:40,440 --> 00:36:42,359
+olemas. Ja siis andis sõber talle selle
+
+922
+00:36:42,359 --> 00:36:43,960
+algkäsikirja tagasi ja ta kahjuks
+
+923
+00:36:43,960 --> 00:36:46,560
+põletas selle ära, et seda algkäsikirja
+
+924
+00:36:46,560 --> 00:36:47,839
+ei ole meile säilinud, et meil on
+
+925
+00:36:47,839 --> 00:36:49,560
+säilinud ainult see puhtand. Ja ta ise
+
+926
+00:36:49,560 --> 00:36:50,960
+ka hiljem kahetses seda. Ütles, et päris
+
+927
+00:36:50,960 --> 00:36:52,400
+huvitav, oleks endal olnud vaadata, et
+
+928
+00:36:52,400 --> 00:36:54,880
+mis seal kõik siis oli, aga seal oleks
+
+929
+00:36:54,880 --> 00:36:56,480
+olnud ju seda natuke hullumeelset loome
+
+930
+00:36:56,480 --> 00:36:58,040
+loomeprotsessi paremini näha. Jah, kui
+
+931
+00:36:58,040 --> 00:36:59,160
+selles puhtandis.
+
+932
+00:36:59,160 --> 00:37:01,480
+>> See räägib ka tema karakterist suuri
+
+933
+00:37:01,480 --> 00:37:03,160
+suuri sõnu, onju, et et kuidas see
+
+934
+00:37:03,160 --> 00:37:05,560
+inimene käitus. Kui see raamat siis
+
+935
+00:37:05,560 --> 00:37:10,160
+ilmus tal, kas ta sai kuulsaks, rikkaks,
+
+936
+00:37:10,160 --> 00:37:12,599
+kuidas see tema nagu elule mõjus?
+
+937
+00:37:12,599 --> 00:37:15,040
+>> No mõjus ikka selles mõttes hästi, et
+
+938
+00:37:15,040 --> 00:37:17,280
+tõesti see raamat võeti väga hästi
+
+939
+00:37:17,280 --> 00:37:19,640
+vastu. Esimesed arvustused ilmusid ee
+
+940
+00:37:19,640 --> 00:37:22,599
+juba paari päeva pärast. Meil on mitmeid
+
+941
+00:37:22,599 --> 00:37:24,280
+mälestusi või ka kirjavahetustest
+
+942
+00:37:24,280 --> 00:37:27,119
+lugeda, et et keegi on talle kirjutanud,
+
+943
+00:37:27,119 --> 00:37:28,640
+et ma hakkasin lugema ja ma lugesin öö
+
+944
+00:37:28,640 --> 00:37:31,400
+läbi, et ee et või või et ma lugesin
+
+945
+00:37:31,400 --> 00:37:32,480
+mitu päeva järjest, et ma ei saanud
+
+946
+00:37:32,480 --> 00:37:34,480
+käest ära panna. Et inimesed leidsid
+
+947
+00:37:34,480 --> 00:37:37,480
+selle raamatu kiiresti üles ja
+
+948
+00:37:37,480 --> 00:37:39,359
+majanduslikult mõjutas see Tamsaaret
+
+949
+00:37:39,359 --> 00:37:41,000
+kindlasti ka.
+
+950
+00:37:41,000 --> 00:37:43,599
+Ütleme majanduslikult kõige kergemaks
+
+951
+00:37:43,599 --> 00:37:46,359
+läks tal elu 30date keskpaigas, et meil
+
+952
+00:37:46,359 --> 00:37:48,480
+on olnud võimalik välja arvutada
+
+953
+00:37:48,480 --> 00:37:50,160
+tegelikult Tammsaare sissetulekut
+
+954
+00:37:50,160 --> 00:37:53,119
+sellepärast, et ta pidas ütleme sealt 20
+
+955
+00:37:53,119 --> 00:37:56,200
+aasta algusest enam-vähem mm sellist
+
+956
+00:37:56,200 --> 00:37:58,599
+asja nagu rahapäevik. Ee meil on kolm
+
+957
+00:37:58,599 --> 00:38:00,800
+sellist mustade kantega kaustikut, kuhu
+
+958
+00:38:00,800 --> 00:38:02,800
+ta on siis kirja pannud kõik oma kulud
+
+959
+00:38:02,800 --> 00:38:05,319
+ja tulud, teinud aasta bilansi.
+
+960
+00:38:05,319 --> 00:38:06,800
+Ühesõnaga me täpselt teame, mis olid
+
+961
+00:38:06,800 --> 00:38:09,240
+tema aasta sissetulekud. Ja seal 30atel
+
+962
+00:38:09,240 --> 00:38:12,440
+aastatel me võime näha, et ta on mõnel
+
+963
+00:38:12,440 --> 00:38:15,760
+aastal teeninud suurema aastapalga, kui
+
+964
+00:38:15,760 --> 00:38:18,280
+oli ministri aastapalk. Nii et et siis
+
+965
+00:38:18,280 --> 00:38:20,359
+võis öelda, et tal läks hästi. Teisest
+
+966
+00:38:20,359 --> 00:38:23,560
+küljest ise ta tundis kogu aeg
+
+967
+00:38:23,560 --> 00:38:26,200
+rahapuudust, sest et honorarid laekusid
+
+968
+00:38:26,200 --> 00:38:28,960
+ikkagi sageli ebaregulaarselt.
+
+969
+00:38:28,960 --> 00:38:30,599
+Vahel selleks, et kirjutada, pidi ta
+
+970
+00:38:30,599 --> 00:38:33,760
+eelnevalt laenu võtma, et et kuidagi
+
+971
+00:38:33,760 --> 00:38:35,440
+perekonda millegiga elatada sel ajal,
+
+972
+00:38:35,440 --> 00:38:37,720
+kui ta kirjutab. Siis tuli, said selle
+
+973
+00:38:37,720 --> 00:38:39,839
+honoreri kätte, maksid laenu tagasi,
+
+974
+00:38:39,839 --> 00:38:41,920
+tahtsid natuke puhata, hakkasid uuesti
+
+975
+00:38:41,920 --> 00:38:43,359
+kirjutama, juba jälle ei olnud raha,
+
+976
+00:38:43,359 --> 00:38:45,240
+jälle tuli laenu võtta. Nii et ühesõnaga
+
+977
+00:38:45,240 --> 00:38:45,839
+tal [norsked]
+
+978
+00:38:45,839 --> 00:38:48,400
+mõnes mõttes meile praegu võib tunduda,
+
+979
+00:38:48,400 --> 00:38:49,839
+et tal oli majanduslik kindlustatus, aga
+
+980
+00:38:49,839 --> 00:38:51,520
+ta ise seda tegelikult ei tundnud. Ta
+
+981
+00:38:51,520 --> 00:38:55,280
+ise tundus tundis pidevalt rahapuudust.
+
+982
+00:38:55,280 --> 00:38:57,800
+Huvitav, mis see tänapäeva inflatsiooni
+
+983
+00:38:57,800 --> 00:38:59,880
+arvutades siis, mis ta mis ta
+
+984
+00:38:59,880 --> 00:39:02,480
+sissetulekud olid?
+
+985
+00:39:02,480 --> 00:39:04,040
+>> Eurosse on juba, ma ütleks väga
+
+986
+00:39:04,040 --> 00:39:06,440
+keeruline seda arvutada, et alguses olid
+
+987
+00:39:06,440 --> 00:39:08,920
+ju üldse ka veel margad, mis olid ju noh
+
+988
+00:39:08,920 --> 00:39:10,880
+inflatsioon oli meeletu, need markade
+
+989
+00:39:10,880 --> 00:39:12,520
+summad olid väga suured, siis tuli Eesti
+
+990
+00:39:12,520 --> 00:39:13,400
+kroon.
+
+991
+00:39:13,400 --> 00:39:15,319
+>> Juba seal tekib mingisugunegi erinevus,
+
+992
+00:39:15,319 --> 00:39:18,119
+et ee ja siis noh tuli meie Eesti kroon
+
+993
+00:39:18,119 --> 00:39:20,319
+ja siis tulid eurod. et ma arvan, et
+
+994
+00:39:20,319 --> 00:39:21,880
+siin päris adekvaatselt ei jää
+
+995
+00:39:21,880 --> 00:39:24,000
+elatustase sinna kõrvale, et et ma ma ei
+
+996
+00:39:24,000 --> 00:39:25,079
+ütleks igaks juhuks.
+
+997
+00:39:25,079 --> 00:39:26,480
+>> Mhm.
+
+998
+00:39:26,480 --> 00:39:30,119
+kuidas teiste osadega läks, et ütleme,
+
+999
+00:39:30,119 --> 00:39:32,599
+kui mingisuguseid kuulsaid filme
+
+1000
+00:39:32,599 --> 00:39:34,240
+vaadata, siis on ka enamasti on
+
+1001
+00:39:34,240 --> 00:39:35,640
+niimoodi, et esimene osa on kõige
+
+1002
+00:39:35,640 --> 00:39:37,520
+populaarsem ja siis vaikselt vaikselt
+
+1003
+00:39:37,520 --> 00:39:40,000
+vaikselt hakkab niimoodi ära taanduma,
+
+1004
+00:39:40,000 --> 00:39:43,680
+onju, et ee kas tal kuni viienda osani
+
+1005
+00:39:43,680 --> 00:39:46,520
+püsis see selline nii-öelda huvi publiku
+
+1006
+00:39:46,520 --> 00:39:48,200
+poolt ka
+
+1007
+00:39:48,200 --> 00:39:50,000
+>> mingil määral ma arvan see teine osa oli
+
+1008
+00:39:50,000 --> 00:39:52,480
+pettumus sellepärast, et kõik ootasid,
+
+1009
+00:39:52,480 --> 00:39:54,800
+et jätkub Andrese ja Pearu mingisugunegi
+
+1010
+00:39:54,800 --> 00:39:55,839
+lugu.
+
+1011
+00:39:55,839 --> 00:39:59,079
+Ja nüüd oli äkki hoopis Indrek Paas. Ee
+
+1012
+00:39:59,079 --> 00:40:02,160
+ja samal ajal
+
+1013
+00:40:02,160 --> 00:40:04,480
+meil ei ole vist jällegi piisavalt aega
+
+1014
+00:40:04,480 --> 00:40:07,359
+rääkida see ära, et on siuke suur
+
+1015
+00:40:07,359 --> 00:40:10,319
+küsimus üldse, kas Tamsaare plaanis
+
+1016
+00:40:10,319 --> 00:40:12,520
+esialgu viita osa, et et on nagu
+
+1017
+00:40:12,520 --> 00:40:14,000
+spekulatsioonid, et tal oli mõeldud
+
+1018
+00:40:14,000 --> 00:40:16,079
+esialgu see tõeiguse esimene osa
+
+1019
+00:40:16,079 --> 00:40:18,400
+üksikteosena, sest et kui see ilmus, ei
+
+1020
+00:40:18,400 --> 00:40:20,160
+olnud selle Rooma ühte ja seal oli
+
+1021
+00:40:20,160 --> 00:40:22,040
+tegelikult hoopis üks poodlääri tsitaat,
+
+1022
+00:40:22,040 --> 00:40:23,960
+mis viitab lapsepõlvele, ehk siis võis
+
+1023
+00:40:23,960 --> 00:40:26,560
+jääda mulje, et tegelikult ta avaldas
+
+1024
+00:40:26,560 --> 00:40:28,319
+ühe romaani, mis viitab ab tema
+
+1025
+00:40:28,319 --> 00:40:31,160
+lapsepõlvele ja alles selle romaani Edu
+
+1026
+00:40:31,160 --> 00:40:33,119
+kannustas teda jätkama järgmiste osadega
+
+1027
+00:40:33,119 --> 00:40:34,760
+ja siis ta pidi mõtlema, et et millega
+
+1028
+00:40:34,760 --> 00:40:37,160
+ta jätkab, sellepärast, et noh ta ikkagi
+
+1029
+00:40:37,160 --> 00:40:38,839
+ise ei olnud päris see Andres Paas, kes
+
+1030
+00:40:38,839 --> 00:40:41,440
+on noh prototüüp pigem tema isa ja ja
+
+1031
+00:40:41,440 --> 00:40:43,240
+pigem võis ta siis iseennast ära tunda
+
+1032
+00:40:43,240 --> 00:40:45,400
+selles Indrukelaskujus.
+
+1033
+00:40:45,400 --> 00:40:47,160
+Ja siis on veel spekulatsioon, et ta
+
+1034
+00:40:47,160 --> 00:40:49,400
+plaanis alguses kolme osa ja alles
+
+1035
+00:40:49,400 --> 00:40:50,920
+lõpuks jõudis siis selleni, et et
+
+1036
+00:40:50,920 --> 00:40:52,680
+kirjutab need viis osa. Nüüd nendest
+
+1037
+00:40:52,680 --> 00:40:55,319
+viiest osast võib-olla kõige populaarsem
+
+1038
+00:40:55,319 --> 00:40:57,400
+järgmistest oli neljas osa, see Indrek
+
+1039
+00:40:57,400 --> 00:40:59,440
+ja Kaarini abieludraama, et see oli
+
+1040
+00:40:59,440 --> 00:41:03,000
+ikkagi väga palju tähelepanu sai,
+
+1041
+00:41:03,000 --> 00:41:05,119
+korraldati ikkagi kirjalduslikke kohtuid
+
+1042
+00:41:05,119 --> 00:41:08,040
+avalikke, kus siis arutati Indreku üle
+
+1043
+00:41:08,040 --> 00:41:10,480
+ja arutati Kaarini üle ja arutati kogu
+
+1044
+00:41:10,480 --> 00:41:11,800
+selle situatsiooni üle, mis seal
+
+1045
+00:41:11,800 --> 00:41:14,319
+romaanis on. et see sellega ta sai ka
+
+1046
+00:41:14,319 --> 00:41:16,000
+veel väga palju tähelepanu, aga üldiselt
+
+1047
+00:41:16,000 --> 00:41:18,839
+ikkagi neid järgmisi osi oodati, loeti
+
+1048
+00:41:18,839 --> 00:41:22,640
+ja kui viies osa oli ära ilmunud ja oli
+
+1049
+00:41:22,640 --> 00:41:25,520
+selge, et nüüd on kõik, siis ta sai
+
+1050
+00:41:25,520 --> 00:41:27,280
+ikkagi päris palju kirju, et et kuulge,
+
+1051
+00:41:27,280 --> 00:41:29,160
+et et ee palun kirjutage edasi, et
+
+1052
+00:41:29,160 --> 00:41:31,000
+mismoodi me nüüd edasi elame, kui me
+
+1053
+00:41:31,000 --> 00:41:33,079
+ilma nende tegelasteta, et nad on nagu
+
+1054
+00:41:33,079 --> 00:41:35,119
+osa meie elust, et me me ei saa niimoodi
+
+1055
+00:41:35,119 --> 00:41:36,400
+elada.
+
+1056
+00:41:36,400 --> 00:41:38,880
+Ja selle kirjutamistempo ta vist selles
+
+1057
+00:41:38,880 --> 00:41:40,240
+mõttes, et ta oligi seda stiili
+
+1058
+00:41:40,240 --> 00:41:41,720
+kirjanik, et seda ma lugesin
+
+1059
+00:41:41,720 --> 00:41:43,880
+Wikipediast, et viienda osa ta kirjutas
+
+1060
+00:41:43,880 --> 00:41:46,760
+valmis kahe kuuga ja esimene osa siis
+
+1061
+00:41:46,760 --> 00:41:49,359
+nelja kuuga. Et et see on tõesti noh
+
+1062
+00:41:49,359 --> 00:41:52,760
+tohutu tohutu tähemärkide arvpäevas.
+
+1063
+00:41:52,760 --> 00:41:54,960
+>> Jaa. Ja kõige kiiremini on ta vist
+
+1064
+00:41:54,960 --> 00:41:56,560
+kirjutanud romaani Elu ja armastus,
+
+1065
+00:41:56,560 --> 00:41:57,880
+mille ta vist kirjutas lausa kolme
+
+1066
+00:41:57,880 --> 00:41:58,599
+nädalaga.
+
+1067
+00:41:58,599 --> 00:42:00,720
+>> Mhm. Ja ja see muidugi natukene annab
+
+1068
+00:42:00,720 --> 00:42:02,599
+seal tunda ka, et eks ta ise ka aegalt
+
+1069
+00:42:02,599 --> 00:42:04,119
+mööis, et see kiiresti kirjutamise
+
+1070
+00:42:04,119 --> 00:42:06,000
+miinus on see, et mõned asjad võivad
+
+1071
+00:42:06,000 --> 00:42:07,480
+olla natuke ligadi logadi.
+
+1072
+00:42:07,480 --> 00:42:08,720
+>> Mhm.
+
+1073
+00:42:08,720 --> 00:42:11,160
+No kas sina mäletad, kui sa esimest
+
+1074
+00:42:11,160 --> 00:42:13,560
+korda tõde õigust lugesid, mis mulje see
+
+1075
+00:42:13,560 --> 00:42:14,359
+jättis sulle?
+
+1076
+00:42:14,359 --> 00:42:17,440
+>> Kusjuures ei mäleta. Ma kooliajast ei
+
+1077
+00:42:17,440 --> 00:42:19,520
+mäleta seda lugemist, et ma mäletan
+
+1078
+00:42:19,520 --> 00:42:21,680
+seda, kui juba ülikoolis me pidime ka
+
+1079
+00:42:21,680 --> 00:42:23,640
+vist teisel või kolmandal kursusel
+
+1080
+00:42:23,640 --> 00:42:25,359
+lugema tõde ja õigust ja ma mäletan, et
+
+1081
+00:42:25,359 --> 00:42:29,640
+meie väga hinnatud õppejõud mm Toomas
+
+1082
+00:42:29,640 --> 00:42:32,359
+Liiv küsis ee siis nagu sellelt
+
+1083
+00:42:32,359 --> 00:42:34,000
+auditooriumilt, et palun tõstke käsi,
+
+1084
+00:42:34,000 --> 00:42:36,160
+kes on lugenud tööõiguse esimest osa. Ja
+
+1085
+00:42:36,160 --> 00:42:37,920
+kuna kõik käed ei tõusnud, siis ta
+
+1086
+00:42:37,920 --> 00:42:41,000
+langes suurde ahastusse ja ja ütles, et
+
+1087
+00:42:41,000 --> 00:42:43,680
+nii ei saa ja et ee olgu loetud, et
+
+1088
+00:42:43,680 --> 00:42:44,960
+muidu meil pole millestki rääkida ja
+
+1089
+00:42:44,960 --> 00:42:46,640
+muidu ei peaks siin ülikoolis üldse
+
+1090
+00:42:46,640 --> 00:42:49,000
+õppima enam-vähem. Nii et et seda
+
+1091
+00:42:49,000 --> 00:42:50,640
+ülikooli lugemist ma juba mäletan, sest
+
+1092
+00:42:50,640 --> 00:42:52,680
+et siis me juba analüüsisime teost
+
+1093
+00:42:52,680 --> 00:42:54,319
+teistmoodi, aga aga keskkooliaegset
+
+1094
+00:42:54,319 --> 00:42:55,960
+lugemist ma ei mäleta.
+
+1095
+00:42:55,960 --> 00:42:58,119
+>> No mis ee sellest ülikoolia ajast meelde
+
+1096
+00:42:58,119 --> 00:43:02,200
+jäi siis oli see teos haaras sind kohe?
+
+1097
+00:43:02,200 --> 00:43:03,880
+>> Jaa. ülikooli aegsest lugemisest on mul
+
+1098
+00:43:03,880 --> 00:43:06,200
+meeles see, et ma läksin koju ja ja
+
+1099
+00:43:06,200 --> 00:43:07,680
+mõtlesin ka, et ega ma mitte midagi
+
+1100
+00:43:07,680 --> 00:43:09,079
+sellest romaanist ju ei mäleta, et ma
+
+1101
+00:43:09,079 --> 00:43:12,079
+ikkagi loen ta nüüd ka üle. Ja mäletangi
+
+1102
+00:43:12,079 --> 00:43:15,680
+seda, et lugesin ja ütlesin oma kaasale,
+
+1103
+00:43:15,680 --> 00:43:18,319
+et ee et vau, et Tammsar on ju hea
+
+1104
+00:43:18,319 --> 00:43:19,800
+kirjanik. Tuleb välja, et ta on ju hea
+
+1105
+00:43:19,800 --> 00:43:21,640
+kirjanik, et et ta ei olegi ilma asjata
+
+1106
+00:43:21,640 --> 00:43:22,920
+meil siin nagu selliseks
+
+1107
+00:43:22,920 --> 00:43:24,359
+kirjandusklassikuks saanud.
+
+1108
+00:43:24,359 --> 00:43:28,280
+>> Mhm. Mis see toonane tiraaž võis olla
+
+1109
+00:43:28,280 --> 00:43:29,880
+näiteks esimesel osal? Tead sa
+
+1110
+00:43:29,880 --> 00:43:33,240
+>> m 3000 oli minu meelest ja see müüdi
+
+1111
+00:43:33,240 --> 00:43:36,800
+läbi küllaltki kiiresti. Ee ja üsna
+
+1112
+00:43:36,800 --> 00:43:38,720
+kiiresti oli ta ka üks laenutumaid
+
+1113
+00:43:38,720 --> 00:43:41,880
+teoseid raamatukogudes. Nii et ee üsna
+
+1114
+00:43:41,880 --> 00:43:43,760
+varsti tehti
+
+1115
+00:43:43,760 --> 00:43:46,760
+kordustrükk ka sellele romaanile ja ja
+
+1116
+00:43:46,760 --> 00:43:49,359
+ma vaatasin ka järgi, et ee et nüüd kui
+
+1117
+00:43:49,359 --> 00:43:52,760
+me ise andsime välja tõeiguse 100 puhul,
+
+1118
+00:43:52,760 --> 00:43:55,559
+et ee et vist üldse kokku on nüüd
+
+1119
+00:43:55,559 --> 00:43:57,920
+ilmunud 20 kordustrükki esimesest osast.
+
+1120
+00:43:57,920 --> 00:43:59,599
+Just
+
+1121
+00:43:59,599 --> 00:44:03,040
+>> 3000 on see arv, mida ütles mulle vist
+
+1122
+00:44:03,040 --> 00:44:04,680
+kunagi Mehi Seinsaar, et kui sa müüd
+
+1123
+00:44:04,680 --> 00:44:06,800
+3000 raamatut tänapäeva mõistes, siis et
+
+1124
+00:44:06,800 --> 00:44:09,640
+siis sa võid elada kirjanikuna.
+
+1125
+00:44:09,640 --> 00:44:11,520
+Jaa. Ja Tamsal oli ju vabakutseline. Tal
+
+1126
+00:44:11,520 --> 00:44:13,640
+oli väga tähtis see, et ta müüks, et ee
+
+1127
+00:44:13,640 --> 00:44:15,240
+et näiteks selle sama elu ja armastuse
+
+1128
+00:44:15,240 --> 00:44:18,079
+puhul ikkagi võib kahtlustada ka seda,
+
+1129
+00:44:18,079 --> 00:44:20,079
+et ta natukene mõtles ikkagi ka selle
+
+1130
+00:44:20,079 --> 00:44:22,880
+müügiedu peale, et ee et ee et et aga
+
+1131
+00:44:22,880 --> 00:44:24,839
+noh teisest küljest kui kirjanik
+
+1132
+00:44:24,839 --> 00:44:26,440
+kirjutab ainult müügiedule mõeldes, siis
+
+1133
+00:44:26,440 --> 00:44:28,520
+ta noh tal peab ikka midagi taga olema,
+
+1134
+00:44:28,520 --> 00:44:31,520
+et et aga aga jah, et need võib-olla ee
+
+1135
+00:44:31,520 --> 00:44:34,000
+need intriigid, mida ta lõi, olid
+
+1136
+00:44:34,000 --> 00:44:36,200
+mõeldud ikkagi ka üles ehitatud nii, et
+
+1137
+00:44:36,200 --> 00:44:38,599
+need inimestele kogu huvi huvi pakuksid.
+
+1138
+00:44:38,599 --> 00:44:40,520
+Et ee Tuglas minu meelest heitiski talle
+
+1139
+00:44:40,520 --> 00:44:42,280
+natukene ette seda, et ta teeb rahvale
+
+1140
+00:44:42,280 --> 00:44:43,839
+liiga palju silmi.
+
+1141
+00:44:43,839 --> 00:44:45,480
+>> Mm.
+
+1142
+00:44:45,480 --> 00:44:48,599
+Jah. See on ee see kirjanike ja rahatema
+
+1143
+00:44:48,599 --> 00:44:50,680
+ongi huvitav, et see on selline kahe
+
+1144
+00:44:50,680 --> 00:44:53,680
+otsaga mõõk, et et keskendu müügile ja
+
+1145
+00:44:53,680 --> 00:44:56,359
+turundusele, mille läbi saad võib-olla
+
+1146
+00:44:56,359 --> 00:44:58,319
+siis edasi kirjutada, onju. Aga kui
+
+1147
+00:44:58,319 --> 00:45:01,480
+sellele ei keskendu ja kirjutad ainult
+
+1148
+00:45:01,480 --> 00:45:04,079
+süvakirjandust nii-öelda, onju, et siis
+
+1149
+00:45:04,079 --> 00:45:05,559
+ee siis sa võib-olla ei saagi edasi
+
+1150
+00:45:05,559 --> 00:45:06,920
+kirjutada. Pead minema midagi muud
+
+1151
+00:45:06,920 --> 00:45:07,760
+tegema.
+
+1152
+00:45:07,760 --> 00:45:09,240
+>> Jah. Aga mulle tundub, et Tammsaare ongi
+
+1153
+00:45:09,240 --> 00:45:12,079
+harukordne just selles osas, et ta
+
+1154
+00:45:12,079 --> 00:45:14,800
+on kirjutanud nii, et see läheb
+
+1155
+00:45:14,800 --> 00:45:17,920
+inimestele peale ee kaasahaaravalt
+
+1156
+00:45:17,920 --> 00:45:20,720
+ja ja samal ajal suutnud sinna sisse
+
+1157
+00:45:20,720 --> 00:45:22,880
+panna justnimelt selle sügavuse, mida
+
+1158
+00:45:22,880 --> 00:45:24,599
+sageli inimesed pelgavad, aga mis
+
+1159
+00:45:24,599 --> 00:45:26,160
+tegelikult selle romaani juures köidab.
+
+1160
+00:45:26,160 --> 00:45:28,520
+Sellepärast, et sellist lihtsat lihtsalt
+
+1161
+00:45:28,520 --> 00:45:30,280
+krimilugu, me võime lugeda, oma meelt
+
+1162
+00:45:30,280 --> 00:45:31,599
+sellega lahutada. Me unustame selle
+
+1163
+00:45:31,599 --> 00:45:34,720
+kohe, aga me loeme tõde ja õigust ja
+
+1164
+00:45:34,720 --> 00:45:36,040
+meid jäävad mingid küsimused seal
+
+1165
+00:45:36,040 --> 00:45:37,839
+painevad. Me elame midagi läbi seda
+
+1166
+00:45:37,839 --> 00:45:39,520
+lugedes.
+
+1167
+00:45:39,520 --> 00:45:39,599
+Ja
+
+1168
+00:45:39,599 --> 00:45:41,839
+>> jah, see ongi selline asi, et mida sa
+
+1169
+00:45:41,839 --> 00:45:44,000
+võib-olla lugedes seal protsessis sees
+
+1170
+00:45:44,000 --> 00:45:45,520
+olles või isegi kui sa oled ära lugenud,
+
+1171
+00:45:45,520 --> 00:45:47,200
+ega sa ei oska täpselt näppu peale
+
+1172
+00:45:47,200 --> 00:45:49,160
+panna, et mis ta siis tegi sügavaks või
+
+1173
+00:45:49,160 --> 00:45:50,960
+noh see vastus on niivõrd suur ja lai
+
+1174
+00:45:50,960 --> 00:45:53,480
+onju, aga sa tunned selle lugedes ikkagi
+
+1175
+00:45:53,480 --> 00:45:56,319
+ära ja see noh sellepärast ongi ongi see
+
+1176
+00:45:56,319 --> 00:45:58,236
+tõde ja õigus selline nagu ta on.
+
+1177
+00:45:58,236 --> 00:46:00,880
+[norsked] Aga sa mainisid, et ta
+
+1178
+00:46:00,880 --> 00:46:05,200
+kirjutas selle tindiga, onju, et ee kas
+
+1179
+00:46:05,200 --> 00:46:07,240
+toona siis trükimasinaid ei olnud veel?
+
+1180
+00:46:07,240 --> 00:46:09,480
+>> Juba olid, aga temale ei meeldinud. Ta
+
+1181
+00:46:09,480 --> 00:46:11,240
+ütles, et need teevad lärmi ja talle ei
+
+1182
+00:46:11,240 --> 00:46:14,079
+meeldi see. Ta üleüldse vajas täielikku
+
+1183
+00:46:14,079 --> 00:46:16,040
+sellist eraldatust, kui ta kirjutas, et
+
+1184
+00:46:16,040 --> 00:46:17,559
+üldiselt Tamsare kirjutas kõik oma
+
+1185
+00:46:17,559 --> 00:46:20,119
+teosed suviti. Tal oli ju kaks last
+
+1186
+00:46:20,119 --> 00:46:22,640
+abikaasa, nendega koos elas ka teenija.
+
+1187
+00:46:22,640 --> 00:46:25,040
+Ee nemad saadeti kõik suve alguses
+
+1188
+00:46:25,040 --> 00:46:26,640
+kohustuslikus korras Narva jõesusse
+
+1189
+00:46:26,640 --> 00:46:29,160
+puhkama. Meile tundub, et see on ju
+
+1190
+00:46:29,160 --> 00:46:31,680
+imeline elu selline, aga kui lugeda
+
+1191
+00:46:31,680 --> 00:46:33,880
+kirjavahetust, siis ikkagi abikaasa
+
+1192
+00:46:33,880 --> 00:46:35,319
+kirjutab tal pidevalt, et ma tulen nüüd
+
+1193
+00:46:35,319 --> 00:46:37,040
+lastega tagasi, et et ma ei tea, läksid
+
+1194
+00:46:37,040 --> 00:46:38,480
+seal kellegiga tülli või mingi muu asi
+
+1195
+00:46:38,480 --> 00:46:40,119
+ei meeldinud. Ja siis Tamsare niimoodi
+
+1196
+00:46:40,119 --> 00:46:42,319
+väga ee leebelt, aga samas
+
+1197
+00:46:42,319 --> 00:46:44,520
+kindlameelselt ütleb, et ee mitte mingil
+
+1198
+00:46:44,520 --> 00:46:46,319
+juhul, et ma võib-olla millalgi tulen
+
+1199
+00:46:46,319 --> 00:46:47,880
+teid vaatama, aga tagasi [naer] te ei
+
+1200
+00:46:47,880 --> 00:46:48,680
+tule,
+
+1201
+00:46:48,680 --> 00:46:50,319
+>> sest et ta vajas ise seda, et et ta
+
+1202
+00:46:50,319 --> 00:46:51,839
+tõesti
+
+1203
+00:46:51,839 --> 00:46:53,559
+>> saab elada selles oma romaanis, mida ta
+
+1204
+00:46:53,559 --> 00:46:54,200
+kirjutab.
+
+1205
+00:46:54,200 --> 00:46:55,720
+>> Mhm.
+
+1206
+00:46:55,720 --> 00:46:56,480
+Ta [norsked]
+
+1207
+00:46:56,480 --> 00:46:59,640
+õppis juurat, et kust tal üldse selline
+
+1208
+00:46:59,640 --> 00:47:01,640
+huvi tuli siis?
+
+1209
+00:47:01,640 --> 00:47:03,559
+>> Ta töötas mõnda aega ajakirjanikuna
+
+1210
+00:47:03,559 --> 00:47:04,720
+pärast seda, kui ta oli Trefneri
+
+1211
+00:47:04,720 --> 00:47:06,720
+gümnaasiumil lõpetanud ja sai kiiresti
+
+1212
+00:47:06,720 --> 00:47:10,400
+aru, et selline heitlik elu ei ole talle
+
+1213
+00:47:10,400 --> 00:47:15,200
+ee ja et tuleks ee kuidagi leida selline
+
+1214
+00:47:15,200 --> 00:47:17,640
+haridus, mis peab igas ajas vastu. Ja
+
+1215
+00:47:17,640 --> 00:47:18,960
+siis ta jõudiski järeldusele, et juura
+
+1216
+00:47:18,960 --> 00:47:20,960
+on selline haridus. Ja ja kui me ka
+
+1217
+00:47:20,960 --> 00:47:23,720
+muide tõe õiguse peale mõtleme, siis kui
+
+1218
+00:47:23,720 --> 00:47:25,359
+Tammsaare otsis sellele teosele
+
+1219
+00:47:25,359 --> 00:47:27,839
+pealkirja, siis ta alguses, tal on üks
+
+1220
+00:47:27,839 --> 00:47:29,480
+taskumärkmik, kus on mõned sellised
+
+1221
+00:47:29,480 --> 00:47:33,040
+märkused kirjas, ee plaanis vist panna
+
+1222
+00:47:33,040 --> 00:47:35,800
+pealkirjaks ainult ühe sõna õigus ja
+
+1223
+00:47:35,800 --> 00:47:38,200
+siis on see õigus maha tõmmatud, on
+
+1224
+00:47:38,200 --> 00:47:41,280
+asemele kirjutatud tõde ja ja ilmselt
+
+1225
+00:47:41,280 --> 00:47:43,040
+siis lõpuks ta jõudis ka selleni, et et
+
+1226
+00:47:43,040 --> 00:47:44,760
+see võiks olla nagu nende mingisugunegi
+
+1227
+00:47:44,760 --> 00:47:48,720
+vahekorra klaarimine see pealkiri ja ja
+
+1228
+00:47:48,720 --> 00:47:50,200
+see juura haridus
+
+1229
+00:47:50,200 --> 00:47:53,160
+on selles mõttes tal on see tegelikult
+
+1230
+00:47:53,160 --> 00:47:55,079
+oli olemas, aga tal ei olnud
+
+1231
+00:47:55,079 --> 00:47:56,680
+lõpetamisdokumenti sellepärast, et
+
+1232
+00:47:56,680 --> 00:47:59,440
+vahetult kui ta hakkas just oma ülikooli
+
+1233
+00:47:59,440 --> 00:48:02,079
+lõpueksameid tegema, avastati talle
+
+1234
+00:48:02,079 --> 00:48:04,559
+tiisikus. Toona oli see ravimatu.
+
+1235
+00:48:04,559 --> 00:48:06,119
+Sisuliselt talle öeldi, et tal ei ole
+
+1236
+00:48:06,119 --> 00:48:09,200
+eriti palju elulootust ja
+
+1237
+00:48:09,200 --> 00:48:11,440
+osalt siis ee enesetunde pärast, osalt
+
+1238
+00:48:11,440 --> 00:48:13,040
+lihtsalt puhtast masendusest ta jättis
+
+1239
+00:48:13,040 --> 00:48:15,000
+need viimased eksamid tegemata.
+
+1240
+00:48:15,000 --> 00:48:17,000
+>> Mhm. Et lõpetas ikkagi või noh selles
+
+1241
+00:48:17,000 --> 00:48:19,040
+mõttes, et õppis ära kõik, mis õppida.
+
+1242
+00:48:19,040 --> 00:48:20,960
+54 aastat ära ja osa eksamit tegi ka
+
+1243
+00:48:20,960 --> 00:48:22,880
+ära, aga mõned mõned üksikud paar
+
+1244
+00:48:22,880 --> 00:48:24,680
+eksamit jäi tegemata ja ametlikku
+
+1245
+00:48:24,680 --> 00:48:25,760
+dokumenti saanud.
+
+1246
+00:48:25,760 --> 00:48:28,319
+>> Mhm. Ja sellest pealkirjast on ka
+
+1247
+00:48:28,319 --> 00:48:30,280
+kuidagi aru saada võib-olla tema sellest
+
+1248
+00:48:30,280 --> 00:48:32,520
+algsest mõttest, mida sa rääkisid, et et
+
+1249
+00:48:32,520 --> 00:48:35,240
+miks eesti keeles ei ole ja Eestis ei
+
+1250
+00:48:35,240 --> 00:48:37,200
+ole sellist kirjandust nagu Dostojevski
+
+1251
+00:48:37,200 --> 00:48:39,520
+ja nii edasi, et Dostojevski ka sõda ja
+
+1252
+00:48:39,520 --> 00:48:41,280
+rahu on noh ka siuke pealkiri, et no see
+
+1253
+00:48:41,280 --> 00:48:43,440
+on nii suur pealkiri, et et kust kinni
+
+1254
+00:48:43,440 --> 00:48:44,880
+võtta, et õde ja õigus on samamoodi
+
+1255
+00:48:44,880 --> 00:48:47,800
+onju, et et tegelt ta ütleb nagu kõik
+
+1256
+00:48:47,800 --> 00:48:49,400
+ära, aga noh kõik jätab ka lahtiseks,
+
+1257
+00:48:49,400 --> 00:48:50,079
+onju.
+
+1258
+00:48:50,079 --> 00:48:52,760
+>> No jah. Ja meil on muidugi, ma arvan, et
+
+1259
+00:48:52,760 --> 00:48:55,760
+keeleliselt sageli õiguse all
+
+1260
+00:48:55,760 --> 00:48:57,400
+automaatselt mõeldakse õiglus.
+
+1261
+00:48:57,400 --> 00:48:57,880
+>> Mhm.
+
+1262
+00:48:57,880 --> 00:49:00,000
+>> Aga tegelikult tulebki meenutada, et
+
+1263
+00:49:00,000 --> 00:49:02,079
+Tamsar oli juure haridusega, et et seal
+
+1264
+00:49:02,079 --> 00:49:04,240
+on see juriidiline õigus on see
+
+1265
+00:49:04,240 --> 00:49:06,040
+tegelikult, et kui tõlgitakse, siis
+
+1266
+00:49:06,040 --> 00:49:07,640
+hästi sageli näiteks ka inglise keel
+
+1267
+00:49:07,640 --> 00:49:09,680
+truth andice, aga tegelikult peaks olema
+
+1268
+00:49:09,680 --> 00:49:13,119
+truth and ee et seal see on omaette
+
+1269
+00:49:13,119 --> 00:49:14,680
+huvitav teema. Jah. Et et mis erinevus
+
+1270
+00:49:14,680 --> 00:49:15,599
+neil on.
+
+1271
+00:49:15,599 --> 00:49:18,160
+>> Jah. Seda on ka kuidagi tunda, et et ee
+
+1272
+00:49:18,160 --> 00:49:19,680
+kui ma rääkisin ka sellest, et kuidas
+
+1273
+00:49:19,680 --> 00:49:22,760
+tegelaskujud on loodud mingis mõttes
+
+1274
+00:49:22,760 --> 00:49:24,480
+kuulikindlaks, et see on ka võib-olla
+
+1275
+00:49:24,480 --> 00:49:27,520
+selline juureaju mõtlemine onju, et et
+
+1276
+00:49:27,520 --> 00:49:30,160
+kust otsast nagu saab ee saab nii-öelda
+
+1277
+00:49:30,160 --> 00:49:31,880
+õõnestada seda tegelast ja siis ei saagi
+
+1278
+00:49:31,880 --> 00:49:33,920
+onju, et see tegelane on nii tõetru. Ja
+
+1279
+00:49:33,920 --> 00:49:35,640
+ja veel on väga huvitav minu meelest
+
+1280
+00:49:35,640 --> 00:49:38,720
+just see, kuidas ta ee mängib keelega,
+
+1281
+00:49:38,720 --> 00:49:40,559
+et minu meelest see on ka natukene
+
+1282
+00:49:40,559 --> 00:49:43,720
+juriidiline taust, et et sa saad aru,
+
+1283
+00:49:43,720 --> 00:49:45,480
+kui palju erinevaid tähendusi võib olla
+
+1284
+00:49:45,480 --> 00:49:47,599
+sõnal, et jurist peab väga hästi aru
+
+1285
+00:49:47,599 --> 00:49:49,520
+saama, et et kui keegi midagi ütleb, et
+
+1286
+00:49:49,520 --> 00:49:50,839
+et kuidas on kõik need erinevad
+
+1287
+00:49:50,839 --> 00:49:52,559
+tõlgendusvõimalused sellel lausel,
+
+1288
+00:49:52,559 --> 00:49:55,160
+sellel sõnal, sellel ütlusel ja ja tal
+
+1289
+00:49:55,160 --> 00:49:58,160
+on ju päris palju sellist keeleanalüüsi
+
+1290
+00:49:58,160 --> 00:50:00,000
+mõnes mõttes, et kasvõi tõeiguse teises
+
+1291
+00:50:00,000 --> 00:50:02,400
+osas, kui kui õpetaja küsib Indrek
+
+1292
+00:50:02,400 --> 00:50:04,760
+Paasil ta nimi, nime ja baas ütleb, et
+
+1293
+00:50:04,760 --> 00:50:06,480
+see on baas ja ta küsib, kas baas baasi
+
+1294
+00:50:06,480 --> 00:50:09,200
+või baas pae ja ja jõuab järeldusele, et
+
+1295
+00:50:09,200 --> 00:50:10,960
+kui on kivi, siis on baas pae ja kui on
+
+1296
+00:50:10,960 --> 00:50:13,280
+inimene, siis on baas baasi. Aga et kas
+
+1297
+00:50:13,280 --> 00:50:15,920
+pole ka mitte inimene midagi muud kui
+
+1298
+00:50:15,920 --> 00:50:17,480
+kivi, sest et on mullast loodud.
+
+1299
+00:50:17,480 --> 00:50:19,400
+Ühesõnaga kohe läheb sealt käima mingi
+
+1300
+00:50:19,400 --> 00:50:21,359
+asi, et et see tuleb lihtsalt nagu puht
+
+1301
+00:50:21,359 --> 00:50:22,839
+mõnes mõttes sellisest keelelisest
+
+1302
+00:50:22,839 --> 00:50:25,480
+analüüsist ja ma arvan, et et ta
+
+1303
+00:50:25,480 --> 00:50:27,799
+kindlasti natukene õppis seda ka seal
+
+1304
+00:50:27,799 --> 00:50:30,480
+ülikoolis.
+
+1305
+00:50:30,480 --> 00:50:32,720
+Kas sa soovitad inimestel uuesti tõde ja
+
+1306
+00:50:32,720 --> 00:50:34,240
+õigust lugeda või neile, kes ei ole
+
+1307
+00:50:34,240 --> 00:50:36,280
+üldse lugenud see ette võtta?
+
+1308
+00:50:36,280 --> 00:50:38,799
+>> Jaa, ma soovitan väga. Ma jään selle
+
+1309
+00:50:38,799 --> 00:50:40,720
+juurde, et seda peaks lugema ka
+
+1310
+00:50:40,720 --> 00:50:42,599
+gümnaasiumis. Mis sellest, et lapsed
+
+1311
+00:50:42,599 --> 00:50:44,240
+kõigest aru ei saa, mis sellest, et neil
+
+1312
+00:50:44,240 --> 00:50:46,799
+on seda võib-olla raske teha. Ee inimene
+
+1313
+00:50:46,799 --> 00:50:48,599
+peabki arenema, ei peagi kõik lihtne
+
+1314
+00:50:48,599 --> 00:50:51,480
+olema ja kindlasti lugeda uuesti üle
+
+1315
+00:50:51,480 --> 00:50:53,160
+siis, kui oled ise natuke küpsema seas,
+
+1316
+00:50:53,160 --> 00:50:54,720
+nii nagu Tamsar oli küpsema seas, kui ta
+
+1317
+00:50:54,720 --> 00:50:56,720
+selle kirjutas, sest et kõiki neid
+
+1318
+00:50:56,720 --> 00:50:59,000
+tasandeid ei leia. Kuigi lapsed võivad
+
+1319
+00:50:59,000 --> 00:51:00,839
+olla ka ääretult nutikad ja saavad aru
+
+1320
+00:51:00,839 --> 00:51:03,880
+küll, et et et mis mis selle romaani
+
+1321
+00:51:03,880 --> 00:51:06,119
+väärtus on. Ja muidugi soovitan lugeda
+
+1322
+00:51:06,119 --> 00:51:07,559
+ka teisi Tamsaare teoseid, et kes
+
+1323
+00:51:07,559 --> 00:51:09,440
+tunneb, et et seda esimest osa või või
+
+1324
+00:51:09,440 --> 00:51:11,200
+isegi lausa kõiki viite osada ei jaksa
+
+1325
+00:51:11,200 --> 00:51:13,880
+lugeda, siis minule meeldib väga Tamsare
+
+1326
+00:51:13,880 --> 00:51:16,599
+romaan Ma armastasin sakslast ja muidugi
+
+1327
+00:51:16,599 --> 00:51:18,480
+on täiesti hiilgav romaan põrgupõhjus
+
+1328
+00:51:18,480 --> 00:51:20,240
+vanapagan.
+
+1329
+00:51:20,240 --> 00:51:22,319
+>> Selle ilusa soovitusega lõpetame. Aitäh
+
+1330
+00:51:22,319 --> 00:51:23,200
+sulle, Mari.
+
+1331
+00:51:23,200 --> 00:51:26,520
+>> Aitäh kutsumast.
+
+1332
+00:51:27,240 --> 00:51:29,200
+Eesti
+
+1333
+00:51:29,200 --> 00:51:31,635
+eso
+
+1334
+00:51:31,635 --> 00:51:33,655
+[muusika]
+
+1335
+00:51:35,079 --> 00:51:36,875
+busino
+
+1336
+00:51:36,875 --> 00:51:38,895
+[muusika]
+
+1337
+00:51:40,760 --> 00:51:43,359
+busino [muusika]
+
+1338
+00:51:43,359 --> 00:51:45,680
+busс
+
+1339
+00:51:45,680 --> 00:51:47,319
+bu
+
+1340
+00:51:47,319 --> 00:51:49,375
+casino [muusika]
+
+1341
+00:51:50,079 --> 00:51:52,680
+bu casino

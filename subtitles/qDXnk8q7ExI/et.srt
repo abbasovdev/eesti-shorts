@@ -1,0 +1,8519 @@
+1
+00:00:01,309 --> 00:00:02,120
+[muusika]
+
+2
+00:00:02,120 --> 00:00:05,399
+Bus bu busino
+
+3
+00:00:07,799 --> 00:00:10,400
+busino [muusika]
+
+4
+00:00:10,400 --> 00:00:13,100
+busino
+
+5
+00:00:13,100 --> 00:00:15,120
+[muusika]
+
+6
+00:00:17,080 --> 00:00:20,080
+busino
+
+7
+00:00:20,960 --> 00:00:22,980
+[muusika]
+
+8
+00:00:23,359 --> 00:00:25,279
+>> Eesti
+
+9
+00:00:25,279 --> 00:00:26,199
+esu
+
+10
+00:00:26,199 --> 00:00:28,119
+>> saadet toetab
+
+11
+00:00:28,119 --> 00:00:30,400
+Casiino. Tere head Eesti asu vaatajad ja
+
+12
+00:00:30,400 --> 00:00:33,719
+kuulajad. Tere Raigo Aasa.
+
+13
+00:00:33,719 --> 00:00:34,440
+>> Tere
+
+14
+00:00:34,440 --> 00:00:37,120
+>> Raigo. Sina oled riigiprokurör.
+
+15
+00:00:37,120 --> 00:00:38,600
+>> Olen.
+
+16
+00:00:38,600 --> 00:00:41,559
+>> Selgita lihtsale inimesele, kes on
+
+17
+00:00:41,559 --> 00:00:43,559
+prokurör.
+
+18
+00:00:43,559 --> 00:00:46,239
+prokurör. No katsume niimoodi lihtsalt
+
+19
+00:00:46,239 --> 00:00:47,800
+selgitada,
+
+20
+00:00:47,800 --> 00:00:50,680
+et meie ülesanne on siis
+
+21
+00:00:50,680 --> 00:00:52,520
+kriminaalmenetlustes ehk siis
+
+22
+00:00:52,520 --> 00:00:55,559
+lihtsustatult kuritegudega seotud asjade
+
+23
+00:00:55,559 --> 00:00:58,359
+ees seda kohtuelset menetlust juhtida ja
+
+24
+00:00:58,359 --> 00:01:01,199
+hiljem siis ka kohtusüüdistust esitada.
+
+25
+00:01:01,199 --> 00:01:04,000
+Ehk siis hästi nii-öelda lihtsustatult
+
+26
+00:01:04,000 --> 00:01:06,479
+tegeleme ainult kuritegudega.
+
+27
+00:01:06,479 --> 00:01:08,000
+Ise me mingisuguseid nii-öelda
+
+28
+00:01:08,000 --> 00:01:10,960
+toiminguid üldjuhul läbi ei vii. Et
+
+29
+00:01:10,960 --> 00:01:14,360
+selleks on siis politsei, kes asju
+
+30
+00:01:14,360 --> 00:01:16,720
+nii-öelda läbi viib ja meie siis oleme
+
+31
+00:01:16,720 --> 00:01:18,840
+nii-öelda kas juhendajad ja nii-öelda
+
+32
+00:01:18,840 --> 00:01:21,280
+kas siis järelvaatajad või suunajad, et
+
+33
+00:01:21,280 --> 00:01:24,280
+ee need toimingud siis oleks korrektselt
+
+34
+00:01:24,280 --> 00:01:27,079
+läbi viidud, et see suund, kuhu
+
+35
+00:01:27,079 --> 00:01:29,000
+nii-öelda kriminaalmeetlus liigub, oleks
+
+36
+00:01:29,000 --> 00:01:31,200
+õige ja et hiljem, kui see asi toob
+
+37
+00:01:31,200 --> 00:01:32,960
+prokuratuuri, et siis meil oleks mille
+
+38
+00:01:32,960 --> 00:01:35,320
+pinnalt ka minna kohtusse. Kui me
+
+39
+00:01:35,320 --> 00:01:36,960
+kohtusse lähme, paljud kriminaalasjad
+
+40
+00:01:36,960 --> 00:01:40,280
+lõpetatakse ära, kohtusse ei jõuagi. Aga
+
+41
+00:01:40,280 --> 00:01:42,600
+hästi sell lihtsustatult on see
+
+42
+00:01:42,600 --> 00:01:44,119
+prokuröri
+
+43
+00:01:44,119 --> 00:01:44,880
+töö selline.
+
+44
+00:01:44,880 --> 00:01:46,520
+>> Mhm.
+
+45
+00:01:46,520 --> 00:01:49,000
+No veel lihtsustumalt mulle tundub, et
+
+46
+00:01:49,000 --> 00:01:51,680
+prokurör on siis ee süüdistaja ja
+
+47
+00:01:51,680 --> 00:01:53,360
+advokaat on kaitsja.
+
+48
+00:01:53,360 --> 00:01:53,840
+>> Just,
+
+49
+00:01:53,840 --> 00:01:55,840
+>> et see on siis selline kohtulahing
+
+50
+00:01:55,840 --> 00:01:58,159
+nii-öelda ja siis seal keskel on
+
+51
+00:01:58,159 --> 00:02:00,360
+kriminaal või või noh see selgub onju
+
+52
+00:02:00,360 --> 00:02:02,840
+protsessi käigus. Just, et see selgub,
+
+53
+00:02:02,840 --> 00:02:05,079
+et jah, kui asi on juba kohtus, noh,
+
+54
+00:02:05,079 --> 00:02:07,240
+Eesti eripara on see, et paljud asjad
+
+55
+00:02:07,240 --> 00:02:08,920
+kohtusse ei jõuagi, onju, aga kui
+
+56
+00:02:08,920 --> 00:02:10,679
+kohtusse jõuab, siis tõepoolest prokuror
+
+57
+00:02:10,679 --> 00:02:13,360
+on see, kes süüdistab. Ee advokaat,
+
+58
+00:02:13,360 --> 00:02:15,640
+kaitsja on siis see, kes kaitseb ja siis
+
+59
+00:02:15,640 --> 00:02:17,440
+ongi meil seal süüpingis see tollel
+
+60
+00:02:17,440 --> 00:02:19,400
+hetkel on ta süüdistatav. Kas ta lõpuks
+
+61
+00:02:19,400 --> 00:02:21,200
+on siis süüdimõistetu või mitte, selle
+
+62
+00:02:21,200 --> 00:02:22,400
+siis otsustab kohus.
+
+63
+00:02:22,400 --> 00:02:26,120
+>> Mhm. No mis aspekt see riigiaspekt seal
+
+64
+00:02:26,120 --> 00:02:28,160
+juures on, et põhimõtteliselt sina
+
+65
+00:02:28,160 --> 00:02:31,560
+tegeled siis riigivastaste kuritegudega,
+
+66
+00:02:31,560 --> 00:02:32,879
+nagu ma aru saan?
+
+67
+00:02:32,879 --> 00:02:35,200
+>> Mitte riigivastaste, et ütleme
+
+68
+00:02:35,200 --> 00:02:39,720
+prokuratuur, meil on 170 prokuröri. ee
+
+69
+00:02:39,720 --> 00:02:42,519
+umbes 15 on riigiprokurörid ja
+
+70
+00:02:42,519 --> 00:02:45,239
+tõepoolest, et riigiprokuröörid
+
+71
+00:02:45,239 --> 00:02:47,720
+on siis need, kes tegelevad võib-olla
+
+72
+00:02:47,720 --> 00:02:49,440
+mõnevõrra keerukamate,
+
+73
+00:02:49,440 --> 00:02:51,360
+rahvusvahelisemate, raskemate asjadega
+
+74
+00:02:51,360 --> 00:02:53,599
+Eestis ja see sõltub nii-öelda
+
+75
+00:02:53,599 --> 00:02:55,400
+valdkonnast. No minu valdkonnaks on siis
+
+76
+00:02:55,400 --> 00:02:58,599
+narko ja organiseeritud kuritegevus ee
+
+77
+00:02:58,599 --> 00:03:00,040
+millega ma siis nii-öelda igapäevaselt
+
+78
+00:03:00,040 --> 00:03:02,959
+tegelen ee viimased juba viis aastat.
+
+79
+00:03:02,959 --> 00:03:05,720
+>> Mhm. Filmidest on hästi palju näha
+
+80
+00:03:05,720 --> 00:03:07,599
+sellist klassikalist
+
+81
+00:03:07,599 --> 00:03:10,120
+juhtumit, et uurija näiteks leiab mingi
+
+82
+00:03:10,120 --> 00:03:13,959
+asitõendi, aga seda asit ei saa kasutada
+
+83
+00:03:13,959 --> 00:03:15,720
+kohtus. et see tundub selline
+
+84
+00:03:15,720 --> 00:03:18,040
+bürokraatlik asi, et ütleme ma ei tea,
+
+85
+00:03:18,040 --> 00:03:20,000
+filmis on noh uurija võttis ilma kinda,
+
+86
+00:03:20,000 --> 00:03:23,159
+võttis selle võttis selle tassi sealt ee
+
+87
+00:03:23,159 --> 00:03:26,360
+Mõrvari köögilau onju, et nüüd on tema
+
+88
+00:03:26,360 --> 00:03:28,239
+sõrmejälg ka seal peal, kuigi see
+
+89
+00:03:28,239 --> 00:03:30,200
+justkui tõestaks on ju mõrvari süüd, aga
+
+90
+00:03:30,200 --> 00:03:32,959
+seda ei saa kohtus kasutada. et ee
+
+91
+00:03:32,959 --> 00:03:35,280
+kuidas see protsess käib, et kas see on
+
+92
+00:03:35,280 --> 00:03:38,040
+mingisugune hästi kindel
+
+93
+00:03:38,040 --> 00:03:39,799
+nii-öelda eeskirja on teil ees, et mida
+
+94
+00:03:39,799 --> 00:03:43,040
+saab kohtus siis ee süüdi mõistmiseks
+
+95
+00:03:43,040 --> 00:03:44,400
+kasutada?
+
+96
+00:03:44,400 --> 00:03:46,439
+>> Ma arvan, see on päris hea selline
+
+97
+00:03:46,439 --> 00:03:48,879
+nii-öelda analoog, onju, et ee selline
+
+98
+00:03:48,879 --> 00:03:52,200
+hästi lihtsustatud, aga ütleme see
+
+99
+00:03:52,200 --> 00:03:54,799
+prokurööritee suuresti selles seisnebki,
+
+100
+00:03:54,799 --> 00:03:57,239
+et meil on nii-öelda erinevad seadused,
+
+101
+00:03:57,239 --> 00:03:58,439
+kõige nii-öelda tähtsamad, meil ongi
+
+102
+00:03:58,439 --> 00:04:01,000
+kriminaalmeetlusseadustik, onju, et mis
+
+103
+00:04:01,000 --> 00:04:03,840
+siis sätestab, et ee mida võib teha,
+
+104
+00:04:03,840 --> 00:04:05,319
+mida mitte, aga hästi palju on ka siis
+
+105
+00:04:05,319 --> 00:04:07,280
+tõlgendamise küsimusi ja kohtupraktika
+
+106
+00:04:07,280 --> 00:04:10,560
+selgitada ja need sellised taolised
+
+107
+00:04:10,560 --> 00:04:12,959
+probleemid ee päris elus siis
+
+108
+00:04:12,959 --> 00:04:14,840
+tõusetavadki. küll mitte see, et kas
+
+109
+00:04:14,840 --> 00:04:16,680
+nii-öelda pidi kindaga võtma või mitte
+
+110
+00:04:16,680 --> 00:04:19,840
+kindaga võtma, aga aa mis noh tänapäeval
+
+111
+00:04:19,840 --> 00:04:23,040
+väga aktuaalsed onju, et kas kes millal
+
+112
+00:04:23,040 --> 00:04:25,600
+võib võtta sult näiteks telefoni ära,
+
+113
+00:04:25,600 --> 00:04:27,320
+telefonis olevad andmed ära või arvutis
+
+114
+00:04:27,320 --> 00:04:29,520
+olevad andmed, onju, et kas ja milliseid
+
+115
+00:04:29,520 --> 00:04:31,080
+õiguseid peab siis inimest eelnevalt
+
+116
+00:04:31,080 --> 00:04:33,880
+nii-öelda tutvustama, et ja tihti need
+
+117
+00:04:33,880 --> 00:04:36,560
+vaidlused siis tõusetuvadki sellest, et
+
+118
+00:04:36,560 --> 00:04:38,800
+ee et kas siis see nii-öelda
+
+119
+00:04:38,800 --> 00:04:42,160
+politseivuurija neid ee tegevusi tegi,
+
+120
+00:04:42,160 --> 00:04:43,440
+et kui ta näiteks kellegi kinni pidas
+
+121
+00:04:43,440 --> 00:04:45,680
+pidas, telefoni ära võttis. Noh, siis on
+
+122
+00:04:45,680 --> 00:04:48,240
+oluline see, et enne ee antakse talle ka
+
+123
+00:04:48,240 --> 00:04:49,600
+siis need õigused, onju, et inimene
+
+124
+00:04:49,600 --> 00:04:51,240
+teaks, et mis tema õigused, kohustused
+
+125
+00:04:51,240 --> 00:04:54,199
+on, onju, et ee selliseid probleeme
+
+126
+00:04:54,199 --> 00:04:57,759
+nii-öelda tõusetub ja need ka siis tihti
+
+127
+00:04:57,759 --> 00:04:59,759
+ee kohtuhaidlustesse
+
+128
+00:04:59,759 --> 00:05:02,039
+sellised kesksed küsimused on, nii-öelda
+
+129
+00:05:02,039 --> 00:05:04,000
+menetlus küsimused. Mitte see, et kas
+
+130
+00:05:04,000 --> 00:05:06,199
+keegi üldse midagi tegi või mitte, onju,
+
+131
+00:05:06,199 --> 00:05:09,080
+aga et kas see mingi teave või asi,
+
+132
+00:05:09,080 --> 00:05:10,520
+mille me saime, et kas see on nii-öelda
+
+133
+00:05:10,520 --> 00:05:12,120
+lubatav tõend või mitte.
+
+134
+00:05:12,120 --> 00:05:14,320
+>> Mhm. Et kuigi noh sisu järgi võiks olla,
+
+135
+00:05:14,320 --> 00:05:16,919
+et kuule, siin kõik asi selge. No ütleme
+
+136
+00:05:16,919 --> 00:05:18,479
+ka see, mis on jälitustoimingutega
+
+137
+00:05:18,479 --> 00:05:21,520
+saadud või erinevates telefonide olevad
+
+138
+00:05:21,520 --> 00:05:24,120
+nii-öelda chatid, suhtlused onju, et
+
+139
+00:05:24,120 --> 00:05:26,400
+sealt see jutt, kui sa seda loed või
+
+140
+00:05:26,400 --> 00:05:28,919
+pildid, mida sa näed, no saad aru, et ee
+
+141
+00:05:28,919 --> 00:05:31,759
+noh siin ei ole nagu ee mingit muud
+
+142
+00:05:31,759 --> 00:05:33,479
+võimalust, kui et see tegu on jälle
+
+143
+00:05:33,479 --> 00:05:35,199
+tehtud, see inimene on justkui süüdi.
+
+144
+00:05:35,199 --> 00:05:36,759
+Aga siis tekibki see küsimus, et kas
+
+145
+00:05:36,759 --> 00:05:38,520
+see, et kuidas see nii-öelda tekst ja
+
+146
+00:05:38,520 --> 00:05:40,280
+see telefon või need esemed kätte saadi,
+
+147
+00:05:40,280 --> 00:05:41,919
+ehk kas see oli siis nii-öelda
+
+148
+00:05:41,919 --> 00:05:44,160
+õiguslikult lubatav või mitte.
+
+149
+00:05:44,160 --> 00:05:45,720
+Kuidas selle telefoniga siis on, et kui
+
+150
+00:05:45,720 --> 00:05:47,919
+inimest tahta, ütleme uurimise all
+
+151
+00:05:47,919 --> 00:05:50,840
+olevat inimest tahta pealt kuulata, kas
+
+152
+00:05:50,840 --> 00:05:53,240
+talle peab sellest teada andma siis
+
+153
+00:05:53,240 --> 00:05:55,680
+>> hilisemalt küll. Jah, [naer] enne mitte
+
+154
+00:05:55,680 --> 00:05:58,560
+ja see ee ja selle toimingu ajal
+
+155
+00:05:58,560 --> 00:06:02,039
+kindlasti mitte, aga jah, ütleme
+
+156
+00:06:02,039 --> 00:06:03,800
+>> minu siis töövaldkonnas ehk siis
+
+157
+00:06:03,800 --> 00:06:05,479
+narkoorganiseeritud kuritegevus, et
+
+158
+00:06:05,479 --> 00:06:07,479
+jälitustegevus on selline tavapärane
+
+159
+00:06:07,479 --> 00:06:10,360
+viis, et kuidas tõendid koguda. Ehk siis
+
+160
+00:06:10,360 --> 00:06:12,440
+nii-öelda jälle lihtsustatult inimeste
+
+161
+00:06:12,440 --> 00:06:14,240
+see pealtkuulamine või varjatud
+
+162
+00:06:14,240 --> 00:06:17,319
+jälgimine. Onj, et ee see on tavapärane
+
+163
+00:06:17,319 --> 00:06:19,840
+osa tenite kogumisel. See on nii-öelda
+
+164
+00:06:19,840 --> 00:06:22,560
+väga jäigalt reguleeritud. Onj. et seda
+
+165
+00:06:22,560 --> 00:06:24,440
+saab ainult siis kohtuloal teha. Onj. Me
+
+166
+00:06:24,440 --> 00:06:26,639
+peame tegema kohtul taotluse. Kohus
+
+167
+00:06:26,639 --> 00:06:28,479
+annab siis selleks loa. Seal on
+
+168
+00:06:28,479 --> 00:06:30,960
+nii-öelda paigastähtajad ja hiljem siis
+
+169
+00:06:30,960 --> 00:06:34,880
+tuleb ka neid isikuid teavitada. Et ee
+
+170
+00:06:34,880 --> 00:06:36,840
+see on siis
+
+171
+00:06:36,840 --> 00:06:40,120
+väga nii-öelda reguleeritud valdkond.
+
+172
+00:06:40,120 --> 00:06:42,080
+Kui suur
+
+173
+00:06:42,080 --> 00:06:44,520
+mõju on siis kohtunikul? Et see on
+
+174
+00:06:44,520 --> 00:06:46,080
+samamoodi
+
+175
+00:06:46,080 --> 00:06:49,680
+minu filmidest arusaam sellest, et
+
+176
+00:06:49,680 --> 00:06:52,160
+et prokurör läheb nii-öelda kuskil
+
+177
+00:06:52,160 --> 00:06:54,759
+kohvipausil oleva kohtuniku jutule ja
+
+178
+00:06:54,759 --> 00:06:56,440
+ütleb, et oi, mul on seda ordenit vaja
+
+179
+00:06:56,440 --> 00:06:58,080
+ja siis kohtunik nii-öelda otsustab, et
+
+180
+00:06:58,080 --> 00:07:00,120
+kas see on õigustatud või mitte. Onj.
+
+181
+00:07:00,120 --> 00:07:02,599
+Kas ee noh võid teda jälgida või võid
+
+182
+00:07:02,599 --> 00:07:04,840
+seda mingit kohta läbi otsida või nii
+
+183
+00:07:04,840 --> 00:07:07,000
+edasi, onju. Et põhimõtteliselt
+
+184
+00:07:07,000 --> 00:07:08,240
+filmidest jääbki mulje, et noh
+
+185
+00:07:08,240 --> 00:07:11,400
+kohtunikul on kõige suurem võim kõige
+
+186
+00:07:11,400 --> 00:07:12,840
+üle, onju. Aga põhimõtteliselt selle
+
+187
+00:07:12,840 --> 00:07:15,080
+näite põhjal, et kui
+
+188
+00:07:15,080 --> 00:07:17,879
+ee näiteks uurija tahab kedagi pealt
+
+189
+00:07:17,879 --> 00:07:20,400
+kuulata või jälitada ja annab sellest
+
+190
+00:07:20,400 --> 00:07:22,520
+sulle teada ja siis sina lähed kohtuniku
+
+191
+00:07:22,520 --> 00:07:24,720
+juurde ja küsid selle loa nii-öelda vä?
+
+192
+00:07:24,720 --> 00:07:25,199
+>> Just.
+
+193
+00:07:25,199 --> 00:07:27,919
+>> Mhm. Et no see loogika on ütleme Eesti
+
+194
+00:07:27,919 --> 00:07:30,560
+näitel ongi selline, et siis kõige
+
+195
+00:07:30,560 --> 00:07:32,599
+nii-öelda rohkem riivamad või see
+
+196
+00:07:32,599 --> 00:07:34,879
+nii-öelda, et sellised toimingud, et mis
+
+197
+00:07:34,879 --> 00:07:36,560
+siis inimese eraelu kõige rohkem
+
+198
+00:07:36,560 --> 00:07:39,479
+riivamad, et need siis peaksid olema
+
+199
+00:07:39,479 --> 00:07:40,960
+kohtuloal. onju, et meil ongi
+
+200
+00:07:40,960 --> 00:07:42,879
+pealtkuulamine, visiku nii-öelda
+
+201
+00:07:42,879 --> 00:07:46,080
+vahistamine, vara arestimine, et ee neid
+
+202
+00:07:46,080 --> 00:07:47,680
+kõiki saabki teha ainult siis ee
+
+203
+00:07:47,680 --> 00:07:50,240
+kohtunik, et meie saame siis taotleda
+
+204
+00:07:50,240 --> 00:07:52,319
+või nii-öelda lühiajaliselt mingeid asju
+
+205
+00:07:52,319 --> 00:07:55,159
+teha, et aga kõik käib siis kohtu kaudu
+
+206
+00:07:55,159 --> 00:07:58,360
+ja üldiselt Eestis on nii, et noh seda
+
+207
+00:07:58,360 --> 00:07:59,840
+ei ole, et lähme sinna nii-öelda
+
+208
+00:07:59,840 --> 00:08:01,520
+kohtuniku kabinetti ja siis räägime ära
+
+209
+00:08:01,520 --> 00:08:03,120
+ja ütleme, et ole hea, tee ära, onju, et
+
+210
+00:08:03,120 --> 00:08:05,599
+ikkagi kõik käib sellise kiiralikus
+
+211
+00:08:05,599 --> 00:08:06,919
+menetluses või nii-öelda kiiraliku
+
+212
+00:08:06,919 --> 00:08:08,400
+taotusega onj, et sul peab olema
+
+213
+00:08:08,400 --> 00:08:09,759
+põhjendatud, kohus peab nii-öelda saama
+
+214
+00:08:09,759 --> 00:08:12,400
+saama jälgida [norsked] onj et kus mis
+
+215
+00:08:12,400 --> 00:08:15,120
+asi tuleb mingisugune väide ja siis
+
+216
+00:08:15,120 --> 00:08:17,560
+kohus nii-öelda ise ka teeb selle otsuse
+
+217
+00:08:17,560 --> 00:08:20,080
+kirjalikult, et ee et ka hiljem siis
+
+218
+00:08:20,080 --> 00:08:22,319
+oleks võimalik ka kaitsjal süüdistataval
+
+219
+00:08:22,319 --> 00:08:24,680
+teistel isikutel aru saada, et kuidas
+
+220
+00:08:24,680 --> 00:08:26,479
+üldse see koht see veendumus tekkis, et
+
+221
+00:08:26,479 --> 00:08:28,240
+ee mille pinnalt onju.
+
+222
+00:08:28,240 --> 00:08:30,520
+>> Mhm. Et põhimõtteliselt me võime ikkagi
+
+223
+00:08:30,520 --> 00:08:33,560
+seaduses olla sellises paradoksaalses
+
+224
+00:08:33,560 --> 00:08:37,479
+olukorras, kus ee noh näiteks uurija
+
+225
+00:08:37,479 --> 00:08:40,075
+tegeleb mingisuguse juhtumiga
+
+226
+00:08:40,075 --> 00:08:40,680
+[ohked][ahhetused]
+
+227
+00:08:40,680 --> 00:08:43,599
+ja juhuslikult kuuleb pealt, et mõrvar
+
+228
+00:08:43,599 --> 00:08:45,440
+tunnistab mõrva üles, aga kuna tal ei
+
+229
+00:08:45,440 --> 00:08:47,399
+olnud seda kohtuluba, siis ta ei saa
+
+230
+00:08:47,399 --> 00:08:50,800
+kohtus kasutada seda ülestunnistust.
+
+231
+00:08:50,800 --> 00:08:52,600
+See see on nii ena, aga ütleme nii, et
+
+232
+00:08:52,600 --> 00:08:55,080
+selliseid olukord on, et näiteks meil
+
+233
+00:08:55,080 --> 00:08:57,360
+kedagi kuulatakse pealt, sealt tulevad
+
+234
+00:08:57,360 --> 00:08:59,800
+mingi uue kuriteo asjaolud või noh,
+
+235
+00:08:59,800 --> 00:09:02,160
+keegi räägibki, et ma tegin mingi mingi
+
+236
+00:09:02,160 --> 00:09:04,640
+teo, aga kui selle teo osas näiteks ei
+
+237
+00:09:04,640 --> 00:09:07,959
+ole seadus andnud nii-öelda seadus ei
+
+238
+00:09:07,959 --> 00:09:09,760
+ole ette nähtud, et ee selle kuriteo
+
+239
+00:09:09,760 --> 00:09:11,720
+puhul võib jälitusega tõendid koguda, no
+
+240
+00:09:11,720 --> 00:09:13,399
+et siis seda teavet me tõendina ei saa
+
+241
+00:09:13,399 --> 00:09:14,959
+nii-öelda kasutada. Et noh on mõned
+
+242
+00:09:14,959 --> 00:09:16,959
+sellised üksikud asjad. Eestis on ikkagi
+
+243
+00:09:16,959 --> 00:09:19,399
+see loogika, et üldjuhul kõige raskemate
+
+244
+00:09:19,399 --> 00:09:21,360
+kuritegude puhul nii-öelda on võimalik
+
+245
+00:09:21,360 --> 00:09:24,720
+siis välitusega tõendid koguda. Onj. Ehk
+
+246
+00:09:24,720 --> 00:09:28,160
+siis pealt kuulata, varetut jälgida ja
+
+247
+00:09:28,160 --> 00:09:29,800
+tõendina neid kasutada, et olgu need
+
+248
+00:09:29,800 --> 00:09:32,360
+siis ma ei tea, tapmised, vägistamised,
+
+249
+00:09:32,360 --> 00:09:34,480
+ee röövid, vargused, narkokoid ja
+
+250
+00:09:34,480 --> 00:09:36,720
+korruptsioon, et üldjuhul need sellised
+
+251
+00:09:36,720 --> 00:09:38,160
+kõige raskemad ja ohtlikumad asjad on
+
+252
+00:09:38,160 --> 00:09:39,920
+kaetud, aga seal on mingisugused
+
+253
+00:09:39,920 --> 00:09:41,880
+nii-öelda erisused.
+
+254
+00:09:41,880 --> 00:09:45,279
+>> Mhm. Ma just hiljuti vaatasin uuesti
+
+255
+00:09:45,279 --> 00:09:47,880
+läbi enda läbi aegade lemmikseriaali
+
+256
+00:09:47,880 --> 00:09:52,680
+Sopraanod ja seal oli pealtkuulamisega
+
+257
+00:09:52,680 --> 00:09:54,760
+oli neil selline, et nad võisid mingi 40
+
+258
+00:09:54,760 --> 00:09:57,560
+sekundit järjest pealt kuulata ja üle
+
+259
+00:09:57,560 --> 00:09:59,079
+selle justkui ei tohtinud, sest seda ei
+
+260
+00:09:59,079 --> 00:10:00,920
+saanud kohtus kasutada. Et isegi noh,
+
+261
+00:10:00,920 --> 00:10:02,959
+kui nad edasi kuulasid ja seal tuli
+
+262
+00:10:02,959 --> 00:10:04,360
+ülestunnistus, siis seda ei saa on ju
+
+263
+00:10:04,360 --> 00:10:08,040
+kasutada. et ee et ma ei tea, kui palju
+
+264
+00:10:08,040 --> 00:10:10,800
+selliseid erisusi on, et põhimõtteliselt
+
+265
+00:10:10,800 --> 00:10:12,279
+see on umbes nagu mingisuguse hästi
+
+266
+00:10:12,279 --> 00:10:14,640
+tuntud laulu kasutamisega videos, et sa
+
+267
+00:10:14,640 --> 00:10:17,240
+võid mingit minu meelest oli see üheksa
+
+268
+00:10:17,240 --> 00:10:19,320
+sekundit, sa võid kasutada seda, et noh
+
+269
+00:10:19,320 --> 00:10:20,880
+sa võid kõige tuntumat kohta sealt
+
+270
+00:10:20,880 --> 00:10:22,519
+kasutada, aga kui üle selle läheb, siis
+
+271
+00:10:22,519 --> 00:10:24,760
+on juba autoriõiguse ee autoriõiguse
+
+272
+00:10:24,760 --> 00:10:27,360
+seadus, onju, et ee noh põhimõtteliselt
+
+273
+00:10:27,360 --> 00:10:29,920
+sellise juhtumiga, kus justkui ongi
+
+274
+00:10:29,920 --> 00:10:32,760
+juhtum on hästi selge, aga sul ei ole
+
+275
+00:10:32,760 --> 00:10:35,959
+seda luba või noh Mis mis nägu kohtunik
+
+276
+00:10:35,959 --> 00:10:38,040
+siis teeb, kui sa nagu ütled talle, et
+
+277
+00:10:38,040 --> 00:10:40,079
+et näed, see mees tunnistas üles või või
+
+278
+00:10:40,079 --> 00:10:41,600
+sa nägid pealt mingit asja, onju, aga
+
+279
+00:10:41,600 --> 00:10:42,880
+mul ei olnud luba teda ma ei tea, kas
+
+280
+00:10:42,880 --> 00:10:44,440
+jälitada too hetk või pealt kuulata,
+
+281
+00:10:44,440 --> 00:10:46,720
+onju, et mis kohtunik ütleb siis, et ee
+
+282
+00:10:46,720 --> 00:10:48,320
+oma viga vä?
+
+283
+00:10:48,320 --> 00:10:50,279
+>> No põhimõtteliselt nii peaks ütlema ja
+
+284
+00:10:50,279 --> 00:10:53,519
+nii ongi, et ee kui me õigusriik, et ee
+
+285
+00:10:53,519 --> 00:10:55,279
+siis me peame sellest lähtuma, et asjad
+
+286
+00:10:55,279 --> 00:10:58,880
+oleks korrektselt tehtud ja eks ee ee
+
+287
+00:10:58,880 --> 00:11:01,079
+praktikas ütleme taolisi asju võib-olla
+
+288
+00:11:01,079 --> 00:11:02,839
+mitte päris selliselt, aga aga noh neid
+
+289
+00:11:02,839 --> 00:11:05,519
+olukordi see on olnud, et ee kust me
+
+290
+00:11:05,519 --> 00:11:07,639
+nii-öelda midagi teha ei saa. Inimesed
+
+291
+00:11:07,639 --> 00:11:10,120
+siis kas tuleb õigeks mõista või või me
+
+292
+00:11:10,120 --> 00:11:11,959
+lihtsalt nii-öelda selles osas menetlust
+
+293
+00:11:11,959 --> 00:11:15,519
+ei saa läbi viia. Ja ja no no mis ma
+
+294
+00:11:15,519 --> 00:11:17,680
+ütlen, et selle jälituse osas on ikkagi
+
+295
+00:11:17,680 --> 00:11:20,639
+see, et ee noh meil siin praktikat on
+
+296
+00:11:20,639 --> 00:11:22,440
+väga palju nii-öelda ka kohtupraktikat
+
+297
+00:11:22,440 --> 00:11:26,360
+ja ütleme enamus politseinikel, kes
+
+298
+00:11:26,360 --> 00:11:28,160
+nii-öelda sellega kokku puutuvad, et noh
+
+299
+00:11:28,160 --> 00:11:30,040
+neil on ka teada ja praktikas ei ole
+
+300
+00:11:30,040 --> 00:11:32,000
+väga võimalik seda jälitust sellist läbi
+
+301
+00:11:32,000 --> 00:11:34,120
+viia, et me näiteks kuulame kedagi
+
+302
+00:11:34,120 --> 00:11:36,079
+pealt, kuigi meil selleks nii-öelda luba
+
+303
+00:11:36,079 --> 00:11:38,040
+ei ole. Onj. siis on ebaseadus jälitus
+
+304
+00:11:38,040 --> 00:11:39,200
+tegevus. See on ka juba tegelult
+
+305
+00:11:39,200 --> 00:11:43,279
+kuritegu, et ee selliseid olukordasi ee
+
+306
+00:11:43,279 --> 00:11:44,720
+tänavä ei tohikski olla, et meil on
+
+307
+00:11:44,720 --> 00:11:47,279
+olemas mingid ee ee lindid, onju. Ja
+
+308
+00:11:47,279 --> 00:11:49,000
+siis tuleb välja ups, et meil seda luba
+
+309
+00:11:49,000 --> 00:11:50,160
+ei olnud, onju.
+
+310
+00:11:50,160 --> 00:11:51,519
+>> Mhm.
+
+311
+00:11:51,519 --> 00:11:55,800
+No kuidas sina moraalselt suhtud siis ee
+
+312
+00:11:55,800 --> 00:11:58,480
+oma vastasleeri, näiteks advokaati, kes
+
+313
+00:11:58,480 --> 00:12:00,920
+ee noh tihtipeale jääbki mulje, et
+
+314
+00:12:00,920 --> 00:12:04,160
+ikkagi kui on mingi suur juhtum ja
+
+315
+00:12:04,160 --> 00:12:06,880
+süüdistataval on rahalisi vahendeid
+
+316
+00:12:06,880 --> 00:12:08,600
+piisavalt, et seda advokaadiitundi kinni
+
+317
+00:12:08,600 --> 00:12:11,519
+maksta, onju, siis ee hästi kerge või
+
+318
+00:12:11,519 --> 00:12:13,240
+noh ma ei tea kui kerge see on, aga aga
+
+319
+00:12:13,240 --> 00:12:15,680
+kuna neid seadusi ja pisusi on nii
+
+320
+00:12:15,680 --> 00:12:18,560
+palju, siis advokaadiöö ongi võib-olla
+
+321
+00:12:18,560 --> 00:12:21,760
+mitte niivõrd kaitsta oma siis klienti,
+
+322
+00:12:21,760 --> 00:12:24,320
+vaid otsida vigu, mida tegi on ju
+
+323
+00:12:24,320 --> 00:12:26,880
+prokuratuur ee uurimises näiteks. Ja
+
+324
+00:12:26,880 --> 00:12:28,240
+noh, selle põhjal saab siis
+
+325
+00:12:28,240 --> 00:12:30,040
+põhimõtteliselt onj kehtetuks tunnistada
+
+326
+00:12:30,040 --> 00:12:32,440
+igasuguseid asju ja justkui kurikael
+
+327
+00:12:32,440 --> 00:12:35,000
+pääseb vabadusse. et ee kuidas sina
+
+328
+00:12:35,000 --> 00:12:39,279
+moraalselt suhtud advokaadi töösse?
+
+329
+00:12:39,279 --> 00:12:41,079
+>> Ma arvan, ma suhtun väga hästi või
+
+330
+00:12:41,079 --> 00:12:42,480
+sellest, et ma ei pea neid nii-öelda
+
+331
+00:12:42,480 --> 00:12:44,240
+kuidagi vastaseks või või midagi
+
+332
+00:12:44,240 --> 00:12:46,199
+selliselt, et ei ole sellist, et
+
+333
+00:12:46,199 --> 00:12:47,720
+>> ee
+
+334
+00:12:47,720 --> 00:12:49,760
+nii-öelda kuna mina olen professionaal,
+
+335
+00:12:49,760 --> 00:12:51,760
+pean neid professionaaliks ja ma arvan,
+
+336
+00:12:51,760 --> 00:12:54,160
+see on ka nii-öelda vastupidi, et ee me
+
+337
+00:12:54,160 --> 00:12:56,440
+teeme oma tööd ee nii-öelda parima
+
+338
+00:12:56,440 --> 00:12:58,959
+äranägemise järgi ja juhindume nii-öelda
+
+339
+00:12:58,959 --> 00:13:01,839
+seadustest ja noh eks see on, et kui
+
+340
+00:13:01,839 --> 00:13:03,760
+juba asi on nii-öelda kohtumenetluses,
+
+341
+00:13:03,760 --> 00:13:06,199
+et eks see nii-öelda teatud selline kas
+
+342
+00:13:06,199 --> 00:13:07,560
+siis see võistlevus või see
+
+343
+00:13:07,560 --> 00:13:10,079
+menetlustaktika ja no mingisugune
+
+344
+00:13:10,079 --> 00:13:14,000
+nii-öelda see ee mäng seal võib
+
+345
+00:13:14,000 --> 00:13:17,000
+nii-öelda toimuda, aga oma praktikas ka
+
+346
+00:13:17,000 --> 00:13:18,680
+ma väga väga harva näen sellist
+
+347
+00:13:18,680 --> 00:13:22,279
+nii-öelda käitumist, et noh keegi, kus
+
+348
+00:13:22,279 --> 00:13:25,680
+midagi väga pahatahtlikult ee seal
+
+349
+00:13:25,680 --> 00:13:27,600
+nii-öelda kuidagi venitakse või siis
+
+350
+00:13:27,600 --> 00:13:30,440
+teeks mingeid trikke onj, et ei, et et
+
+351
+00:13:30,440 --> 00:13:33,199
+ee üldjuhul kaitsjad teevad oma seda
+
+352
+00:13:33,199 --> 00:13:34,920
+tööd. Ja noh, eks nende ülesanne ongi,
+
+353
+00:13:34,920 --> 00:13:37,440
+et see tõsi, et seal tekib see olukord,
+
+354
+00:13:37,440 --> 00:13:39,000
+et milline nii-öelda taktika valida
+
+355
+00:13:39,000 --> 00:13:41,120
+siis, kui juba asi on kohtus, et kas
+
+356
+00:13:41,120 --> 00:13:42,680
+lihtsalt nii-öelda vaieldagi selle üle,
+
+357
+00:13:42,680 --> 00:13:45,079
+et kas see tegu on siis kuritegu või mis
+
+358
+00:13:45,079 --> 00:13:47,279
+see karistus peaks olema, onju või siis
+
+359
+00:13:47,279 --> 00:13:49,199
+see, et nii-öelda, et otsidagi
+
+360
+00:13:49,199 --> 00:13:51,440
+menetluses tehtud vigu. näidati, et see
+
+361
+00:13:51,440 --> 00:13:53,720
+menetlus on olnud siis nii-öelda ebaaus,
+
+362
+00:13:53,720 --> 00:13:55,839
+need tõandid ee võib-olla ei olegi
+
+363
+00:13:55,839 --> 00:13:58,199
+osaliselt lubatavad ja ja siis seeläbi
+
+364
+00:13:58,199 --> 00:14:01,959
+nii-öelda ee saavutada siis lõpuks see
+
+365
+00:14:01,959 --> 00:14:04,199
+lõppeesmärk, et kas siis ongi õigeks
+
+366
+00:14:04,199 --> 00:14:06,279
+mõistmine või siis see, et mingi süü
+
+367
+00:14:06,279 --> 00:14:07,959
+nii-öelda vähendamine või see osa, et
+
+368
+00:14:07,959 --> 00:14:10,880
+näiteks kõik ei suudetagi ära tõendada,
+
+369
+00:14:10,880 --> 00:14:13,720
+et ee noh selliseid erinevaid nii-öelda
+
+370
+00:14:13,720 --> 00:14:16,560
+läemisi on. Aga läbi sellega toimubki
+
+371
+00:14:16,560 --> 00:14:18,839
+nii-öelda meil ka siis see praktika
+
+372
+00:14:18,839 --> 00:14:21,639
+loomine onj, et noh mille pinnalt ee see
+
+373
+00:14:21,639 --> 00:14:23,839
+ikka siis nii-öelda õigus areneb ja see
+
+374
+00:14:23,839 --> 00:14:26,600
+praktika kujuneb, et kui neid nii-öelda
+
+375
+00:14:26,600 --> 00:14:28,519
+kas siis mingisuguseid eksimusi või siis
+
+376
+00:14:28,519 --> 00:14:31,279
+ka lihtsalt tõlgendusi onj ee selle
+
+377
+00:14:31,279 --> 00:14:33,440
+kohtumenetluse jooksul nii-öelda siis ei
+
+378
+00:14:33,440 --> 00:14:36,000
+saada paika või no ütleme neid
+
+379
+00:14:36,000 --> 00:14:37,639
+tõlgendusi siis nii-öelda lõplikult
+
+380
+00:14:37,639 --> 00:14:39,519
+selgeks onju, et mõnikord ongi nii, et
+
+381
+00:14:39,519 --> 00:14:42,480
+inimestel on erinevad arusaamad ja siis
+
+382
+00:14:42,480 --> 00:14:44,240
+ka kohtus on ju see, et meil on maako US
+
+383
+00:14:44,240 --> 00:14:46,720
+otsustab ühte järgmise aastame teist ja
+
+384
+00:14:46,720 --> 00:14:48,839
+siis riigikohus nii-öelda viimane aasta
+
+385
+00:14:48,839 --> 00:14:52,279
+kolmandat onju, et ee ehk see lõpliku
+
+386
+00:14:52,279 --> 00:14:55,560
+nii-öelda siis õigus seal üldjuhul siis
+
+387
+00:14:55,560 --> 00:14:57,120
+riigikohtle jääbki, kui need asjad nii
+
+388
+00:14:57,120 --> 00:15:00,399
+kaugele jõuavad menetlusküsimustes.
+
+389
+00:15:00,399 --> 00:15:03,680
+selline paratamatu vastuolu prokuröri ja
+
+390
+00:15:03,680 --> 00:15:06,079
+ja advokaadi vahel tuleb kindlasti meile
+
+391
+00:15:06,079 --> 00:15:07,839
+ikkagi nendest samadest USA filmidest,
+
+392
+00:15:07,839 --> 00:15:10,079
+kus nad teevad või no kus toimub selline
+
+393
+00:15:10,079 --> 00:15:11,519
+no filmides eriti muidugi siuke
+
+394
+00:15:11,519 --> 00:15:14,000
+teatraalne siis esinemine sellele
+
+395
+00:15:14,000 --> 00:15:17,000
+vandekohtunikele ee kus on grupp inimesi
+
+396
+00:15:17,000 --> 00:15:18,560
+nii-öelda sõltumatuid inimesi justkui
+
+397
+00:15:18,560 --> 00:15:20,639
+onju, et see on natuke teistmoodi, aga
+
+398
+00:15:20,639 --> 00:15:22,600
+aga see see
+
+399
+00:15:22,600 --> 00:15:24,920
+jah see kaitsja nagu taktika tundub
+
+400
+00:15:24,920 --> 00:15:27,040
+mulle jah hästi huvitav, et ütleme noh
+
+401
+00:15:27,040 --> 00:15:29,120
+seal ongi erinevaid võimalusi, et et kui
+
+402
+00:15:29,120 --> 00:15:30,880
+siin Minu klient jäi vahele kilo
+
+403
+00:15:30,880 --> 00:15:34,240
+kokaiiniga, siis kas sa lähed ee noh
+
+404
+00:15:34,240 --> 00:15:35,839
+proovid üldse väita, et see ei ole üldse
+
+405
+00:15:35,839 --> 00:15:37,440
+tema oma, onju või sa proovid seal
+
+406
+00:15:37,440 --> 00:15:39,240
+hakata mingit muud moodi, et ma ei tea,
+
+407
+00:15:39,240 --> 00:15:40,600
+teil oli kaal katki, tegelt seal ei
+
+408
+00:15:40,600 --> 00:15:42,920
+olnud kilo, seal oli 100 gr ainult, onju
+
+409
+00:15:42,920 --> 00:15:45,240
+ja noh, seal on nagu lõputult võimalusi
+
+410
+00:15:45,240 --> 00:15:46,839
+või siis sa hakkad jah otsima onju, et
+
+411
+00:15:46,839 --> 00:15:48,600
+mis näiteks tema vahistamisel valesti
+
+412
+00:15:48,600 --> 00:15:51,360
+tehti või või midagi sellist, onju, aga
+
+413
+00:15:51,360 --> 00:15:53,000
+mulle tundub ka, et nagu kliendi ja
+
+414
+00:15:53,000 --> 00:15:55,279
+selle kaitseja vahel siis peab alguses
+
+415
+00:15:55,279 --> 00:15:57,199
+suht nagu paika panema, et mis mis teed
+
+416
+00:15:57,199 --> 00:15:58,560
+me siis lähme, onju, et kas me nagu
+
+417
+00:15:58,560 --> 00:16:00,199
+tunnistame süüdi ja proovime seda nagu
+
+418
+00:16:00,199 --> 00:16:02,880
+karistust alla tõmmata või või lähme
+
+419
+00:16:02,880 --> 00:16:04,240
+nii-öelda täispangale, ütleme, et mina
+
+420
+00:16:04,240 --> 00:16:06,199
+pole mitte milleski süüdi, onju.
+
+421
+00:16:06,199 --> 00:16:08,040
+>> Just, just. Ja no eks meil nüüd väga
+
+422
+00:16:08,040 --> 00:16:10,880
+värskelt alles siin november alguses ka
+
+423
+00:16:10,880 --> 00:16:13,519
+seadus muutus, et ee suund on sinna, et
+
+424
+00:16:13,519 --> 00:16:16,600
+ee kõik sellised nii-öelda vaidluskohad
+
+425
+00:16:16,600 --> 00:16:18,839
+juba ka kohtus tuua natukene varasemaks
+
+426
+00:16:18,839 --> 00:16:20,800
+ära, et ee et mitte ei ole see, et meil
+
+427
+00:16:20,800 --> 00:16:22,519
+kohus on siin näiteks pikalt kestnud ja
+
+428
+00:16:22,519 --> 00:16:24,639
+lõpus tulevad mingid uued nansid välja,
+
+429
+00:16:24,639 --> 00:16:26,319
+vaid juba kohe kui asi kohtus
+
+430
+00:16:26,319 --> 00:16:28,759
+saadetakse, et ka siis kaitsepool peab
+
+431
+00:16:28,759 --> 00:16:30,440
+tooma nii-öelda oma vastuväited
+
+432
+00:16:30,440 --> 00:16:32,839
+nii-öelda mingitele tõenditele, et mille
+
+433
+00:16:32,839 --> 00:16:34,160
+osas nad leiavad, et näiteks neil ei ole
+
+434
+00:16:34,160 --> 00:16:35,839
+lubata või on mingid rikkumised olnud.
+
+435
+00:16:35,839 --> 00:16:37,600
+on, et selliseid nii-öelda
+
+436
+00:16:37,600 --> 00:16:39,639
+>> üllatuslikke võib-olla või või siis
+
+437
+00:16:39,639 --> 00:16:42,399
+selliseid trikimomente
+
+438
+00:16:42,399 --> 00:16:45,240
+ee nii-öelda kas siis ennetada või või
+
+439
+00:16:45,240 --> 00:16:46,600
+et need ei oleks sellised, et tulevad
+
+440
+00:16:46,600 --> 00:16:48,920
+alles täitsa menetluse lõpus, kui seal
+
+441
+00:16:48,920 --> 00:16:50,600
+kohtus on juba ma ei tea pool aastat
+
+442
+00:16:50,600 --> 00:16:53,880
+aasta aega ee vaieldud. Kui palju sinu
+
+443
+00:16:53,880 --> 00:16:57,800
+töös siis juhtumeid kohtusse ei jõua?
+
+444
+00:16:57,800 --> 00:17:00,199
+>> Minu töös
+
+445
+00:17:00,199 --> 00:17:03,720
+vähem, et ee võib-olla see on hea
+
+446
+00:17:03,720 --> 00:17:06,559
+nii-öelda näide, et selle prokuröri töö
+
+447
+00:17:06,559 --> 00:17:08,120
+eripalgelisust onj, et kui me see
+
+448
+00:17:08,120 --> 00:17:09,799
+algusküsimus, et kes või mis see
+
+449
+00:17:09,799 --> 00:17:12,240
+prokurör on, onju, et jah, me ütleme, et
+
+450
+00:17:12,240 --> 00:17:13,480
+tegeleme nii-öelda kuritegudega,
+
+451
+00:17:13,480 --> 00:17:15,600
+süüdistame, onju, et aga noh kuritegusid
+
+452
+00:17:15,600 --> 00:17:17,799
+on nii palju ju, et ee sul on ma ei tea,
+
+453
+00:17:17,799 --> 00:17:19,319
+keegi sõidab joobes, onju, keegi
+
+454
+00:17:19,319 --> 00:17:21,280
+varastab poes midagi keegi kuskil lööb
+
+455
+00:17:21,280 --> 00:17:24,240
+maha ee ee kaklevad, siis on sellised,
+
+456
+00:17:24,240 --> 00:17:27,280
+kes panevad kuritegus toime nagu ütleme
+
+457
+00:17:27,280 --> 00:17:29,160
+teadlikult, et siis teenida mingit tulu,
+
+458
+00:17:29,160 --> 00:17:31,559
+et kas sul on mingid kelmused,
+
+459
+00:17:31,559 --> 00:17:33,640
+maksukuriteod, narkokuriteodad,
+
+460
+00:17:33,640 --> 00:17:36,240
+organiseeritud kuritegevus, et kus noh
+
+461
+00:17:36,240 --> 00:17:37,600
+üldjuhul ongi see, et inimestel on
+
+462
+00:17:37,600 --> 00:17:40,120
+teatud tüüpi juba siuke elustiil, et ee
+
+463
+00:17:40,120 --> 00:17:41,960
+et hankida siis tulu läbi nende
+
+464
+00:17:41,960 --> 00:17:43,720
+kuritegude.
+
+465
+00:17:43,720 --> 00:17:46,760
+Mina siis viimased 10 aastat onj olengi
+
+466
+00:17:46,760 --> 00:17:48,160
+üldjuhul tegelenud seda tüüpi
+
+467
+00:17:48,160 --> 00:17:51,559
+kuritegudega, kus siis nii-öelda
+
+468
+00:17:51,559 --> 00:17:54,679
+inimesed tahavad saada tulu, et on need
+
+469
+00:17:54,679 --> 00:17:56,080
+siis narkokuritead või siis
+
+470
+00:17:56,080 --> 00:17:58,120
+organiseeritud kuritega laiemalt seotud.
+
+471
+00:17:58,120 --> 00:17:59,840
+Noh, tegelt need samad asjad, sellised
+
+472
+00:17:59,840 --> 00:18:03,960
+kelmused, varavastased kuritead. Ja seal
+
+473
+00:18:03,960 --> 00:18:06,120
+on meil siis ütleme selline lähenemine,
+
+474
+00:18:06,120 --> 00:18:10,880
+et et me ikkagi üritame selle tuvastada,
+
+475
+00:18:10,880 --> 00:18:13,559
+et mis teod on toime pandud isiku poolt
+
+476
+00:18:13,559 --> 00:18:15,360
+ja
+
+477
+00:18:15,360 --> 00:18:17,280
+vähe on nagu neid asju, et mis siis
+
+478
+00:18:17,280 --> 00:18:19,320
+kuskile ei jõua, et me teeme nii-öelda
+
+479
+00:18:19,320 --> 00:18:21,600
+sihipäraselt pikaajaliselt koostööd
+
+480
+00:18:21,600 --> 00:18:24,400
+nii-öelda politseiga ja varem või hiljem
+
+481
+00:18:24,400 --> 00:18:27,200
+me siis ka nii-öelda sihile jõuame. Aga
+
+482
+00:18:27,200 --> 00:18:28,400
+noh, samas on hästi palju selliseid
+
+483
+00:18:28,400 --> 00:18:29,840
+asju, et sul ongi ma ei tea keegi
+
+484
+00:18:29,840 --> 00:18:31,480
+inimene saab kuskilt tänavat pekse onju
+
+485
+00:18:31,480 --> 00:18:32,880
+või kuskilt midagi varastatakse kodus
+
+486
+00:18:32,880 --> 00:18:35,480
+sul keldrist ära ja seal alustatakse
+
+487
+00:18:35,480 --> 00:18:37,120
+ikkagi, et see kriminaalmenmeetlus
+
+488
+00:18:37,120 --> 00:18:39,320
+nii-öelda nagu uuritegu, uuritakse, aga
+
+489
+00:18:39,320 --> 00:18:41,320
+see ei suudagi siis tuvastada, et kes
+
+490
+00:18:41,320 --> 00:18:43,600
+selle teo toime panib. Noh, see jõuab ka
+
+491
+00:18:43,600 --> 00:18:45,360
+ikkagi prokuror lauale, aga lihtsalt
+
+492
+00:18:45,360 --> 00:18:48,520
+siis see tuleb nii-öelda ära lõpetada ja
+
+493
+00:18:48,520 --> 00:18:51,120
+ja noh neid asju on ka omajagu, et kui
+
+494
+00:18:51,120 --> 00:18:53,280
+me üldse vaatame, mis see kuritegus
+
+495
+00:18:53,280 --> 00:18:56,320
+statistika on, jämedalt 25 000 kuritegu
+
+496
+00:18:56,320 --> 00:18:58,320
+Eestis registreeritakse, et siis väga
+
+497
+00:18:58,320 --> 00:18:59,760
+suur osa on sellest ikkagi nii-öelda
+
+498
+00:18:59,760 --> 00:19:01,880
+varavastased kurjad on need mingid
+
+499
+00:19:01,880 --> 00:19:03,559
+vargused nii-öelda väiksemad vargused,
+
+500
+00:19:03,559 --> 00:19:05,679
+poevargused, et noh, kõik need lähevad
+
+501
+00:19:05,679 --> 00:19:08,240
+ee ee kurde jaoks.
+
+502
+00:19:08,240 --> 00:19:11,400
+>> Mhm. et sealt tuleb see suur mass.
+
+503
+00:19:11,400 --> 00:19:13,960
+>> Jah. Selle selles osas jääbki mulje
+
+504
+00:19:13,960 --> 00:19:16,159
+vähemalt, et ee et kui mingi juhtum ei
+
+505
+00:19:16,159 --> 00:19:18,159
+jõua kohtusse ja läheb näiteks kokku
+
+506
+00:19:18,159 --> 00:19:20,400
+leppele, siis ee noh vaikimisi ju
+
+507
+00:19:20,400 --> 00:19:22,080
+süüdistatav tunnistab ennast süüdi ja
+
+508
+00:19:22,080 --> 00:19:24,799
+lepitakse kokku noh siis ta ei jõuagi
+
+509
+00:19:24,799 --> 00:19:26,720
+nagu kohtusse, ta saab oma karistuse
+
+510
+00:19:26,720 --> 00:19:29,000
+juba enne siis kätte enne kohtumenetlust
+
+511
+00:19:29,000 --> 00:19:31,200
+üldse. E ütleme kokkulepe on ka ikkagi
+
+512
+00:19:31,200 --> 00:19:32,960
+käib kohtust läbi, onju, et jah, et tõsi
+
+513
+00:19:32,960 --> 00:19:35,320
+seal on see, et kohtus ei arutata seda
+
+514
+00:19:35,320 --> 00:19:37,240
+asja nii-öelda
+
+515
+00:19:37,240 --> 00:19:40,039
+>> ee põhjalikult, vaid ongi see, et ee
+
+516
+00:19:40,039 --> 00:19:41,799
+kohus saab toimiku. Varasemalt on
+
+517
+00:19:41,799 --> 00:19:43,760
+sõlmitud kokkulepe kohus vaatab, et kas
+
+518
+00:19:43,760 --> 00:19:46,080
+nii-öelda kõik on okei, et ei ole midagi
+
+519
+00:19:46,080 --> 00:19:48,039
+siin seadusega nii-öelda vastuolus. Onj.
+
+520
+00:19:48,039 --> 00:19:50,400
+Ja kas toimikus ikka tõendid on olemas
+
+521
+00:19:50,400 --> 00:19:52,960
+ja ja kohtus ongi siis see, et kohus
+
+522
+00:19:52,960 --> 00:19:54,400
+peab veel kontrollima, et kas see
+
+523
+00:19:54,400 --> 00:19:56,159
+nii-öelda süüdistatav selle kokkuleppe
+
+524
+00:19:56,159 --> 00:19:58,520
+juurde jääb. Onj. Ja kui jääb, siis koos
+
+525
+00:19:58,520 --> 00:20:00,880
+selle kinnitab, et valdav osa tegelikult
+
+526
+00:20:00,880 --> 00:20:02,240
+nii-öelda kriminaalasju, mis nii-öelda
+
+527
+00:20:02,240 --> 00:20:04,320
+tulemuse saavad onj ja kohtusse jõuavad,
+
+528
+00:20:04,320 --> 00:20:06,120
+ongi meil kokkuleppimenetluses, et noh
+
+529
+00:20:06,120 --> 00:20:08,159
+üldmenetluses, kus kus toimub siis see
+
+530
+00:20:08,159 --> 00:20:10,039
+nii-öelda see võistlev protsess onj, et
+
+531
+00:20:10,039 --> 00:20:11,480
+kus kõiki tõendid uuritakse ja
+
+532
+00:20:11,480 --> 00:20:15,440
+vaieldakse, et ee see on tegelt väga
+
+533
+00:20:15,440 --> 00:20:17,240
+väike osa kriminaalasjadest, mis
+
+534
+00:20:17,240 --> 00:20:20,000
+nii-öelda sellisel viisil lahenduse saab
+
+535
+00:20:20,000 --> 00:20:22,159
+Eestis. Mm.
+
+536
+00:20:22,159 --> 00:20:25,799
+Meedias jääb tihtipeale kuvand, et ee et
+
+537
+00:20:25,799 --> 00:20:28,280
+meie kohtud ei ole õiglased. Ee, et
+
+538
+00:20:28,280 --> 00:20:29,960
+toimub selline asi, et jääb kuskil
+
+539
+00:20:29,960 --> 00:20:31,559
+mingisugune
+
+540
+00:20:31,559 --> 00:20:34,520
+hipi 10 gr kanepiga vahele ja saab
+
+541
+00:20:34,520 --> 00:20:36,120
+seitse aastat vangistust ja siis on
+
+542
+00:20:36,120 --> 00:20:37,960
+mingi vägistaja või mõrvar, kes kellele
+
+543
+00:20:37,960 --> 00:20:40,360
+määratakse seal noh mingi kolm aastat
+
+544
+00:20:40,360 --> 00:20:42,440
+tingimisi enam-vähem, onju. et ee et
+
+545
+00:20:42,440 --> 00:20:44,320
+kuidas sina sellesse suhtud? Kas sinu
+
+546
+00:20:44,320 --> 00:20:45,400
+arust eriti kui sa töötad
+
+547
+00:20:45,400 --> 00:20:48,240
+narkokuritegudega, et ee et kuidas need
+
+548
+00:20:48,240 --> 00:20:50,480
+ee kas karistused on meil parlanis või
+
+549
+00:20:50,480 --> 00:20:53,080
+kuidagi kuidas sa suhtud sellesse?
+
+550
+00:20:53,080 --> 00:20:56,960
+>> Ma usun, et on, et ee eks ikka meediasse
+
+551
+00:20:56,960 --> 00:21:00,480
+jõuavad üldjuhul sellised ee mitte
+
+552
+00:21:00,480 --> 00:21:02,960
+üldjuhul, aga aga on nii-öelda vahel
+
+553
+00:21:02,960 --> 00:21:04,559
+sellised natuke äärmuslikumad asjad, kus
+
+554
+00:21:04,559 --> 00:21:06,960
+tõepoolest, et endal ka tekib küsimus,
+
+555
+00:21:06,960 --> 00:21:08,480
+oot kuidas nii onj, et miks selles
+
+556
+00:21:08,480 --> 00:21:09,559
+asjas, ma ei tea, kas see oli natuke
+
+557
+00:21:09,559 --> 00:21:12,120
+liiga leebe karistus onj Ja üldjuhul
+
+558
+00:21:12,120 --> 00:21:13,320
+selles osas väga küsimust ei ole
+
+559
+00:21:13,320 --> 00:21:14,919
+tekkinud, et karistus oleks liiga karm,
+
+560
+00:21:14,919 --> 00:21:17,400
+onju, et aga mingeid selliseid
+
+561
+00:21:17,400 --> 00:21:18,799
+küsitavusi on. Aga kui me vaatame
+
+562
+00:21:18,799 --> 00:21:20,360
+sellist natuke laiemat pilti ja
+
+563
+00:21:20,360 --> 00:21:22,000
+üleüldist statistikat, noh, siis
+
+564
+00:21:22,000 --> 00:21:23,799
+narkokuritegude puhul on kindlasti see,
+
+565
+00:21:23,799 --> 00:21:25,960
+et viimastel aastatel, ma julgen öelda
+
+566
+00:21:25,960 --> 00:21:28,360
+terve see kümnend onj siin 20endatest
+
+567
+00:21:28,360 --> 00:21:31,080
+alates on me on suund ikkagi sellele, et
+
+568
+00:21:31,080 --> 00:21:33,320
+kellel on sellised väiksemad kogused,
+
+569
+00:21:33,320 --> 00:21:34,840
+kelle puhul on ka meil nii-öelda tead,
+
+570
+00:21:34,840 --> 00:21:36,520
+et võib-olla nagu ise tarvitab ja on
+
+571
+00:21:36,520 --> 00:21:38,760
+natukene selline sõltuvusega kimpus,
+
+572
+00:21:38,760 --> 00:21:40,960
+onju, siis noh neil on kas ikkagi
+
+573
+00:21:40,960 --> 00:21:43,279
+miinimumkaristus või siis on meil
+
+574
+00:21:43,279 --> 00:21:45,440
+võimalus ka nad üldse ravile suunata ja
+
+575
+00:21:45,440 --> 00:21:47,039
+et ee nad nii-öelda kohtulikult
+
+576
+00:21:47,039 --> 00:21:49,960
+karistada ei saagi. Ja me seda seda teed
+
+577
+00:21:49,960 --> 00:21:52,200
+ikkagi lähme, sest nagu ma ütlesin, meie
+
+578
+00:21:52,200 --> 00:21:54,679
+tegeleme kuritegudega ja kindlasti ei
+
+579
+00:21:54,679 --> 00:21:56,400
+ole mingisugune eesmärk siis nii-öelda
+
+580
+00:21:56,400 --> 00:21:58,159
+tabada ja püüda neid, et kes on
+
+581
+00:21:58,159 --> 00:22:00,080
+tarvitajad ja mingi väiksemate kogustega
+
+582
+00:22:00,080 --> 00:22:03,159
+toimetajad. Et eesmärk on ikkagi tabada
+
+583
+00:22:03,159 --> 00:22:05,400
+neid, kes toovad riiki ja siis nii-öelda
+
+584
+00:22:05,400 --> 00:22:07,880
+suuremahuliselt ee levitavad. Noh,
+
+585
+00:22:07,880 --> 00:22:09,200
+võib-olla ka natuke väiksemahuliselt
+
+586
+00:22:09,200 --> 00:22:11,559
+levitavad, aga noh, kes igasid edasi
+
+587
+00:22:11,559 --> 00:22:13,200
+turustavad.
+
+588
+00:22:13,200 --> 00:22:14,760
+Ee
+
+589
+00:22:14,760 --> 00:22:17,919
+ja tõesti mõnikord on sellised võib-olla
+
+590
+00:22:17,919 --> 00:22:20,159
+väga erandlikud
+
+591
+00:22:20,159 --> 00:22:23,520
+olukorrad, kus tundub, et mõni on saanud
+
+592
+00:22:23,520 --> 00:22:26,720
+siis sellise väiksega süüga asja eest
+
+593
+00:22:26,720 --> 00:22:28,840
+justkui rangema karistuse, aga tihti on
+
+594
+00:22:28,840 --> 00:22:30,960
+seal taustal ka see, et näiteks teab
+
+595
+00:22:30,960 --> 00:22:32,559
+katse ajal, et isikul on juba see taust
+
+596
+00:22:32,559 --> 00:22:34,360
+on nagu nii halb ja siis meil seadus
+
+597
+00:22:34,360 --> 00:22:36,039
+väga palju nagu muid variante ette ei
+
+598
+00:22:36,039 --> 00:22:39,240
+näegi, et aga me pigem nagu selliseid
+
+599
+00:22:39,240 --> 00:22:40,679
+asju üritame nii-öelda vältida ja
+
+600
+00:22:40,679 --> 00:22:43,000
+ennetada, et sest me ikkagi
+
+601
+00:22:43,000 --> 00:22:45,279
+enda ise ka nii-öelda siis saad aru, et
+
+602
+00:22:45,279 --> 00:22:47,919
+ee noh kui inimene noh ei ole justkui
+
+603
+00:22:47,919 --> 00:22:49,919
+väga suurt halba teinud, et siis on
+
+604
+00:22:49,919 --> 00:22:51,640
+natuke ebaaus, et kui ta peab seal mitu
+
+605
+00:22:51,640 --> 00:22:53,880
+aastat kuskil vanglas olema, et
+
+606
+00:22:53,880 --> 00:22:56,679
+kindlasti see ei saa eesmärk olla.
+
+607
+00:22:56,679 --> 00:23:00,279
+No millal sa viimati mõne narkoparuni
+
+608
+00:23:00,279 --> 00:23:02,840
+vangi saatsid? Et siuke mulje jääb küll
+
+609
+00:23:02,840 --> 00:23:05,320
+eriti just selliste
+
+610
+00:23:05,320 --> 00:23:06,960
+suuremahuliste
+
+611
+00:23:06,960 --> 00:23:09,760
+narkokaubitsete seas siis, et esiteks
+
+612
+00:23:09,760 --> 00:23:11,480
+seal on nii palju lülisid või nii palju
+
+613
+00:23:11,480 --> 00:23:14,200
+kihte onj, et jõuda sinna nii-öelda
+
+614
+00:23:14,200 --> 00:23:17,039
+selle ussi peani. Ja teine asi on ka
+
+615
+00:23:17,039 --> 00:23:20,640
+see, et ee et ilmselt on see kogu see
+
+616
+00:23:20,640 --> 00:23:23,480
+süsteem on niivõrd muutunud seoses onj
+
+617
+00:23:23,480 --> 00:23:24,880
+interneti ajastuga, et meil ei olegi
+
+618
+00:23:24,880 --> 00:23:27,279
+mingisuguseid võib-olla
+
+619
+00:23:27,279 --> 00:23:29,559
+noh nagu sopranodes mingisuguseid
+
+620
+00:23:29,559 --> 00:23:31,559
+kindlaid kohvikuid, kus käivad ee
+
+621
+00:23:31,559 --> 00:23:34,480
+tagides mehed onju istumas koos, et ee
+
+622
+00:23:34,480 --> 00:23:37,200
+et kui raske on nagu kui raske on jõuda
+
+623
+00:23:37,200 --> 00:23:39,400
+sellise noh nii-öelda mingi suure
+
+624
+00:23:39,400 --> 00:23:44,400
+võrgustiku siis ee tipuni
+
+625
+00:23:44,480 --> 00:23:47,200
+>> mm välja väljakutseid see töö nii-öelda
+
+626
+00:23:47,200 --> 00:23:50,600
+pakub. Jah, et keerukas on. Ja kui me
+
+627
+00:23:50,600 --> 00:23:53,480
+vaatame siin sellist viimast viit
+
+628
+00:23:53,480 --> 00:23:55,600
+võib-olla isegi kümmet aastat onju, et
+
+629
+00:23:55,600 --> 00:23:58,840
+siis on ka näha, et see dünaamika on
+
+630
+00:23:58,840 --> 00:24:01,799
+muutunud onju, et tõesti vähem on
+
+631
+00:24:01,799 --> 00:24:04,200
+nii-öelda selliseid gruppe või
+
+632
+00:24:04,200 --> 00:24:06,120
+narkokurja tegijaid, et kus sul ongi ma
+
+633
+00:24:06,120 --> 00:24:08,840
+ei tea, ütleme, et siin Tallinnas mingi
+
+634
+00:24:08,840 --> 00:24:10,720
+kümne pealine kamp, et kus üks on siis
+
+635
+00:24:10,720 --> 00:24:12,640
+nii-öelda pealik, tal on siis mingi kaks
+
+636
+00:24:12,640 --> 00:24:14,840
+alluvat ja neil omakorda mingi neli-
+
+637
+00:24:14,840 --> 00:24:18,760
+viis nii-öelda ee abilist ja Siis kogu
+
+638
+00:24:18,760 --> 00:24:21,080
+see grupp nii-öelda teeb algusest lõpuni
+
+639
+00:24:21,080 --> 00:24:22,600
+kõik asjad ära. Ehk siis ajab raha
+
+640
+00:24:22,600 --> 00:24:24,919
+kokku, lähevad toovad välismaalt mingi
+
+641
+00:24:24,919 --> 00:24:27,679
+suure laadungi narkoainet, onju, toovad
+
+642
+00:24:27,679 --> 00:24:29,000
+siia ja siis hakkavad ise nii-öelda
+
+643
+00:24:29,000 --> 00:24:31,960
+turustama ka. Et noh selliselt ee väga
+
+644
+00:24:31,960 --> 00:24:34,640
+enam ei toimit. Et meil ongi selline
+
+645
+00:24:34,640 --> 00:24:38,159
+üleminek toimunud siis rohkem sellise
+
+646
+00:24:38,159 --> 00:24:39,880
+teenuse
+
+647
+00:24:39,880 --> 00:24:42,039
+põhisele tegutsemisele. Onj. Meil on
+
+648
+00:24:42,039 --> 00:24:44,679
+isikud, kes toovad nii-öelda siit
+
+649
+00:24:44,679 --> 00:24:46,679
+keskääne ja Lõuna-Euroopas suures
+
+650
+00:24:46,679 --> 00:24:48,919
+kogused ained siia Eestisse. Meil on
+
+651
+00:24:48,919 --> 00:24:50,799
+siin nii-öelda inimesed, kes siis on
+
+652
+00:24:50,799 --> 00:24:53,799
+nii-öelda hulgiostjad ja siis kellel on
+
+653
+00:24:53,799 --> 00:24:56,360
+omakorda nii-öelda natuke väiksemas
+
+654
+00:24:56,360 --> 00:24:59,399
+mahus edasimüüjad ja noh neid lülisi on
+
+655
+00:24:59,399 --> 00:25:02,000
+hästi palju. Noh, lisaks on meil siis
+
+656
+00:25:02,000 --> 00:25:03,679
+okei, Dark Web on juba eriti vana mingi
+
+657
+00:25:03,679 --> 00:25:05,640
+teema 10 pluss aastat meil olnud, aga
+
+658
+00:25:05,640 --> 00:25:07,880
+pigem on nagu Telegramis siin viimased
+
+659
+00:25:07,880 --> 00:25:10,679
+viis plus aastat see need poed toim
+
+660
+00:25:10,679 --> 00:25:13,559
+nii-öelda toimetanud, et ee kus
+
+661
+00:25:13,559 --> 00:25:15,880
+samamoodi tuuaksegi kaup siia,
+
+662
+00:25:15,880 --> 00:25:17,440
+peidetakse erinevatesse nii-öelda
+
+663
+00:25:17,440 --> 00:25:19,080
+peidikutesse ära. Näiteks ka need
+
+664
+00:25:19,080 --> 00:25:21,480
+suuremad kogused, saad nii-öelda
+
+665
+00:25:21,480 --> 00:25:23,559
+koordinaatidega need väiksemad diilerid,
+
+666
+00:25:23,559 --> 00:25:25,799
+need ained kätte ja siis omakorda
+
+667
+00:25:25,799 --> 00:25:28,360
+peidetakse veel väiksemates kogustes
+
+668
+00:25:28,360 --> 00:25:30,679
+edasi ja toimub siis ütleme
+
+669
+00:25:30,679 --> 00:25:32,600
+lõpptarbijale või sellele
+
+670
+00:25:32,600 --> 00:25:36,480
+tänavatiilerile müük. Et ee jah sellist
+
+671
+00:25:36,480 --> 00:25:39,080
+nii-öelda klassikalist nii-öelda ühte
+
+672
+00:25:39,080 --> 00:25:41,840
+suurt konkreetset nii-öelda gruppi, kes
+
+673
+00:25:41,840 --> 00:25:43,760
+nii-öelda teeb algus lõpuni kõiki ise
+
+674
+00:25:43,760 --> 00:25:45,840
+ära. selliseid on meil nii-öelda vähem,
+
+675
+00:25:45,840 --> 00:25:48,080
+et ja meil ongi siis erinevatel liinidel
+
+676
+00:25:48,080 --> 00:25:50,000
+sellised tegutsejad, kes nii-öelda
+
+677
+00:25:50,000 --> 00:25:53,600
+vahendavad, saavad oma tasu ja ja see
+
+678
+00:25:53,600 --> 00:25:55,919
+ongi siis see trend, et mis on nii
+
+679
+00:25:55,919 --> 00:25:58,159
+Eestis, aga ka siin mujal Euroopas
+
+680
+00:25:58,159 --> 00:26:00,600
+viimasel viimase viie aasta jooksul
+
+681
+00:26:00,600 --> 00:26:01,559
+vähemalt nii olnud.
+
+682
+00:26:01,559 --> 00:26:04,039
+>> Mhm. Aga kuidas sa siis lähened sellele,
+
+683
+00:26:04,039 --> 00:26:07,640
+et ütleme, et ee et Eestis saadakse
+
+684
+00:26:07,640 --> 00:26:09,640
+nii-öelda kätte isik, kes on võib-olla
+
+685
+00:26:09,640 --> 00:26:12,240
+üldse nii-öelda värvatud suht
+
+686
+00:26:12,240 --> 00:26:15,480
+anonümselt. Ee ta korjab kuskilt selle
+
+687
+00:26:15,480 --> 00:26:18,360
+asja peale, onju, aga aga noh ta tõesti
+
+688
+00:26:18,360 --> 00:26:20,919
+ei teagi, kes see seal on, kes see
+
+689
+00:26:20,919 --> 00:26:23,240
+nii-öelda tema tööandja on, onju. et
+
+690
+00:26:23,240 --> 00:26:25,000
+kuidas noh see on nagu justkui siis
+
+691
+00:26:25,000 --> 00:26:26,880
+ummikusse jooksmine või või kuidas sealt
+
+692
+00:26:26,880 --> 00:26:29,600
+nagu läheneda, et kes siis kes siis ee
+
+693
+00:26:29,600 --> 00:26:32,520
+talle saatis selle suurema koguse.
+
+694
+00:26:32,520 --> 00:26:34,279
+Jah, et kui selliselt tööd teha, siis
+
+695
+00:26:34,279 --> 00:26:36,480
+olekski hummikusse jooksmine, et tuleb
+
+696
+00:26:36,480 --> 00:26:40,159
+siis natuke targemalt teha ja ja mõelda,
+
+697
+00:26:40,159 --> 00:26:42,600
+onju, et et ainult nii-öelda mingi suure
+
+698
+00:26:42,600 --> 00:26:44,240
+kogusega mingi kulleri või mingi
+
+699
+00:26:44,240 --> 00:26:46,840
+saadetise äravõtmine, et võib-olla seal
+
+700
+00:26:46,840 --> 00:26:50,240
+ee meedias tore nii-öelda kuulutada või
+
+701
+00:26:50,240 --> 00:26:51,760
+lehvitada, et näed, saime mingi suure
+
+702
+00:26:51,760 --> 00:26:55,799
+koguse ained kätte, onju. Aga ega see
+
+703
+00:26:55,799 --> 00:26:57,919
+suurt nii-öelda
+
+704
+00:26:57,919 --> 00:27:00,480
+tulku ei anna või muudatust ei too, et
+
+705
+00:27:00,480 --> 00:27:04,279
+ee seepärast meie nii-öelda üritamegi
+
+706
+00:27:04,279 --> 00:27:06,720
+kaardistada. See on kogu aeg siuke ee
+
+707
+00:27:06,720 --> 00:27:09,200
+nii-öelda kuidas olla on kogu protsess
+
+708
+00:27:09,200 --> 00:27:11,880
+või no nii-öelda jooksev see onj, et et
+
+709
+00:27:11,880 --> 00:27:13,600
+ikkagi aru saada, kes on teatud sellised
+
+710
+00:27:13,600 --> 00:27:16,080
+mõjuisikud või mõjugrupid onj, et kuigi
+
+711
+00:27:16,080 --> 00:27:18,320
+meil võib-olla selliseid nii-öelda
+
+712
+00:27:18,320 --> 00:27:20,679
+jäikasi ja suuri gruppe ei ole, et aga
+
+713
+00:27:20,679 --> 00:27:23,720
+me ikkagi enam-vähem saame aru, et kes
+
+714
+00:27:23,720 --> 00:27:27,240
+on sellised ee ee toimekamad ja
+
+715
+00:27:27,240 --> 00:27:30,399
+mõjukamad ee siin Eesti turul tegutsejad
+
+716
+00:27:30,399 --> 00:27:32,360
+ja
+
+717
+00:27:32,360 --> 00:27:34,520
+nii-öelda nendeni me siis üritame ka
+
+718
+00:27:34,520 --> 00:27:37,039
+jõuda jõuda nii-öelda erinevatel
+
+719
+00:27:37,039 --> 00:27:39,200
+viisidel, et ilmselgelt me siin ei saa
+
+720
+00:27:39,200 --> 00:27:41,279
+nii-öelda väga detailselt rääkida, et
+
+721
+00:27:41,279 --> 00:27:46,080
+mis mis ja kuidas onju, et aga aga
+
+722
+00:27:46,080 --> 00:27:48,279
+nii-öelda eesmärk on siis kärpida
+
+723
+00:27:48,279 --> 00:27:52,000
+nii-öelda nende tiibu ja seda tegevust.
+
+724
+00:27:52,000 --> 00:27:56,399
+>> Mhm. Kas see kuidagi nagu suures plaanis
+
+725
+00:27:56,399 --> 00:27:58,320
+on nii lihtne, et põhimõtteliselt
+
+726
+00:27:58,320 --> 00:27:59,720
+näiteks kui võtame kokaiini, et
+
+727
+00:27:59,720 --> 00:28:01,320
+põhimõtteliselt
+
+728
+00:28:01,320 --> 00:28:02,799
+seal on hästi palju lülisid vahel, onju,
+
+729
+00:28:02,799 --> 00:28:06,440
+et kuidas ta siia siia Eesti tänavale
+
+730
+00:28:06,440 --> 00:28:07,840
+jõuab, onju, aga noh põhimõtteliselt, et
+
+731
+00:28:07,840 --> 00:28:10,080
+kõik tuleb kuskilt Lõuna-Ameerikast läbi
+
+732
+00:28:10,080 --> 00:28:12,200
+mingisuguste tohutute kihtide, onju, et
+
+733
+00:28:12,200 --> 00:28:14,720
+ee et iseenesest kas see nagu suur plaan
+
+734
+00:28:14,720 --> 00:28:17,399
+on nagu teada kõigil väi nii
+
+735
+00:28:17,399 --> 00:28:19,760
+tegutsejatel kui ka uurijatel.
+
+736
+00:28:19,760 --> 00:28:21,240
+Suur plaan on teada, ma arvan nii
+
+737
+00:28:21,240 --> 00:28:24,000
+tegutsejatel, uurijatel ja ega siin ka
+
+738
+00:28:24,000 --> 00:28:26,480
+nii-öelda tavainimesel, kui natuke loed,
+
+739
+00:28:26,480 --> 00:28:28,960
+jälgid meediat, vaatad võib-olla mõnda
+
+740
+00:28:28,960 --> 00:28:31,799
+seriaali või filmi, et et laias tõesti,
+
+741
+00:28:31,799 --> 00:28:33,600
+et ega Lõuna-Ameerikast
+
+742
+00:28:33,600 --> 00:28:35,519
+siia Euroopasse ta jõuab, kas ta tuleb
+
+743
+00:28:35,519 --> 00:28:37,880
+nii-öelda otse või siis läbi siis
+
+744
+00:28:37,880 --> 00:28:41,240
+Lääne-Aafrika onju ee sellised suuremate
+
+745
+00:28:41,240 --> 00:28:43,399
+kogustega, sadade kilodega või
+
+746
+00:28:43,399 --> 00:28:46,159
+tonnidega. Noh, Eesti turu jaoks selline
+
+747
+00:28:46,159 --> 00:28:49,279
+kogus oleks liiga liiga suur, et ee ja
+
+748
+00:28:49,279 --> 00:28:51,919
+siis nii-öelda Eesti siis kurjategijad
+
+749
+00:28:51,919 --> 00:28:54,440
+või need välisriikide kurjategijad, kes
+
+750
+00:28:54,440 --> 00:28:57,720
+Eestisse turustavad, eks nemad siis seal
+
+751
+00:28:57,720 --> 00:28:59,840
+eeskätt Hispaanias ja või
+
+752
+00:28:59,840 --> 00:29:01,480
+Lääne-Euroopas, kuhu need suured
+
+753
+00:29:01,480 --> 00:29:03,880
+saadetised saabuvad, võtavad siis siit
+
+754
+00:29:03,880 --> 00:29:06,039
+nii-öelda meie regiooni jupikese ära, on
+
+755
+00:29:06,039 --> 00:29:09,399
+ta seal mingi 5, 10, 20, mõikend kilo ja
+
+756
+00:29:09,399 --> 00:29:11,840
+siis juba toimetavad siia, et kus kus
+
+757
+00:29:11,840 --> 00:29:13,159
+siis nii-öelda toimub siin edasi
+
+758
+00:29:13,159 --> 00:29:14,080
+realiseerimine. Jah.
+
+759
+00:29:14,080 --> 00:29:14,559
+>> Mhm. [norsked]
+
+760
+00:29:14,559 --> 00:29:17,000
+>> Et noh, hästi lihtsustatult ta umbes
+
+761
+00:29:17,000 --> 00:29:19,159
+niimoodi käib, onju. Aga nüüd jah,
+
+762
+00:29:19,159 --> 00:29:22,120
+probleem ongi see, et et saada jaol, et
+
+763
+00:29:22,120 --> 00:29:24,600
+et millal kes neid asju toob, kelle
+
+764
+00:29:24,600 --> 00:29:27,399
+organiseerimisel. Et ee ega see saladus
+
+765
+00:29:27,399 --> 00:29:29,240
+ka ei ole, et
+
+766
+00:29:29,240 --> 00:29:31,760
+minu meelest 10 15 aastat või noh
+
+767
+00:29:31,760 --> 00:29:34,440
+tegelikult 15 aastat isegi ee väga palju
+
+768
+00:29:34,440 --> 00:29:36,840
+erinevaid krüpteerituid selliseid ee
+
+769
+00:29:36,840 --> 00:29:38,519
+rakendusi on, et mille kaudu saab
+
+770
+00:29:38,519 --> 00:29:42,120
+suhelda ja mida on siis ee natukene
+
+771
+00:29:42,120 --> 00:29:44,320
+keeruline jälgida.
+
+772
+00:29:44,320 --> 00:29:46,640
+See on iseenesest jah siuke suures
+
+773
+00:29:46,640 --> 00:29:48,399
+plaanis väga paradoksaalne olukord, et
+
+774
+00:29:48,399 --> 00:29:51,840
+tegelikult noh ma ei tea see koht, kus
+
+775
+00:29:51,840 --> 00:29:55,000
+põleb on nagu teada onju ja siis ee kogu
+
+776
+00:29:55,000 --> 00:29:57,399
+ülejäänud maailm nagu tegeleb selle
+
+777
+00:29:57,399 --> 00:30:00,880
+tossuga, mis sealt allikast tuleb, et ee
+
+778
+00:30:00,880 --> 00:30:02,559
+et jaa, aga noh see ongi ilmselt sinu
+
+779
+00:30:02,559 --> 00:30:04,120
+töös on siis ka ikkagi päris palju
+
+780
+00:30:04,120 --> 00:30:07,000
+suhtlemist ka teiste riikide
+
+781
+00:30:07,000 --> 00:30:08,679
+prokuröridega, onju.
+
+782
+00:30:08,679 --> 00:30:12,360
+Jaa, et see rahvusvaheline koostöö
+
+783
+00:30:12,360 --> 00:30:14,880
+noh eriti Euroopas, eriti lähiriikides
+
+784
+00:30:14,880 --> 00:30:19,000
+on ee jah väga tavapärane ja selline
+
+785
+00:30:19,000 --> 00:30:22,760
+regulaarne, et et ega iga asi natukenegi
+
+786
+00:30:22,760 --> 00:30:25,519
+suurem viib ju mingisuguse välisriigini
+
+787
+00:30:25,519 --> 00:30:28,679
+ja siis ee erineval nii-öelda tasandil
+
+788
+00:30:28,679 --> 00:30:31,039
+on vaja eri eri inimestega suhelda.
+
+789
+00:30:31,039 --> 00:30:33,480
+>> Mhm. et see rahvusvaheline suhtlus on
+
+790
+00:30:33,480 --> 00:30:35,320
+suht tavapärane osa, et jällegi, kui me
+
+791
+00:30:35,320 --> 00:30:37,960
+nii-öelda vaatame seda prokuröör rolli
+
+792
+00:30:37,960 --> 00:30:39,960
+onj, et jah, üks on see, mis näeme
+
+793
+00:30:39,960 --> 00:30:41,360
+filmist, et sa oledki seal nii-öelda
+
+794
+00:30:41,360 --> 00:30:43,519
+kohtus, esitad neid tõendeid, toimub
+
+795
+00:30:43,519 --> 00:30:45,519
+selline selline võistlev menetlus, onju,
+
+796
+00:30:45,519 --> 00:30:47,000
+aga siis taustal on tegelult hästi palju
+
+797
+00:30:47,000 --> 00:30:49,240
+selliseid teisi teisi ülesandeid ka, et
+
+798
+00:30:49,240 --> 00:30:51,519
+mida nagu võib-olla tavainimene ei teagi
+
+799
+00:30:51,519 --> 00:30:53,000
+või ei saagi aru, et mis seal on veel
+
+800
+00:30:53,000 --> 00:30:55,320
+vaja seal teha, et ee et hästi-hästi
+
+801
+00:30:55,320 --> 00:30:57,720
+palju on sellist lihtsalt
+
+802
+00:30:57,720 --> 00:31:03,200
+suhtlemist, sellist lugemist eem e mm
+
+803
+00:31:03,200 --> 00:31:05,760
+sellist taustatöö tegemist, et ee mis
+
+804
+00:31:05,760 --> 00:31:07,279
+võib-olla ei olegi otseselt ühe mingi
+
+805
+00:31:07,279 --> 00:31:09,159
+selle konkreetse kuriteo või
+
+806
+00:31:09,159 --> 00:31:12,600
+kriminaalasjaga seotud ja ja see võtab
+
+807
+00:31:12,600 --> 00:31:15,880
+ka ee päris suure osa nii-öelda tööst
+
+808
+00:31:15,880 --> 00:31:17,200
+ära, tööst ja ajast.
+
+809
+00:31:17,200 --> 00:31:19,960
+>> Mhm. No kellega sa enda töös kõige
+
+810
+00:31:19,960 --> 00:31:22,559
+rohkem siis suhtled? Kas need on ikkagi
+
+811
+00:31:22,559 --> 00:31:24,720
+meil siin uurijad?
+
+812
+00:31:24,720 --> 00:31:27,000
+>> Uurijad ja siis enda nii-öelda väike
+
+813
+00:31:27,000 --> 00:31:28,679
+prokuröri tiim onj, et kellega
+
+814
+00:31:28,679 --> 00:31:31,440
+igapäevaselt toimetad, et need on
+
+815
+00:31:31,440 --> 00:31:32,600
+inimesed, kellega põhimõtteliselt
+
+816
+00:31:32,600 --> 00:31:34,200
+igapäevaselt suhtled, ehk siis enda
+
+817
+00:31:34,200 --> 00:31:36,399
+uurijate ja enda enda prokuröörde
+
+818
+00:31:36,399 --> 00:31:39,880
+tiimiga, seal mõne inimesega ja ja
+
+819
+00:31:39,880 --> 00:31:42,480
+suhtlus on ütleme jah igapäevane
+
+820
+00:31:42,480 --> 00:31:44,080
+regulaarne, et kas on siis telefonid,
+
+821
+00:31:44,080 --> 00:31:47,639
+meilid, vahetud kokkusaamised, et ee ee
+
+822
+00:31:47,639 --> 00:31:50,440
+selliselt ta käib, et see hästi hästi
+
+823
+00:31:50,440 --> 00:31:52,320
+noh meie töös eriti eriti veel minu
+
+824
+00:31:52,320 --> 00:31:56,880
+valdkonnas on see edualus see
+
+825
+00:31:56,880 --> 00:31:59,480
+selline pidev nii-öelda suhtlus ja ka
+
+826
+00:31:59,480 --> 00:32:02,080
+siis nii-öelda võib-olla ka ideede
+
+827
+00:32:02,080 --> 00:32:04,840
+genereerimine või mõtete vahetamine,
+
+828
+00:32:04,840 --> 00:32:06,720
+siis ma ütlen, et meie töö on selline,
+
+829
+00:32:06,720 --> 00:32:09,559
+et me peame nii-öelda üritama tabada või
+
+830
+00:32:09,559 --> 00:32:11,039
+kätte saada inimesi, kes me teame, et
+
+831
+00:32:11,039 --> 00:32:12,639
+paneb toime mingisuguseid kuritegusid,
+
+832
+00:32:12,639 --> 00:32:14,639
+aga just seda hetke, et kus ta
+
+833
+00:32:14,639 --> 00:32:17,440
+konkreetselt ee kuidagi halba halba teeb
+
+834
+00:32:17,440 --> 00:32:19,240
+või noh hästi lihtsutatud onj aga kuri
+
+835
+00:32:19,240 --> 00:32:20,840
+ta toime paneb, et seda nii-öelda
+
+836
+00:32:20,840 --> 00:32:22,880
+kuidagi fikseerida ja tõeneda, et see
+
+837
+00:32:22,880 --> 00:32:25,760
+oleks see on selline suur väljakutse.
+
+838
+00:32:25,760 --> 00:32:26,960
+Aga siis on jälle need teist tüüpi
+
+839
+00:32:26,960 --> 00:32:28,840
+asjad, et näiteks ma ei tea, on kedagi
+
+840
+00:32:28,840 --> 00:32:30,519
+on mingi löödud, kuskil midagi
+
+841
+00:32:30,519 --> 00:32:33,000
+varastatud, keegi ära tapetud, siis on
+
+842
+00:32:33,000 --> 00:32:34,440
+juba sündmus on toimunud ja siis sa
+
+843
+00:32:34,440 --> 00:32:36,760
+hakkad nagu tagantjärgi või no sa hakkad
+
+844
+00:32:36,760 --> 00:32:38,240
+pärast seda hakkad neid tõendeid koguma
+
+845
+00:32:38,240 --> 00:32:41,039
+ja üritama aru saada, et mis toimus. Aga
+
+846
+00:32:41,039 --> 00:32:42,600
+nii-öelda meie tegevused on kõik
+
+847
+00:32:42,600 --> 00:32:44,720
+suunatud siis nii-öelda natuke nagu
+
+848
+00:32:44,720 --> 00:32:46,919
+tulevikku onju, et pead ise olema hästi
+
+849
+00:32:46,919 --> 00:32:49,480
+paindlik ja mõtlema, et kus kohast
+
+850
+00:32:49,480 --> 00:32:52,320
+midagi võiks nii-öelda tulla.
+
+851
+00:32:52,320 --> 00:32:54,679
+Jah, selliste konkreetsete,
+
+852
+00:32:54,679 --> 00:32:55,960
+kui rääkida mingisugustest
+
+853
+00:32:55,960 --> 00:32:58,519
+maffiabossidest, siis see on
+
+854
+00:32:58,519 --> 00:33:00,519
+põhimõtteliselt samasugune olukord, et
+
+855
+00:33:00,519 --> 00:33:03,240
+justkui allikas on teada, onju, et ee
+
+856
+00:33:03,240 --> 00:33:05,200
+noh ametivõimud, politsei, kõik teab, et
+
+857
+00:33:05,200 --> 00:33:07,679
+see inimene tegeleb sellega,
+
+858
+00:33:07,679 --> 00:33:11,399
+aga jah, suurem nagu ülesanne on siis
+
+859
+00:33:11,399 --> 00:33:13,000
+kuidagi ära tõestada, et ta tegeleb,
+
+860
+00:33:13,000 --> 00:33:14,679
+onju, et ee noh see on ka filmidest
+
+861
+00:33:14,679 --> 00:33:16,559
+hästi tuntud meile, et mafia bossid on
+
+862
+00:33:16,559 --> 00:33:19,639
+noh läbi aastakümnete on teavad vahepeal
+
+863
+00:33:19,639 --> 00:33:21,679
+isegi istuvad natuke kinni. Ja noh
+
+864
+00:33:21,679 --> 00:33:23,360
+teavad, et nad on elupõlised
+
+865
+00:33:23,360 --> 00:33:26,399
+kurjategijad, onju. Aga aga noh, eks nad
+
+866
+00:33:26,399 --> 00:33:28,880
+siis oskavad ka nagu vahele jäämist onju
+
+867
+00:33:28,880 --> 00:33:31,000
+vältida tänu kogemusele. Aga kas on
+
+868
+00:33:31,000 --> 00:33:33,080
+üldse ma ei tea Eestis või siin
+
+869
+00:33:33,080 --> 00:33:35,720
+lähiriikides selliseid klassikalisi
+
+870
+00:33:35,720 --> 00:33:39,480
+maffia bosse meil?
+
+871
+00:33:39,559 --> 00:33:42,720
+Jaa, tulen võib-olla selle sinu selle
+
+872
+00:33:42,720 --> 00:33:45,799
+mõttekäigu algusesse tagasi, et ee et
+
+873
+00:33:45,799 --> 00:33:48,480
+eks need filmid ja seriaalid no eriti
+
+874
+00:33:48,480 --> 00:33:50,679
+veel sellised kvaliteetsemad nagu ka see
+
+875
+00:33:50,679 --> 00:33:52,519
+sopranodid, et eks nad mingis osas
+
+876
+00:33:52,519 --> 00:33:54,679
+peegeldavadki selle päris elu onju.
+
+877
+00:33:54,679 --> 00:33:57,480
+Ja ise ka 2000etal, kui ma veel olin
+
+878
+00:33:57,480 --> 00:33:59,000
+noor, käisin koolis, lugesin seal
+
+879
+00:33:59,000 --> 00:34:00,639
+Ekspressi ja siis vaatad, et kogu aeg
+
+880
+00:34:00,639 --> 00:34:02,279
+oli seal mingid uudised, et umbes siin
+
+881
+00:34:02,279 --> 00:34:04,480
+need allilma tegelased saavad kokku ja
+
+882
+00:34:04,480 --> 00:34:07,360
+toimetavad ja et justkui mahfegelased,
+
+883
+00:34:07,360 --> 00:34:10,800
+et ee aga siis vaatad, et oota, aga miks
+
+884
+00:34:10,800 --> 00:34:12,720
+kedagi nagu kuskil nii-öelda siis kinni
+
+885
+00:34:12,720 --> 00:34:14,599
+pole võetud ja ongi pandud, et aga et
+
+886
+00:34:14,599 --> 00:34:16,760
+leheveergudel käib ka selline nii-öelda
+
+887
+00:34:16,760 --> 00:34:19,200
+arutelul asjad noh õnneks ütleme siuke
+
+888
+00:34:19,200 --> 00:34:20,639
+kümmekond aastat hiljem siis ikka
+
+889
+00:34:20,639 --> 00:34:23,280
+hakkasid riburadapidi need erinevad
+
+890
+00:34:23,280 --> 00:34:25,399
+nii-öelda maffia või siis Eestis ütleme
+
+891
+00:34:25,399 --> 00:34:29,000
+kuritegühendused ee ee nii-öelda kinni
+
+892
+00:34:29,000 --> 00:34:31,480
+minema, et ee
+
+893
+00:34:31,480 --> 00:34:33,679
+selliseid klassikalisi kuritegelikke
+
+894
+00:34:33,679 --> 00:34:35,320
+ühendusi
+
+895
+00:34:35,320 --> 00:34:37,960
+mm võib-olla mis meil veel 10-15 aastat
+
+896
+00:34:37,960 --> 00:34:40,079
+tagasi olid onju, et kuskil meel linna
+
+897
+00:34:40,079 --> 00:34:41,879
+peal olid ka nimed võib-olla natuke
+
+898
+00:34:41,879 --> 00:34:45,879
+rohkem ja laiemalt teada ja et ee keda
+
+899
+00:34:45,879 --> 00:34:48,399
+sai siis seostada konkreetselt kas mingi
+
+900
+00:34:48,399 --> 00:34:51,000
+juhiga või siis nii-öelda nimega. Noh,
+
+901
+00:34:51,000 --> 00:34:52,960
+selliseid on meil ming ma ütlen väga
+
+902
+00:34:52,960 --> 00:34:55,919
+väga vähe, et valdav osa selle viimase
+
+903
+00:34:55,919 --> 00:34:58,000
+10ne aasta jooksul ongi kinni peetud.
+
+904
+00:34:58,000 --> 00:34:59,359
+Kõik need on siin korduvalt meediast
+
+905
+00:34:59,359 --> 00:35:01,320
+nii-öelda läbi käinud onju, et jah, meil
+
+906
+00:35:01,320 --> 00:35:03,119
+oligi see nii-öelda ühiskaassa Nikolaid
+
+907
+00:35:03,119 --> 00:35:06,160
+Rankov oli selle juht ja sinna siis
+
+908
+00:35:06,160 --> 00:35:07,800
+kuulusidki erinevad nii-öelda
+
+909
+00:35:07,800 --> 00:35:10,839
+grupeeringud onju, et ee ja ja see
+
+910
+00:35:10,839 --> 00:35:12,200
+süsteem nii-öelda põhimõtteliselt
+
+911
+00:35:12,200 --> 00:35:16,119
+laguneski siis seal 201617 ee ära, et
+
+912
+00:35:16,119 --> 00:35:18,400
+tapeti Tarankov ära ja samal ajal
+
+913
+00:35:18,400 --> 00:35:20,160
+paralleelselt tegelikult järjest peeti
+
+914
+00:35:20,160 --> 00:35:23,000
+erinevaid ee kuriteke grupeeringuid ja
+
+915
+00:35:23,000 --> 00:35:24,720
+nende juhte ja liikmeid kinni. Onju, et
+
+916
+00:35:24,720 --> 00:35:26,440
+järjest läksid meil nii-öelda need
+
+917
+00:35:26,440 --> 00:35:30,359
+tjenid ee ee Kusjakin, Assar, Paulus,
+
+918
+00:35:30,359 --> 00:35:32,920
+Keemerova, Marta Voi, et noh ligikaudu
+
+919
+00:35:32,920 --> 00:35:35,320
+neid 10 kuritegu ühendust siin viimase
+
+920
+00:35:35,320 --> 00:35:37,480
+10ne aasta jooksul on kinni peetud, 100
+
+921
+00:35:37,480 --> 00:35:40,000
+pluss inimest nii-öelda kohta alla antud
+
+922
+00:35:40,000 --> 00:35:42,280
+suur osaga süüdi mõistetud.
+
+923
+00:35:42,280 --> 00:35:44,160
+Et ühesõnaga
+
+924
+00:35:44,160 --> 00:35:46,200
+selliseid
+
+925
+00:35:46,200 --> 00:35:49,440
+tugeva hierarhia ja struktuuriga ee
+
+926
+00:35:49,440 --> 00:35:52,079
+selliseid ühendusi pigem
+
+927
+00:35:52,079 --> 00:35:53,880
+ütleme siis väga vähe või ütleme see
+
+928
+00:35:53,880 --> 00:35:55,520
+dünaamika on nii-öelda muutunud siin
+
+929
+00:35:55,520 --> 00:35:57,480
+kuriteguses maailmas. Jah. Ilmselgelt on
+
+930
+00:35:57,480 --> 00:36:00,000
+need inimesed, kes ee kellel ongi see
+
+931
+00:36:00,000 --> 00:36:03,119
+elustiil onj kes nii-öelda arvavadki, et
+
+932
+00:36:03,119 --> 00:36:05,599
+nad on sellised autoriteedid, korduvalt
+
+933
+00:36:05,599 --> 00:36:07,599
+võib-olla karistatud ja kellele ka
+
+934
+00:36:07,599 --> 00:36:10,359
+meeldib see nii-öelda aura. Onj. et
+
+935
+00:36:10,359 --> 00:36:14,520
+selline kuritegeliku maailma selline ee
+
+936
+00:36:14,520 --> 00:36:17,319
+kuidas siis öelda natuke idealiseerimine
+
+937
+00:36:17,319 --> 00:36:21,280
+ja ja ja siis tähelepanu saamine ja ja
+
+938
+00:36:21,280 --> 00:36:23,839
+teatud mõju omamine, et ee taolisi
+
+939
+00:36:23,839 --> 00:36:26,640
+nii-öelda isikuid on, aga kõik on ka
+
+940
+00:36:26,640 --> 00:36:28,359
+väga teadlikud sellest, et kuidas me
+
+941
+00:36:28,359 --> 00:36:29,480
+nii-öelda oma tööd teeme.
+
+942
+00:36:29,480 --> 00:36:31,240
+politseiprokuratuur
+
+943
+00:36:31,240 --> 00:36:34,680
+tea ka mis on siis kohtupraktika ja
+
+944
+00:36:34,680 --> 00:36:36,960
+ütleme seetõttu on oma käitumist
+
+945
+00:36:36,960 --> 00:36:39,960
+nii-öelda muutnud, et ee et e et nad ei
+
+946
+00:36:39,960 --> 00:36:41,359
+vastaks sellele tunnustele.
+
+947
+00:36:41,359 --> 00:36:43,800
+>> Mhm. Võib-olla nad ongi siis ee oskavad
+
+948
+00:36:43,800 --> 00:36:45,800
+paremini peita ennast. Nüüd
+
+949
+00:36:45,800 --> 00:36:47,359
+>> võib-olla. [naer]
+
+950
+00:36:47,359 --> 00:36:49,560
+Aga kui rääkida ja sellist, mulle
+
+951
+00:36:49,560 --> 00:36:51,839
+tundubki, et ee mingi juhtum oli ka, kus
+
+952
+00:36:51,839 --> 00:36:53,560
+ee
+
+953
+00:36:53,560 --> 00:36:56,599
+ühed noored kutid tegid mingi tohutu
+
+954
+00:36:56,599 --> 00:36:58,280
+ühenduse. See käis kõik läbi telegrami,
+
+955
+00:36:58,280 --> 00:37:00,240
+onju ja siis loositi välja tasuta
+
+956
+00:37:00,240 --> 00:37:03,480
+drooge. Noh, see oli täiesti nagu siuke
+
+957
+00:37:03,480 --> 00:37:05,960
+ma ei tea, siuke viraalne mäng onju, mis
+
+958
+00:37:05,960 --> 00:37:09,040
+läks ee mis läks nagu nii tuntuks sai ja
+
+959
+00:37:09,040 --> 00:37:11,480
+ja isikud rikastusid väga kiiresti onju,
+
+960
+00:37:11,480 --> 00:37:14,359
+et ee see tundubki siukese vana
+
+961
+00:37:14,359 --> 00:37:16,280
+klassikalise stereotüüpse mudeli järgi
+
+962
+00:37:16,280 --> 00:37:19,440
+tundub, et et kunagi ei oleks saanud noh
+
+963
+00:37:19,440 --> 00:37:22,480
+ütleme vanemad kurjategijad või sellised
+
+964
+00:37:22,480 --> 00:37:24,160
+autoriteedid oleks nagu kinni pannud
+
+965
+00:37:24,160 --> 00:37:26,480
+sellise projekti, onju. Aga nüüd on
+
+966
+00:37:26,480 --> 00:37:28,599
+justkui kõik on vaba meil ja ilmselt
+
+967
+00:37:28,599 --> 00:37:30,720
+ongi noh, et ma ei tea ja kas nagu nii
+
+968
+00:37:30,720 --> 00:37:32,800
+kontsentreeritult on siis nagu ühtedel
+
+969
+00:37:32,800 --> 00:37:34,240
+inimestel tähelepanu, aga pigem on
+
+970
+00:37:34,240 --> 00:37:35,839
+rohkem hajutatud ja rohkem väikseid
+
+971
+00:37:35,839 --> 00:37:37,680
+tegijaid ja nii edasi, et et kas see
+
+972
+00:37:37,680 --> 00:37:40,440
+pilt tundub tõenäoline?
+
+973
+00:37:40,440 --> 00:37:45,720
+>> Mm jah, pigem tundub tõel, et ee
+
+974
+00:37:45,720 --> 00:37:49,319
+et tänapäeval on siis võimalik ee
+
+975
+00:37:49,319 --> 00:37:51,560
+nii-öelda noorematel
+
+976
+00:37:51,560 --> 00:37:54,160
+siis toime panna selliseid kuritegusid
+
+977
+00:37:54,160 --> 00:37:56,000
+ja noh saada tegelikult päris
+
+978
+00:37:56,000 --> 00:37:57,720
+märkmisväärset tulu ja nii-öelda
+
+979
+00:37:57,720 --> 00:38:01,040
+toimetada vähemalt mõnda aega ee
+
+980
+00:38:01,040 --> 00:38:02,640
+selliselt, et nad ei peaks siis kokku
+
+981
+00:38:02,640 --> 00:38:05,240
+puutuma ütleme nende vanakooli siis
+
+982
+00:38:05,240 --> 00:38:08,160
+kurjategijatega ja ee kes võib-olla on
+
+983
+00:38:08,160 --> 00:38:09,760
+juba korduvalt karistatud, vanglas
+
+984
+00:38:09,760 --> 00:38:13,400
+olnud, et ee kuivõrd siis neil on
+
+985
+00:38:13,400 --> 00:38:14,800
+nii-öelda nüü noorematel ongi siis
+
+986
+00:38:14,800 --> 00:38:17,599
+võimalik tegutseda nii-öelda kas veebi
+
+987
+00:38:17,599 --> 00:38:20,119
+või chattides. Ühesõnaga ee sellises
+
+988
+00:38:20,119 --> 00:38:21,599
+keskkonnas, et sa ei pea vahetult kokku
+
+989
+00:38:21,599 --> 00:38:24,720
+puutuma. Et enda praktikas ka teil juba
+
+990
+00:38:24,720 --> 00:38:25,920
+päris mitu aastat tagasi, mingi viis
+
+991
+00:38:25,920 --> 00:38:31,280
+aastat tagasi oli ee üks noor poiss, 20
+
+992
+00:38:31,280 --> 00:38:33,839
+võist ta toona vist olla, väga nutikas
+
+993
+00:38:33,839 --> 00:38:35,680
+selline
+
+994
+00:38:35,680 --> 00:38:38,680
+IT valdkonnas nii-öelda lõppis ja oli
+
+995
+00:38:38,680 --> 00:38:41,280
+pannud siis püsti ka Dark Babis poe.
+
+996
+00:38:41,280 --> 00:38:42,760
+Onj. Ee tal oli ka üksiti see
+
+997
+00:38:42,760 --> 00:38:44,800
+mingisugune äriplaan, onju, mis me seal
+
+998
+00:38:44,800 --> 00:38:48,079
+hiljem telefonist leidsime ja oli ka see
+
+999
+00:38:48,079 --> 00:38:49,880
+mõte, et kuidas siis nii-öelda üle Eesti
+
+1000
+00:38:49,880 --> 00:38:51,760
+laiendada. Võib-olla siis mingi hetk
+
+1001
+00:38:51,760 --> 00:38:54,200
+peab seda hakkama arveid klaarima teiste
+
+1002
+00:38:54,200 --> 00:38:57,040
+kurjategijatega, kui nad saavad teada,
+
+1003
+00:38:57,040 --> 00:38:58,400
+et selline noor mees siin nii-öelda
+
+1004
+00:38:58,400 --> 00:39:00,280
+narkoturul toimetab ja mis kõike peaks
+
+1005
+00:39:00,280 --> 00:39:02,280
+tegema. Aga noh, kui ma ka seda lugesin,
+
+1006
+00:39:02,280 --> 00:39:04,920
+siis ma saingi aru, et ta oligi noor
+
+1007
+00:39:04,920 --> 00:39:06,640
+pois. kolki reaalselt kokku puutunud
+
+1008
+00:39:06,640 --> 00:39:09,760
+mingisuguse päris nii-öelda
+
+1009
+00:39:09,760 --> 00:39:11,680
+vanglas olnud sellise vanakooli
+
+1010
+00:39:11,680 --> 00:39:15,079
+kurjategijaga ja siis kohati tunduski
+
+1011
+00:39:15,079 --> 00:39:17,440
+nii-öelda see mõttelenn või mõttearendus
+
+1012
+00:39:17,440 --> 00:39:20,079
+natuke selline naivistlik või või
+
+1013
+00:39:20,079 --> 00:39:23,079
+selline mitte päriseluga
+
+1014
+00:39:23,079 --> 00:39:24,880
+ee nii-öelda
+
+1015
+00:39:24,880 --> 00:39:26,839
+>> kokkujooksev
+
+1016
+00:39:26,839 --> 00:39:29,839
+mõttekäik onju et aga jah sellised
+
+1017
+00:39:29,839 --> 00:39:31,680
+nii-öelda need võimalus on ja seda me
+
+1018
+00:39:31,680 --> 00:39:33,760
+nagu näeme ee jah nooremad saavadki
+
+1019
+00:39:33,760 --> 00:39:36,200
+selliselt toimetada täitsa mastaabselt
+
+1020
+00:39:36,200 --> 00:39:39,280
+ee teenida tulu, et ee nad ei peaks siis
+
+1021
+00:39:39,280 --> 00:39:41,440
+kellelegi mingit aru andma mingitele
+
+1022
+00:39:41,440 --> 00:39:44,920
+vanakooli kurjategijatele ja ja väga ja
+
+1023
+00:39:44,920 --> 00:39:47,560
+täitsa täitsa toimetavad. No see on nagu
+
+1024
+00:39:47,560 --> 00:39:49,319
+ükskõik millise põhimõtteliselt
+
+1025
+00:39:49,319 --> 00:39:51,359
+ettevõtlusega, et see on niivõrd
+
+1026
+00:39:51,359 --> 00:39:55,160
+muutunud ajas, et kunagi kui sa tahtsid
+
+1027
+00:39:55,160 --> 00:39:57,000
+ma ei tea enda mingisuguse enda
+
+1028
+00:39:57,000 --> 00:39:58,880
+disainiga teesärki teha onj siis sa
+
+1029
+00:39:58,880 --> 00:40:01,640
+pidid otsima mingid teha kontaktid, kust
+
+1030
+00:40:01,640 --> 00:40:03,240
+seda saada, pidid kohal käima ja nüüd on
+
+1031
+00:40:03,240 --> 00:40:04,680
+väga kerge kõike tellida Hiinast
+
+1032
+00:40:04,680 --> 00:40:06,839
+lihtsalt ja lasta kuskil töökojas. Onj.
+
+1033
+00:40:06,839 --> 00:40:08,200
+See noh sa põhimõtteliselt tegelt sa ei
+
+1034
+00:40:08,200 --> 00:40:09,960
+pea nagu arvuti tagant püsti tõusma
+
+1035
+00:40:09,960 --> 00:40:12,280
+onju, et samamoodi on ilmselt ee
+
+1036
+00:40:12,280 --> 00:40:14,200
+narkokaubandusega, et jah kunagi kui sa
+
+1037
+00:40:14,200 --> 00:40:15,960
+mõtlesid, et ma tahaks nüüd hakata
+
+1038
+00:40:15,960 --> 00:40:17,760
+kiiret tulu teenima, siis sul pidi olema
+
+1039
+00:40:17,760 --> 00:40:19,440
+mingi kontakt, kust sa üldse saad seda.
+
+1040
+00:40:19,440 --> 00:40:21,240
+Onj, et nüüd sa lihtsalt tellid endale
+
+1041
+00:40:21,240 --> 00:40:23,400
+põhimõtteliselt Omniva Omniva pakki
+
+1042
+00:40:23,400 --> 00:40:24,839
+midagi ja noh, kui hästi läheb, siis
+
+1043
+00:40:24,839 --> 00:40:26,400
+tuleb läbi ja kui halvasti läheb, siis
+
+1044
+00:40:26,400 --> 00:40:27,880
+loodetavasti sa oled enda mingid nimed
+
+1045
+00:40:27,880 --> 00:40:29,359
+ja asjad seal nii ära muutnud, et noh,
+
+1046
+00:40:29,359 --> 00:40:31,040
+midagi ei juhtu, onju. Aga ma ei tea,
+
+1047
+00:40:31,040 --> 00:40:34,240
+kas sa siukest e siukest praktikat enda
+
+1048
+00:40:34,240 --> 00:40:38,599
+töös oled märganud, et ee et ee kui
+
+1049
+00:40:38,599 --> 00:40:42,520
+inimesed kiirelt rikastuvad, siis et ee
+
+1050
+00:40:42,520 --> 00:40:44,400
+et nad ei lähe ahneks, et mõni inimene
+
+1051
+00:40:44,400 --> 00:40:46,200
+nagu teebki selle mingisuguse sutsaka
+
+1052
+00:40:46,200 --> 00:40:49,240
+ära, näiteks paar aastat tegutseb ja ja
+
+1053
+00:40:49,240 --> 00:40:51,000
+siis lõpetab kõik ära ja pühib käed
+
+1054
+00:40:51,000 --> 00:40:53,359
+puhtaks ja ja tema temal on nagu
+
+1055
+00:40:53,359 --> 00:40:55,319
+Hispaanias villa olemas ja kõik on hästi
+
+1056
+00:40:55,319 --> 00:40:57,319
+või ikkagi see on nagu inimloomuses, et
+
+1057
+00:40:57,319 --> 00:40:59,119
+sa tegutsed edasi.
+
+1058
+00:40:59,119 --> 00:41:02,319
+>> Jah. No üldjuhul on loomuses see, et
+
+1059
+00:41:02,319 --> 00:41:06,280
+tegutsevad edasi, et aga ja kindlasti on
+
+1060
+00:41:06,280 --> 00:41:09,960
+ka mõned need, kes on nagu
+
+1061
+00:41:09,960 --> 00:41:13,200
+piisavalt siis targad ja suudavad siis
+
+1062
+00:41:13,200 --> 00:41:15,599
+enda käitumist selliselt ka nii-öelda
+
+1063
+00:41:15,599 --> 00:41:18,119
+kontrollida ja juhtida, et ee et nagu
+
+1064
+00:41:18,119 --> 00:41:21,240
+mingi hetk ee lõpetavad noh. Sest fakt
+
+1065
+00:41:21,240 --> 00:41:23,720
+on see, et ee kui see tegevus jätkub,
+
+1066
+00:41:23,720 --> 00:41:26,119
+onj pikaajselt peavad seda toime, ma ei
+
+1067
+00:41:26,119 --> 00:41:27,560
+tea, kas see on nagu narkokuuritegevus
+
+1068
+00:41:27,560 --> 00:41:30,359
+või natuke teist tüüpi kuritegevus. siis
+
+1069
+00:41:30,359 --> 00:41:32,319
+noh väga suure näenusega sa varem või
+
+1070
+00:41:32,319 --> 00:41:34,200
+hiljem nii-öelda
+
+1071
+00:41:34,200 --> 00:41:38,480
+jääd vahele, aga aga erand kinnitab
+
+1072
+00:41:38,480 --> 00:41:39,720
+reegleid või erandid kinnitavad
+
+1073
+00:41:39,720 --> 00:41:41,800
+reegleid, et ee kindlasti on ka siis
+
+1074
+00:41:41,800 --> 00:41:45,240
+selliseid, kellel on on see õnnestunud.
+
+1075
+00:41:45,240 --> 00:41:47,040
+Jah, see on siuke hästi nii-öelda
+
+1076
+00:41:47,040 --> 00:41:48,720
+ratsionaalne riskihindamine
+
+1077
+00:41:48,720 --> 00:41:50,440
+põhimõtteliselt onju, et mida rohkem sa
+
+1078
+00:41:50,440 --> 00:41:53,240
+enda äri suurendad, seda suurem on
+
+1079
+00:41:53,240 --> 00:41:55,160
+eeldatavasti tulu, aga seda suurem on ka
+
+1080
+00:41:55,160 --> 00:41:57,359
+šanss, et et see nagu levib, onju, ja sa
+
+1081
+00:41:57,359 --> 00:41:59,720
+vahele jääd ja ja noh, ma ei tea,
+
+1082
+00:41:59,720 --> 00:42:02,520
+inimeste käitumises, et need ee need
+
+1083
+00:42:02,520 --> 00:42:04,319
+kurjategijad, kellega sina oled
+
+1084
+00:42:04,319 --> 00:42:06,599
+tegelenud, et [ohked][ahhetused] et kui
+
+1085
+00:42:06,599 --> 00:42:08,720
+suur vahe on nagu selles, et ee et
+
+1086
+00:42:08,720 --> 00:42:11,280
+ütleme, et kui tõesti noh keegi noor
+
+1087
+00:42:11,280 --> 00:42:12,880
+näiteks rikastub, et ta ostab endale
+
+1088
+00:42:12,880 --> 00:42:14,760
+kohe mingi kõige uhkema pemmi versus
+
+1089
+00:42:14,760 --> 00:42:17,079
+see, et mingisugune väga tarkka
+
+1090
+00:42:17,079 --> 00:42:19,440
+kaalutatud inimene sõidab Toyota
+
+1091
+00:42:19,440 --> 00:42:21,800
+Vensisega edasi, kuigi tal on tohututes
+
+1092
+00:42:21,800 --> 00:42:24,680
+hunnikutes sularaha kodus.
+
+1093
+00:42:24,680 --> 00:42:27,400
+mõlemat käitumist näinud, et nii noort
+
+1094
+00:42:27,400 --> 00:42:29,119
+ja tarka
+
+1095
+00:42:29,119 --> 00:42:30,800
+kui ka noort ja siis võib-olla mitte nii
+
+1096
+00:42:30,800 --> 00:42:32,800
+tarke samamoodi ka nii-öelda vanemate ja
+
+1097
+00:42:32,800 --> 00:42:35,319
+kogenumate osas, et eks ta natuke
+
+1098
+00:42:35,319 --> 00:42:38,440
+selline inimse,
+
+1099
+00:42:38,440 --> 00:42:40,200
+kuidas öelda siis selles loomuses või
+
+1100
+00:42:40,200 --> 00:42:42,200
+natuuris, et mis tüüpi see inimene on,
+
+1101
+00:42:42,200 --> 00:42:44,760
+onju, et sellest sõltub, et samamoodi on
+
+1102
+00:42:44,760 --> 00:42:49,000
+osa, kes ongi kurdult karistatud ja
+
+1103
+00:42:49,000 --> 00:42:51,680
+kuidas öelda, nemad siis võtavadki seda,
+
+1104
+00:42:51,680 --> 00:42:53,480
+Et ee
+
+1105
+00:42:53,480 --> 00:42:55,960
+see on nii-öelda ma ei tea kas business
+
+1106
+00:42:55,960 --> 00:42:59,160
+as usual või et kui nad jäävad vahele,
+
+1107
+00:42:59,160 --> 00:43:00,920
+siis nad jäävad vahele. Et seekord siis
+
+1108
+00:43:00,920 --> 00:43:03,880
+nii-öelda nemad kaotasid, onju, et aga
+
+1109
+00:43:03,880 --> 00:43:06,040
+nad on terve elu seal toimetanud, teevad
+
+1110
+00:43:06,040 --> 00:43:08,359
+seda suhteliselt hästi. ee ikkagi
+
+1111
+00:43:08,359 --> 00:43:10,319
+nii-öelda
+
+1112
+00:43:10,319 --> 00:43:12,319
+nii-öelda selliselt, et meil on väga
+
+1113
+00:43:12,319 --> 00:43:16,000
+keeruline tõendeid koguda, aga
+
+1114
+00:43:16,000 --> 00:43:18,319
+aga noh nad teevad seda selliselt, et
+
+1115
+00:43:18,319 --> 00:43:20,000
+meie siis teame, et nad toimetavad ja
+
+1116
+00:43:20,000 --> 00:43:21,440
+lihtsalt nüüd on küsimus, kas me suudame
+
+1117
+00:43:21,440 --> 00:43:24,280
+nii-öelda ka nad ee need tõendid kätte
+
+1118
+00:43:24,280 --> 00:43:28,160
+saada ja tabada, et ee ja ja ütleme nii,
+
+1119
+00:43:28,160 --> 00:43:30,480
+et nende elustiil ja kõik see väline
+
+1120
+00:43:30,480 --> 00:43:33,559
+olek ja see nii-öelda noh, et see kõik,
+
+1121
+00:43:33,559 --> 00:43:35,760
+et seal ei varjata ega ei peljata
+
+1122
+00:43:35,760 --> 00:43:39,119
+midagi. M, eh, võib-olla nagu sa tõidki
+
+1123
+00:43:39,119 --> 00:43:40,319
+selle näite, et umbes nagu see mahve
+
+1124
+00:43:40,319 --> 00:43:43,000
+boss onju, et käid ja oled ja toimetadki
+
+1125
+00:43:43,000 --> 00:43:46,079
+ja püüdkes mind kinni, kui te suudate ja
+
+1126
+00:43:46,079 --> 00:43:49,480
+noh, kui ei suuda siis nii on. Jah, seal
+
+1127
+00:43:49,480 --> 00:43:53,000
+on jah ilmselt on ee ilmselt on see
+
+1128
+00:43:53,000 --> 00:43:56,520
+tõesti nagu inimloomus ja ja ka ajastu
+
+1129
+00:43:56,520 --> 00:43:59,040
+muutumine, et ee ma kujutan ette, et kui
+
+1130
+00:43:59,040 --> 00:44:03,520
+noh et kui 90atel või kunagi kui sa
+
+1131
+00:44:03,520 --> 00:44:06,480
+nägid 20aastast inimest sõitmas ringi
+
+1132
+00:44:06,480 --> 00:44:09,640
+mingisuguse viimase S-klassiga, siis see
+
+1133
+00:44:09,640 --> 00:44:11,599
+äratab palju rohkem tähelepanu, sest see
+
+1134
+00:44:11,599 --> 00:44:13,359
+on niivõrd noh okei, võib-olla tal on
+
+1135
+00:44:13,359 --> 00:44:15,680
+tõesti hästi rikkad vanemad, onju, aga
+
+1136
+00:44:15,680 --> 00:44:18,440
+aga noh see on väga ebatõenäoline.
+
+1137
+00:44:18,440 --> 00:44:20,720
+Ja ja tänapäeval, kui sa näed 20aastast
+
+1138
+00:44:20,720 --> 00:44:22,200
+inimest sõitmas sõitmas selle
+
+1139
+00:44:22,200 --> 00:44:24,000
+S-klassiga, siis see võib-olla isegi nii
+
+1140
+00:44:24,000 --> 00:44:25,440
+palju tähelepanu ei ärata, et noh ma ei
+
+1141
+00:44:25,440 --> 00:44:27,079
+tea, äkki ta on mingi krüpooga kuidagi
+
+1142
+00:44:27,079 --> 00:44:28,599
+seal joppas onj, et noh
+
+1143
+00:44:28,599 --> 00:44:31,960
+>> see nagu siuke finantsiliste võimekuste
+
+1144
+00:44:31,960 --> 00:44:33,920
+nagu maastik on täiesti muutunud, et
+
+1145
+00:44:33,920 --> 00:44:35,640
+seal pole jah midagi imeks pandavat, et
+
+1146
+00:44:35,640 --> 00:44:37,160
+mingi hästi noorel inimesel on hästi
+
+1147
+00:44:37,160 --> 00:44:39,200
+palju raha, onju, aga vanasti oli ja et
+
+1148
+00:44:39,200 --> 00:44:40,839
+nagu enamasti noorel inimesel ei ole, et
+
+1149
+00:44:40,839 --> 00:44:42,319
+ta ei ole veel nii kaua elanud, et seda
+
+1150
+00:44:42,319 --> 00:44:45,400
+raha nagu ee kokku saada endale, onju.
+
+1151
+00:44:45,400 --> 00:44:49,200
+Ee just, et ja noh ütleme jah, et ainult
+
+1152
+00:44:49,200 --> 00:44:52,280
+nii-öelda selle välise pildi järgi ei
+
+1153
+00:44:52,280 --> 00:44:56,520
+saa seda hinnangut või anda, et see ongi
+
+1154
+00:44:56,520 --> 00:44:58,880
+nii-öelda siuke kombo nii-öelda
+
+1155
+00:44:58,880 --> 00:45:00,559
+erinevatest asjadest. Noh, üks ongi see,
+
+1156
+00:45:00,559 --> 00:45:02,559
+mida me näeme nii-öelda väliselt. Teine
+
+1157
+00:45:02,559 --> 00:45:04,240
+on see, et siis nii-öelda muu teab ja
+
+1158
+00:45:04,240 --> 00:45:07,160
+selline analüüs ja ja ka teatud sellise
+
+1159
+00:45:07,160 --> 00:45:10,520
+ajaloolise kogemuse arvesse võtmine, et
+
+1160
+00:45:10,520 --> 00:45:13,599
+ee noh selle pinnalt siis tõusetub need
+
+1161
+00:45:13,599 --> 00:45:15,640
+kas kahtlus mingi inimese osas või mitte
+
+1162
+00:45:15,640 --> 00:45:17,079
+onju, et kas ta toimetab või mitte.
+
+1163
+00:45:17,079 --> 00:45:18,640
+>> Mhm.
+
+1164
+00:45:18,640 --> 00:45:21,440
+Mis sinu hinnangul on
+
+1165
+00:45:21,440 --> 00:45:24,160
+sinu töö lõppeesmärk? Kas see on kõik
+
+1166
+00:45:24,160 --> 00:45:26,760
+narko kurjategijad, kui me näiteks
+
+1167
+00:45:26,760 --> 00:45:29,160
+konkreetselt sellest räägime, panna
+
+1168
+00:45:29,160 --> 00:45:32,119
+istuma ja kas siis on meil tänavatelt
+
+1169
+00:45:32,119 --> 00:45:35,040
+narko igaveseks kadunud?
+
+1170
+00:45:35,040 --> 00:45:39,200
+>> Ee kahjuks ei, et ee
+
+1171
+00:45:39,200 --> 00:45:43,559
+eesmärk pead olema realistlikud, et ee
+
+1172
+00:45:43,559 --> 00:45:46,040
+ja ja võib-olla mis see eesmärk võiks
+
+1173
+00:45:46,040 --> 00:45:47,559
+olla?
+
+1174
+00:45:47,559 --> 00:45:49,400
+Mhm. Ma ei tea, ütleme mõne aasta
+
+1175
+00:45:49,400 --> 00:45:52,760
+perspektiivis kasvõigi ee
+
+1176
+00:45:52,760 --> 00:45:54,160
+on see, et kui me vaatame seda laiemat
+
+1177
+00:45:54,160 --> 00:45:56,040
+pilti, et meil need ületoosid surmad arv
+
+1178
+00:45:56,040 --> 00:45:57,880
+on ikkagi väga kõrge, et meil vahepeal
+
+1179
+00:45:57,880 --> 00:46:00,119
+oli päris hästi, onju see on võib-olla
+
+1180
+00:46:00,119 --> 00:46:01,440
+halb jälle väljend, aga noh nii ta on,
+
+1181
+00:46:01,440 --> 00:46:02,839
+et kui me võtleme numbreid, onju, et
+
+1182
+00:46:02,839 --> 00:46:04,960
+siis ega need numbrid ei valeta, et
+
+1183
+00:46:04,960 --> 00:46:07,480
+praegu meil on jälle umbes 100 või noh
+
+1184
+00:46:07,480 --> 00:46:09,680
+natuke alla 100 surma aastas, onju, mis
+
+1185
+00:46:09,680 --> 00:46:12,839
+on põhjustatud ee ee erinevate ainete
+
+1186
+00:46:12,839 --> 00:46:15,520
+siis tarvitamisest või segarvitamisest
+
+1187
+00:46:15,520 --> 00:46:18,920
+ee mingi periood onj Jah. 2018
+
+1188
+00:46:18,920 --> 00:46:22,440
+onj oli meil neid ütleme 30 40 kolm
+
+1189
+00:46:22,440 --> 00:46:26,160
+korda vähem ja
+
+1190
+00:46:26,160 --> 00:46:28,240
+no see üks eesmärk võiks olla see, et me
+
+1191
+00:46:28,240 --> 00:46:32,319
+saame nagu selle surmade arvu trendi
+
+1192
+00:46:32,319 --> 00:46:35,480
+siis alla suunas, et ütleme nii, et me
+
+1193
+00:46:35,480 --> 00:46:37,800
+ei saa nulli, tundub ebarealistlik,
+
+1194
+00:46:37,800 --> 00:46:40,520
+onju, aga et see, kui me lihtsalt
+
+1195
+00:46:40,520 --> 00:46:41,920
+vaatame seda trendi, et siis see oleks
+
+1196
+00:46:41,920 --> 00:46:43,640
+nii-öelda langev. No nii näiteks nagu
+
+1197
+00:46:43,640 --> 00:46:45,760
+meil on ma ei tea tapmiste mõrvadega
+
+1198
+00:46:45,760 --> 00:46:48,800
+võtad 90ad meil oli keskelt läbi
+
+1199
+00:46:48,800 --> 00:46:50,720
+mõnisada
+
+1200
+00:46:50,720 --> 00:46:54,000
+tapmist aastas onju nüüd on mõnikümmend
+
+1201
+00:46:54,000 --> 00:46:56,319
+onju paar mõnikümmend kümnekordne
+
+1202
+00:46:56,319 --> 00:46:58,720
+vähenemine ja noh samamoodi võiks olla
+
+1203
+00:46:58,720 --> 00:46:59,559
+see
+
+1204
+00:46:59,559 --> 00:47:01,880
+>> ja no miks seda võib-olla ma pean
+
+1205
+00:47:01,880 --> 00:47:03,400
+selliseks nii-öelda enam-vähem
+
+1206
+00:47:03,400 --> 00:47:05,240
+realistlikuks
+
+1207
+00:47:05,240 --> 00:47:07,800
+ee on see, et suur osa on põhjustatud
+
+1208
+00:47:07,800 --> 00:47:09,000
+nii-öelda nendest sünteetiliste
+
+1209
+00:47:09,000 --> 00:47:10,720
+opioidide tarvitamisest. Noh, varasemalt
+
+1210
+00:47:10,720 --> 00:47:13,960
+fentanüül, nitaseenid, e, orfiinid,
+
+1211
+00:47:13,960 --> 00:47:16,200
+eriained, onju. Ja noh, praktika on
+
+1212
+00:47:16,200 --> 00:47:17,920
+näidanud, et nii Eesti aga ka USA
+
+1213
+00:47:17,920 --> 00:47:20,760
+näitel, et seal on siis tõesti mingis
+
+1214
+00:47:20,760 --> 00:47:23,160
+osas võimalik edu saavutada ka siis
+
+1215
+00:47:23,160 --> 00:47:25,119
+ütleme selle politsei või õiguskaitse
+
+1216
+00:47:25,119 --> 00:47:27,119
+tööga, et kui me suudame turult
+
+1217
+00:47:27,119 --> 00:47:29,040
+nii-öelda mingeid asju ära eemaldada ja
+
+1218
+00:47:29,040 --> 00:47:31,040
+kärpida seda pakkumust, et siis see ka
+
+1219
+00:47:31,040 --> 00:47:35,720
+kajastub. Ee muude asjade osas ee
+
+1220
+00:47:35,720 --> 00:47:38,160
+nii-öelda kontrolli all hoidmine, et ei
+
+1221
+00:47:38,160 --> 00:47:39,760
+paisuks. Onj. see levitamine ja
+
+1222
+00:47:39,760 --> 00:47:43,319
+tarvitamine, et ee oleks positiivne ja
+
+1223
+00:47:43,319 --> 00:47:45,880
+ja no mul oleks hea meel see, et kui
+
+1224
+00:47:45,880 --> 00:47:50,240
+väheneks ka tarvitajate nii-öelda
+
+1225
+00:47:50,240 --> 00:47:52,440
+hulk, onju. No ütleme, et see tarviteate
+
+1226
+00:47:52,440 --> 00:47:54,559
+trend oleks ka allapoole, mitte siis
+
+1227
+00:47:54,559 --> 00:47:57,559
+nagu stabiilne või ülespoole, et ee aga
+
+1228
+00:47:57,559 --> 00:47:59,240
+noh need on asjad, mis ei ole otseselt
+
+1229
+00:47:59,240 --> 00:48:02,160
+nii-öelda prokuröri või siis politsei
+
+1230
+00:48:02,160 --> 00:48:03,880
+ülesanne, vaid see on juba laiemalt see,
+
+1231
+00:48:03,880 --> 00:48:06,359
+kuidas meil nii-öelda ühiskonnana või
+
+1232
+00:48:06,359 --> 00:48:07,880
+ütleme kas siis tervishoiuteenuse
+
+1233
+00:48:07,880 --> 00:48:10,839
+osutajad või sotsiaalvaldkond nii-öelda
+
+1234
+00:48:10,839 --> 00:48:14,079
+ee inimesi siis ee toetab, onju, et kas
+
+1235
+00:48:14,079 --> 00:48:15,880
+sellel puhul, et üldse nagu ennetada
+
+1236
+00:48:15,880 --> 00:48:18,040
+onj, et et me sinnamaani ei lähekski, et
+
+1237
+00:48:18,040 --> 00:48:20,119
+me peaks regulaarselt meil ise aineid
+
+1238
+00:48:20,119 --> 00:48:21,880
+tarvitama. siis ma ei tea mis iganes
+
+1239
+00:48:21,880 --> 00:48:24,040
+pääsed argimurede eest või saada seda
+
+1240
+00:48:24,040 --> 00:48:25,839
+heaolutunnet sellest
+
+1241
+00:48:25,839 --> 00:48:28,480
+>> ja need, kes juba on kimpus ee siis
+
+1242
+00:48:28,480 --> 00:48:30,200
+tarvitamisega, kes noh nii-öelda
+
+1243
+00:48:30,200 --> 00:48:32,800
+regulaarselt ee mingeid aineid nii-öelda
+
+1244
+00:48:32,800 --> 00:48:35,720
+teevadki, et ee siin igapäeva elus
+
+1245
+00:48:35,720 --> 00:48:37,160
+hakkama saada, et neil oleks ka siis
+
+1246
+00:48:37,160 --> 00:48:38,599
+olemas kas siis ravi või sellised
+
+1247
+00:48:38,599 --> 00:48:41,240
+tugiteenused, et noh natuke see murekoht
+
+1248
+00:48:41,240 --> 00:48:43,880
+on ee ei ole jällegi minu nii-öelda
+
+1249
+00:48:43,880 --> 00:48:46,599
+päris amploua, aga aga see, et meil on
+
+1250
+00:48:46,599 --> 00:48:48,760
+natuke see projektipõhine
+
+1251
+00:48:48,760 --> 00:48:50,680
+see ravi ja ennetus
+
+1252
+00:48:50,680 --> 00:48:54,040
+just ee nende sõltlaste osas, et et ma
+
+1253
+00:48:54,040 --> 00:48:57,119
+tahaks, et seal oleks see riigi tugi
+
+1254
+00:48:57,119 --> 00:48:59,839
+natuke rohkem noh läbimõeld võib-olla
+
+1255
+00:48:59,839 --> 00:49:02,720
+on, et aga ka jätkusuutlikum ja
+
+1256
+00:49:02,720 --> 00:49:05,680
+laiapintsem.
+
+1257
+00:49:05,680 --> 00:49:09,839
+Kas need inimesed, kes tegelevad siis
+
+1258
+00:49:09,839 --> 00:49:11,720
+narkokaubandusega, kas need inimesed
+
+1259
+00:49:11,720 --> 00:49:13,599
+kuidagi eristuvad vastavalt sellele
+
+1260
+00:49:13,599 --> 00:49:16,359
+ainele? Et ma ei tea, et noh loogiliselt
+
+1261
+00:49:16,359 --> 00:49:19,720
+on jaa, et kui sa müüd fentanüüli, siis
+
+1262
+00:49:19,720 --> 00:49:22,400
+lihtne loogika ütleb, et ee see on
+
+1263
+00:49:22,400 --> 00:49:23,909
+äärmiselt
+
+1264
+00:49:23,909 --> 00:49:24,440
+[norsked]
+
+1265
+00:49:24,440 --> 00:49:27,040
+ebajätkusuutlik ärimudel, sest sa müüd
+
+1266
+00:49:27,040 --> 00:49:29,280
+ee sul jääb kliente vähemaks, onju, kui
+
+1267
+00:49:29,280 --> 00:49:31,359
+nad üledoosi surevad järjest ja siis on
+
+1268
+00:49:31,359 --> 00:49:32,839
+noh seostatakse, et ma ei tea, mingi
+
+1269
+00:49:32,839 --> 00:49:36,160
+kokaiin on siuke siuke mingi kallis ja
+
+1270
+00:49:36,160 --> 00:49:39,400
+siuke ohutum mingi kõrgklassi droog onju
+
+1271
+00:49:39,400 --> 00:49:41,400
+siis on noh mingi kanep võib-olla kõige
+
+1272
+00:49:41,400 --> 00:49:43,880
+kõige odavam veel ja siuke hoopis te
+
+1273
+00:49:43,880 --> 00:49:46,280
+teisele nagu inimgrupile mõeldud onju et
+
+1274
+00:49:46,280 --> 00:49:48,960
+kas need kaubitsejad on ka kuidagi
+
+1275
+00:49:48,960 --> 00:49:50,480
+inimeseti erinevad või on lihtsalt
+
+1276
+00:49:50,480 --> 00:49:52,319
+kurjategija on vaatab kus kõige rohkem
+
+1277
+00:49:52,319 --> 00:49:55,040
+kasumit saab ja vahet ei ole
+
+1278
+00:49:55,040 --> 00:49:58,440
+>> m väiksed erisused on ee meil meil ei
+
+1279
+00:49:58,440 --> 00:50:00,240
+saa jälle kui Eesti on nii väike onju et
+
+1280
+00:50:00,240 --> 00:50:01,799
+siis seal ei saal et siin on nagu, et ma
+
+1281
+00:50:01,799 --> 00:50:03,760
+ei tea mingite asjadega tegel ainult
+
+1282
+00:50:03,760 --> 00:50:06,799
+teatud isikute grupp või või või et noh
+
+1283
+00:50:06,799 --> 00:50:09,520
+ei ole suuri, aga noh mis me näeme, et
+
+1284
+00:50:09,520 --> 00:50:11,359
+fentanüüli või sünteetiliste opidide
+
+1285
+00:50:11,359 --> 00:50:14,119
+puhul, et ee noh on sellised kogenumad
+
+1286
+00:50:14,119 --> 00:50:16,160
+ee kurjategid või noh nimed korduvad, et
+
+1287
+00:50:16,160 --> 00:50:17,720
+need, kes meie töölaale satuvad, onju,
+
+1288
+00:50:17,720 --> 00:50:19,160
+et noh selle järgi saab selle järelduse
+
+1289
+00:50:19,160 --> 00:50:22,160
+teha, et pigem sellised kogenumad juba
+
+1290
+00:50:22,160 --> 00:50:25,280
+kolme, nelja 50 aastased onju, kellel
+
+1291
+00:50:25,280 --> 00:50:27,440
+ongi see olemas nii-öelda knowow, neil
+
+1292
+00:50:27,440 --> 00:50:30,319
+on olemas nii-öelda kliendid enam-vähem
+
+1293
+00:50:30,319 --> 00:50:32,640
+teavad, kust kohas saada ainet. onju, et
+
+1294
+00:50:32,640 --> 00:50:35,880
+sul on kõik asjad nii-öelda olemas.
+
+1295
+00:50:35,880 --> 00:50:38,280
+Kanepi, kokaiini puhul, seal on väga
+
+1296
+00:50:38,280 --> 00:50:39,599
+raske põhimõtteliselt nii-öelda kõik
+
+1297
+00:50:39,599 --> 00:50:41,400
+onju, et seal ei ole mingisugust ee
+
+1298
+00:50:41,400 --> 00:50:43,119
+erisust ei saa väga teha, et teatud
+
+1299
+00:50:43,119 --> 00:50:45,599
+mingi inimeste rühm tegeleb. kanepi
+
+1300
+00:50:45,599 --> 00:50:47,079
+puhul võib-olla jah kõige lihtsam on
+
+1301
+00:50:47,079 --> 00:50:50,240
+see, et ee seal me näeme ka natuke neid
+
+1302
+00:50:50,240 --> 00:50:52,240
+nooremaid onju, et kuna üldjuhul see
+
+1303
+00:50:52,240 --> 00:50:55,359
+kanep on siis selline see esmaaine, mida
+
+1304
+00:50:55,359 --> 00:50:59,559
+siis ee katsetatakse, tarvitatakse ja ja
+
+1305
+00:50:59,559 --> 00:51:03,280
+noh ka on taskukohasem onju, et ee
+
+1306
+00:51:03,280 --> 00:51:05,599
+kokaiini puhul ei ole nagu nii palju
+
+1307
+00:51:05,599 --> 00:51:08,839
+neid ee selliseid noori, kes on värskelt
+
+1308
+00:51:08,839 --> 00:51:10,599
+täiskasvanuks saanud, et kuna kokain
+
+1309
+00:51:10,599 --> 00:51:12,920
+lihtsalt on mõne võra kallim, onju, et
+
+1310
+00:51:12,920 --> 00:51:15,359
+ee seda nii-öelda müüa Aga et ka siis
+
+1311
+00:51:15,359 --> 00:51:18,200
+seda üldse osta müügiks.
+
+1312
+00:51:18,200 --> 00:51:19,960
+>> Kui puhas see kokaiin on, mis Eestisse
+
+1313
+00:51:19,960 --> 00:51:22,280
+jõuab sealt algallikast? Seal on ju
+
+1314
+00:51:22,280 --> 00:51:23,599
+hästi palju lüllisid vahel.
+
+1315
+00:51:23,599 --> 00:51:28,200
+>> No väga puhas, et ee lülide tõttu ega ta
+
+1316
+00:51:28,200 --> 00:51:31,040
+ee lahjemaks ei jää. Et ee mis ma ise ka
+
+1317
+00:51:31,040 --> 00:51:33,119
+oma praktikas olen näinud, et ee üks
+
+1318
+00:51:33,119 --> 00:51:35,319
+kümmekond aastat tagasi ütleme möödunud
+
+1319
+00:51:35,319 --> 00:51:37,760
+kümnendi keskpaigal, et siis ikkagi
+
+1320
+00:51:37,760 --> 00:51:39,440
+kokaiin, mida nii-öelda lõpptarbijale
+
+1321
+00:51:39,440 --> 00:51:41,760
+müü mü müüdi, et seda oli lahjendatud.
+
+1322
+00:51:41,760 --> 00:51:44,480
+oligi sul ma ei tea seal 30 40 50% onj
+
+1323
+00:51:44,480 --> 00:51:46,839
+see puhtustas nüüd on ikkagi nii, et
+
+1324
+00:51:46,839 --> 00:51:49,280
+põhimõtteliselt sama asi, mis sul ee
+
+1325
+00:51:49,280 --> 00:51:52,280
+siia Euroopasse tuleb ja siit siis läbi
+
+1326
+00:51:52,280 --> 00:51:54,440
+nii-öelda transiidi
+
+1327
+00:51:54,440 --> 00:51:56,920
+Eestisse jõuab, et põhimõtteliselt samal
+
+1328
+00:51:56,920 --> 00:51:59,160
+kujul ee ta lähebki edasi, et siis see
+
+1329
+00:51:59,160 --> 00:52:03,280
+puhtustase on siuke jämedalt 80 ee
+
+1330
+00:52:03,280 --> 00:52:07,000
+protsent 8085 on see, mis ee ee
+
+1331
+00:52:07,000 --> 00:52:09,319
+lõpptarbijani jõuab, et see on selline
+
+1332
+00:52:09,319 --> 00:52:10,839
+viimased viis aastat vähemalt nii olnud
+
+1333
+00:52:10,839 --> 00:52:13,000
+ja seda ei lahjendata.
+
+1334
+00:52:13,000 --> 00:52:15,880
+Esiteks see kokaiinihind on va nii palju
+
+1335
+00:52:15,880 --> 00:52:18,680
+langenud ee hulgimüügihind onju, et sul
+
+1336
+00:52:18,680 --> 00:52:21,720
+ei olegi vaja seda lahjendada, et ee
+
+1337
+00:52:21,720 --> 00:52:24,760
+seda vahelt kasut saada ja teiseks ka
+
+1338
+00:52:24,760 --> 00:52:26,559
+siis tarvituskaskond on sellega
+
+1339
+00:52:26,559 --> 00:52:28,920
+nii-öelda harjunelt natuke kvaliteetsema
+
+1340
+00:52:28,920 --> 00:52:30,880
+ainega. Aga kokeiini puhul, mis
+
+1341
+00:52:30,880 --> 00:52:34,079
+nii-öelda tasub ära märkida, on see, et
+
+1342
+00:52:34,079 --> 00:52:37,119
+ee viimastel aastatel on kasvanud siis
+
+1343
+00:52:37,119 --> 00:52:39,400
+ee
+
+1344
+00:52:39,400 --> 00:52:42,280
+need üledoosi surmad, kus on siis ka
+
+1345
+00:52:42,280 --> 00:52:43,920
+kokaiini tarvitatud. Mhm.
+
+1346
+00:52:43,920 --> 00:52:45,200
+>> No meil on palju on seda nagu
+
+1347
+00:52:45,200 --> 00:52:47,640
+segarvitamisest tingitud surmajuhtumeid
+
+1348
+00:52:47,640 --> 00:52:48,799
+onju, et see ei ole ainult see, et üks
+
+1349
+00:52:48,799 --> 00:52:50,960
+aine ja siis sellest keegi sureb, et
+
+1350
+00:52:50,960 --> 00:52:53,520
+seal on tihti on kas on mingisugused
+
+1351
+00:52:53,520 --> 00:52:55,960
+nii-öelda rahustid või või ongi nagu
+
+1352
+00:52:55,960 --> 00:52:58,799
+mitmaine kombo see inimeste verest
+
+1353
+00:52:58,799 --> 00:53:01,920
+leitakse ja samamoodi alkohol, et aga
+
+1354
+00:53:01,920 --> 00:53:04,880
+kokaiini osa me näeme, et on on
+
+1355
+00:53:04,880 --> 00:53:07,280
+kasvanud, et see ka natuke teeb muret ja
+
+1356
+00:53:07,280 --> 00:53:08,559
+võib-olla ka see, et lihtsalt inimeste
+
+1357
+00:53:08,559 --> 00:53:10,079
+teadlikkus
+
+1358
+00:53:10,079 --> 00:53:13,440
+selles osas tõsta. Onj, et ee et ee
+
+1359
+00:53:13,440 --> 00:53:15,960
+pikaajalise tarvitamisega
+
+1360
+00:53:15,960 --> 00:53:18,240
+on kokain, eriti koos alkoholiga ka väga
+
+1361
+00:53:18,240 --> 00:53:21,760
+väga nii-öelda tervist laastav.
+
+1362
+00:53:21,760 --> 00:53:23,599
+Kuidas see kanepi hind nii
+
+1363
+00:53:23,599 --> 00:53:25,680
+inflatsioonikindel on? Et mina mäletan,
+
+1364
+00:53:25,680 --> 00:53:27,920
+et kanep maksis 300 krooni, nüüd ta
+
+1365
+00:53:27,920 --> 00:53:31,000
+maksab 20 euri ja see hind ei muutu.
+
+1366
+00:53:31,000 --> 00:53:32,799
+>> See on jah natuke müstika, et kui vaat
+
+1367
+00:53:32,799 --> 00:53:33,400
+mingite [norsked]
+
+1368
+00:53:33,400 --> 00:53:36,599
+ainete hindade osas, et ee võib-olla
+
+1369
+00:53:36,599 --> 00:53:38,079
+eriti see kanep on see kõige parem
+
+1370
+00:53:38,079 --> 00:53:42,160
+näide, et et ee hind on olnud kuidagi
+
+1371
+00:53:42,160 --> 00:53:44,880
+järjepidev onj või selles mõttes, et
+
+1372
+00:53:44,880 --> 00:53:46,119
+stabiilne. Mhm. M
+
+1373
+00:53:46,119 --> 00:53:47,920
+>> et et noh kokeiini puhul ma tein selle
+
+1374
+00:53:47,920 --> 00:53:49,599
+näite, et seal on see hull kind on väga
+
+1375
+00:53:49,599 --> 00:53:52,599
+väga palju alla läinud. Onj, et ee ee
+
+1376
+00:53:52,599 --> 00:53:54,960
+jaemüind on noh enam-vähem sama siuke
+
+1377
+00:53:54,960 --> 00:53:58,720
+suurusjärka onj Eestis. Aga aga kuidagi
+
+1378
+00:53:58,720 --> 00:54:03,720
+siis on, et eks see turumajandus ee ja
+
+1379
+00:54:03,720 --> 00:54:05,480
+tundub, et siis nii-öelda turg paneb
+
+1380
+00:54:05,480 --> 00:54:07,280
+selle hinna paika. Onj. tarbijad ei ole
+
+1381
+00:54:07,280 --> 00:54:09,960
+nõus, tarbad ei ole nõus rohkem maksma
+
+1382
+00:54:09,960 --> 00:54:13,000
+ja tõenäoliselt hulgind on ka noh nii
+
+1383
+00:54:13,000 --> 00:54:16,240
+piisavalt väike, et see diilerid saavad
+
+1384
+00:54:16,240 --> 00:54:18,359
+selle vahelt kasvu ära ja noh, mis me
+
+1385
+00:54:18,359 --> 00:54:21,000
+siis saame, mis see järeldus siia on,
+
+1386
+00:54:21,000 --> 00:54:23,240
+mida siis kinnitak reovee uuringud, et
+
+1387
+00:54:23,240 --> 00:54:26,240
+ega siis ee see summa või kasum
+
+1388
+00:54:26,240 --> 00:54:28,200
+tõenäoliselt tehakse siis nende käibe
+
+1389
+00:54:28,200 --> 00:54:31,079
+pealt või mahtude pealt tasa. Onju, et
+
+1390
+00:54:31,079 --> 00:54:33,319
+kanep ja kokaiin on siis nii-öelda kaks
+
+1391
+00:54:33,319 --> 00:54:37,319
+sellist narkootilist ainet, mille see
+
+1392
+00:54:37,319 --> 00:54:39,440
+tarvitamine veel see reovee uuringute
+
+1393
+00:54:39,440 --> 00:54:41,160
+pinnalt on nagu päris palju kasvanud
+
+1394
+00:54:41,160 --> 00:54:43,200
+selle ka, ütleme siin viimase viie aasta
+
+1395
+00:54:43,200 --> 00:54:46,280
+kontekstis. Onj, et ee see näitab seda,
+
+1396
+00:54:46,280 --> 00:54:48,119
+et lihtsalt tõenäoliselt mahud on siis
+
+1397
+00:54:48,119 --> 00:54:50,760
+natukene suuremad, mida müüakse ja selle
+
+1398
+00:54:50,760 --> 00:54:51,720
+pinnalt
+
+1399
+00:54:51,720 --> 00:54:53,319
+>> kurjategijad siis omavahel kasu saavad
+
+1400
+00:54:53,319 --> 00:54:56,559
+kätte. et ee enda nii-öelda asjade pealt
+
+1401
+00:54:56,559 --> 00:54:59,119
+ka me näeme, et
+
+1402
+00:54:59,119 --> 00:55:02,400
+ee just seda sularaha ja sellist ee
+
+1403
+00:55:02,400 --> 00:55:05,119
+kiire rikastumist on nende kanepi asjade
+
+1404
+00:55:05,119 --> 00:55:09,960
+puhul või kanepi ee müüjate puhul ee
+
+1405
+00:55:09,960 --> 00:55:13,280
+nagu hästi näha, et ee kui on need
+
+1406
+00:55:13,280 --> 00:55:14,799
+kanepi nii-öelda diilerid või kanepi
+
+1407
+00:55:14,799 --> 00:55:16,839
+edasimüüjad, et tihti on seal siis kas
+
+1408
+00:55:16,839 --> 00:55:19,680
+palju sularaha või on siis mingid autode
+
+1409
+00:55:19,680 --> 00:55:22,039
+sellised vallasvara, et noh seal näitab,
+
+1410
+00:55:22,039 --> 00:55:23,520
+et tuleb ka sellist raha, et mis siis
+
+1411
+00:55:23,520 --> 00:55:26,799
+kuidagi ka inimestele alles jääb, et aga
+
+1412
+00:55:26,799 --> 00:55:28,520
+noh, mida ei ole võib-olla suudetud veel
+
+1413
+00:55:28,520 --> 00:55:31,319
+siis nii-öelda muundada kuskile m mis
+
+1414
+00:55:31,319 --> 00:55:33,319
+iganes siis kinnisvarasse või või kuhugi
+
+1415
+00:55:33,319 --> 00:55:34,000
+mujale, et
+
+1416
+00:55:34,000 --> 00:55:35,359
+>> ei ole ära vestud veel. Meil ei ole
+
+1417
+00:55:35,359 --> 00:55:36,200
+jutuid jah. Et
+
+1418
+00:55:36,200 --> 00:55:38,520
+>> jah. Aga kui rääkida just nagu
+
+1419
+00:55:38,520 --> 00:55:40,480
+Baltikumist, siis ütleme loogiliselt
+
+1420
+00:55:40,480 --> 00:55:42,480
+võttes, kui mööda maad, see tuleb
+
+1421
+00:55:42,480 --> 00:55:44,280
+kuskilt Euroopast, et kas siis nagu
+
+1422
+00:55:44,280 --> 00:55:45,880
+siuke
+
+1423
+00:55:45,880 --> 00:55:48,799
+ma ei tea, meie asukoha siuke nii-öelda
+
+1424
+00:55:48,799 --> 00:55:50,839
+põhisõlmpunkt on näiteks Leedu siis või
+
+1425
+00:55:50,839 --> 00:55:52,559
+kus see kõik toimub siuke mingisugune
+
+1426
+00:55:52,559 --> 00:55:54,839
+suurem laiali jagamine Baltikumi või või
+
+1427
+00:55:54,839 --> 00:55:57,839
+kuidas sa ütleks?
+
+1428
+00:55:57,839 --> 00:56:00,359
+>> Mm. Erinevalt sõltub nii-öelda natuke
+
+1429
+00:56:00,359 --> 00:56:04,559
+ainetes ka, et ee et mida, et aga
+
+1430
+00:56:04,559 --> 00:56:07,480
+jah, me saame öelda seda, et selline
+
+1431
+00:56:07,480 --> 00:56:11,839
+Leedu, Läti ee või on sellised kohad,
+
+1432
+00:56:11,839 --> 00:56:14,960
+kus on nii-öelda kas vahelaad või kus me
+
+1433
+00:56:14,960 --> 00:56:16,599
+oleme oma menetluses näinud, et
+
+1434
+00:56:16,599 --> 00:56:18,200
+nii-öelda asju tuuakse, onju, et päris
+
+1435
+00:56:18,200 --> 00:56:22,319
+palju on viimastel aastatel Lätist ja
+
+1436
+00:56:22,319 --> 00:56:24,880
+ja aga on ka neid, et kus siis ikkagi
+
+1437
+00:56:24,880 --> 00:56:27,839
+otse nii-öelda kuskilt Hispaaniast ee
+
+1438
+00:56:27,839 --> 00:56:30,160
+või või Belgia, Holland ee asjad
+
+1439
+00:56:30,160 --> 00:56:31,920
+saadetakse siia, aga jah, teatud
+
+1440
+00:56:31,920 --> 00:56:36,319
+vahelaad ee siin Leedus ja Lätis on.
+
+1441
+00:56:36,319 --> 00:56:39,599
+Meil on meil on pigem vähem, et ee jah,
+
+1442
+00:56:39,599 --> 00:56:41,280
+mingeid me oleme näinud, aga siis saame
+
+1443
+00:56:41,280 --> 00:56:43,640
+ka aru, et neil on siit ee
+
+1444
+00:56:43,640 --> 00:56:45,640
+naaberriikidest palikumist toodud.
+
+1445
+00:56:45,640 --> 00:56:49,559
+>> Mhm. Kuidas ee jõuavad narkootikumid
+
+1446
+00:56:49,559 --> 00:56:51,799
+Eestisse põhiliselt? Mööda maad siis
+
+1447
+00:56:51,799 --> 00:56:52,920
+Lääne-Euroopast? Jah,
+
+1448
+00:56:52,920 --> 00:56:54,760
+>> ikka mööda maad enamus. Jah.
+
+1449
+00:56:54,760 --> 00:56:56,760
+kanepit natuke kasvatatakse meil ka, et
+
+1450
+00:56:56,760 --> 00:56:59,160
+aegadega on uudistes ka läbi käinud
+
+1451
+00:56:59,160 --> 00:57:01,359
+mõned suuremad sellised kasvatused, et
+
+1452
+00:57:01,359 --> 00:57:04,480
+kus on ikkagi kümnete kilodega
+
+1453
+00:57:04,480 --> 00:57:08,079
+korralikud sisseseaded, aga ülejäänud
+
+1454
+00:57:08,079 --> 00:57:11,880
+asjad tuleb tuua väljast, et ee kokaiini
+
+1455
+00:57:11,880 --> 00:57:14,640
+puhul rääkisime, et siuke Hispaania,
+
+1456
+00:57:14,640 --> 00:57:16,880
+Holland, Belgia, ütleme seal Lääne ja
+
+1457
+00:57:16,880 --> 00:57:19,280
+Lõuna-Euroopa
+
+1458
+00:57:19,280 --> 00:57:23,680
+mm kõik muud ained, ütleme ka samades
+
+1459
+00:57:23,680 --> 00:57:25,000
+kohtad. Est võib-olla sünteetilised
+
+1460
+00:57:25,000 --> 00:57:26,799
+opidid on need, mis pigem on tulevad
+
+1461
+00:57:26,799 --> 00:57:30,079
+siit ee ee naaberriikidest.
+
+1462
+00:57:30,079 --> 00:57:31,280
+>> Venemaalt
+
+1463
+00:57:31,280 --> 00:57:33,720
+>> väga midagi enam ei tule. Sõjast alates
+
+1464
+00:57:33,720 --> 00:57:37,920
+onju ja ja maad mööda. Jah. Et meritsi
+
+1465
+00:57:37,920 --> 00:57:39,359
+meil ei tule, et need, mis on mingi
+
+1466
+00:57:39,359 --> 00:57:42,359
+juhuleiud, sellised suured kogused, et
+
+1467
+00:57:42,359 --> 00:57:44,920
+ee 100ad kilod või tonnid, et need
+
+1468
+00:57:44,920 --> 00:57:46,640
+üldjuhul ei ole Eestisse olnud mõeldud,
+
+1469
+00:57:46,640 --> 00:57:48,599
+et seetõttu enamus on ikkagi ma ei
+
+1470
+00:57:48,599 --> 00:57:50,119
+saanud mööda. aegajalt on mingid
+
+1471
+00:57:50,119 --> 00:57:53,440
+anomaaliad, et lennukitega või
+
+1472
+00:57:53,440 --> 00:57:55,480
+ühesõnaga siis lennureisijad kohvritega
+
+1473
+00:57:55,480 --> 00:57:57,160
+toovad mingeid asju, aga noh need on
+
+1474
+00:57:57,160 --> 00:58:00,640
+sellised kogused, mis ei ole ikkagi
+
+1475
+00:58:00,640 --> 00:58:03,640
+selle turu mõttes nagu
+
+1476
+00:58:03,640 --> 00:58:06,599
+väga suurt mõju omavad, onju.
+
+1477
+00:58:06,599 --> 00:58:08,960
+Tead sa peast näiteks kokaiini puhul,
+
+1478
+00:58:08,960 --> 00:58:12,880
+mis on Eesti rekord, mis on kätte saadud
+
+1479
+00:58:12,880 --> 00:58:15,200
+kogu selleliselt?
+
+1480
+00:58:15,200 --> 00:58:18,200
+>> Koguseliselt
+
+1481
+00:58:18,240 --> 00:58:21,000
+jälle see on see, et ee
+
+1482
+00:58:21,000 --> 00:58:23,720
+mul ühes enda menetluses, ei mäletagi
+
+1483
+00:58:23,720 --> 00:58:25,720
+500 kilo, ikka päris palju, aga see ei
+
+1484
+00:58:25,720 --> 00:58:27,039
+olnud Eesti turul mõeldud, et selles
+
+1485
+00:58:27,039 --> 00:58:28,839
+suhtes jällegi, et kui sa võid siit
+
+1486
+00:58:28,839 --> 00:58:30,880
+võtta mingi nii-öelda konteineri
+
+1487
+00:58:30,880 --> 00:58:33,160
+ülisuure koguse, aga kui sa tead, et see
+
+1488
+00:58:33,160 --> 00:58:35,200
+ei ole siia nii-öelda
+
+1489
+00:58:35,200 --> 00:58:38,440
+turule mõeldud, et ee siis see on, et
+
+1490
+00:58:38,440 --> 00:58:42,160
+ilus number, aga aga aga nagu öeldakse,
+
+1491
+00:58:42,160 --> 00:58:44,359
+et suured valed, väiksed vale statistika
+
+1492
+00:58:44,359 --> 00:58:46,520
+onju, et siis siis ta natuke nagu
+
+1493
+00:58:46,520 --> 00:58:49,039
+eksitav. A see oli mõeldud siis Soome
+
+1494
+00:58:49,039 --> 00:58:49,960
+edasiminemiseks vä?
+
+1495
+00:58:49,960 --> 00:58:51,119
+>> Ma isegi ei tea, kas Soome, ma arvan
+
+1496
+00:58:51,119 --> 00:58:54,240
+kuskile veel mujale, et ee
+
+1497
+00:58:54,240 --> 00:58:56,839
+et ee või siis juba kuskil kuhugi
+
+1498
+00:58:56,839 --> 00:59:00,520
+varasemalt onju, et kui on sealt võib
+
+1499
+00:59:00,520 --> 00:59:02,319
+vahest juhtuda nii, et mõnest kohast ei
+
+1500
+00:59:02,319 --> 00:59:04,480
+õnnestu maha võtta ja ja siis on siis on
+
+1501
+00:59:04,480 --> 00:59:05,599
+läinud rong onju.
+
+1502
+00:59:05,599 --> 00:59:07,200
+>> Mhm.
+
+1503
+00:59:07,200 --> 00:59:09,599
+Aga kui me räägime
+
+1504
+00:59:09,599 --> 00:59:11,520
+selliseid, mis siin nagu Eesti turule on
+
+1505
+00:59:11,520 --> 00:59:15,160
+mõeldud, no siis
+
+1506
+00:59:15,160 --> 00:59:18,640
+no ma ütleks, et siuke me räägime
+
+1507
+00:59:18,640 --> 00:59:21,000
+kümne paarikümne kilo piirimaalt, et
+
+1508
+00:59:21,000 --> 00:59:22,960
+kunagi ammu oli veel 20 aastat tagasi
+
+1509
+00:59:22,960 --> 00:59:25,480
+oli see 50 kilo mingi hammasžratta lugu,
+
+1510
+00:59:25,480 --> 00:59:28,039
+onju kuskil suure siis hammasratta sisse
+
+1511
+00:59:28,039 --> 00:59:29,839
+oli veidetud 50 kil, aga no see oli ka
+
+1512
+00:59:29,839 --> 00:59:33,000
+selline ee transiidi asi onju, et Eesti
+
+1513
+00:59:33,000 --> 00:59:36,119
+turule, et ütleme selline 10-20 kil seal
+
+1514
+00:59:36,119 --> 00:59:37,680
+on praegused need
+
+1515
+00:59:37,680 --> 00:59:39,240
+>> Mhm.
+
+1516
+00:59:39,240 --> 00:59:42,720
+>> A palju aasta jooksul näiteks konfiskeer
+
+1517
+00:59:42,720 --> 00:59:44,400
+konfiskeeritakse kokku?
+
+1518
+00:59:44,400 --> 00:59:47,079
+>> Ee sõltub seal ka, kui need anomaaliad
+
+1519
+00:59:47,079 --> 00:59:49,400
+välja võtta, siis tegelik no see on
+
+1520
+00:59:49,400 --> 00:59:52,520
+kasvanud, aga vanasti oligi, et siuke
+
+1521
+00:59:52,520 --> 00:59:54,799
+10, võib-olla 20 kilo oli aastas. Nüüd
+
+1522
+00:59:54,799 --> 00:59:57,440
+meil on kasvanud selliste ma ei tea ühe,
+
+1523
+00:59:57,440 --> 01:00:01,319
+kahe kolme kilo asjade
+
+1524
+01:00:01,319 --> 01:00:03,559
+konfiskeerimine. Mul enda nii-öelda üks
+
+1525
+01:00:03,559 --> 01:00:05,920
+näide siin väga värskelt. Otsus oli
+
+1526
+01:00:05,920 --> 01:00:10,880
+oktoobri lõpus. Jõustunud ka, et ee
+
+1527
+01:00:10,880 --> 01:00:13,079
+kokku oli seal 7 kilo, aga sellised kaks
+
+1528
+01:00:13,079 --> 01:00:16,200
+kilo nii-öelda müüdi varem ära ja siis 5
+
+1529
+01:00:16,200 --> 01:00:18,160
+kilo nii-öelda üleandmine täiesti
+
+1530
+01:00:18,160 --> 01:00:21,440
+avalikus kohas, et olümpia seal hotellis
+
+1531
+01:00:21,440 --> 01:00:23,240
+all lobipaaris päise päeva ja
+
+1532
+01:00:23,240 --> 01:00:25,920
+argipäeval. toimus nii-öelda tehing, et
+
+1533
+01:00:25,920 --> 01:00:28,440
+kus siis inimene tuli koha kohale,
+
+1534
+01:00:28,440 --> 01:00:30,240
+tahtis 5 kilo üle anda, aga no see ei
+
+1535
+01:00:30,240 --> 01:00:32,680
+õnnestunud, petti kinni siis, et aga
+
+1536
+01:00:32,680 --> 01:00:34,640
+>> mis näoga see inimene oli siis
+
+1537
+01:00:34,640 --> 01:00:38,000
+>> arusaamatuv, et mis mis juhtus, et ee et
+
+1538
+01:00:38,000 --> 01:00:41,440
+ee noh see ka ilmestab seda, et ee
+
+1539
+01:00:41,440 --> 01:00:43,839
+kuidas mingid inimesed, kes võib-olla on
+
+1540
+01:00:43,839 --> 01:00:46,760
+kogu aeg toimetanud ja ja et noh sul
+
+1541
+01:00:46,760 --> 01:00:48,480
+toimub nagu tegelt hästi lihtlavaselt
+
+1542
+01:00:48,480 --> 01:00:50,119
+onju, et siin ei olnud mingit ma ei tea
+
+1543
+01:00:50,119 --> 01:00:52,400
+kuskil metsa alla peitmis ja ulmelist
+
+1544
+01:00:52,400 --> 01:00:54,119
+seda konspiratsiooni, vaid sul oligi
+
+1545
+01:00:54,119 --> 01:00:56,720
+see, et ee olid nii-öelda usalduslikud
+
+1546
+01:00:56,720 --> 01:00:59,880
+kontaktid ee justkui vähemalt tollel
+
+1547
+01:00:59,880 --> 01:01:03,319
+hetkel olid usalduslikud ja ja siis
+
+1548
+01:01:03,319 --> 01:01:05,440
+tuligi inimene ja tavalises mingi
+
+1549
+01:01:05,440 --> 01:01:08,599
+seljakotis 5 kilo kokeiini, näed, võta
+
+1550
+01:01:08,599 --> 01:01:12,000
+ja ja ja et on ka selliseid juhtumeid
+
+1551
+01:01:12,000 --> 01:01:13,359
+meil.
+
+1552
+01:01:13,359 --> 01:01:15,240
+Jah, kokaiin on ju selles mõttes ikkagi
+
+1553
+01:01:15,240 --> 01:01:18,359
+noh kanepiga võrreldes nii pisike väike
+
+1554
+01:01:18,359 --> 01:01:21,039
+ja ei haise ka onj, et et seda on nagu
+
+1555
+01:01:21,039 --> 01:01:23,200
+lihtsam transportida ja kasu on suurem
+
+1556
+01:01:23,200 --> 01:01:27,520
+onju. Kas ee Eestis selliseid e
+
+1557
+01:01:27,520 --> 01:01:30,839
+salaagente ka on, kes siis ennast kuhugi
+
+1558
+01:01:30,839 --> 01:01:33,680
+sisse filtreerivad ja etendavad mingit
+
+1559
+01:01:33,680 --> 01:01:36,520
+rolli?
+
+1560
+01:01:36,520 --> 01:01:39,200
+>> Mhm. Kas nüüd salagente? See on siuke
+
+1561
+01:01:39,200 --> 01:01:41,960
+jaa natuke provokatiivne küsimus. Ei,
+
+1562
+01:01:41,960 --> 01:01:43,680
+ühesõnaga kriminaales siis kõik läbi
+
+1563
+01:01:43,680 --> 01:01:45,839
+käinud, et ee sellised kurio matkijaid,
+
+1564
+01:01:45,839 --> 01:01:48,680
+need, kes ee nii-öelda ainet ostavad
+
+1565
+01:01:48,680 --> 01:01:52,200
+kohtuloal, ee teevad siis koostööd, et
+
+1566
+01:01:52,200 --> 01:01:54,599
+neid inimesi ikka on. Et see on siis ka
+
+1567
+01:01:54,599 --> 01:01:59,400
+üks viis, et kuidas me tõend kogume. Ja
+
+1568
+01:01:59,400 --> 01:02:01,760
+ja tihti on see päris efektiivne viis.
+
+1569
+01:02:01,760 --> 01:02:04,559
+Mhm. m et ee et kõige kõige kõige
+
+1570
+01:02:04,559 --> 01:02:06,799
+nii-öelda kindlam viis nii-öelda ära
+
+1571
+01:02:06,799 --> 01:02:11,240
+siduda, et ee mingi tehingu tegemine.
+
+1572
+01:02:11,240 --> 01:02:13,599
+Aga kuidas siis ütleme tehingu jaoks
+
+1573
+01:02:13,599 --> 01:02:16,640
+mulle raha antakse, et et ma kujutan
+
+1574
+01:02:16,640 --> 01:02:17,880
+ette, et paljud need tehingud on ka
+
+1575
+01:02:17,880 --> 01:02:19,839
+sellised, et ee et noh, et sa ei saa
+
+1576
+01:02:19,839 --> 01:02:21,119
+kohe inimest kinni võtta, vaid see
+
+1577
+01:02:21,119 --> 01:02:24,440
+tehing nagu alles noh käivitabki selle
+
+1578
+01:02:24,440 --> 01:02:25,880
+uurimise ja asja, et siis alles
+
+1579
+01:02:25,880 --> 01:02:27,880
+võib-olla hakkad kuhugi jõudma, onju, et
+
+1580
+01:02:27,880 --> 01:02:30,160
+noh mingi osa siis nii-öelda maksumaksja
+
+1581
+01:02:30,160 --> 01:02:32,279
+rahast läheb ikkagi meil diilerite kätte
+
+1582
+01:02:32,279 --> 01:02:33,920
+nagu loodetavasti ta saadakse pärast
+
+1583
+01:02:33,920 --> 01:02:35,559
+kätte, onju.
+
+1584
+01:02:35,559 --> 01:02:37,240
+Jah, üldiselt ikka üritame nii teha, et
+
+1585
+01:02:37,240 --> 01:02:39,880
+kui kuskile riik on raha alla pannud, et
+
+1586
+01:02:39,880 --> 01:02:42,680
+siis me menetluses selle saame ka kas
+
+1587
+01:02:42,680 --> 01:02:44,480
+siis nii-öelda kätte. No kui me selle
+
+1588
+01:02:44,480 --> 01:02:45,720
+kätte ei saa, et näiteks on see juba
+
+1589
+01:02:45,720 --> 01:02:47,640
+kuskil ära tarvitatud või edasi antud ja
+
+1590
+01:02:47,640 --> 01:02:51,039
+me ei suuda seda ee jälitada, et siis me
+
+1591
+01:02:51,039 --> 01:02:53,559
+mõistame välja need summad, et ee noh
+
+1592
+01:02:53,559 --> 01:02:55,480
+ise siin see, kas kas need nõuded nagu
+
+1593
+01:02:55,480 --> 01:02:57,400
+tasutakse või mitte, et aga no põhimõte
+
+1594
+01:02:57,400 --> 01:03:01,799
+on see, et kui me mingi raha oleme
+
+1595
+01:03:01,799 --> 01:03:05,240
+kuskile kulutanud, et siis me ikkagi
+
+1596
+01:03:05,240 --> 01:03:07,000
+sellega üritame tagasi saada ja välja
+
+1597
+01:03:07,000 --> 01:03:08,319
+mõista.
+
+1598
+01:03:08,319 --> 01:03:09,599
+Põhimõttel on ikkagi ka see, et me
+
+1599
+01:03:09,599 --> 01:03:12,319
+üritame rohkem kätte saada raha, et et
+
+1600
+01:03:12,319 --> 01:03:15,319
+ka kõik see muu varasemalt teenitud tulu
+
+1601
+01:03:15,319 --> 01:03:16,680
+võib-olla, mis on ka siis kuhugi
+
+1602
+01:03:16,680 --> 01:03:18,559
+akumuleerunud, kas mingisugusse varasse,
+
+1603
+01:03:18,559 --> 01:03:20,200
+et et ka see kätte saada.
+
+1604
+01:03:20,200 --> 01:03:21,680
+>> Mhm. See on nagu investeering siis
+
+1605
+01:03:21,680 --> 01:03:23,920
+põhimõtteliselt
+
+1606
+01:03:23,920 --> 01:03:25,599
+võib ka nii nii mõelda sellele. Aga
+
+1607
+01:03:25,599 --> 01:03:27,920
+näiteks mis selle isikuga, kes siis
+
+1608
+01:03:27,920 --> 01:03:30,200
+proovis kilo üle anda? Mis karistuse ta
+
+1609
+01:03:30,200 --> 01:03:31,400
+sai?
+
+1610
+01:03:31,400 --> 01:03:33,200
+>> Ta sai
+
+1611
+01:03:33,200 --> 01:03:38,200
+seitse pool aastat ja siis ee ligi 65
+
+1612
+01:03:38,200 --> 01:03:41,079
+000 eurot väärt vara konfiskeeriti ka
+
+1613
+01:03:41,079 --> 01:03:41,640
+samamoodi.
+
+1614
+01:03:41,640 --> 01:03:42,119
+>> M
+
+1615
+01:03:42,119 --> 01:03:45,760
+>> varem oli ta karistamata, et ee selles
+
+1616
+01:03:45,760 --> 01:03:49,599
+mõttes päris nii-öelda range karistus.
+
+1617
+01:03:49,599 --> 01:03:51,000
+Seitse pool aastat reaalselt siis.
+
+1618
+01:03:51,000 --> 01:03:53,880
+>> Jah, seitse pool jah reaalselt.
+
+1619
+01:03:53,880 --> 01:03:57,160
+>> Ee, mis selle viie kiloga edasi saab?
+
+1620
+01:03:57,160 --> 01:04:00,079
+Mis te teete sellega?
+
+1621
+01:04:00,079 --> 01:04:02,200
+>> Aine üldjuhul tehakse ekspertiis.
+
+1622
+01:04:02,200 --> 01:04:03,839
+Kõigepealt kui me mingi asjad kätte
+
+1623
+01:04:03,839 --> 01:04:05,559
+saame, et kõik ained, siis nende osas
+
+1624
+01:04:05,559 --> 01:04:07,119
+tuleb määrata see ekspertiis, et täpne
+
+1625
+01:04:07,119 --> 01:04:10,440
+kogus nii-öelda ja puhtustase ja siis
+
+1626
+01:04:10,440 --> 01:04:12,240
+läheb üldjuhul hävitamisele.
+
+1627
+01:04:12,240 --> 01:04:12,680
+>> Mhm. M
+
+1628
+01:04:12,680 --> 01:04:15,279
+>> e nii-öelda
+
+1629
+01:04:15,279 --> 01:04:17,039
+võtlemisi kiiresti.
+
+1630
+01:04:17,039 --> 01:04:20,640
+>> Kuidas seda ära hävitatakse?
+
+1631
+01:04:20,720 --> 01:04:23,234
+>> Ee seda ma vist ei saa hästi öelda.
+
+1632
+01:04:23,234 --> 01:04:24,400
+[naer]
+
+1633
+01:04:24,400 --> 01:04:26,720
+väga palju ei väga palju varianti. Ei,
+
+1634
+01:04:26,720 --> 01:04:29,000
+selles suhtes kusjuures ma ei teagi, ma
+
+1635
+01:04:29,000 --> 01:04:31,920
+pole kunagi seal lähedal olnud, et aga
+
+1636
+01:04:31,920 --> 01:04:33,960
+mul teada siis peaks äkki ära põletama
+
+1637
+01:04:33,960 --> 01:04:34,720
+ja
+
+1638
+01:04:34,720 --> 01:04:36,279
+>> et ee no mitte selles suhtes, et kuskil
+
+1639
+01:04:36,279 --> 01:04:38,720
+lõkke peal, vaid aga ei, ma täpselt ei
+
+1640
+01:04:38,720 --> 01:04:42,079
+tea, kuidas see on, et ee
+
+1641
+01:04:42,079 --> 01:04:44,400
+ee kuskilt kraanist torust ee
+
+1642
+01:04:44,400 --> 01:04:48,240
+kanalisatsiooni lasta.
+
+1643
+01:04:48,279 --> 01:04:50,319
+Jah, sellega mul tuleb meelde üks
+
+1644
+01:04:50,319 --> 01:04:54,400
+legendaarne video, kus põletati kanepit
+
+1645
+01:04:54,400 --> 01:04:56,279
+ära ja siis üks reporter tegi sellest
+
+1646
+01:04:56,279 --> 01:04:57,839
+reportaaži,
+
+1647
+01:04:57,839 --> 01:05:00,200
+aga oli hästi pilves, sest see tossopilv
+
+1648
+01:05:00,200 --> 01:05:04,079
+oli nii suur seal. Aga no ma ei tea, see
+
+1649
+01:05:04,079 --> 01:05:06,559
+isik on ju konkreetselt, kes siis vahele
+
+1650
+01:05:06,559 --> 01:05:10,559
+jäi, et ee kas seal nagu seda karistust
+
+1651
+01:05:10,559 --> 01:05:12,880
+näiteks oleks kuidagi muutnud, kui oleks
+
+1652
+01:05:12,880 --> 01:05:15,200
+kindlaks tehtud, et see kokaiin oli ma
+
+1653
+01:05:15,200 --> 01:05:16,599
+ei tea hästi palju lahjendatud näiteks,
+
+1654
+01:05:16,599 --> 01:05:18,839
+et see oli ainult 50%, seal oli pool oli
+
+1655
+01:05:18,839 --> 01:05:20,799
+mingit jahu nii-öelda, et kas see oleks
+
+1656
+01:05:20,799 --> 01:05:22,240
+kuidagi karistust muutnunud või pigem
+
+1657
+01:05:22,240 --> 01:05:23,760
+mitte?
+
+1658
+01:05:23,760 --> 01:05:26,160
+>> Mm pigem mitte, et ee üldiselt me
+
+1659
+01:05:26,160 --> 01:05:29,279
+lähtume sellest, et ee mis on selle
+
+1660
+01:05:29,279 --> 01:05:31,920
+nii-öelda aine siis [ohked] ee mõju, et
+
+1661
+01:05:31,920 --> 01:05:34,440
+palju see toosi saaks, onju, et no see
+
+1662
+01:05:34,440 --> 01:05:35,640
+sõltubki sellest, et mis selle
+
+1663
+01:05:35,640 --> 01:05:38,119
+puhtustase on. Ja noh, teine ongi see,
+
+1664
+01:05:38,119 --> 01:05:39,880
+et mida see inimene siis tegi, onju, et
+
+1665
+01:05:39,880 --> 01:05:41,839
+kas sa tegelesidki selle edasimüügiga
+
+1666
+01:05:41,839 --> 01:05:43,760
+või lihtsalt oli su roll viia ühes kohas
+
+1667
+01:05:43,760 --> 01:05:45,400
+teise või ma ei tea, hoiustada või
+
+1668
+01:05:45,400 --> 01:05:47,559
+pakendada. Et eks neid rollijaatusi on
+
+1669
+01:05:47,559 --> 01:05:50,160
+ka väga erinevaid ja ka sellest, et kui
+
+1670
+01:05:50,160 --> 01:05:52,039
+nii-öelda pikaajaliselt keegi on siis
+
+1671
+01:05:52,039 --> 01:05:55,880
+tegelenud, et ee noh neid nansse, et mis
+
+1672
+01:05:55,880 --> 01:05:57,880
+selle karistuse nii-öelda suuruse siis
+
+1673
+01:05:57,880 --> 01:06:01,599
+ee ee puhul nii-öelda määravaks saavad,
+
+1674
+01:06:01,599 --> 01:06:04,400
+et neid on päris palju. Noh, praktik
+
+1675
+01:06:04,400 --> 01:06:06,079
+üldjolise loogika on ikkagi see, et
+
+1676
+01:06:06,079 --> 01:06:08,400
+need, kes väga suures koguses tegelevad
+
+1677
+01:06:08,400 --> 01:06:10,279
+väga ohtlike ainetega onj sünteetist
+
+1678
+01:06:10,279 --> 01:06:13,720
+opidega tuluteenimise eesmärgil onj et
+
+1679
+01:06:13,720 --> 01:06:16,400
+neil on see rangem karistus need, kes on
+
+1680
+01:06:16,400 --> 01:06:19,119
+nii-öelda juhuslikult episoodiliselt ee
+
+1681
+01:06:19,119 --> 01:06:20,240
+võib-olla see roll on natuke
+
+1682
+01:06:20,240 --> 01:06:21,559
+tagasihoidlikum olnud, neil on siis
+
+1683
+01:06:21,559 --> 01:06:22,799
+leebemad.
+
+1684
+01:06:22,799 --> 01:06:25,960
+>> Mhm. Aga näiteks kus ütleme 5 kilo on
+
+1685
+01:06:25,960 --> 01:06:28,000
+ikkagi üsna suur kogus onju niimoodi
+
+1686
+01:06:28,000 --> 01:06:30,440
+seljakotis kaasas kanda kuskil olümpia
+
+1687
+01:06:30,440 --> 01:06:33,640
+hotelli paaris on et ee kus see isik
+
+1688
+01:06:33,640 --> 01:06:36,240
+siis ütleme mingisuguses hierarhias
+
+1689
+01:06:36,240 --> 01:06:39,200
+paiknes kas ta oli mingi vahendaja oli
+
+1690
+01:06:39,200 --> 01:06:41,880
+ta ise operatsiooni püsti pannud või või
+
+1691
+01:06:41,880 --> 01:06:46,480
+kes temast kõrgemal või halpol olid?
+
+1692
+01:06:47,480 --> 01:06:50,039
+>> Ta ongi ütleme siis sellist tüüp aasi
+
+1693
+01:06:50,039 --> 01:06:52,680
+nagu me natuke siin natuke aega rahka
+
+1694
+01:06:52,680 --> 01:06:56,640
+rääkisime. et ee et ee see on selline
+
+1695
+01:06:56,640 --> 01:06:58,240
+vahendaja, kellel on nii-öelda
+
+1696
+01:06:58,240 --> 01:07:01,160
+rahvusvahelised kontaktid olemas ee ja
+
+1697
+01:07:01,160 --> 01:07:03,000
+ja
+
+1698
+01:07:03,000 --> 01:07:07,079
+kelle siis nii-öelda eesmärk ongi pigem
+
+1699
+01:07:07,079 --> 01:07:09,359
+sellist lühiajalisetset ainet nii-öelda
+
+1700
+01:07:09,359 --> 01:07:12,400
+enda valduses hoida ja üle anda. Et noh,
+
+1701
+01:07:12,400 --> 01:07:14,839
+mida me näeme nende kilogrammide puhul,
+
+1702
+01:07:14,839 --> 01:07:16,760
+et meil ongi sellised inimesed, kes siin
+
+1703
+01:07:16,760 --> 01:07:19,319
+nagu kilo kaks mõned võib-olla natukene
+
+1704
+01:07:19,319 --> 01:07:21,520
+rohkem, et ega need ei ole niimoodi, et
+
+1705
+01:07:21,520 --> 01:07:23,799
+võtavad selle koju, siis pakivad ja siis
+
+1706
+01:07:23,799 --> 01:07:25,920
+hakkad väiksemateks kogusteks müüma.
+
+1707
+01:07:25,920 --> 01:07:27,400
+Nemad lihtsalt üritavad võimalikult
+
+1708
+01:07:27,400 --> 01:07:29,920
+kiiresti selle vahendada kuskile ära,
+
+1709
+01:07:29,920 --> 01:07:32,079
+saada sealt mingisuguse vaheltkasu,
+
+1710
+01:07:32,079 --> 01:07:34,240
+teatud siis tuhanded või kümned tuhanded
+
+1711
+01:07:34,240 --> 01:07:37,960
+onj ja äri on tehtud. et ee päris palju
+
+1712
+01:07:37,960 --> 01:07:40,960
+ongi siis selliseid nii-öelda ee
+
+1713
+01:07:40,960 --> 01:07:43,359
+vahendajaid, kellel on olemas head
+
+1714
+01:07:43,359 --> 01:07:46,279
+kontaktid rahvusvaheliselt. Onj. Valdav
+
+1715
+01:07:46,279 --> 01:07:48,839
+osa suhtlus ongi nii-öelda mingisuguste
+
+1716
+01:07:48,839 --> 01:07:51,720
+chattide või rakenduste kaudu onj
+
+1717
+01:07:51,720 --> 01:07:54,599
+lepitakse kokku, kuhugi jõuab see kogus,
+
+1718
+01:07:54,599 --> 01:07:56,400
+siis juba otsitakse seda, et kes võiks
+
+1719
+01:07:56,400 --> 01:07:59,599
+olla mul see nii-öelda minult nii-öelda
+
+1720
+01:07:59,599 --> 01:08:02,000
+see ostja, onju. Ja mina saan siis sealt
+
+1721
+01:08:02,000 --> 01:08:05,200
+oma selle vaheliku kasu, et siuke
+
+1722
+01:08:05,200 --> 01:08:07,640
+natuke nagu siuke logistik, turumüüja
+
+1723
+01:08:07,640 --> 01:08:10,200
+onj, et see ei ole see inimene, et kes
+
+1724
+01:08:10,200 --> 01:08:12,720
+ee võtad selle laine ja siis hakkad seda
+
+1725
+01:08:12,720 --> 01:08:16,199
+niimoodi väiksema jupikaupa edasi müüma.
+
+1726
+01:08:16,199 --> 01:08:18,520
+>> Nojah, kui mõelda, et ee tänaval
+
+1727
+01:08:18,520 --> 01:08:20,400
+võib-olla grammi kaupa seda müüakse,
+
+1728
+01:08:20,400 --> 01:08:23,120
+seal viies kilos on ju siis 5000 gr
+
+1729
+01:08:23,120 --> 01:08:26,080
+onju, et see on kõva pakendamistöö ka.
+
+1730
+01:08:26,080 --> 01:08:27,719
+Aga
+
+1731
+01:08:27,719 --> 01:08:30,560
+kas siis see kinnivõtmise hetkel oli
+
+1732
+01:08:30,560 --> 01:08:32,679
+siis põhimõtteliselt seal ka see ostja,
+
+1733
+01:08:32,679 --> 01:08:35,000
+kes tahtis seda viit kilo osta?
+
+1734
+01:08:35,000 --> 01:08:35,679
+>> Jah.
+
+1735
+01:08:35,679 --> 01:08:39,640
+>> Ja ostjal oli kaasas sularaha.
+
+1736
+01:08:40,040 --> 01:08:41,839
+>> Ee kusjuures ma ei teagi seda, kas tal
+
+1737
+01:08:41,839 --> 01:08:43,480
+oli see sularaha kaasas või mitte.
+
+1738
+01:08:43,480 --> 01:08:43,960
+>> Mhm.
+
+1739
+01:08:43,960 --> 01:08:45,520
+>> No tehing oli seal kokku lepitud. Selles
+
+1740
+01:08:45,520 --> 01:08:47,799
+mõttes oli teada, et ee tuleb 5 kilo ja
+
+1741
+01:08:47,799 --> 01:08:52,520
+155 000 oli see tehinguindia eurot siis,
+
+1742
+01:08:52,520 --> 01:08:54,159
+et oli vaja üle anda, aga kuna seal oli
+
+1743
+01:08:54,159 --> 01:08:56,000
+varasemalt oli vaar sellist tehingut
+
+1744
+01:08:56,000 --> 01:08:57,799
+toimunud natuke väiksemate kogustega, et
+
+1745
+01:08:57,799 --> 01:08:59,679
+siis seal oli käis asi nii-öelda
+
+1746
+01:08:59,679 --> 01:09:00,679
+usalduse peale.
+
+1747
+01:09:00,679 --> 01:09:01,799
+>> Mhm.
+
+1748
+01:09:01,799 --> 01:09:02,279
+>> Et ee
+
+1749
+01:09:02,279 --> 01:09:04,799
+>> a sellise nagu juhtumiga, et ikkagi kas
+
+1750
+01:09:04,799 --> 01:09:06,920
+sealt nagu kaasneb mitu karistust, et ma
+
+1751
+01:09:06,920 --> 01:09:08,199
+ei tea, kas see ostja sai ka ikkagi
+
+1752
+01:09:08,199 --> 01:09:09,199
+mingi karistuse.
+
+1753
+01:09:09,199 --> 01:09:09,640
+>> Ei,
+
+1754
+01:09:09,640 --> 01:09:10,440
+>> ei saanud.
+
+1755
+01:09:10,440 --> 01:09:10,799
+>> Jah.
+
+1756
+01:09:10,799 --> 01:09:11,560
+>> Mhm.
+
+1757
+01:09:11,560 --> 01:09:15,080
+>> Sest ostja noh, ta tegutses kohtulaal.
+
+1758
+01:09:15,080 --> 01:09:17,199
+Aa noh, see oligi see salaagent. Jah.
+
+1759
+01:09:17,199 --> 01:09:18,319
+>> Jah.
+
+1760
+01:09:18,319 --> 01:09:22,480
+>> Jah. See on tõesti huvitav, et et siis
+
+1761
+01:09:22,480 --> 01:09:24,640
+paar korda ostad ja siis läheb kogus
+
+1762
+01:09:24,640 --> 01:09:26,600
+järest suuremaks või noh tundub nagu
+
+1763
+01:09:26,600 --> 01:09:28,560
+siuke lihtne loogiline plaan, onju, et
+
+1764
+01:09:28,560 --> 01:09:31,159
+inimene hakkab sind usaldama ja siis
+
+1765
+01:09:31,159 --> 01:09:35,120
+kukub nagu orkki. Aga
+
+1766
+01:09:35,120 --> 01:09:37,159
+nojah, see on on ju hästi keeruline on,
+
+1767
+01:09:37,159 --> 01:09:40,400
+et ee et ütleme, kui tahta seda sama
+
+1768
+01:09:40,400 --> 01:09:42,279
+isikut,
+
+1769
+01:09:42,279 --> 01:09:45,319
+kes siis ee mängis ostjat kuidagi edasi
+
+1770
+01:09:45,319 --> 01:09:48,120
+kasutada, siis peaks nagu see see info
+
+1771
+01:09:48,120 --> 01:09:51,000
+onju ee peaks olema kuidagi hästi hästi
+
+1772
+01:09:51,000 --> 01:09:52,520
+purgis, et sa kuidagi sealt välja ei
+
+1773
+01:09:52,520 --> 01:09:54,199
+saa, et noh see inimene näiteks läheb
+
+1774
+01:09:54,199 --> 01:09:55,840
+vangi, onju, noh, tema ju tunneb teda
+
+1775
+01:09:55,840 --> 01:09:57,360
+nägupidi ja nii edasi,
+
+1776
+01:09:57,360 --> 01:09:58,920
+>> aga noh info liigub igatpidi sealt
+
+1777
+01:09:58,920 --> 01:10:00,880
+vangist saab ka see info kuidagi välja,
+
+1778
+01:10:00,880 --> 01:10:03,040
+et ee et kas nagu nagu sellise inimese
+
+1779
+01:10:03,040 --> 01:10:04,760
+noh, et ta tegi selle ühe tehingu ära ja
+
+1780
+01:10:04,760 --> 01:10:06,560
+tema nii-öelda karjäär on siis mingis
+
+1781
+01:10:06,560 --> 01:10:09,480
+mõttes läbi või ee või ta saab nagu
+
+1782
+01:10:09,480 --> 01:10:11,640
+edasi ka etendada või ta mingi muudab ma
+
+1783
+01:10:11,640 --> 01:10:15,080
+ei tea, värvib juuksed ära ja siis
+
+1784
+01:10:15,080 --> 01:10:17,640
+>> jah, ütleme siin kõik need ee
+
+1785
+01:10:17,640 --> 01:10:20,840
+variatsioonid on ee see võimalikud onju,
+
+1786
+01:10:20,840 --> 01:10:22,920
+et kes mis kuidas edasi,
+
+1787
+01:10:22,920 --> 01:10:26,560
+>> et ee noh meie ka oma tööd tehes
+
+1788
+01:10:26,560 --> 01:10:28,320
+>> noh üks asi oluline on see silmas
+
+1789
+01:10:28,320 --> 01:10:30,520
+pidada, et kui see nii-öelda asi läheb
+
+1790
+01:10:30,520 --> 01:10:32,679
+kinni pidamiseni või realiseerim iseni,
+
+1791
+01:10:32,679 --> 01:10:35,640
+et ega siis saab ju see tol hetkel
+
+1792
+01:10:35,640 --> 01:10:37,760
+kahtlustatav, hilisemalt süüdistatav ja
+
+1793
+01:10:37,760 --> 01:10:39,320
+noh meie loodame ka, et siis süüd ja
+
+1794
+01:10:39,320 --> 01:10:41,360
+mõistetu nii-öelda teada, et keegi teine
+
+1795
+01:10:41,360 --> 01:10:42,840
+on olnud siis kuria matkija onj
+
+1796
+01:10:42,840 --> 01:10:44,120
+politseiga koostööd teinud või
+
+1797
+01:10:44,120 --> 01:10:46,480
+suisaalusa politseia agent olnud, onju,
+
+1798
+01:10:46,480 --> 01:10:48,520
+et ee ja see kõik kajastub ka
+
+1799
+01:10:48,520 --> 01:10:51,159
+kohtuotsuses, et ee noh siin meie seda
+
+1800
+01:10:51,159 --> 01:10:52,239
+teame, et kohtuotsused Eesti on
+
+1801
+01:10:52,239 --> 01:10:55,440
+avalikud, et ee nii-öelda see isik, kes
+
+1802
+01:10:55,440 --> 01:10:58,440
+siis see kurite matkjana tegutses, et ee
+
+1803
+01:10:58,440 --> 01:11:01,040
+noh põhimõtteliselt on kõigil see
+
+1804
+01:11:01,040 --> 01:11:02,679
+võimalik teada teada saada. Onj. Kui sa
+
+1805
+01:11:02,679 --> 01:11:04,719
+neid kohtulahendeid loed, onju iga kord
+
+1806
+01:11:04,719 --> 01:11:06,440
+seal ei ole võib-olla isikuimi kirjas,
+
+1807
+01:11:06,440 --> 01:11:08,840
+aga noh see inimene, tema tuttavad ja
+
+1808
+01:11:08,840 --> 01:11:10,960
+noh üldiselt see ringkond ikkagi saab
+
+1809
+01:11:10,960 --> 01:11:13,679
+kohe teada, et kui keegi on teinud siis
+
+1810
+01:11:13,679 --> 01:11:16,000
+ütleme siis koostööd või matkinud, onju,
+
+1811
+01:11:16,000 --> 01:11:17,480
+>> et ee
+
+1812
+01:11:17,480 --> 01:11:19,560
+>> ja nagu ma ütlesin, et ega see ei ole
+
+1813
+01:11:19,560 --> 01:11:21,360
+midagi eriskummalist narkokuritegude
+
+1814
+01:11:21,360 --> 01:11:26,400
+puhul, et ee võrdlemisi tavapärane ja ja
+
+1815
+01:11:26,400 --> 01:11:27,840
+ma ütlen, et noh meil Eestis on selles
+
+1816
+01:11:27,840 --> 01:11:30,760
+mõttes kõik väga hästi, et ee narkokur
+
+1817
+01:11:30,760 --> 01:11:32,719
+tegelt saavad aru aru, et noh üks osa
+
+1818
+01:11:32,719 --> 01:11:34,719
+nii-öelda nende elust, et võib-olla nad
+
+1819
+01:11:34,719 --> 01:11:38,159
+jäävad vahele, seekord läks nii ja
+
+1820
+01:11:38,159 --> 01:11:40,560
+mingisuguseid ütleme nii-öelda siis
+
+1821
+01:11:40,560 --> 01:11:43,000
+lollusi või hilisemaid nii-öelda
+
+1822
+01:11:43,000 --> 01:11:44,920
+kättemakse
+
+1823
+01:11:44,920 --> 01:11:49,360
+asju meil meil ei toimu.
+
+1824
+01:11:49,840 --> 01:11:52,040
+Jah, see on selles mõttes huvitav teema
+
+1825
+01:11:52,040 --> 01:11:54,159
+tõesti, et et ma kujutaks ette jah, et
+
+1826
+01:11:54,159 --> 01:11:56,280
+kui sa nagu eriti noh see oli vist
+
+1827
+01:11:56,280 --> 01:11:58,120
+esimest korda süüd mõistetu onju, aga et
+
+1828
+01:11:58,120 --> 01:12:00,560
+eriti kui sa selles ringkonnas tegutsed,
+
+1829
+01:12:00,560 --> 01:12:02,600
+siis see jah see info ilmselt levib nagu
+
+1830
+01:12:02,600 --> 01:12:04,600
+väga väga kergesti vajalikele
+
+1831
+01:12:04,600 --> 01:12:06,760
+inimestele. Aga noh ongi, et kuidas seda
+
+1832
+01:12:06,760 --> 01:12:08,360
+infot nagu kindlaks teed, kui kõik
+
+1833
+01:12:08,360 --> 01:12:10,320
+ostmine käib läbi mingisuguse
+
+1834
+01:12:10,320 --> 01:12:12,199
+krüpteeritud äpi, onju, et noh ega sina
+
+1835
+01:12:12,199 --> 01:12:13,880
+ei tea, kes sulle kirjutab, et kirjutab
+
+1836
+01:12:13,880 --> 01:12:15,239
+lihtsalt mingi inimene, kes ütleb, et
+
+1837
+01:12:15,239 --> 01:12:17,440
+näed, mul on sulle 155 000 euri pakkuda,
+
+1838
+01:12:17,440 --> 01:12:21,560
+kas sul on mulle midagi vastu andju. Aga
+
+1839
+01:12:21,560 --> 01:12:26,360
+on sul selliseid juhtumeid ka, kus ee
+
+1840
+01:12:26,360 --> 01:12:29,560
+süüdistatav mõistetakse õigeks, aga sina
+
+1841
+01:12:29,560 --> 01:12:33,440
+ise tead, et ta oli süüdi?
+
+1842
+01:12:33,800 --> 01:12:36,800
+>> Mh. No mul on mõned õigeks mõistmised
+
+1843
+01:12:36,800 --> 01:12:38,679
+olnud
+
+1844
+01:12:38,679 --> 01:12:41,880
+ja noh, ma olen selles suhtes nii-öelda
+
+1845
+01:12:41,880 --> 01:12:44,560
+olen õigeks mõistetud. Noh, nii ongi, et
+
+1846
+01:12:44,560 --> 01:12:48,199
+ee eri põhjustel, aga
+
+1847
+01:12:48,199 --> 01:12:51,800
+no mõnikord on see, et ee
+
+1848
+01:12:51,800 --> 01:12:55,239
+et võib-olla su enda hinnangul on on
+
+1849
+01:12:55,239 --> 01:12:57,120
+see nii-öelda tegelik olukord olnud
+
+1850
+01:12:57,120 --> 01:13:00,840
+natuke teistmoodi, aga
+
+1851
+01:13:00,840 --> 01:13:04,520
+kohtus üldmenetluses ee
+
+1852
+01:13:04,520 --> 01:13:05,719
+nii palju erinevaid asju, mis võib
+
+1853
+01:13:05,719 --> 01:13:08,880
+juhtuda, et ee nii-öelda tõete uurimisel
+
+1854
+01:13:08,880 --> 01:13:11,000
+seal nii-öelda kellegi ülekuulamisel ja
+
+1855
+01:13:11,000 --> 01:13:13,280
+mingid tend võib-olla lähed lubamatuks.
+
+1856
+01:13:13,280 --> 01:13:14,880
+Onj. Ja noh, nagu ma ütlesin, et
+
+1857
+01:13:14,880 --> 01:13:17,600
+mingites asjades on see, et ee ee sul on
+
+1858
+01:13:17,600 --> 01:13:20,120
+ala see sõnumivahetus või mingid kirjad
+
+1859
+01:13:20,120 --> 01:13:21,400
+või asjad, et sa näed, kuuled, et see
+
+1860
+01:13:21,400 --> 01:13:23,199
+tegu on nagu toimunud, onju,
+
+1861
+01:13:23,199 --> 01:13:25,199
+>> et ee
+
+1862
+01:13:25,199 --> 01:13:27,280
+võib-olla kõige parem see analoog on mul
+
+1863
+01:13:27,280 --> 01:13:29,960
+siis nii-öelda kolleegi menetlustest oli
+
+1864
+01:13:29,960 --> 01:13:32,719
+see nii-öelda need Anomi menetlused onj
+
+1865
+01:13:32,719 --> 01:13:34,520
+Anomi asjad, kus siis Anomi vahel toimus
+
+1866
+01:13:34,520 --> 01:13:35,800
+kõik see suhtlus, Anomi siis see
+
+1867
+01:13:35,800 --> 01:13:37,760
+rakendus onj noh ja seal nagu kõik on
+
+1868
+01:13:37,760 --> 01:13:39,679
+nagu üksi pulgi lahti kirjutatud ainete
+
+1869
+01:13:39,679 --> 01:13:41,040
+ja see ja noh põhiküsimus ongi see, et
+
+1870
+01:13:41,040 --> 01:13:42,480
+kas see on nagu lubatav tõen või mitte
+
+1871
+01:13:42,480 --> 01:13:44,920
+onj Ja noh, seal kohtus olid erinevad
+
+1872
+01:13:44,920 --> 01:13:46,880
+seisukohad, mingis osas mõisteti algus
+
+1873
+01:13:46,880 --> 01:13:48,719
+õigeks. No lõpuks riigikogus ütles, et
+
+1874
+01:13:48,719 --> 01:13:51,920
+oli okei, aga noh, need samad olukorrad
+
+1875
+01:13:51,920 --> 01:13:54,639
+võivad siis ka teistes
+
+1876
+01:13:54,639 --> 01:13:57,199
+teistes menetlustes aktualiseerida, et
+
+1877
+01:13:57,199 --> 01:14:00,159
+ee sul justkui on kõik asjad nii-öelda
+
+1878
+01:14:00,159 --> 01:14:01,920
+selged, et sa tead, et mis tegelikult
+
+1879
+01:14:01,920 --> 01:14:06,280
+toimus, aga aga noh mingit siis tõendit
+
+1880
+01:14:06,280 --> 01:14:08,480
+ei ole kas siis lubatavad või või nad ei
+
+1881
+01:14:08,480 --> 01:14:10,360
+kohtus ei avaldu sellisel kujul, nagu
+
+1882
+01:14:10,360 --> 01:14:12,840
+nad varasemalt on olnud. Üldiselt ma
+
+1883
+01:14:12,840 --> 01:14:15,960
+väga seda,
+
+1884
+01:14:15,960 --> 01:14:18,080
+kuna töö on selline, et pidevalt tuleb
+
+1885
+01:14:18,080 --> 01:14:19,880
+uusi menetlusi peale, sa nii-öelda kogu
+
+1886
+01:14:19,880 --> 01:14:22,679
+aeg oled selles rotatsioonis sees, et
+
+1887
+01:14:22,679 --> 01:14:24,520
+juba üks menetlus algab, teine lõppeb,
+
+1888
+01:14:24,520 --> 01:14:27,159
+mingi on poole peal, onju, et ee siis
+
+1889
+01:14:27,159 --> 01:14:28,679
+väga nii-öelda nendesse vanadesse
+
+1890
+01:14:28,679 --> 01:14:30,800
+asjadesse
+
+1891
+01:14:30,800 --> 01:14:33,800
+kinni ei jää, et ei süüdimõistvatesse
+
+1892
+01:14:33,800 --> 01:14:36,080
+ega ka õigeks mõistvatesse, et ee et
+
+1893
+01:14:36,080 --> 01:14:37,840
+loomulikult need, kus on õigeks mõistvad
+
+1894
+01:14:37,840 --> 01:14:41,440
+olnud, me nii-öelda teeme oma see ee
+
+1895
+01:14:41,440 --> 01:14:43,760
+järel ka vaatame, hindame ka asja, mida
+
+1896
+01:14:43,760 --> 01:14:45,520
+me tegime nii-öelda valesti või või
+
+1897
+01:14:45,520 --> 01:14:47,040
+oligi see, et me saime ise ekslikult
+
+1898
+01:14:47,040 --> 01:14:48,280
+aru, onju, või et kas me saame siis
+
+1899
+01:14:48,280 --> 01:14:51,080
+midagi nii- õppida, et paremini teha, et
+
+1900
+01:14:51,080 --> 01:14:54,000
+ee seda me teeme,
+
+1901
+01:14:54,000 --> 01:14:56,440
+>> et sa niimoodi õhtul vähkrama ei jää
+
+1902
+01:14:56,440 --> 01:14:59,280
+mingi asja peale mõtlema nagu.
+
+1903
+01:14:59,280 --> 01:15:01,199
+Jah, kahjuks võimalust, et need uued
+
+1904
+01:15:01,199 --> 01:15:03,560
+nii-öelda teemad juba
+
+1905
+01:15:03,560 --> 01:15:05,920
+üldjuhul on sellised, et sa kogu aeg
+
+1906
+01:15:05,920 --> 01:15:09,280
+nii-öelda mõtled juba tuleviku peale.
+
+1907
+01:15:09,280 --> 01:15:10,880
+>> No ma ei tea, kas see täpselt tõele
+
+1908
+01:15:10,880 --> 01:15:13,920
+vastab, aga ma kuulsin, et Jaapanis on,
+
+1909
+01:15:13,920 --> 01:15:16,040
+kui asi juba kohtusse jõuab, siis süüdi
+
+1910
+01:15:16,040 --> 01:15:18,080
+mõistmise protsent on mingisugune ma ei
+
+1911
+01:15:18,080 --> 01:15:21,040
+tea 98 või midagi sellist, onju. Ja ja
+
+1912
+01:15:21,040 --> 01:15:22,800
+no sellega võib eeldada, et paratamatult
+
+1913
+01:15:22,800 --> 01:15:25,320
+läheb ee ka
+
+1914
+01:15:25,320 --> 01:15:27,080
+nii-öelda süütuid inimesi, vangi, onju.
+
+1915
+01:15:27,080 --> 01:15:29,440
+Aga no sellel on mingisugune ühiskondlik
+
+1916
+01:15:29,440 --> 01:15:31,040
+pluss siis, et noh täesti ma ei tea
+
+1917
+01:15:31,040 --> 01:15:33,840
+ohutu on kõik onju. Mis Eestis see süüdi
+
+1918
+01:15:33,840 --> 01:15:37,159
+mõistmise protsent on?
+
+1919
+01:15:37,159 --> 01:15:39,199
+Ei, [köhatab]
+
+1920
+01:15:39,199 --> 01:15:41,440
+ütleme päris kõrge, kui me räägime kogu
+
+1921
+01:15:41,440 --> 01:15:44,000
+asjadest, aga kui me räägime ainult
+
+1922
+01:15:44,000 --> 01:15:47,560
+nendest asjadest, mis üldmenetluses ee
+
+1923
+01:15:47,560 --> 01:15:49,440
+lähevad kohtusse, no see tähendabki
+
+1924
+01:15:49,440 --> 01:15:51,440
+seda, et me jätame siit välja need
+
+1925
+01:15:51,440 --> 01:15:55,040
+kokkulepe ja menetlused ja muud asjad.
+
+1926
+01:15:55,040 --> 01:15:59,600
+M see täps ühesõnaga see protsent on
+
+1927
+01:15:59,600 --> 01:16:03,120
+selline, et ikkagi seal on paarkend
+
+1928
+01:16:03,120 --> 01:16:05,639
+mõnik protsenti see, et mis läheb
+
+1929
+01:16:05,639 --> 01:16:07,679
+mõistetakse õigeks või osaliselt õigeks
+
+1930
+01:16:07,679 --> 01:16:09,400
+onj, et ei ole nagu täies mahus seda
+
+1931
+01:16:09,400 --> 01:16:11,679
+süüdimõistmist, et millele siis mis
+
+1932
+01:16:11,679 --> 01:16:14,440
+ulatus on isikutele süüdistus esitatud.
+
+1933
+01:16:14,440 --> 01:16:18,000
+et ee täpne protsent ütlen, ma praegu
+
+1934
+01:16:18,000 --> 01:16:20,120
+peast ei julge öelda, aga ütleks, et see
+
+1935
+01:16:20,120 --> 01:16:22,040
+varieerub seal, mis nii-öelda õigeks
+
+1936
+01:16:22,040 --> 01:16:26,080
+mõistetakse selline 10 kuni mõnik% seal
+
+1937
+01:16:26,080 --> 01:16:26,639
+vahemikus.
+
+1938
+01:16:26,639 --> 01:16:28,960
+>> M et kõvasti üle poole ikkagi
+
+1939
+01:16:28,960 --> 01:16:30,440
+mõistetakse süüdi siis.
+
+1940
+01:16:30,440 --> 01:16:31,280
+>> Ei. Jaah.
+
+1941
+01:16:31,280 --> 01:16:36,239
+>> Mhm. No kuidas ee kuidas sinu tööd
+
+1942
+01:16:36,239 --> 01:16:38,000
+või kuidas sa näed enda tööd, ütleme
+
+1943
+01:16:38,000 --> 01:16:40,679
+siin mingisugune 50 aasta pärast, et on
+
+1944
+01:16:40,679 --> 01:16:43,239
+seal mingid väga noh seoses igasuguste
+
+1945
+01:16:43,239 --> 01:16:46,000
+tehnoloogiliste arengutega, asjadega ja
+
+1946
+01:16:46,000 --> 01:16:48,480
+noh kuritegevuse muutumisega ka, et et
+
+1947
+01:16:48,480 --> 01:16:49,840
+kuidas sa seda ette näed, kuidas see
+
+1948
+01:16:49,840 --> 01:16:51,880
+võib muutuda?
+
+1949
+01:16:51,880 --> 01:16:55,320
+>> Tehnoloogia muutub kindlasti, et ee see
+
+1950
+01:16:55,320 --> 01:16:59,600
+see on kogu aeg neile muutuses, aga
+
+1951
+01:16:59,600 --> 01:17:01,639
+kui vahepeal nii-öelda üritada
+
+1952
+01:17:01,639 --> 01:17:03,400
+natuke sell üldistada või vaadata seda
+
+1953
+01:17:03,400 --> 01:17:06,840
+laiemat pilti, et ega ühiskonnas see
+
+1954
+01:17:06,840 --> 01:17:09,440
+kuritegevus on ikka alati mingil kujul
+
+1955
+01:17:09,440 --> 01:17:11,520
+olemas. sõltub natuke sellest võib-olla,
+
+1956
+01:17:11,520 --> 01:17:13,719
+mis on meil see riigikord, üldine siuke
+
+1957
+01:17:13,719 --> 01:17:16,840
+majanduslik olukord ja ja selline
+
+1958
+01:17:16,840 --> 01:17:19,040
+ühiskonna
+
+1959
+01:17:19,040 --> 01:17:21,440
+ühiskonna arengutase, et et on teatud
+
+1960
+01:17:21,440 --> 01:17:23,800
+tüüpi kuritegu siis rohkem, et aga noh
+
+1961
+01:17:23,800 --> 01:17:26,560
+laias on see, et isikuvastas kuritegus
+
+1962
+01:17:26,560 --> 01:17:28,159
+pannakse kogu aeg toima, onj mingid
+
+1963
+01:17:28,159 --> 01:17:30,560
+kaklused tapmised, narkokuritegevus
+
+1964
+01:17:30,560 --> 01:17:32,840
+samamoodi, vargused samamoodi, onj
+
+1965
+01:17:32,840 --> 01:17:34,880
+majandusalased kuritad samamoodi.
+
+1966
+01:17:34,880 --> 01:17:36,520
+Lihtsalt võib-olla on see, et ee
+
+1967
+01:17:36,520 --> 01:17:38,639
+proportsioonid, et mida rohkem pannakse
+
+1968
+01:17:38,639 --> 01:17:39,920
+toim, mida vähem. Noh, nagu ma ütlesin,
+
+1969
+01:17:39,920 --> 01:17:42,760
+et 90atel kogu aeg olid mingid tapmised,
+
+1970
+01:17:42,760 --> 01:17:44,320
+väljapressimised, röövid, sellised
+
+1971
+01:17:44,320 --> 01:17:46,080
+rasked nii-öelda isikuvastased asjad,
+
+1972
+01:17:46,080 --> 01:17:48,159
+onju. Kõt iga hommik oli jälle mingi
+
+1973
+01:17:48,159 --> 01:17:49,840
+räige sündmus, kõik politseinikud,
+
+1974
+01:17:49,840 --> 01:17:51,800
+prokurörid jooksid, onju, tegelesid
+
+1975
+01:17:51,800 --> 01:17:54,360
+käinud nagu selliste asjadega. Noh,
+
+1976
+01:17:54,360 --> 01:17:56,199
+tänapäeval neid on märgatavalt vähem,
+
+1977
+01:17:56,199 --> 01:17:58,239
+onju, ehk nii-öelda tavainimene kuskil
+
+1978
+01:17:58,239 --> 01:18:02,800
+tänaval käib ee ee Eestis väga väga
+
+1979
+01:18:02,800 --> 01:18:04,040
+nii-öelda turvaliselt peaks ennast
+
+1980
+01:18:04,040 --> 01:18:05,639
+tundma, ei tohiks mingit nii-öelda
+
+1981
+01:18:05,639 --> 01:18:07,920
+muretega kohtu olla. Et noh ma arvan, et
+
+1982
+01:18:07,920 --> 01:18:10,120
+seda tüüpi asjad oleks loota, jäävadki
+
+1983
+01:18:10,120 --> 01:18:14,159
+meil nii-öelda madalaks ja ja ongi siis
+
+1984
+01:18:14,159 --> 01:18:16,920
+eeskätt sellised varavastased kuriteada.
+
+1985
+01:18:16,920 --> 01:18:19,000
+onj pannad siis kelmused, mis kindlasti
+
+1986
+01:18:19,000 --> 01:18:20,239
+on ajas nii-öelda muutunud ja mida
+
+1987
+01:18:20,239 --> 01:18:24,264
+kindlasti väga palju siis pannakse toime
+
+1988
+01:18:24,264 --> 01:18:25,480
+[norsked] noh, kuidas öelda, mitte
+
+1989
+01:18:25,480 --> 01:18:27,639
+internetivahendusel võib-olla siuke
+
+1990
+01:18:27,639 --> 01:18:29,719
+valesõna onj et ära kasutades siis
+
+1991
+01:18:29,719 --> 01:18:31,760
+nii-öelda seda tehnoloogia arengut onj
+
+1992
+01:18:31,760 --> 01:18:34,080
+et kõiksugu nii-öelda ai võimalusi onj
+
+1993
+01:18:34,080 --> 01:18:35,600
+et tekitada täiendavaid võimalusi,
+
+1994
+01:18:35,600 --> 01:18:38,120
+kuidas siis inimestelt raha välja petta
+
+1995
+01:18:38,120 --> 01:18:41,199
+ja ja igatipidi kelimitada onj ja aga ka
+
+1996
+01:18:41,199 --> 01:18:43,639
+teistmoodi nii-öelda kuritegusid
+
+1997
+01:18:43,639 --> 01:18:47,159
+nii-öelda ai võimalusi ära kasutada siis
+
+1998
+01:18:47,159 --> 01:18:50,760
+ee noh mida iganes ee asjade
+
+1999
+01:18:50,760 --> 01:18:51,920
+genereerimiseks.
+
+2000
+01:18:51,920 --> 01:18:55,199
+>> Mhm. No kas sa ütleks, et ee et ma ei
+
+2001
+01:18:55,199 --> 01:19:00,560
+tea mingi enamus ebaseadusliku tegevuse
+
+2002
+01:19:00,560 --> 01:19:05,560
+tagaseisev motivatsioon on ikkagi raha?
+
+2003
+01:19:05,560 --> 01:19:08,120
+>> Ma ütleks sellise ebaseadusliku
+
+2004
+01:19:08,120 --> 01:19:11,800
+tegevuse, mis on
+
+2005
+01:19:11,800 --> 01:19:15,199
+ee nii-öelda
+
+2006
+01:19:15,199 --> 01:19:17,800
+selline
+
+2007
+01:19:17,800 --> 01:19:21,080
+teadlik ja pikaajalisem. Onju, et meil
+
+2008
+01:19:21,080 --> 01:19:23,320
+on mingid asjad, mis on noh nii-öelda
+
+2009
+01:19:23,320 --> 01:19:26,520
+tekivadki emotsioonide ajal, onju ja on
+
+2010
+01:19:26,520 --> 01:19:28,360
+sellised nii-öelda juhusliku laadi
+
+2011
+01:19:28,360 --> 01:19:29,880
+rikkumised on, ma ei tea, keegi puris
+
+2012
+01:19:29,880 --> 01:19:32,360
+peaga sõidab, onju, noh, saab nagu
+
+2013
+01:19:32,360 --> 01:19:34,760
+tagantjärgi aru, et ee loll tegu oli,
+
+2014
+01:19:34,760 --> 01:19:35,920
+onju. Okei, võib-olla sellel taustal
+
+2015
+01:19:35,920 --> 01:19:36,960
+ongi see, et tal on mingi
+
+2016
+01:19:36,960 --> 01:19:38,480
+alkoholisõltuvus,
+
+2017
+01:19:38,480 --> 01:19:40,360
+keegi kuskil kakleb seal purjus peaga
+
+2018
+01:19:40,360 --> 01:19:42,480
+või noh halvematel juhtudel seal
+
+2019
+01:19:42,480 --> 01:19:46,679
+pussitab ja päädib see tapmisega. Aga et
+
+2020
+01:19:46,679 --> 01:19:50,679
+et aga sellised varavastased asjad,
+
+2021
+01:19:50,679 --> 01:19:52,880
+narkokurid ja et noh nendel on ikkagi
+
+2022
+01:19:52,880 --> 01:19:56,840
+see, et on see mingi omakasu motiiv
+
+2023
+01:19:56,840 --> 01:19:59,760
+üldjuhul seal taustal, et ja siis on
+
+2024
+01:19:59,760 --> 01:20:01,719
+mõned üksikud on, mis on sellised muudel
+
+2025
+01:20:01,719 --> 01:20:07,239
+võib-olla kaalutlustel onj, et sul on ee
+
+2026
+01:20:07,239 --> 01:20:09,880
+on siis erinevad nii-öelda muud motiivid
+
+2027
+01:20:09,880 --> 01:20:12,320
+onju, et sa oledki teatud siis mingi
+
+2028
+01:20:12,320 --> 01:20:14,679
+uskumuste või arusaamadega, et ee ee
+
+2029
+01:20:14,679 --> 01:20:16,159
+ajad õiget asja ja teed, aga no need on
+
+2030
+01:20:16,159 --> 01:20:17,600
+ikkagi marginaalsed. Nad on sellised
+
+2031
+01:20:17,600 --> 01:20:19,440
+võib-olla, et nad saavad meedias palju
+
+2032
+01:20:19,440 --> 01:20:22,679
+tähelepanu, onju, et ee aga tegelikult
+
+2033
+01:20:22,679 --> 01:20:24,000
+kui me vaatame nii-öelda seda
+
+2034
+01:20:24,000 --> 01:20:25,600
+protsentarvu
+
+2035
+01:20:25,600 --> 01:20:27,320
+nii-öelda kogu asjadest, siis on see
+
+2036
+01:20:27,320 --> 01:20:29,159
+väga väike hulk kuritegudest.
+
+2037
+01:20:29,159 --> 01:20:32,280
+>> Mhm. Ja see tundub ja väike, kuigi jah
+
+2038
+01:20:32,280 --> 01:20:35,040
+sellised ma ei tea mingisugune
+
+2039
+01:20:35,040 --> 01:20:38,320
+džihadi ajamine või noh ma ei tea kasvõi
+
+2040
+01:20:38,320 --> 01:20:39,920
+vägistamised ja sellised asjad on noh
+
+2041
+01:20:39,920 --> 01:20:41,639
+teisel motivatsioonil natuke või j
+
+2042
+01:20:41,639 --> 01:20:44,159
+mingid emotsionaalsed ee vägivaldsed
+
+2043
+01:20:44,159 --> 01:20:46,719
+teod onju aga noh tundub jah, et kui
+
+2044
+01:20:46,719 --> 01:20:51,199
+inimene nagu seda rada läheb ee siis ee
+
+2045
+01:20:51,199 --> 01:20:52,960
+siis ta üritab kuidagi rikastuda ja no
+
+2046
+01:20:52,960 --> 01:20:54,840
+enamasti on jah igasugused rahapettused
+
+2047
+01:20:54,840 --> 01:20:58,280
+ja noh ja narko on selle eriti hea eriti
+
+2048
+01:20:58,280 --> 01:21:00,000
+hea näide onju
+
+2049
+01:21:00,000 --> 01:21:01,840
+Aga
+
+2050
+01:21:01,840 --> 01:21:06,480
+mis sa soovitaksid inimestele, kes ee
+
+2051
+01:21:06,480 --> 01:21:08,960
+ütleme noh, kuidas seda küsida, et
+
+2052
+01:21:08,960 --> 01:21:12,239
+ütleme, kui mingi seltskond tahab õhtul
+
+2053
+01:21:12,239 --> 01:21:14,440
+teha mõned triibud kokaiini, nad ei ole
+
+2054
+01:21:14,440 --> 01:21:17,800
+kuritegelikud inimesed, et ee aga nad
+
+2055
+01:21:17,800 --> 01:21:20,040
+tahavad ikkagi tarbida seda või no
+
+2056
+01:21:20,040 --> 01:21:21,960
+ütleme hästi ratsionaalselt vaadates
+
+2057
+01:21:21,960 --> 01:21:23,480
+ilma nagu hinnanguid andmata nendele
+
+2058
+01:21:23,480 --> 01:21:27,239
+inimestele, onju, et ee mis nad tegema
+
+2059
+01:21:27,239 --> 01:21:30,199
+peaksid, kuhu nad pöörduma peaksid, kui
+
+2060
+01:21:30,199 --> 01:21:31,760
+meil veel apteegist ei saa kokaiini
+
+2061
+01:21:31,760 --> 01:21:34,440
+osta.
+
+2062
+01:21:34,440 --> 01:21:37,080
+Lihtne öelda, et ärge [naer] ärge tehke
+
+2063
+01:21:37,080 --> 01:21:39,800
+onju, et aga see
+
+2064
+01:21:39,800 --> 01:21:42,880
+>> noh päris elus saad aru, et ee
+
+2065
+01:21:42,880 --> 01:21:44,440
+et ega see ei ole ju niimoodi oh ma
+
+2066
+01:21:44,440 --> 01:21:46,239
+nüükan ülesse ja siis otsustan teha, et
+
+2067
+01:21:46,239 --> 01:21:47,800
+see kuidagi mingid asjad sinna viivad
+
+2068
+01:21:47,800 --> 01:21:49,600
+onju, et natuke ongi seal mingi
+
+2069
+01:21:49,600 --> 01:21:52,040
+seltskonna või tutvusringkonn selline
+
+2070
+01:21:52,040 --> 01:21:55,040
+surve võib-olla selline üldine see mingi
+
+2071
+01:21:55,040 --> 01:21:57,960
+meeleolu või või siis see
+
+2072
+01:21:57,960 --> 01:22:02,480
+olustik onj, et kuhu kuhu satutakse, aga
+
+2073
+01:22:02,480 --> 01:22:05,639
+noh Ma soovitan, et pigem mitte teha,
+
+2074
+01:22:05,639 --> 01:22:07,280
+mis me nii-öelda praktikas ka nii-öelda
+
+2075
+01:22:07,280 --> 01:22:11,120
+näeme, et jaa, me tegeleme siis ni
+
+2076
+01:22:11,120 --> 01:22:13,239
+kuriligudega ja aga väga palju ma ju
+
+2077
+01:22:13,239 --> 01:22:15,040
+näen ka neid, kes on need nii-öelda
+
+2078
+01:22:15,040 --> 01:22:17,199
+ostjad, tarvitajad, noh, neid me selles
+
+2079
+01:22:17,199 --> 01:22:18,880
+mõttes meid ei huvita, et me ei hakka
+
+2080
+01:22:18,880 --> 01:22:20,960
+neid nii-öelda siia menetlusse kaasama
+
+2081
+01:22:20,960 --> 01:22:24,199
+ja neid siis mis iganes viisil nagu
+
+2082
+01:22:24,199 --> 01:22:26,159
+häbimärgistama või see pole nagu see
+
+2083
+01:22:26,159 --> 01:22:29,280
+eesmärk, onju või aga ma näen seda, et
+
+2084
+01:22:29,280 --> 01:22:32,000
+seal nii-öelda ka mingi hetk võivad
+
+2085
+01:22:32,000 --> 01:22:34,800
+kaasnud on need ee kõiksugused nii-öelda
+
+2086
+01:22:34,800 --> 01:22:37,880
+rahamured, peremured tervisega onju, et
+
+2087
+01:22:37,880 --> 01:22:40,920
+kui seal see tegevus järgneb, et pigem
+
+2088
+01:22:40,920 --> 01:22:43,000
+on see, et üldse, et miks nii-öelda seda
+
+2089
+01:22:43,000 --> 01:22:45,120
+on tarvis teha, onju, et kas või mis
+
+2090
+01:22:45,120 --> 01:22:47,400
+siis nii-öelda,
+
+2091
+01:22:47,400 --> 01:22:48,719
+mida sa nii-öelda seda saavutada tahad.
+
+2092
+01:22:48,719 --> 01:22:49,960
+Okei, võib-olla on see, et sa tahad
+
+2093
+01:22:49,960 --> 01:22:51,520
+proovida, et paljude asjade puhul
+
+2094
+01:22:51,520 --> 01:22:53,880
+nii-öelda ongi lihtsalt on see põnevus
+
+2095
+01:22:53,880 --> 01:22:56,000
+ja see, et oh, mis see nüüd on, onju.
+
+2096
+01:22:56,000 --> 01:22:59,639
+Aga muidu noh soovitaks seda, et vaadata
+
+2097
+01:22:59,639 --> 01:23:02,960
+nagu endasse, et ee et mida kas sa tahad
+
+2098
+01:23:02,960 --> 01:23:05,600
+saada seda sellest head ma ei tea head
+
+2099
+01:23:05,600 --> 01:23:08,120
+head meeloolu või õnnetunnet või või
+
+2100
+01:23:08,120 --> 01:23:10,040
+mingitest mustadest mõttetest eemale
+
+2101
+01:23:10,040 --> 01:23:13,639
+onju, et et mis võiks, et äkki vaadata
+
+2102
+01:23:13,639 --> 01:23:16,880
+muid tegevusi, et mis mis sul võiks ee
+
+2103
+01:23:16,880 --> 01:23:19,080
+aidata onju.
+
+2104
+01:23:19,080 --> 01:23:21,159
+See on hästi ümmargune see on üldine
+
+2105
+01:23:21,159 --> 01:23:23,760
+vastus, et aa no ma ei tea, tehke sporti
+
+2106
+01:23:23,760 --> 01:23:25,719
+ja olge see tervislike eluviisidega
+
+2107
+01:23:25,719 --> 01:23:29,159
+onju, et aga et lihtne öelda, aga
+
+2108
+01:23:29,159 --> 01:23:31,920
+keeruline võib-olla seda päris
+
+2109
+01:23:31,920 --> 01:23:33,440
+rakendada. Aga no ühesõnaga suund võiks
+
+2110
+01:23:33,440 --> 01:23:36,080
+olla selles, onju, et ega
+
+2111
+01:23:36,080 --> 01:23:37,960
+et selliselt me saaksime ka seda
+
+2112
+01:23:37,960 --> 01:23:40,800
+nii-öelda tarvitamist natukene võib-olla
+
+2113
+01:23:40,800 --> 01:23:43,760
+vähendada. Nojah, see narkoturg on nagu
+
+2114
+01:23:43,760 --> 01:23:46,520
+hästi noh seotud siuke klassikalise
+
+2115
+01:23:46,520 --> 01:23:48,320
+majandusmudeliga, et on pakkumine, on
+
+2116
+01:23:48,320 --> 01:23:50,199
+nõudlus ja ja see määrab hinnad ja nii
+
+2117
+01:23:50,199 --> 01:23:51,320
+edasi. Onj. Just.
+
+2118
+01:23:51,320 --> 01:23:53,840
+>> Aga igatahes tõmbame kokku. Raigo, suur
+
+2119
+01:23:53,840 --> 01:23:56,120
+tänu, et tulid ja rääkisid.
+
+2120
+01:23:56,120 --> 01:23:59,560
+>> Tänu, et kutsid.
+
+2121
+01:23:59,628 --> 01:24:00,280
+[muusika]
+
+2122
+01:24:00,280 --> 01:24:02,199
+>> Eesti
+
+2123
+01:24:02,199 --> 01:24:05,199
+esu.
+
+2124
+01:24:08,080 --> 01:24:10,120
+Bus bus,
+
+2125
+01:24:10,120 --> 01:24:12,040
+bus, bus, bus.
+
+2126
+01:24:12,040 --> 01:24:13,800
+Kasino [muusika]
+
+2127
+01:24:13,800 --> 01:24:16,400
+bu casino
+
+2128
+01:24:16,400 --> 01:24:19,333
+bu [muusika]
+
+2129
+01:24:20,360 --> 01:24:23,120
+kasino
+
+2130
+01:24:23,120 --> 01:24:25,760
+bu casino

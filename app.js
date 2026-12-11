@@ -32,7 +32,7 @@ function showError(err){
   feed.textContent = `Could not load: ${err.message}`;
 }
 
-const {sliceSeconds, videos} = await load('config.json').then(res=>res.json()).catch(err=>{ showError(err); throw err; });
+const {sliceSeconds, channels, videos} = await load('config.json').then(res=>res.json()).catch(err=>{ showError(err); throw err; });
 const CARDS_AHEAD = 3, RETRY_MS = 5000;
 const slices = [], cards = [];
 let nextVideo = 0, loading = false;
@@ -44,7 +44,7 @@ const captionsOpen = () => document.body.classList.contains('captionsOpen');
 const pressed = lang => !document.body.classList.contains('hide'+lang);
 
 function cardHtml(sl, i){
-  const {channel} = sl.video;
+  const handle = sl.video.channel, channel = channels[handle];
   return `
 <section class="card" data-i="${i}">
   <div class="stage">
@@ -54,7 +54,7 @@ function cardHtml(sl, i){
     <input class="seek" id="g${i}" type="range" min="0" max="${sl.e-sl.s-0.5}" step="0.1" value="0" aria-label="Seek">
     <div class="sub et" id="et${i}"></div>
     <div class="controls">
-      <a class="channel" href="https://www.youtube.com/channel/${channel.id}" target="_blank" rel="noopener" aria-label="${channel.handle} on YouTube"><img class="logo" src="${channel.logo}" onerror="this.onerror=null;this.src='${channel.logoFallback}'" alt=""><span class="handle">${channel.handle}</span></a>
+      <a class="channel" href="https://www.youtube.com/channel/${channel.id}" target="_blank" rel="noopener" aria-label="${handle} on YouTube"><img class="logo" src="${channel.logo}" onerror="this.onerror=null;this.src='${channel.logoFallback}'" alt=""><span class="handle">${handle}</span></a>
       <div class="captions">
         <div class="menu">
           <button class="lang" data-lang="En" aria-label="English captions" aria-pressed="${pressed('En')}"><span class="round">${langIcon('EN')}</span></button>

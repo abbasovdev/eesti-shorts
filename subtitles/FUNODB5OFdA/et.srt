@@ -1,0 +1,4695 @@
+1
+00:00:01,309 --> 00:00:02,120
+[muusika]
+
+2
+00:00:02,120 --> 00:00:05,399
+Bus bu busino
+
+3
+00:00:07,799 --> 00:00:10,400
+busino [muusika]
+
+4
+00:00:10,400 --> 00:00:13,100
+bus bu
+
+5
+00:00:13,100 --> 00:00:14,360
+[muusika]
+
+6
+00:00:14,360 --> 00:00:17,080
+kasino. Kasino
+
+7
+00:00:17,080 --> 00:00:20,080
+>> busino
+
+8
+00:00:20,960 --> 00:00:22,980
+[muusika]
+
+9
+00:00:23,359 --> 00:00:25,279
+>> Eesti
+
+10
+00:00:25,279 --> 00:00:26,199
+esu
+
+11
+00:00:26,199 --> 00:00:28,119
+>> saadet toetab
+
+12
+00:00:28,119 --> 00:00:30,800
+Casiino. Tere siis kõigile Eesti ESO
+
+13
+00:00:30,800 --> 00:00:34,840
+poolt ka ja täna räägime sellise mehega
+
+14
+00:00:34,840 --> 00:00:37,040
+nagu Erki Vaikre, kes on
+
+15
+00:00:37,040 --> 00:00:38,840
+kriisikoolitaja, kelle juures mina
+
+16
+00:00:38,840 --> 00:00:40,840
+käisin ka kriisikoolitusel.
+
+17
+00:00:40,840 --> 00:00:43,280
+Aga kõigepealt saame tuttavaks. Tere
+
+18
+00:00:43,280 --> 00:00:44,000
+Erki.
+
+19
+00:00:44,000 --> 00:00:47,039
+>> Tere-tere. Tere sulle ja tere ka kõigile
+
+20
+00:00:47,039 --> 00:00:49,280
+isadepäevalistele siin. No ka lihtsalt
+
+21
+00:00:49,280 --> 00:00:51,199
+Kaupuse külas Peetele.
+
+22
+00:00:51,199 --> 00:00:53,879
+>> Kust kaugelt sa siis meile kohale tulid?
+
+23
+00:00:53,879 --> 00:00:55,440
+>> Eestimaal ei ole ükski koht kaugel.
+
+24
+00:00:55,440 --> 00:00:58,440
+Vahemalt Kamisa tagant metsast, seal,
+
+25
+00:00:58,440 --> 00:01:00,559
+kus me rahulikult elame oma
+
+26
+00:01:00,559 --> 00:01:02,920
+majapidamises, sealt samast tulimegi ja
+
+27
+00:01:02,920 --> 00:01:05,080
+sinna samma lähme tagasi oma mõnusat
+
+28
+00:01:05,080 --> 00:01:06,760
+isadepäeva tähistama.
+
+29
+00:01:06,760 --> 00:01:09,720
+>> Aga räägi, Erki, ee millega sa tegeled?
+
+30
+00:01:09,720 --> 00:01:12,960
+Mis on sinu spetsialiteet?
+
+31
+00:01:12,960 --> 00:01:14,000
+>> Ja nagu sa juba ütlesid,
+
+32
+00:01:14,000 --> 00:01:16,439
+kriisikoolitaja, ellujäämisinstruktor,
+
+33
+00:01:16,439 --> 00:01:19,159
+vabakutseline koolitaja juba aastaid.
+
+34
+00:01:19,159 --> 00:01:22,159
+Enne seda olen aastakümneid olnud seotud
+
+35
+00:01:22,159 --> 00:01:24,320
+riigikaitsega.
+
+36
+00:01:24,320 --> 00:01:27,200
+Ja jaa, lisaks olen ka tänaseks juba
+
+37
+00:01:27,200 --> 00:01:29,720
+vist äkki ja 16 aastat kindlasti
+
+38
+00:01:29,720 --> 00:01:31,720
+riigikaitseõpetaja.
+
+39
+00:01:31,720 --> 00:01:34,079
+Praegu siis kolmes koolis, et see on
+
+40
+00:01:34,079 --> 00:01:36,240
+see, millega ma tegelen.
+
+41
+00:01:36,240 --> 00:01:39,000
+Riigikaitseõpetaja, kui sa nüüd proovid
+
+42
+00:01:39,000 --> 00:01:41,920
+mulle kolme, nelja, viie sõnaga
+
+43
+00:01:41,920 --> 00:01:44,960
+selgitada, siis mida praegu koolis
+
+44
+00:01:44,960 --> 00:01:48,439
+õpetatakse riigikaitsetunnis?
+
+45
+00:01:48,439 --> 00:01:51,439
+>> Jah, kolme-nelja sõnaga ee on võimalik
+
+46
+00:01:51,439 --> 00:01:53,520
+seda öelda minu vanustele ja minust
+
+47
+00:01:53,520 --> 00:01:55,960
+vanematele inimestele. sellel ei ole
+
+48
+00:01:55,960 --> 00:01:58,159
+vähimatki pistmist nõukogudeaegse
+
+49
+00:01:58,159 --> 00:02:00,640
+sõjalise algõpetusega. Kuigi mõte on
+
+50
+00:02:00,640 --> 00:02:03,320
+sama, aga aga
+
+51
+00:02:03,320 --> 00:02:05,840
+sinule või ka noorematele teistele
+
+52
+00:02:05,840 --> 00:02:08,599
+vastates, siis riigikaitseõpetuse
+
+53
+00:02:08,599 --> 00:02:11,160
+eesmärk eelkõige
+
+54
+00:02:11,160 --> 00:02:13,680
+minu nägemuses on peamine eesmärk
+
+55
+00:02:13,680 --> 00:02:15,720
+kaitsetahte tekitamine. See on hoiakute
+
+56
+00:02:15,720 --> 00:02:18,760
+kujundamine. Sest et ee selleks, et
+
+57
+00:02:18,760 --> 00:02:22,560
+inimene õpiks ee tulivel käsitlema, rivi
+
+58
+00:02:22,560 --> 00:02:26,120
+korras liikuma, tundma ära ee auastne
+
+59
+00:02:26,120 --> 00:02:28,239
+tunnuste järgi inimeste positsiooni,
+
+60
+00:02:28,239 --> 00:02:29,720
+selle jaoks on ajateenistus, selle jaoks
+
+61
+00:02:29,720 --> 00:02:30,959
+on kaitseliid, selle jaoks on
+
+62
+00:02:30,959 --> 00:02:32,440
+tegevteenistusid, kaitseli ja paljud
+
+63
+00:02:32,440 --> 00:02:35,440
+muud võimalused. Aga riigikaitseõpetuse
+
+64
+00:02:35,440 --> 00:02:39,000
+peamine eesmärk on tekitada kaitsetahe,
+
+65
+00:02:39,000 --> 00:02:41,120
+et noored
+
+66
+00:02:41,120 --> 00:02:44,319
+liituksid nende võimalustega
+
+67
+00:02:44,319 --> 00:02:47,200
+kriisiolukorras olla abiandja, mitte
+
+68
+00:02:47,200 --> 00:02:48,720
+abivaja.
+
+69
+00:02:48,720 --> 00:02:50,920
+on seal siis ka selline, ütleme
+
+70
+00:02:50,920 --> 00:02:53,159
+praktiline ja teoreetiline pool ka, et
+
+71
+00:02:53,159 --> 00:02:55,720
+ma kujutan ette, et üldse, et tekiks
+
+72
+00:02:55,720 --> 00:02:58,599
+inimesel Loorel mingi kaitsetahe, siis
+
+73
+00:02:58,599 --> 00:03:01,879
+temas võiks olla ka mingi siuke sisemine
+
+74
+00:03:01,879 --> 00:03:04,200
+patriotism või lihtsalt armastus koduga
+
+75
+00:03:04,200 --> 00:03:05,040
+vastu.
+
+76
+00:03:05,040 --> 00:03:08,040
+>> No selle kujundamine ongi kõige
+
+77
+00:03:08,040 --> 00:03:12,560
+keerulisem ja see võikski nagu olla
+
+78
+00:03:12,560 --> 00:03:14,480
+peamine riigikaitsuseõpetuse
+
+79
+00:03:14,480 --> 00:03:17,040
+eesmärk. Ehk et läbi ee
+
+80
+00:03:17,040 --> 00:03:19,560
+ajaloolotunnetuse, läbi meie sõdade loo,
+
+81
+00:03:19,560 --> 00:03:22,640
+läbi meie kirju ajaloo, läbi meie meie
+
+82
+00:03:22,640 --> 00:03:27,040
+olemuse olemise ja ja mõtlemise
+
+83
+00:03:27,040 --> 00:03:31,000
+edasiandmise kujundadagi seda, mis mida
+
+84
+00:03:31,000 --> 00:03:32,799
+me näeme täna või või mida me soovime
+
+85
+00:03:32,799 --> 00:03:36,319
+näha kaitsetahtena nootes. Jaa. Kas see
+
+86
+00:03:36,319 --> 00:03:37,462
+võib praktiliselt ka siis välja
+
+87
+00:03:37,462 --> 00:03:40,200
+[köhatab] näha niimoodi, et ee et ühes
+
+88
+00:03:40,200 --> 00:03:43,480
+tunnis õpitakse relva käsitlema ja
+
+89
+00:03:43,480 --> 00:03:45,519
+teises tunnis loetakse näiteks mingi
+
+90
+00:03:45,519 --> 00:03:47,360
+Juhan Liivi luuletusi?
+
+91
+00:03:47,360 --> 00:03:50,920
+>> Juhan Liivi luuletused ma jätaks ee
+
+92
+00:03:50,920 --> 00:03:53,120
+kirjanduse õpetajatele,
+
+93
+00:03:53,120 --> 00:03:56,200
+sest see on enne parus. Ma
+
+94
+00:03:56,200 --> 00:03:58,280
+ei soovi teha seda, milla milles ma ei
+
+95
+00:03:58,280 --> 00:04:00,840
+tunne ennast tugev olema. Küll aga
+
+96
+00:04:00,840 --> 00:04:02,640
+riigikaitseõpetus jagume kaheks
+
+97
+00:04:02,640 --> 00:04:05,879
+puuruseks, millest 135 tundi on siis
+
+98
+00:04:05,879 --> 00:04:08,439
+klassiõpe, teoreetilised kursused või
+
+99
+00:04:08,439 --> 00:04:12,560
+teoreetilised tunnid ja teine 35 kundi
+
+100
+00:04:12,560 --> 00:04:16,199
+on siis praktilised tegevused, mis on
+
+101
+00:04:16,199 --> 00:04:18,320
+kokku viidud sellisesse kolmepäevasesse
+
+102
+00:04:18,320 --> 00:04:20,959
+riigivetsena. Ehk et nüüd praktikatunnid
+
+103
+00:04:20,959 --> 00:04:23,800
+viivad si kõik kõik siis nagu koos
+
+104
+00:04:23,800 --> 00:04:25,800
+maastikul läbi kolmepäevase laagrina ja
+
+105
+00:04:25,800 --> 00:04:28,880
+see on teine tõusus. Ja jut ei ole 35st
+
+106
+00:04:28,880 --> 00:04:30,600
+palendaarsest tunnist, vaid ikkagi nii
+
+107
+00:04:30,600 --> 00:04:33,080
+nagu esimese kursuse puhul 35st
+
+108
+00:04:33,080 --> 00:04:35,160
+akadeemilisest tunnist sinna juurde
+
+109
+00:04:35,160 --> 00:04:37,880
+administratiivaeg, pukkeaeg kõik muu
+
+110
+00:04:37,880 --> 00:04:41,120
+selline. Ja ee selle klassitundide poole
+
+111
+00:04:41,120 --> 00:04:43,960
+peal samamoodi on sees ka praktiliseid
+
+112
+00:04:43,960 --> 00:04:45,560
+tunde, aga need on ikkagi reed
+
+113
+00:04:45,560 --> 00:04:48,120
+klassiruumis läbi ja sinna juurde
+
+114
+00:04:48,120 --> 00:04:50,160
+varematel aastatel oli võimalik rohkem
+
+115
+00:04:50,160 --> 00:04:54,039
+ee teha erinevaid ee õppekäike. Täna on
+
+116
+00:04:54,039 --> 00:04:56,520
+need võimalused lahtamaks. muund siiski
+
+117
+00:04:56,520 --> 00:04:59,639
+on on võimalik veel täiendavalt teha
+
+118
+00:04:59,639 --> 00:05:02,199
+õppekäike, külastada muuseumeid, teha
+
+119
+00:05:02,199 --> 00:05:04,000
+käia kuskil lahingupaikades, kõike
+
+120
+00:05:04,000 --> 00:05:06,560
+sellist, et ka selles osas on võimalik
+
+121
+00:05:06,560 --> 00:05:09,560
+taotleda täiendav prauskust koolidel ja
+
+122
+00:05:09,560 --> 00:05:12,080
+ja vahest saadakse.
+
+123
+00:05:12,080 --> 00:05:16,280
+Erki, kust sinul tuleb selline tahe seda
+
+124
+00:05:16,280 --> 00:05:18,880
+just õpetada ja enda enda teadlisi edasi
+
+125
+00:05:18,880 --> 00:05:20,479
+anda, sest selliseid inimesi, kellel
+
+126
+00:05:20,479 --> 00:05:23,479
+võib-olla on sarnased oskused nagu
+
+127
+00:05:23,479 --> 00:05:27,319
+sinul, me leiaks siit, aga kõik ei taha
+
+128
+00:05:27,319 --> 00:05:30,720
+sellest rääkida või seda edasi anda.
+
+129
+00:05:30,720 --> 00:05:32,400
+>> See on hea küsimus. Ma ei olegi selle
+
+130
+00:05:32,400 --> 00:05:36,520
+peale nii nii mõelnud, aga
+
+131
+00:05:36,520 --> 00:05:40,960
+ei tea ee see oli 2010, kui ee kui
+
+132
+00:05:40,960 --> 00:05:45,080
+võttis ee hea hea tuttav ühendust ühe
+
+133
+00:05:45,080 --> 00:05:48,080
+Tallinna koolior ja ütles, et Elti kuule
+
+134
+00:05:48,080 --> 00:05:50,759
+aast välja, et meil riigikaitsõpetaja
+
+135
+00:05:50,759 --> 00:05:53,520
+kadus ära tavaliselt saab kaduda ära
+
+136
+00:05:53,520 --> 00:05:55,600
+pastatus. Praegu Likel veel riigikaitse
+
+137
+00:05:55,600 --> 00:05:59,039
+õpetaja. Ee augustikuu oli ja viimane
+
+138
+00:05:59,039 --> 00:06:00,840
+hetk, et Elg tulee hädast välja, et tee
+
+139
+00:06:00,840 --> 00:06:03,960
+üks õ õppeasta ära, ehk et tee nii kaua
+
+140
+00:06:03,960 --> 00:06:06,520
+ära, kuni me leiame omale sobiva sobiva
+
+141
+00:06:06,520 --> 00:06:09,720
+õpetaja noh muidugi aitsin sõppe, läksin
+
+142
+00:06:09,720 --> 00:06:12,160
+võtsin ära nagu kahkused olid küll, aga
+
+143
+00:06:12,160 --> 00:06:14,360
+samas tegemist on gümnaasiumi noortega
+
+144
+00:06:14,360 --> 00:06:16,479
+kaitseväes ajateenijad ju palju vanemad,
+
+145
+00:06:16,479 --> 00:06:18,400
+kaitseliidus noored ee sageli veel
+
+146
+00:06:18,400 --> 00:06:22,199
+nooremadki ja ja võtsin ette, tegin ära
+
+147
+00:06:22,199 --> 00:06:26,000
+ja lõpevast hakkas lõpule saama juba.
+
+148
+00:06:26,000 --> 00:06:29,000
+Äkki oli see maikuu lõpp, kui siis ein
+
+149
+00:06:29,000 --> 00:06:31,840
+korduvalt küsinud siis kooli pealt ee
+
+150
+00:06:31,840 --> 00:06:33,840
+kooliilt, et et noh, et oled sa juba
+
+151
+00:06:33,840 --> 00:06:36,440
+leidnud või? Ei, veel ei ole. Ma ma
+
+152
+00:06:36,440 --> 00:06:38,400
+lõpus küsisin, et et noh kuule ütle nüüd
+
+153
+00:06:38,400 --> 00:06:41,720
+ära, et kas sa oled leidnud omale uue
+
+154
+00:06:41,720 --> 00:06:43,720
+sobiva riigikaitse õpetaja, et ma tahan
+
+155
+00:06:43,720 --> 00:06:47,199
+oma elu ära planeerida. Maast pühi
+
+156
+00:06:47,199 --> 00:06:51,479
+pealt. Jaa, sina jah, Tõnu Viibur on
+
+157
+00:06:51,479 --> 00:06:53,560
+siuke naljamees ja ja no mis nii see
+
+158
+00:06:53,560 --> 00:06:56,080
+läks seal ja nüü kümmekond aastat isegi
+
+159
+00:06:56,080 --> 00:06:58,400
+rohkem olin seal kuni Pelgulinnas kadus
+
+160
+00:06:58,400 --> 00:07:01,599
+gümnaasiumose ära, et ta nüüd põhikõul
+
+161
+00:07:01,599 --> 00:07:04,240
+kõrvale tekkis tekkis riigikonnas ja ja
+
+162
+00:07:04,240 --> 00:07:06,360
+nii see nii see läks, et ta algas läbi
+
+163
+00:07:06,360 --> 00:07:09,680
+läbi juhuse läbi juhuse see, et et
+
+164
+00:07:09,680 --> 00:07:12,560
+kamraadil oli abivaja, oli vaja ta välja
+
+165
+00:07:12,560 --> 00:07:15,879
+haivata ja kuna ma tundusin tal olevalt
+
+166
+00:07:15,879 --> 00:07:17,759
+sellest tõest sobilik
+
+167
+00:07:17,759 --> 00:07:21,440
+ee õppijatele täpselt samamoodi ja ja ka
+
+168
+00:07:21,440 --> 00:07:23,080
+mul ei olnud selle vastu midagi, siis
+
+169
+00:07:23,080 --> 00:07:24,840
+siis mida jät jätvus on siiamaani
+
+170
+00:07:24,840 --> 00:07:25,879
+jätkunud.
+
+171
+00:07:25,879 --> 00:07:27,680
+>> No ma ütlesingi, et kas sulle endale
+
+172
+00:07:27,680 --> 00:07:29,639
+ikka hakkas ka see asi niimoodi
+
+173
+00:07:29,639 --> 00:07:33,360
+meeldima, et mitte lihtsalt ee teenest?
+
+174
+00:07:33,360 --> 00:07:36,039
+>> Jaa. Ee hakkas meeldima selles sest, et
+
+175
+00:07:36,039 --> 00:07:40,479
+ee päris palju kontakte tuli tuli ka
+
+176
+00:07:40,479 --> 00:07:42,319
+minu vabatahtliku tööpool. Siis ma olin
+
+177
+00:07:42,319 --> 00:07:43,800
+nii palgaline riigikaitses, kui ma olin
+
+178
+00:07:43,800 --> 00:07:45,039
+ka vatahtlik, praegu olin ainult
+
+179
+00:07:45,039 --> 00:07:49,199
+vabatahtlik ja ja aga ee juba esimesest
+
+180
+00:07:49,199 --> 00:07:53,159
+aastast peale ee ee hakkas õppijaid
+
+181
+00:07:53,159 --> 00:07:55,319
+liikuma Väikselidu antud juhul Kalevi
+
+182
+00:07:55,319 --> 00:07:57,680
+mõevonnaga, kuhu ma olen alati kuulunud
+
+183
+00:07:57,680 --> 00:08:01,919
+ja ja üks neist on ka siin ee on täna ee
+
+184
+00:08:01,919 --> 00:08:05,520
+minu üksuse väljaõppe ülemal ee ülimalt
+
+185
+00:08:05,520 --> 00:08:08,479
+peatöötaja, noor ohvitser, kes siis 16
+
+186
+00:08:08,479 --> 00:08:10,440
+aastat tagasi oli liigetse õpetaja
+
+187
+00:08:10,440 --> 00:08:13,120
+õpilane ja on ka siin saalis olemas ja
+
+188
+00:08:13,120 --> 00:08:15,080
+tänaseks on toonud meie ridadesse ka oma
+
+189
+00:08:15,080 --> 00:08:16,919
+isa. Nad on isadepäeva puhul mõlemad
+
+190
+00:08:16,919 --> 00:08:19,360
+siin koos tutvustamas Kalevi Malikonda
+
+191
+00:08:19,360 --> 00:08:22,360
+ja iga aasta aina edasi edasi ja ja ka
+
+192
+00:08:22,360 --> 00:08:24,919
+eelmastest õppeaastast
+
+193
+00:08:24,919 --> 00:08:27,639
+tekkis tekkis noori, kes arendavad
+
+194
+00:08:27,639 --> 00:08:30,120
+troonivõimekust me tehnikagümnaasiumist
+
+195
+00:08:30,120 --> 00:08:32,479
+ju meie ridadesse ja ja see on see on
+
+196
+00:08:32,479 --> 00:08:34,680
+see innustus, et sa näed, et su töökonna
+
+197
+00:08:34,680 --> 00:08:38,719
+pill ja sa ei saagi vähendada 100%ilist
+
+198
+00:08:38,719 --> 00:08:42,320
+edu ee hoiakute kujund, aga aga iga
+
+199
+00:08:42,320 --> 00:08:44,959
+aasta on andnud kinnitust seda, et ma
+
+200
+00:08:44,959 --> 00:08:46,360
+teen teen seda tööd veel piisavalt
+
+201
+00:08:46,360 --> 00:08:49,519
+hästi, sest tulemust on näha. Kui enam
+
+202
+00:08:49,519 --> 00:08:52,200
+tulemust näha ei ole, siis on paik liiga
+
+203
+00:08:52,200 --> 00:08:54,360
+väsinud ja paik panem liigant sõpetaja
+
+204
+00:08:54,360 --> 00:08:56,240
+maha.
+
+205
+00:08:56,240 --> 00:08:59,760
+Kas sinu hinnangul sellisest üleüldisest
+
+206
+00:08:59,760 --> 00:09:01,640
+riigikaitse puuandist, mis ta nagu
+
+207
+00:09:01,640 --> 00:09:05,440
+rääast igal pool ja ja sina näed seda ka
+
+208
+00:09:05,440 --> 00:09:08,320
+seest poolt, et kas meil on midagi puudu
+
+209
+00:09:08,320 --> 00:09:11,200
+ka või on meil ikkagi kõik päris hästi
+
+210
+00:09:11,200 --> 00:09:12,600
+praegu?
+
+211
+00:09:12,600 --> 00:09:15,120
+>> Alati on puudu. riigikaitses on alati
+
+212
+00:09:15,120 --> 00:09:16,680
+midagi puudu järgmist sõda silmas
+
+213
+00:09:16,680 --> 00:09:20,120
+pidada, sest et ee iga sõda peetakse
+
+214
+00:09:20,120 --> 00:09:23,800
+eelmise sõja relvadega ja ja see on
+
+215
+00:09:23,800 --> 00:09:26,120
+alati puudu. E täpselt alati ei tea, mis
+
+216
+00:09:26,120 --> 00:09:27,839
+meil puudu on, aga me võime kindlad
+
+217
+00:09:27,839 --> 00:09:32,040
+olla, et kui me viis aastat tagasi ee ee
+
+218
+00:09:32,040 --> 00:09:33,839
+võisime vaid aimata, et meil on droonid
+
+219
+00:09:33,839 --> 00:09:35,839
+puudu, siis nüü me teame seda, et meil
+
+220
+00:09:35,839 --> 00:09:38,519
+on droonid puudu, aga praegu viie aasta
+
+221
+00:09:38,519 --> 00:09:40,200
+pärast me mõtleme tagasi, et me täna ei
+
+222
+00:09:40,200 --> 00:09:43,360
+aimanudki, mis meil veel puud on. Aga ee
+
+223
+00:09:43,360 --> 00:09:45,920
+milline meie riigikaitse seims on? Me on
+
+224
+00:09:45,920 --> 00:09:49,959
+väike riik, väike rahvus. Ee meil on ee
+
+225
+00:09:49,959 --> 00:09:52,000
+jah, kui me räägime demokraatlikest
+
+226
+00:09:52,000 --> 00:09:55,120
+riikidest, siis ikkagi üks kõrgemaid ee
+
+227
+00:09:55,120 --> 00:10:00,079
+kaitsepuudutuste protsente ja meil meil
+
+228
+00:10:00,079 --> 00:10:03,320
+võiks olla rohkem mõistlikkust,
+
+229
+00:10:03,320 --> 00:10:05,160
+millest meil siis hetkel on puudu,
+
+230
+00:10:05,160 --> 00:10:07,600
+rohkem mõistlikkust nende summade
+
+231
+00:10:07,600 --> 00:10:10,120
+realiseerimisel.
+
+232
+00:10:10,120 --> 00:10:12,000
+ei taha kellelegi sellisel päeval
+
+233
+00:10:12,000 --> 00:10:13,640
+avalikult või pealegi näpuga osutada,
+
+234
+00:10:13,640 --> 00:10:15,240
+aga aga me nüüd mõistame, mis on siin
+
+235
+00:10:15,240 --> 00:10:18,880
+juhtunud ee kuhu 150 miljonit, kuhu 70,
+
+236
+00:10:18,880 --> 00:10:22,240
+kuhu 800, kuhu 700 ja ja ma ei näe, et
+
+237
+00:10:22,240 --> 00:10:24,920
+sues mõistlik oludes, kus ühest küljest
+
+238
+00:10:24,920 --> 00:10:28,279
+on kaitseeelarve niivõrd tõrge, ee
+
+239
+00:10:28,279 --> 00:10:31,480
+teisest küljest ee lendab raha tuul ja
+
+240
+00:10:31,480 --> 00:10:33,720
+läheb kaduma niivõrd suurtes kogustes.
+
+241
+00:10:33,720 --> 00:10:36,079
+Ja kolmanda kandi pealt Kaitseliidus
+
+242
+00:10:36,079 --> 00:10:37,839
+loodavatele üksustele öeldakse, et kui
+
+243
+00:10:37,839 --> 00:10:40,040
+te tahate häid arvuteid saada oma
+
+244
+00:10:40,040 --> 00:10:42,000
+staidesse, siis ostke ise oma raha eest
+
+245
+00:10:42,000 --> 00:10:44,880
+arvutid ja kinkige need kaitseliidule
+
+246
+00:10:44,880 --> 00:10:47,279
+olukorras, kus ee
+
+247
+00:10:47,279 --> 00:10:50,320
+sõigukeid tuleb nendel õksustel rentida,
+
+248
+00:10:50,320 --> 00:10:53,120
+sõigurendid ka sõidukirendi firmadest ja
+
+249
+00:10:53,120 --> 00:10:55,160
+nõnda edasi nõnda edasi, kus oma raha
+
+250
+00:10:55,160 --> 00:10:57,519
+eest võitlejad ostavad stapudes oma
+
+251
+00:10:57,519 --> 00:11:01,000
+allüksastesse kümneid kraade jaamu.
+
+252
+00:11:01,000 --> 00:11:05,160
+Seda niinut väga pikalt jätkata. Aga see
+
+253
+00:11:05,160 --> 00:11:06,800
+viitabki sellele, et kõige kõrgemale
+
+254
+00:11:06,800 --> 00:11:08,320
+poliitilisel tasandil ei ole seda
+
+255
+00:11:08,320 --> 00:11:11,120
+mõistlikkust, ei ole ei ole
+
+256
+00:11:11,120 --> 00:11:13,959
+järjepidevust, ei ole plaani.
+
+257
+00:11:13,959 --> 00:11:16,959
+Ja vanasõdurina, vanakomanderina võin
+
+258
+00:11:16,959 --> 00:11:21,120
+kinnitada ee kõlab kõlab ee reljeevselt,
+
+259
+00:11:21,120 --> 00:11:22,519
+nagu tänapäeval öeldakse, see on
+
+260
+00:11:22,519 --> 00:11:25,720
+sõdurite ja vana tarkus. Hetkel
+
+261
+00:11:25,720 --> 00:11:28,279
+iga plaan läheb juba lahingu alguses
+
+262
+00:11:28,279 --> 00:11:30,720
+Kui sul plaani ei ole, läheb kõik
+
+263
+00:11:30,720 --> 00:11:34,320
+Ja meil on vaja head plaani.
+
+264
+00:11:34,320 --> 00:11:36,279
+Plaani puudumine on jah veel ketem kui
+
+265
+00:11:36,279 --> 00:11:40,120
+sipplaan, onju. põhimad reaalselt, aga
+
+266
+00:11:40,120 --> 00:11:43,240
+tõesti see kunagi ma vaatasin väiksena
+
+267
+00:11:43,240 --> 00:11:45,600
+kisraadio sketchi, puu kadus 800
+
+268
+00:11:45,600 --> 00:11:48,800
+miljonit ja see tundus täiesti ulmeline,
+
+269
+00:11:48,800 --> 00:11:50,399
+aga nüüd on see saanud kuidagi reaalsus
+
+270
+00:11:50,399 --> 00:11:52,880
+ühtselt väga väga huvitav, onju,
+
+271
+00:11:52,880 --> 00:11:55,839
+>> et mina käisin ee sinu jutul siis
+
+272
+00:11:55,839 --> 00:11:57,760
+nii-öelda oma töökollektiiviga
+
+273
+00:11:57,760 --> 00:11:59,920
+kriisikoolitusel, et räägi sellest,
+
+274
+00:11:59,920 --> 00:12:02,880
+kuidas ee kuidas kriisikoolitamine sinu
+
+275
+00:12:02,880 --> 00:12:05,399
+jaoks algus on saanud.
+
+276
+00:12:05,399 --> 00:12:09,160
+See on jah selline pikk sündmuste jada
+
+277
+00:12:09,160 --> 00:12:12,839
+ja kunagi hallidel aegadel läbi siin
+
+278
+00:12:12,839 --> 00:12:16,360
+Kaitsevare juures Kaitseliames
+
+279
+00:12:16,360 --> 00:12:18,000
+ee
+
+280
+00:12:18,000 --> 00:12:22,680
+Eleman siis doktori kuulursuse ja
+
+281
+00:12:22,680 --> 00:12:25,360
+kuna kuna kuna see valdkond on mulle
+
+282
+00:12:25,360 --> 00:12:26,800
+lapsest saadiku huvi pakkunud need
+
+283
+00:12:26,800 --> 00:12:28,440
+juured on kuskil hästi palju palju
+
+284
+00:12:28,440 --> 00:12:30,079
+sügavamad
+
+285
+00:12:30,079 --> 00:12:33,839
+su ee lapsepõlve suvedsin maal
+
+286
+00:12:33,839 --> 00:12:38,120
+ee ühe vana kunagise metsavahi talus ja
+
+287
+00:12:38,120 --> 00:12:40,560
+ümbruskonnas ei olnud minu jaalisi lapsi
+
+288
+00:12:40,560 --> 00:12:42,959
+olid tunduvalt vanemad ja noh
+
+289
+00:12:42,959 --> 00:12:46,600
+kõrvataludes ja niimoodi üksi nokitsesin
+
+290
+00:12:46,600 --> 00:12:49,680
+käisin metsavahiga pankriotsa peal
+
+291
+00:12:49,680 --> 00:12:52,800
+istusin käisin kupitsaid panemas ja
+
+292
+00:12:52,800 --> 00:12:54,800
+liikusin looduses uhkusin üksi ringi
+
+293
+00:12:54,800 --> 00:12:56,800
+vanas talu kuuöökoajas õppisin
+
+294
+00:12:56,800 --> 00:12:59,320
+mingisuguseid materjale kasutama mingeid
+
+295
+00:12:59,320 --> 00:13:02,639
+vahendeid ja ja nii sangsangult see
+
+296
+00:13:02,639 --> 00:13:05,360
+metsa ja looduse lendus ee tekkis. Ma
+
+297
+00:13:05,360 --> 00:13:06,680
+olen ise tagasi vaadanud, et see on
+
+298
+00:13:06,680 --> 00:13:10,639
+ilmselt sealt pärit ja teenistuses olles
+
+299
+00:13:10,639 --> 00:13:12,320
+tuli see võimalus. See tundus kohe nii
+
+300
+00:13:12,320 --> 00:13:14,360
+õige olevat vaata, kuna kuna juba
+
+301
+00:13:14,360 --> 00:13:16,639
+eelnevalt oma käe peal ei olnud siis
+
+302
+00:13:16,639 --> 00:13:19,519
+mingeid YouTube ja kanaleid, kus õpetab
+
+303
+00:13:19,519 --> 00:13:22,040
+seda teist ja kolmandat
+
+304
+00:13:22,040 --> 00:13:24,120
+ee olin olin oma käe peal ükteist
+
+305
+00:13:24,120 --> 00:13:25,920
+harjutanud ja sõpradega proovinud
+
+306
+00:13:25,920 --> 00:13:28,040
+matkamas niigiini sõpruskonnaga käinud
+
+307
+00:13:28,040 --> 00:13:30,279
+ee palju erinevatel aegadel,
+
+308
+00:13:30,279 --> 00:13:31,800
+aastaaegadel
+
+309
+00:13:31,800 --> 00:13:35,199
+ja pärast Stumpberi kursus selgus, et ei
+
+310
+00:13:35,199 --> 00:13:37,120
+ole nagu
+
+311
+00:13:37,120 --> 00:13:39,560
+ei ole nagu porrastatud skulptuuriga on
+
+312
+00:13:39,560 --> 00:13:41,079
+torastatud sellist väljaõpet kaits
+
+313
+00:13:41,079 --> 00:13:45,120
+kaitsejõududes elluäämise koha pealt ja
+
+314
+00:13:45,120 --> 00:13:49,079
+ja olles siit juba noh aastaid hiljem ee
+
+315
+00:13:49,079 --> 00:13:52,199
+ee välja väljaõppehoitsusinna töö, siis
+
+316
+00:13:52,199 --> 00:13:55,000
+hakkasin hakkasin oma käe peal tegelema
+
+317
+00:13:55,000 --> 00:13:56,920
+selle peale kõike kokku koguma neid
+
+318
+00:13:56,920 --> 00:13:59,399
+inimesi, kes katsulis olid saanud selle
+
+319
+00:13:59,399 --> 00:14:01,199
+kvalifikatsiooni ellu kutsuma,
+
+320
+00:14:01,199 --> 00:14:03,320
+väendoolitusi läbi viima,
+
+321
+00:14:03,320 --> 00:14:06,800
+rabusvaheliselt kontakte looma ja ja nii
+
+322
+00:14:06,800 --> 00:14:10,279
+see pall veerama läks, kuni siis ee
+
+323
+00:14:10,279 --> 00:14:12,800
+12 aastat a hiljem sündis pats jõuludes
+
+324
+00:14:12,800 --> 00:14:16,560
+siis et maakeeli ütle ellu jäämine selke
+
+325
+00:14:16,560 --> 00:14:18,480
+kontseptsioon et tegelikult on serep
+
+326
+00:14:18,480 --> 00:14:20,839
+programm ellujäämine on ainult sealt üks
+
+327
+00:14:20,839 --> 00:14:23,120
+osa vangistus põgenemine vastupidine
+
+328
+00:14:23,120 --> 00:14:25,120
+ülekuulamist kõik see välja näiteks see
+
+329
+00:14:25,120 --> 00:14:29,399
+sereprogramm käivitus mida mille juur
+
+330
+00:14:29,399 --> 00:14:31,360
+juurtejärgi teha sa siiamaani
+
+331
+00:14:31,360 --> 00:14:33,199
+kaitsejõuduludes
+
+332
+00:14:33,199 --> 00:14:34,959
+ja ja
+
+333
+00:14:34,959 --> 00:14:37,839
+ehk et selle ajapärve aastal juba 2016
+
+334
+00:14:37,839 --> 00:14:42,759
+kui maesti mäletan oli noh olime asjaga
+
+335
+00:14:42,759 --> 00:14:44,759
+kõrvuni seoti
+
+336
+00:14:44,759 --> 00:14:47,880
+ja tolel hetkel
+
+337
+00:14:47,880 --> 00:14:51,399
+ee oli juba käimas Ukraina sõda iga
+
+338
+00:14:51,399 --> 00:14:54,000
+Ukraina Krim võrimm oli okupeeritud
+
+339
+00:14:54,000 --> 00:14:57,839
+ja valitsuse juurde moodustati ümarlaud
+
+340
+00:14:57,839 --> 00:14:59,079
+elanikkonna kaitsekontseptsiooni
+
+341
+00:14:59,079 --> 00:15:02,399
+väljatööt on ja seetõttu
+
+342
+00:15:02,399 --> 00:15:05,079
+arvati ka mind olevat
+
+343
+00:15:05,079 --> 00:15:07,880
+üks sobilikest ekspertidest kes sinna
+
+344
+00:15:07,880 --> 00:15:09,800
+ümarlauda kutsuk
+
+345
+00:15:09,800 --> 00:15:12,000
+Ja sealt hakkas see seondumine, et see
+
+346
+00:15:12,000 --> 00:15:13,920
+viingriisi valmidusega veelgi veelgi
+
+347
+00:15:13,920 --> 00:15:17,320
+sügavamale arenema. Ja pärast seda me üt
+
+348
+00:15:17,320 --> 00:15:19,399
+selle kontseptsiooni valmises oli
+
+349
+00:15:19,399 --> 00:15:21,800
+selleks ajaks oli juba meil omal
+
+350
+00:15:21,800 --> 00:15:24,199
+koolitused välja töötatud ja plaanil ka
+
+351
+00:15:24,199 --> 00:15:27,199
+edendada ja nii see on nüüd siis läinud
+
+352
+00:15:27,199 --> 00:15:30,639
+kümmekond aastat. Jah. oleme
+
+353
+00:15:30,639 --> 00:15:33,240
+teile kodulehe, kus on väga erinevad
+
+354
+00:15:33,240 --> 00:15:35,839
+koolitused, erinevad raamistikud, kus on
+
+355
+00:15:35,839 --> 00:15:37,759
+väga palju tasuta materjale või noh
+
+356
+00:15:37,759 --> 00:15:39,360
+selles mõttes kõik materjalid, mis me
+
+357
+00:15:39,360 --> 00:15:42,639
+iganes oleme pidanud kvaliteetseks
+
+358
+00:15:42,639 --> 00:15:45,319
+ee koguisi valmimuse seisukohad, aga
+
+359
+00:15:45,319 --> 00:15:46,959
+need materjalid, mis me ise oleme välja
+
+360
+00:15:46,959 --> 00:15:48,240
+töötanud, kõik on meil kodulehel
+
+361
+00:15:48,240 --> 00:15:50,279
+ülevanek, et ei pea meilt poolitust
+
+362
+00:15:50,279 --> 00:15:52,720
+spellima, mis on ju ikkagi tasuline
+
+363
+00:15:52,720 --> 00:15:55,079
+teenus on meie igapäeva töö. Ehk et saab
+
+364
+00:15:55,079 --> 00:15:56,800
+ise kõik alates kriisiplaanide
+
+365
+00:15:56,800 --> 00:16:00,279
+koostamisest kuni kuni ellu jäänudes
+
+366
+00:16:00,279 --> 00:16:03,079
+tarkusteni, seal on sadu ja sadu
+
+367
+00:16:03,079 --> 00:16:05,440
+pandiiteid, mis viivad erinevate
+
+368
+00:16:05,440 --> 00:16:07,920
+salvestisteni, erinevate keskkondadeni,
+
+369
+00:16:07,920 --> 00:16:09,639
+erinevate materjalidega materjalidega ka
+
+370
+00:16:09,639 --> 00:16:11,880
+üles pannud üsna palju erinevates
+
+371
+00:16:11,880 --> 00:16:15,519
+keeltes, teadiselt Eesti inglise keeles
+
+372
+00:16:15,519 --> 00:16:17,680
+erinevate riikide materjale. Oleme ka
+
+373
+00:16:17,680 --> 00:16:20,800
+seal Leelu-Saksa
+
+374
+00:16:20,800 --> 00:16:22,800
+lätikeelsed, rootsikeelsed materjalid
+
+375
+00:16:22,800 --> 00:16:24,680
+lasknud tõkepoos tõlkida ja neid tõked
+
+376
+00:16:24,680 --> 00:16:26,680
+üles pannud PDF-i tänasest, kui me
+
+377
+00:16:26,680 --> 00:16:28,040
+räägime
+
+378
+00:16:28,040 --> 00:16:31,040
+>> ehk et ee väga väga pikk vastus
+
+379
+00:16:31,040 --> 00:16:33,279
+küsimusele, kas ma suutsin vastata.
+
+380
+00:16:33,279 --> 00:16:37,240
+sain aru jah, et tekkis mul mõte,
+
+381
+00:16:37,240 --> 00:16:39,600
+kui rääkida ellujäämisest ja sellest ka,
+
+382
+00:16:39,600 --> 00:16:42,440
+et et sinul sai see natuke alguse ikkagi
+
+383
+00:16:42,440 --> 00:16:45,959
+sellisest metsau tundma õppimisest,
+
+384
+00:16:45,959 --> 00:16:48,519
+onju, et siis kas eestlane ikkagi
+
+385
+00:16:48,519 --> 00:16:51,560
+niivõrd [köhatab] ee selle vanaegse
+
+386
+00:16:51,560 --> 00:16:53,199
+vanaegse
+
+387
+00:16:53,199 --> 00:16:55,800
+arusaamisega, et kui tekib mingi kriis,
+
+388
+00:16:55,800 --> 00:16:58,399
+siis tuleb minna metsa ja seal osata ee
+
+389
+00:16:58,399 --> 00:17:01,399
+siis ee ellu jääda?
+
+390
+00:17:01,399 --> 00:17:03,720
+>> Jah, Kui sa oleks küsinud mult sulle 10
+
+391
+00:17:03,720 --> 00:17:05,679
+aastat tagasi, siis ma ei oleks jäänud
+
+392
+00:17:05,679 --> 00:17:07,799
+nii pikalt mõtlema. Olen kasvanud peale
+
+393
+00:17:07,799 --> 00:17:10,880
+uus põlvkond inimesi, kellel valmistab
+
+394
+00:17:10,880 --> 00:17:13,039
+raskust kahel erineval moel
+
+395
+00:17:13,039 --> 00:17:15,839
+kingapaelusga. Heal juhul sobed saadakse
+
+396
+00:17:15,839 --> 00:17:17,959
+ühel moel neid pael kinni, mis on
+
+397
+00:17:17,959 --> 00:17:20,439
+levinum viis ja ja halvemal juhul
+
+398
+00:17:20,439 --> 00:17:22,240
+kasutatakse krõpsudega jalanõusid, sest
+
+399
+00:17:22,240 --> 00:17:24,439
+see sidumine ei ole enam piisavalt
+
+400
+00:17:24,439 --> 00:17:26,640
+käepärane. Juba liiga keeruline tegevus
+
+401
+00:17:26,640 --> 00:17:29,760
+nagu lastel. Jah. Ehk et kui me 1015
+
+402
+00:17:29,760 --> 00:17:32,640
+aastat tagasi me alustasime, kui me
+
+403
+00:17:32,640 --> 00:17:34,760
+räägime metsaselju jaanist, mida silmas
+
+404
+00:17:34,760 --> 00:17:38,400
+kirjas, et alustasime puhtalt juba
+
+405
+00:17:38,400 --> 00:17:40,000
+eriala või ütleme siis selle kuls
+
+406
+00:17:40,000 --> 00:17:41,880
+spetsiifilistest asjadest, et me täna
+
+407
+00:17:41,880 --> 00:17:44,640
+alustame ikkagi looduses kõndimisest,
+
+408
+00:17:44,640 --> 00:17:47,919
+sae, kirve, noa ohutust tasutamisest
+
+409
+00:17:47,919 --> 00:17:50,440
+ikkagi väga palju kaugemalt. Inimesed on
+
+410
+00:17:50,440 --> 00:17:52,880
+ikkagi väga palju linnastunud
+
+411
+00:17:52,880 --> 00:17:55,600
+seal hulgas ka kümned tuhanded pered
+
+412
+00:17:55,600 --> 00:17:58,000
+kindlasti ka maapiirkondades
+
+413
+00:17:58,000 --> 00:18:01,039
+et see, et et ee ma saan öelda, et ma
+
+414
+00:18:01,039 --> 00:18:05,679
+elan maal ee sageli ei vähenda seda, et
+
+415
+00:18:05,679 --> 00:18:08,320
+mul on kelder, mul on kaevõue peal, mul
+
+416
+00:18:08,320 --> 00:18:11,480
+on puugutega sau ja ja muud sellised
+
+417
+00:18:11,480 --> 00:18:14,799
+maaelule ee liitavad liitavad nähtused
+
+418
+00:18:14,799 --> 00:18:16,640
+tasuhooneni välja, vaid sageli
+
+419
+00:18:16,640 --> 00:18:20,320
+tähendabki see siis ee elektris sõltuval
+
+420
+00:18:20,320 --> 00:18:24,960
+küttel seisvat nutimõja, kui mille õue
+
+421
+00:18:24,960 --> 00:18:29,080
+tatab Peenlamaa asemel siis rull ostab
+
+422
+00:18:29,080 --> 00:18:30,840
+rullmuru, mida niidetakse kaks korda
+
+423
+00:18:30,840 --> 00:18:33,960
+nädalas. et see on see on see on tõsine
+
+424
+00:18:33,960 --> 00:18:36,559
+probleem ka maainimiste juures ja noh
+
+425
+00:18:36,559 --> 00:18:38,840
+järjest lisanduvate siis nii-öelda
+
+426
+00:18:38,840 --> 00:18:41,559
+uusmaakate juures. See on nii ja naa.
+
+427
+00:18:41,559 --> 00:18:44,760
+Aga aga aga see onkin puskil on see
+
+428
+00:18:44,760 --> 00:18:48,760
+arusaam ikkagi olemas ee ka väga
+
+429
+00:18:48,760 --> 00:18:52,159
+paljudel noorematel inimestel. Ehk et ee
+
+430
+00:18:52,159 --> 00:18:54,240
+ehk et mets pakub kaitset, mis on ka mis
+
+431
+00:18:54,240 --> 00:18:56,840
+on ka tõsi. See on ka tõsi, sest et ei
+
+432
+00:18:56,840 --> 00:18:59,520
+võita täna metsad ja soode pärast ükski
+
+433
+00:18:59,520 --> 00:19:03,360
+armeel. Kui sa tahad lahingoludes ellu
+
+434
+00:19:03,360 --> 00:19:06,919
+jääda, siis hoia asulatest eemale. Ja
+
+435
+00:19:06,919 --> 00:19:08,640
+kui sa asjatest eemale hoiad, siis sa
+
+436
+00:19:08,640 --> 00:19:10,679
+oled tuba oledki loogilises
+
+437
+00:19:10,679 --> 00:19:14,480
+>> ja lihtsalt ee on vaja teada, kuidas
+
+438
+00:19:14,480 --> 00:19:16,360
+seal oma elu korraldada, omada mingeid
+
+439
+00:19:16,360 --> 00:19:20,400
+vahendeid, mingeid oskusid. Ee jah jah
+
+440
+00:19:20,400 --> 00:19:23,520
+mingeid teadmisi ja on võimalik looduses
+
+441
+00:19:23,520 --> 00:19:25,880
+pidada vastu nädalaid ja nädalaid, kuni
+
+442
+00:19:25,880 --> 00:19:29,000
+suurem auto on möö tulnud sinu kodu
+
+443
+00:19:29,000 --> 00:19:33,000
+linnas. Eks see jäi ka selle koolitused
+
+444
+00:19:33,000 --> 00:19:35,720
+hästi mulle meelde, et me keskendusime
+
+445
+00:19:35,720 --> 00:19:38,400
+just sellele linnaelule, sest no tõesti
+
+446
+00:19:38,400 --> 00:19:40,039
+ju me elame siin Tallinnas ja
+
+447
+00:19:40,039 --> 00:19:41,400
+põhimõtteliselt pool Eestit elab siin,
+
+448
+00:19:41,400 --> 00:19:43,679
+onju, et ee et see sama asi, millest sa
+
+449
+00:19:43,679 --> 00:19:44,840
+räägid, et inimene on nii ära
+
+450
+00:19:44,840 --> 00:19:47,840
+linnastunud, et ei oska tule õpetada
+
+451
+00:19:47,840 --> 00:19:50,440
+loodises jalutama kõigepealt, onju. Ee
+
+452
+00:19:50,440 --> 00:19:54,240
+aga kui sa mõtled nüüd drahvtiilistele
+
+453
+00:19:54,240 --> 00:19:56,360
+punktidele, et ütleme, mida sa soovitaks
+
+454
+00:19:56,360 --> 00:19:58,440
+linna inimesele, kui tekib ükskõik
+
+455
+00:19:58,440 --> 00:20:00,720
+milline kriis või noh ole hea võib-olla
+
+456
+00:20:00,720 --> 00:20:02,600
+selgitagi alguses ära, et mida tähendab
+
+457
+00:20:02,600 --> 00:20:05,919
+kriis, et noh kui elekter ära kaob ee
+
+458
+00:20:05,919 --> 00:20:07,400
+ilmselt saab seda kriisiks nimetada,
+
+459
+00:20:07,400 --> 00:20:08,720
+eksj.
+
+460
+00:20:08,720 --> 00:20:10,240
+Jaa, noh, kriisil on oma sellel
+
+461
+00:20:10,240 --> 00:20:12,600
+väljendil on oma definitsioon ja
+
+462
+00:20:12,600 --> 00:20:14,880
+ametlikult kasutatakse ju tegelikult
+
+463
+00:20:14,880 --> 00:20:16,480
+see, mida millest me rahvakeel kõneleme
+
+464
+00:20:16,480 --> 00:20:18,520
+kriisist, kui kriisis kasutatakse
+
+465
+00:20:18,520 --> 00:20:22,159
+erinevaid termineid, mis ei kõneta
+
+466
+00:20:22,159 --> 00:20:23,720
+tavainimest, seetõttu me oleme jäänud
+
+467
+00:20:23,720 --> 00:20:25,960
+selle kriisijuttu juurde, et see ei ole
+
+468
+00:20:25,960 --> 00:20:27,520
+ametlikult korrektne termin, aga me küll
+
+469
+00:20:27,520 --> 00:20:30,080
+saame aru, millest arvame aru saavad,
+
+470
+00:20:30,080 --> 00:20:33,559
+millest me räägime. Ee jah, ee me
+
+471
+00:20:33,559 --> 00:20:35,600
+räägime voolukatkestusest, siis see on
+
+472
+00:20:35,600 --> 00:20:38,200
+ka ee kahe otsaga asi. Ehk et jällegi
+
+473
+00:20:38,200 --> 00:20:40,799
+sõnub, mis piirkonnast me räägime, kui
+
+474
+00:20:40,799 --> 00:20:44,240
+voorulakestus on kuus tundi, viis-kuus
+
+475
+00:20:44,240 --> 00:20:47,640
+tundi talvel külmal ajal. Ee isegi kui
+
+476
+00:20:47,640 --> 00:20:49,360
+me räägime noh Viimsi ei ole küll
+
+477
+00:20:49,360 --> 00:20:51,720
+Tallinn, aga ta on osa suur Tallinnast,
+
+478
+00:20:51,720 --> 00:20:54,520
+et siinsamas Viimsis viis kuus tundi on
+
+479
+00:20:54,520 --> 00:20:56,840
+kogu Viimsi veebruarikuus miinus 20
+
+480
+00:20:56,840 --> 00:20:59,960
+kraadi juures ilma vooluta, siis ee on
+
+481
+00:20:59,960 --> 00:21:02,080
+see tõeline kriis. Kui me lähme siit
+
+482
+00:21:02,080 --> 00:21:04,840
+3050 kmit
+
+483
+00:21:04,840 --> 00:21:07,120
+idaääne lõuna poole,
+
+484
+00:21:07,120 --> 00:21:08,640
+siis
+
+485
+00:21:08,640 --> 00:21:10,600
+noh neil oli aastu tagasi kuus päeva
+
+486
+00:21:10,600 --> 00:21:12,520
+voov ära. Midagi ei juttu. Mitte trist
+
+487
+00:21:12,520 --> 00:21:14,200
+siin ei olnud. Hästi põlev
+
+488
+00:21:14,200 --> 00:21:16,520
+>> käisime tööl edasi ja no küünad oleks
+
+489
+00:21:16,520 --> 00:21:18,880
+läinud teisel nädalal käiku. Kenekas
+
+490
+00:21:18,880 --> 00:21:20,960
+käima. Külmik töötab, punkt töötab,
+
+491
+00:21:20,960 --> 00:21:23,000
+starling töötab, nett on olemas,
+
+492
+00:21:23,000 --> 00:21:25,559
+televiisor mängib. Mingit muret ei
+
+493
+00:21:25,559 --> 00:21:27,600
+olnud. Elektri aku pealt landid, elektri
+
+494
+00:21:27,600 --> 00:21:30,039
+pealt, keneka pealt valgus. Küsimust ei
+
+495
+00:21:30,039 --> 00:21:32,520
+ole, et kuus päeva ei ole ei olegi viis.
+
+496
+00:21:32,520 --> 00:21:34,200
+Ehk et see on jah väga tunnetuslik. Ehk
+
+497
+00:21:34,200 --> 00:21:36,480
+see seda ei saagi defineerida keegi
+
+498
+00:21:36,480 --> 00:21:39,080
+kuskilt väga selgelt ära, et mis hetkest
+
+499
+00:21:39,080 --> 00:21:42,000
+on. No nagu me oleme võtnud ee kümekond
+
+500
+00:21:42,000 --> 00:21:45,000
+aastat tagasi olid päris tõsiselt
+
+501
+00:21:45,000 --> 00:21:47,200
+arutelud selle üle, et mille me loeme
+
+502
+00:21:47,200 --> 00:21:48,840
+selleks ajads, kui inimesed teevad oleme
+
+503
+00:21:48,840 --> 00:21:51,000
+valmis ilma igasuguse kõrvalisa vaatama
+
+504
+00:21:51,000 --> 00:21:53,039
+saama. Tollel hetkel tundus see seitse
+
+505
+00:21:53,039 --> 00:21:55,520
+päeva mõistetükk. Täna me näeme, et
+
+506
+00:21:55,520 --> 00:21:59,039
+Ida-Ukrainas on inimesed seitse kuud ee
+
+507
+00:21:59,039 --> 00:22:01,640
+olnud ilma igasuguse kõrvalise abita et
+
+508
+00:22:01,640 --> 00:22:03,480
+tänase seitse päeva nagu kustut otsast
+
+509
+00:22:03,480 --> 00:22:05,039
+ei päde, et siis elanikkonnakaitse
+
+510
+00:22:05,039 --> 00:22:08,039
+kontseptsiooni asi dokument
+
+511
+00:22:08,039 --> 00:22:10,159
+kontseptsioonid üldse on nagu elus
+
+512
+00:22:10,159 --> 00:22:12,039
+elusad dokumendid oleks tagurine aeg
+
+513
+00:22:12,039 --> 00:22:14,279
+avanda ja väga tõsiselt üle vaadata ja
+
+514
+00:22:14,279 --> 00:22:16,200
+väga paljuski muuta. Aga me oleme praegu
+
+515
+00:22:16,200 --> 00:22:17,679
+ikkagi ametlikult selle seitsme päeva
+
+516
+00:22:17,679 --> 00:22:19,360
+juures [köhatab]
+
+517
+00:22:19,360 --> 00:22:23,559
+ja ja kui kui me peaksime olema valmis
+
+518
+00:22:23,559 --> 00:22:25,400
+seitse päeva ilma igasuguse kõrvalise
+
+519
+00:22:25,400 --> 00:22:27,600
+abita suure ulatusliku vooluga hakkas
+
+520
+00:22:27,600 --> 00:22:31,000
+see korral hakkama saama, siis
+
+521
+00:22:31,000 --> 00:22:33,880
+see kuidas ee metsüla kuskil kuni
+
+522
+00:22:33,880 --> 00:22:35,919
+pidevalt pool on ära, see seitse päeva
+
+523
+00:22:35,919 --> 00:22:37,400
+ei olegi nagu üldse mingi küsimus on.
+
+524
+00:22:37,400 --> 00:22:38,919
+Meil ongi need varud niikuinii olemas.
+
+525
+00:22:38,919 --> 00:22:40,600
+Korra nädalas käi ju poes. Nüüd peab
+
+526
+00:22:40,600 --> 00:22:42,520
+nüüd ta igapäevaselt
+
+527
+00:22:42,520 --> 00:22:45,640
+ja ja on hollised kellel üites küp on
+
+528
+00:22:45,640 --> 00:22:49,279
+olemas seal. Ja samas kui lähtume
+
+529
+00:22:49,279 --> 00:22:50,960
+suurlinnaaladest
+
+530
+00:22:50,960 --> 00:22:54,799
+siis seitse päeva on jälle teisipidi
+
+531
+00:22:54,799 --> 00:22:58,400
+jälle ebamestlik, sest et sest et ee
+
+532
+00:22:58,400 --> 00:23:01,159
+kujutame ette kaasaegse elamu avatud
+
+533
+00:23:01,159 --> 00:23:03,440
+planeeringuga on noore perere korterid,
+
+534
+00:23:03,440 --> 00:23:05,120
+kus vees ja naine elavad, lapsi
+
+535
+00:23:05,120 --> 00:23:07,039
+võib-olla veel pole. on meil saatud
+
+536
+00:23:07,039 --> 00:23:09,279
+planeeringuga hökker elutuba, tussiruum
+
+537
+00:23:09,279 --> 00:23:11,400
+ja magamistuba. Võib-olla heal juhul
+
+538
+00:23:11,400 --> 00:23:13,600
+väike lõdukene on. Kuhu sa sinna nii
+
+539
+00:23:13,600 --> 00:23:16,799
+varusid tekitad? Kui
+
+540
+00:23:16,799 --> 00:23:19,159
+siin tuleb õnneks õnneks käiku see, et
+
+541
+00:23:19,159 --> 00:23:21,880
+enamusel, kui me räägime põlis Eestimaa
+
+542
+00:23:21,880 --> 00:23:23,960
+elanikest ehk eestlastest, enamusel on
+
+543
+00:23:23,960 --> 00:23:26,600
+kuskil maavanaema või mingi onu või tädi
+
+544
+00:23:26,600 --> 00:23:30,279
+või ee ema ema või isa suvila või kuskil
+
+545
+00:23:30,279 --> 00:23:32,480
+mingil kohal, mis on ee palju
+
+546
+00:23:32,480 --> 00:23:35,440
+jätkusuutlikumad ee keskkonnad.
+
+547
+00:23:35,440 --> 00:23:37,480
+selliselt sinipriisiga toimeetuks. Ehk
+
+548
+00:23:37,480 --> 00:23:39,840
+et naljatame siin maangi öelnud, et
+
+549
+00:23:39,840 --> 00:23:42,440
+suurlinna kehaasustusala kaasaegsetes
+
+550
+00:23:42,440 --> 00:23:45,039
+korterites enamatele inimestele kõige
+
+551
+00:23:45,039 --> 00:23:47,640
+parem kriisivaru on tük kanister
+
+552
+00:23:47,640 --> 00:23:49,559
+mootorikus.
+
+553
+00:23:49,559 --> 00:23:51,799
+Pane paalt täis ja taos kitus pura
+
+554
+00:23:51,799 --> 00:23:53,799
+esimesel võimalusel, kui sul on kuhu
+
+555
+00:23:53,799 --> 00:23:56,159
+minna. Kui sul on suvila, maakodu, kus
+
+556
+00:23:56,159 --> 00:23:58,400
+iganes Lõuna-Eestis. Tänupäeva auto
+
+557
+00:23:58,400 --> 00:24:01,279
+sõidab ühe kanistriga väga kaugele. See
+
+558
+00:24:01,279 --> 00:24:04,360
+oli hästi huvitav, mis tuli si
+
+559
+00:24:04,360 --> 00:24:07,159
+koolitusel välja, et ee et ütleme, kui
+
+560
+00:24:07,159 --> 00:24:09,440
+on kriisiolukord, kas elekter kaob ära
+
+561
+00:24:09,440 --> 00:24:11,559
+või miski miski muu veel hullem, onju,
+
+562
+00:24:11,559 --> 00:24:14,279
+et ee millised kuidas asja hakkavad
+
+563
+00:24:14,279 --> 00:24:16,640
+asjade väärtused järjest muutuma ja siis
+
+564
+00:24:16,640 --> 00:24:19,039
+sa tõid välja, et ee mis on nagu top 10
+
+565
+00:24:19,039 --> 00:24:21,320
+asja, mis ee on kõige väärtuslikumad on
+
+566
+00:24:21,320 --> 00:24:24,240
+ju kriisiolukorras, et mis on ee noh sa
+
+567
+00:24:24,240 --> 00:24:26,840
+mainisid kanistrit ee kas see on siis
+
+568
+00:24:26,840 --> 00:24:28,159
+number üks?
+
+569
+00:24:28,159 --> 00:24:31,320
+>> Ee jah, ta on seal üsna lähedal. ehk et
+
+570
+00:24:31,320 --> 00:24:33,679
+ee kui me räägime ee seal ütleme
+
+571
+00:24:33,679 --> 00:24:35,279
+esimesest nädalast, siis kindlasti on
+
+572
+00:24:35,279 --> 00:24:37,399
+mootori külus. Kui me räägime pikemas
+
+573
+00:24:37,399 --> 00:24:39,600
+kriisis, olgu selleks näiteks teine
+
+574
+00:24:39,600 --> 00:24:42,480
+maailmasõda sõda Ukrainas,
+
+575
+00:24:42,480 --> 00:24:45,880
+nuud muud sellised,
+
+576
+00:24:45,880 --> 00:24:48,279
+ütleme, et jah pikemad pikemad kestuvad
+
+577
+00:24:48,279 --> 00:24:50,520
+kriisid, siis on esikohale maandub
+
+578
+00:24:50,520 --> 00:24:52,120
+tahtlemata
+
+579
+00:24:52,120 --> 00:24:54,679
+joogialkohol. Ehk et
+
+580
+00:24:54,679 --> 00:24:57,320
+desinitseerivisvahend,
+
+581
+00:24:57,320 --> 00:24:59,200
+ka fütuspilt lampidele toidu
+
+582
+00:24:59,200 --> 00:25:03,200
+valmistamisel on ta abiks. Aga aga ka
+
+583
+00:25:03,200 --> 00:25:05,320
+loomulikult see, mida oma olemuses on
+
+584
+00:25:05,320 --> 00:25:09,600
+alkohol on alkohol, joov alkohol ja ee
+
+585
+00:25:09,600 --> 00:25:13,120
+ta muutub ta muutubutaks number üks seal
+
+586
+00:25:13,120 --> 00:25:16,399
+hiljemalt teise mäalal ja võidab see,
+
+587
+00:25:16,399 --> 00:25:19,960
+kellel on käega rohkem rohkem võib-olla
+
+588
+00:25:19,960 --> 00:25:22,080
+vahendeid selle valmistamiseks. Ma ei
+
+589
+00:25:22,080 --> 00:25:23,960
+tea, seda võib vist avalikult ju öelda
+
+590
+00:25:23,960 --> 00:25:27,039
+teha. Neil ei ole puskari asi. Neil ei
+
+591
+00:25:27,039 --> 00:25:30,000
+ole päris ausad. Aga kellel on seal
+
+592
+00:25:30,000 --> 00:25:32,279
+vanused? Sest et kes siin minu alused
+
+593
+00:25:32,279 --> 00:25:35,039
+vanemad mäletavad ju veel pikk kriisiaeg
+
+594
+00:25:35,039 --> 00:25:36,919
+või kogu see peria kriisiaeg midagi
+
+595
+00:25:36,919 --> 00:25:39,760
+poolt saada ja ja kõik käisid sees
+
+596
+00:25:39,760 --> 00:25:42,200
+poolit. Kõik käis pooliku kaudu ja
+
+597
+00:25:42,200 --> 00:25:44,279
+allkohol oli maksevahend, kuna paha ei
+
+598
+00:25:44,279 --> 00:25:47,679
+olnud usaldusväärne ja ja nii see on ka
+
+599
+00:25:47,679 --> 00:25:49,399
+olnud varasematel aegadel ja olnud
+
+600
+00:25:49,399 --> 00:25:51,679
+tänasel päeval. Et nüüd ütlagi, et
+
+601
+00:25:51,679 --> 00:25:54,360
+sularaha on meil käes vähe. Lastikraha
+
+602
+00:25:54,360 --> 00:25:56,840
+kaotab laiulatus voolukatjasse puhul
+
+603
+00:25:56,840 --> 00:25:58,919
+väga ruttu oma väärtuse. õigemini ta ei
+
+604
+00:25:58,919 --> 00:26:02,000
+omagi mingit vähendust ja tekivad
+
+605
+00:26:02,000 --> 00:26:03,559
+alternatiiv asemele, milleks
+
+606
+00:26:03,559 --> 00:26:06,039
+rahvusvaheliselt on sõltuvalt
+
+607
+00:26:06,039 --> 00:26:09,520
+prüsikestusest ei noh mitmesse millisse
+
+608
+00:26:09,520 --> 00:26:11,760
+järkumine jõudnud ee tähts järjekord
+
+609
+00:26:11,760 --> 00:26:13,960
+pole oluline oluline aga mootorikus
+
+610
+00:26:13,960 --> 00:26:16,559
+alkohol järj trit see on kas siis sool
+
+611
+00:26:16,559 --> 00:26:18,360
+suhkur kui tubakas seal kolmanda koha
+
+612
+00:26:18,360 --> 00:26:20,080
+peal Brasiilias on näiteks tubakas on
+
+613
+00:26:20,080 --> 00:26:24,279
+teise koha peal on hirmsas tos ra
+
+614
+00:26:24,279 --> 00:26:27,799
+>> jah see ongi ee nagu kasvõi see fakt
+
+615
+00:26:27,799 --> 00:26:29,760
+igaüks see, kes on kunagi maal kasvanud,
+
+616
+00:26:29,760 --> 00:26:32,399
+siis siis teavad, et jah, et ee viina
+
+617
+00:26:32,399 --> 00:26:34,039
+eest sai igasuguseid töid endale ära
+
+618
+00:26:34,039 --> 00:26:35,720
+tellida, et kui naabri veel oli traktor,
+
+619
+00:26:35,720 --> 00:26:37,440
+oli vaja põldu võnda, onju, siis said
+
+620
+00:26:37,440 --> 00:26:40,159
+maksta viinas. Aga tänapäeval jah
+
+621
+00:26:40,159 --> 00:26:42,760
+sellised ee noh kasvõi selle fakti
+
+622
+00:26:42,760 --> 00:26:45,679
+sellele faktile mõtlemine ee tuletab
+
+623
+00:26:45,679 --> 00:26:48,120
+meelde, kui ära harjunud oled sa
+
+624
+00:26:48,120 --> 00:26:50,039
+mingisuguste mugavustega. Ja see raha
+
+625
+00:26:50,039 --> 00:26:51,679
+küsimus on ka hästi huvitav, et sul võib
+
+626
+00:26:51,679 --> 00:26:53,000
+ju olla seal pangakaardil on ju
+
+627
+00:26:53,000 --> 00:26:55,960
+väga-väga palju raha, aga kui see keegi
+
+628
+00:26:55,960 --> 00:26:57,320
+ei saa seda vastu võtta, see
+
+629
+00:26:57,320 --> 00:26:59,080
+elektriterminal ei tööta, onju, et siis
+
+630
+00:26:59,080 --> 00:27:02,120
+on see ju täiesti väärtus plastikjunn.
+
+631
+00:27:02,120 --> 00:27:04,399
+ongi mõistlik kriisitus valmistudes.
+
+632
+00:27:04,399 --> 00:27:06,600
+Isegi kui sul ei ole toiduvarusid,
+
+633
+00:27:06,600 --> 00:27:08,320
+medikamente, mingisuguseid varusid
+
+634
+00:27:08,320 --> 00:27:10,640
+võimalik kodus luua, siis lisad sellele
+
+635
+00:27:10,640 --> 00:27:12,600
+noh olgi naljaga öeldud kanistrile,
+
+636
+00:27:12,600 --> 00:27:16,919
+kütusele auto pakiruumis ee võiks olla
+
+637
+00:27:16,919 --> 00:27:19,039
+noh vastavalt tema võimalustele muidugi,
+
+638
+00:27:19,039 --> 00:27:20,919
+aga võiks olla mingi protsent hoiustest
+
+639
+00:27:20,919 --> 00:27:23,200
+sularahas. Ehk et suraraha hakkab üsna
+
+640
+00:27:23,200 --> 00:27:25,480
+ruttu oma väärtust kaotama
+
+641
+00:27:25,480 --> 00:27:28,320
+laiavaatustiku kriisi korral, aga samas
+
+642
+00:27:28,320 --> 00:27:31,200
+ee aga samas ee see ei juhtu esimese
+
+643
+00:27:31,200 --> 00:27:33,159
+paari kolme päeva sul või noh juhtub
+
+644
+00:27:33,159 --> 00:27:35,000
+üsna vähe, nii et hinnad hakkavad
+
+645
+00:27:35,000 --> 00:27:37,320
+tõusma, aga aga oluliselt mitte nii nii
+
+646
+00:27:37,320 --> 00:27:40,320
+drastiliselt ja see aitab aitab hädast
+
+647
+00:27:40,320 --> 00:27:42,799
+välja väga paljuski. See sularaha tundub
+
+648
+00:27:42,799 --> 00:27:46,360
+pole hea selline selline valuuta, et kui
+
+649
+00:27:46,360 --> 00:27:48,519
+sularaha veel toimib ja kehtib, siis on
+
+650
+00:27:48,519 --> 00:27:51,640
+justkui lootus, et kõik naaseb tavalise
+
+651
+00:27:51,640 --> 00:27:53,120
+olukorra juurde ja mida väiksemaks see
+
+652
+00:27:53,120 --> 00:27:55,360
+lootus jääb, seda väiksemaks, seda
+
+653
+00:27:55,360 --> 00:27:57,399
+vähema sularaha väärtus põhimõtteliselt
+
+654
+00:27:57,399 --> 00:27:57,840
+nagu
+
+655
+00:27:57,840 --> 00:27:59,399
+>> jah hakkavad teised alternatiivsed
+
+656
+00:27:59,399 --> 00:28:01,519
+valuutad teda asendama, millest ennem
+
+657
+00:28:01,519 --> 00:28:05,399
+uus tüüpi on. Aga on sul mingisugune
+
+658
+00:28:05,399 --> 00:28:07,399
+summa ka mõeldud peas, mis võiks näiteks
+
+659
+00:28:07,399 --> 00:28:10,840
+ühel inimesel olla sularaha ee kodu
+
+660
+00:28:10,840 --> 00:28:12,240
+kuskil saatis?
+
+661
+00:28:12,240 --> 00:28:14,360
+>> No esiteks ei saa olla see kindlasti
+
+662
+00:28:14,360 --> 00:28:15,960
+kindlasti suurem see summa kui
+
+663
+00:28:15,960 --> 00:28:17,519
+panggakont
+
+664
+00:28:17,519 --> 00:28:19,840
+nulle on. Ei, mul ei ole see mõelnud,
+
+665
+00:28:19,840 --> 00:28:21,640
+seda ei saagi mõelda, sest et see sõltub
+
+666
+00:28:21,640 --> 00:28:23,320
+hästi palju inimese sissetulekust, aga
+
+667
+00:28:23,320 --> 00:28:26,080
+sõltub ka võimalusest elukest. Ehk et
+
+668
+00:28:26,080 --> 00:28:28,279
+vihashussal, suurlinnas korterites
+
+669
+00:28:28,279 --> 00:28:30,399
+elavatel inimestel, baasaegsetes
+
+670
+00:28:30,399 --> 00:28:32,440
+väikestes korterites elavad inimesed,
+
+671
+00:28:32,440 --> 00:28:33,880
+aga veel neid on nooremad inimesed,
+
+672
+00:28:33,880 --> 00:28:36,000
+nende kulutused on väiksemad. No ei ole
+
+673
+00:28:36,000 --> 00:28:40,320
+lapsi, ei ole ee seal majapidamiskulud
+
+674
+00:28:40,320 --> 00:28:43,320
+kõrged ja ja nende inimeste teenistusele
+
+675
+00:28:43,320 --> 00:28:46,360
+teistpidi on väga parem. Äkki et ee ja
+
+676
+00:28:46,360 --> 00:28:49,200
+ja samas neil ei ole võimalus luua omale
+
+677
+00:28:49,200 --> 00:28:51,720
+reserve, neil ei ole varus, neil ei ole
+
+678
+00:28:51,720 --> 00:28:53,799
+võimalus neil võrgustiku ka võib-olla
+
+679
+00:28:53,799 --> 00:28:56,840
+kuidas neid ankooli ümber janada. Nendel
+
+680
+00:28:56,840 --> 00:28:59,080
+inimestel peaks see olema palju suurem
+
+681
+00:28:59,080 --> 00:29:01,919
+ja samas inimesed teevad maapiirkonnas,
+
+682
+00:29:01,919 --> 00:29:04,880
+kellel on talverpuldris
+
+683
+00:29:04,880 --> 00:29:07,919
+abulaps sisse tehtud, sadade kaupa,
+
+684
+00:29:07,919 --> 00:29:10,440
+erinevaid toite puudistatud,
+
+685
+00:29:10,440 --> 00:29:13,519
+küttepuud aastaks ette varutud, seal on
+
+686
+00:29:13,519 --> 00:29:15,960
+sularaha vaja nii palju, et ja ütleme
+
+687
+00:29:15,960 --> 00:29:17,919
+kütuse tagavara seal 100 kond liitrit
+
+688
+00:29:17,919 --> 00:29:20,640
+või rohkem ee jooksvalt hoitakse, siis
+
+689
+00:29:20,640 --> 00:29:22,600
+ee nendel inimestel on see summa
+
+690
+00:29:22,600 --> 00:29:24,559
+oluliselt väiksem, et see ongi ja sõltub
+
+691
+00:29:24,559 --> 00:29:26,600
+ka hästi palju leipal suurusest.
+
+692
+00:29:26,600 --> 00:29:30,120
+Ja ja nõistlik on selle arusaamiseni
+
+693
+00:29:30,120 --> 00:29:32,159
+peab inimene ise jõudma ja sõltub jah
+
+694
+00:29:32,159 --> 00:29:34,399
+väga-väga paljuist asjaolist. Kui sul
+
+695
+00:29:34,399 --> 00:29:36,559
+juba ka kuidas 100 eur kõrvale on
+
+696
+00:29:36,559 --> 00:29:39,840
+pandud, on see midagi. Kui sul on 3000
+
+697
+00:29:39,840 --> 00:29:44,200
+kõrvale pandud, siis on see juba hea. Ee
+
+698
+00:29:44,200 --> 00:29:47,360
+aga aga see sõltub hästi palju nendest
+
+699
+00:29:47,360 --> 00:29:49,720
+nendest oludest ja tingimustest
+
+700
+00:29:49,720 --> 00:29:50,559
+nimetasin.
+
+701
+00:29:50,559 --> 00:29:52,200
+>> Mhm.
+
+702
+00:29:52,200 --> 00:29:55,720
+Sa rääkisid huvitava loo
+
+703
+00:29:55,720 --> 00:29:57,600
+vist, kui ma õigesti mäletan, oli see
+
+704
+00:29:57,600 --> 00:30:00,519
+vestluses naabrimehega, kes näitas selle
+
+705
+00:30:00,519 --> 00:30:03,799
+väga uhkelt varustatud keldrit, mis tal
+
+706
+00:30:03,799 --> 00:30:06,080
+kõik oli. Seal oli igasuguseid asju
+
+707
+00:30:06,080 --> 00:30:08,640
+täis, onju ja ütles, et tead, et kus
+
+708
+00:30:08,640 --> 00:30:10,760
+sinu kus sinu varud on, onju. siis sina
+
+709
+00:30:10,760 --> 00:30:12,360
+lihtsalt näitasid talle oma relvak
+
+710
+00:30:12,360 --> 00:30:13,919
+>> ja see need on võõrad suled seal
+
+711
+00:30:13,919 --> 00:30:16,399
+tegelult sõber vene räassa
+
+712
+00:30:16,399 --> 00:30:19,799
+hea kaasvõtta ju 90 päeva algusest seal
+
+713
+00:30:19,799 --> 00:30:21,799
+ellujää ja kaas kaubmatkaja ja
+
+714
+00:30:21,799 --> 00:30:25,440
+kaitseliitlane ja ja ja sõjaväelane
+
+715
+00:30:25,440 --> 00:30:28,880
+endine. See juhtus temale jant oli või
+
+716
+00:30:28,880 --> 00:30:31,399
+on ta siiamaani patsiifist, kes on
+
+717
+00:30:31,399 --> 00:30:34,679
+prepper oli tohutu betoon kelder kõik
+
+718
+00:30:34,679 --> 00:30:36,360
+tuhande aasta poik ja medikamendid mis
+
+719
+00:30:36,360 --> 00:30:37,880
+taga kõik oli aga vot relva käega ei
+
+720
+00:30:37,880 --> 00:30:40,440
+kuulnud nii aga käisid nad kõnelas
+
+721
+00:30:40,440 --> 00:30:43,519
+juures saunas ja ja
+
+722
+00:30:43,519 --> 00:30:46,440
+ühe korra noh võtsid seal pütsi või viis
+
+723
+00:30:46,440 --> 00:30:48,279
+sauna ja ja siis see naaber näitas
+
+724
+00:30:48,279 --> 00:30:53,039
+omale, et näed saad kõik kõva kaug ja et
+
+725
+00:30:53,039 --> 00:30:55,360
+nad suur seal näitab ette nädala pärast
+
+726
+00:30:55,360 --> 00:30:56,519
+olid siis ratsas
+
+727
+00:30:56,519 --> 00:30:59,880
+Jah ja ja olid jälle sa peale salla
+
+728
+00:30:59,880 --> 00:31:02,320
+napsut ja küsis vene käest jälle prou
+
+729
+00:31:02,320 --> 00:31:05,480
+uurida äkki näh ellujää näita nägi te
+
+730
+00:31:05,480 --> 00:31:07,799
+nädalavahetus minu juk tuumasõja käeld
+
+731
+00:31:07,799 --> 00:31:11,159
+näita kus su varub vä ja tegi relevakapi
+
+732
+00:31:11,159 --> 00:31:13,679
+ukse lahkem pats liitas joo korralik
+
+733
+00:31:13,679 --> 00:31:15,919
+arse ja siis see naabrimees kallid
+
+734
+00:31:15,919 --> 00:31:18,720
+naabrimees minu sõja minu sõjaaja varud
+
+735
+00:31:18,720 --> 00:31:21,720
+on sinu kelbris ehk et jaa kui meil ei
+
+736
+00:31:21,720 --> 00:31:24,679
+ole mõte ikkagi jah selles et kui kui sa
+
+737
+00:31:24,679 --> 00:31:27,760
+ei ole valmis suutlik, tahtlik ee
+
+738
+00:31:27,760 --> 00:31:30,440
+kaitsma neid varusid ee siis ja
+
+739
+00:31:30,440 --> 00:31:32,919
+iseennast oma meret, siis sama hästi sul
+
+740
+00:31:32,919 --> 00:31:36,279
+neid ei ole, võetakse sul käest ära ja
+
+741
+00:31:36,279 --> 00:31:38,399
+midagi midagi teha ei ole, sest et ee
+
+742
+00:31:38,399 --> 00:31:41,360
+laiemate kriiside puhul ee ikkagi
+
+743
+00:31:41,360 --> 00:31:43,440
+vallandud selline spontaanne vägival
+
+744
+00:31:43,440 --> 00:31:46,080
+rüüstamised ja ja need ei ole reina,
+
+745
+00:31:46,080 --> 00:31:47,760
+need ei ole sellised kriminaalid, keda
+
+746
+00:31:47,760 --> 00:31:49,360
+on ju tegelikult igas ühistones
+
+747
+00:31:49,360 --> 00:31:52,200
+protsentuaalselt kordusi vähe. Need on
+
+748
+00:31:52,200 --> 00:31:54,519
+suuremas osas reeglina meeleheitel
+
+749
+00:31:54,519 --> 00:31:56,760
+läinud inimesed, kellel ongi lapsed
+
+750
+00:31:56,760 --> 00:31:58,679
+kodus näljas ja külmas ja kes siis
+
+751
+00:31:58,679 --> 00:32:01,559
+ühinevad jõukudeks just selle sama
+
+752
+00:32:01,559 --> 00:32:04,000
+lühendava teguri kaudu, mille nimeks on
+
+753
+00:32:04,000 --> 00:32:07,279
+meeleheide ja nemad võtavad sealt jõudu
+
+754
+00:32:07,279 --> 00:32:10,120
+ülengäide. Nad ei soovi asuda kellegagi
+
+755
+00:32:10,120 --> 00:32:12,080
+tulevad üleüldse, kui neil on mingit
+
+756
+00:32:12,080 --> 00:32:15,039
+tuli nad ka sellisel juhul ee nad
+
+757
+00:32:15,039 --> 00:32:17,039
+hoiavad hoiavad eemale, kus
+
+758
+00:32:17,039 --> 00:32:18,600
+pritsitatakse gaasi. Nad ei lähe
+
+759
+00:32:18,600 --> 00:32:21,440
+majadesse, kus trepikoad on blokeeritud.
+
+760
+00:32:21,440 --> 00:32:24,519
+Nad vähemalt sinna, kus on võit lõppta,
+
+761
+00:32:24,519 --> 00:32:26,679
+kus neile vastu ei hakata. Nad on üks
+
+762
+00:32:26,679 --> 00:32:28,880
+inimesed. Nad ei ole inimesed nagu meie
+
+763
+00:32:28,880 --> 00:32:30,720
+praegu siin majas kõik olema. Võib-olla
+
+764
+00:32:30,720 --> 00:32:32,320
+lihtsalt meeleheitele läinud inimesed,
+
+765
+00:32:32,320 --> 00:32:34,279
+nad ei ole nii-öelda elukutselised
+
+766
+00:32:34,279 --> 00:32:35,799
+kurjan.
+
+767
+00:32:35,799 --> 00:32:39,039
+on seal mingi kriitiline siuke piir ka
+
+768
+00:32:39,039 --> 00:32:42,159
+ühiskonnas või või niimoodi mõelda, et
+
+769
+00:32:42,159 --> 00:32:45,240
+millal saab siis nagu vägivald saab
+
+770
+00:32:45,240 --> 00:32:47,279
+põhiliseks jõuks ja noh nagu sa ütlesid
+
+771
+00:32:47,279 --> 00:32:49,559
+ka, et et see ei ole tihtipeale mingi
+
+772
+00:32:49,559 --> 00:32:51,200
+kriminaalne väga, et see on puhas
+
+773
+00:32:51,200 --> 00:32:52,480
+ellujäämine
+
+774
+00:32:52,480 --> 00:32:54,639
+>> see sõltub jah aastaajast kui me suvisel
+
+775
+00:32:54,639 --> 00:32:57,000
+ajal on see ju maksa pikem see piir aga
+
+776
+00:32:57,000 --> 00:32:59,960
+hästi laiali või tõmmati selle keskid
+
+777
+00:32:59,960 --> 00:33:01,200
+selle joone neljanda viienda päeva
+
+778
+00:33:01,200 --> 00:33:04,480
+vahele ehk et ee neljas öö vastu
+
+779
+00:33:04,480 --> 00:33:07,760
+viiendab päeva on on teid sõks
+
+780
+00:33:07,760 --> 00:33:11,039
+murdepunktid on olnud ja ja no ei ole
+
+781
+00:33:11,039 --> 00:33:13,440
+põhjust arvata, et ka siin mingil
+
+782
+00:33:13,440 --> 00:33:15,039
+loodame, et ei tule, aga mingi siukese
+
+783
+00:33:15,039 --> 00:33:17,200
+olukorra pukedes on on see piir umbes
+
+784
+00:33:17,200 --> 00:33:18,120
+samal kohal.
+
+785
+00:33:18,120 --> 00:33:20,760
+>> A soovitaksid sa lisaks ütleme
+
+786
+00:33:20,760 --> 00:33:22,760
+sularahale ja mõnele muule varule siis,
+
+787
+00:33:22,760 --> 00:33:25,320
+et ikkagi inimene mõtleks ka sellele, et
+
+788
+00:33:25,320 --> 00:33:27,360
+tal võiks olla
+
+789
+00:33:27,360 --> 00:33:29,559
+ligipääs velvale või või kodus endal
+
+790
+00:33:29,559 --> 00:33:31,360
+padjal veel relv?
+
+791
+00:33:31,360 --> 00:33:35,320
+>> Ee jah, loomulikult. Ee aga kui on pelg
+
+792
+00:33:35,320 --> 00:33:38,159
+ee tulirelvale vastu, siis on abi juba
+
+793
+00:33:38,159 --> 00:33:40,159
+ka sellest, kui on mõned balloonid
+
+794
+00:33:40,159 --> 00:33:42,799
+vahutud tippergaasi.
+
+795
+00:33:42,799 --> 00:33:46,240
+Nimi on eksitav. Ehk et ee närvikaas on
+
+796
+00:33:46,240 --> 00:33:47,799
+kaas. Nimelt see pipragaasiks on
+
+797
+00:33:47,799 --> 00:33:49,919
+tegelikult pipratula, et see on kõige
+
+798
+00:33:49,919 --> 00:33:51,360
+kõige kindlam. See töötab pipal juhul,
+
+799
+00:33:51,360 --> 00:33:53,080
+kui inimene on joobes, narkojoomes
+
+800
+00:33:53,080 --> 00:33:55,039
+joobes. Kõi tegemist on mingisuguse
+
+801
+00:33:55,039 --> 00:33:56,679
+haige loomaga, siis närvigaasid ei
+
+802
+00:33:56,679 --> 00:33:58,559
+pruugi avalti enne peal töötada. Küll
+
+803
+00:33:58,559 --> 00:34:00,440
+aga tipr mõjub füüsiliselt, mitte
+
+804
+00:34:00,440 --> 00:34:02,799
+keemiliselt. ta lihtsalt limasnahtadele
+
+805
+00:34:02,799 --> 00:34:05,279
+sattedes muudab inimese teov võimetuks
+
+806
+00:34:05,279 --> 00:34:07,880
+ja ja pipra minetamist seda pipragaasiks
+
+807
+00:34:07,880 --> 00:34:10,919
+nagu ka nimetad see pipragaas ee on juba
+
+808
+00:34:10,919 --> 00:34:13,720
+on juba piisavalt hea ee hea vahend ehk
+
+809
+00:34:13,720 --> 00:34:18,240
+etapäraselt toime tulla aga aga muidugi
+
+810
+00:34:18,240 --> 00:34:22,720
+tänapäeval on väga lihtne hankida omale
+
+811
+00:34:22,720 --> 00:34:25,040
+siledaraud tavaline kaheraude jahipüsk
+
+812
+00:34:25,040 --> 00:34:27,200
+kasvõi politseis on liti sellele luva
+
+813
+00:34:27,200 --> 00:34:29,679
+teha tal hoiutingimused on oluliselt
+
+814
+00:34:29,679 --> 00:34:31,200
+need nõudmised on oluliselt madalad AT
+
+815
+00:34:31,200 --> 00:34:33,440
+vintraudsetele relvadele ja luban
+
+816
+00:34:33,440 --> 00:34:36,119
+lihtsam saada. Ee need relvad ei maksa
+
+817
+00:34:36,119 --> 00:34:39,879
+midagi sisuliselt. Ee kasutatud jahivüši
+
+818
+00:34:39,879 --> 00:34:42,359
+kaheraud see saab kätte seal juba 100150
+
+819
+00:34:42,359 --> 00:34:45,679
+eurole ja üldiselt on nad täiesti
+
+820
+00:34:45,679 --> 00:34:47,399
+piisavad selles seisukorrad. Isegi kui
+
+821
+00:34:47,399 --> 00:34:49,960
+nad on 60 aastat van tuulapüssi. Täiesti
+
+822
+00:34:49,960 --> 00:34:52,480
+piisavalt selleks, et ee 5 k1 meetri
+
+823
+00:34:52,480 --> 00:34:55,159
+pealt rünnet tõrjuda. Ee ei tea sa palju
+
+824
+00:34:55,159 --> 00:34:57,119
+harjutamas käima nendega laskmist, sest
+
+825
+00:34:57,119 --> 00:35:00,640
+et pilv laiali paisud pilvhaavleid ei
+
+826
+00:35:00,640 --> 00:35:03,760
+jää ka väga täpselt sitt
+
+827
+00:35:03,760 --> 00:35:10,000
+ehk et paheraudne kapris ee pihunäis ee
+
+828
+00:35:10,000 --> 00:35:12,280
+haavitega padruneid on meeldi parem kui
+
+829
+00:35:12,280 --> 00:35:14,240
+lõiplegaasi. Jah.
+
+830
+00:35:14,240 --> 00:35:17,359
+kui sa inimesi koolitad ja nagu ma
+
+831
+00:35:17,359 --> 00:35:18,960
+ütlesin, siis mina käisin ka ju, me
+
+832
+00:35:18,960 --> 00:35:21,880
+käisime kontori kollektiiviga koolitusel
+
+833
+00:35:21,880 --> 00:35:26,119
+sinu juures, et mida sa märkad, mis osas
+
+834
+00:35:26,119 --> 00:35:29,160
+inimesed kõige kõige kehtemini
+
+835
+00:35:29,160 --> 00:35:31,119
+valmistunud on või või millele nad üldse
+
+836
+00:35:31,119 --> 00:35:33,960
+ei oska nagu mõelda?
+
+837
+00:35:33,960 --> 00:35:37,119
+>> Siin on tegelikult mitu võ seltskonnad,
+
+838
+00:35:37,119 --> 00:35:40,079
+kes ee tulevad teavikult koolitustele ja
+
+839
+00:35:40,079 --> 00:35:43,160
+nende ee vaimne valmisolek on oluliselt
+
+840
+00:35:43,160 --> 00:35:44,200
+kõrge.
+
+841
+00:35:44,200 --> 00:35:45,960
+on seltskondi, kes on suunatud
+
+842
+00:35:45,960 --> 00:35:47,960
+poolikusele. Seal on see pint kirjuumas,
+
+843
+00:35:47,960 --> 00:35:52,200
+ta hulgas on väga selgelt asja tajuvaid
+
+844
+00:35:52,200 --> 00:35:54,400
+ohtuvaid inimesi, aga seal hulgas on ka
+
+845
+00:35:54,400 --> 00:35:57,160
+inimesi, kes ee
+
+846
+00:35:57,160 --> 00:36:01,119
+on tehnini valmistunud. On inimesi, kes
+
+847
+00:36:01,119 --> 00:36:03,560
+näiteks tulevad kriisikoolitusele üt, et
+
+848
+00:36:03,560 --> 00:36:05,440
+nad kaks nädalat tagasi lõud oma kodus
+
+849
+00:36:05,440 --> 00:36:07,680
+kahju välja võtta, välja lõppuda, sest
+
+850
+00:36:07,680 --> 00:36:11,599
+see võtsid liigsat ruumi. Ee elektriküte
+
+851
+00:36:11,599 --> 00:36:13,119
+on täiesti stabiilsem koju. No see on
+
+852
+00:36:13,119 --> 00:36:14,680
+selge, et inimene ei ole väga kaugele
+
+853
+00:36:14,680 --> 00:36:17,920
+mõelnud ee sellest elektriadiapurist,
+
+854
+00:36:17,920 --> 00:36:22,200
+et et on täiesti seinast seinav, aga ee
+
+855
+00:36:22,200 --> 00:36:26,040
+ee ma rõõmuga näen, et viimase viie,
+
+856
+00:36:26,040 --> 00:36:28,280
+nelja viie aasta jooksul on oluliselt
+
+857
+00:36:28,280 --> 00:36:32,839
+hakanud lähenema selline ee tendents või
+
+858
+00:36:32,839 --> 00:36:34,800
+selline suttumine
+
+859
+00:36:34,800 --> 00:36:38,480
+nagu seda oli või noh ikkagi on ka
+
+860
+00:36:38,480 --> 00:36:40,960
+siiamaani kohata, et kõik ebamugava peab
+
+861
+00:36:40,960 --> 00:36:43,359
+minu eest ära tegema keegi teine. et see
+
+862
+00:36:43,359 --> 00:36:45,960
+ee käib eelkõige ka suurlinnade
+
+863
+00:36:45,960 --> 00:36:49,040
+ja ja ee suurlinnade siis ümbruse
+
+864
+00:36:49,040 --> 00:36:52,440
+elanike kohta, kes kes [köhatab]
+
+865
+00:36:52,440 --> 00:36:55,280
+vabandust, kes siis ee näevad seda, et
+
+866
+00:36:55,280 --> 00:36:57,319
+mina maksan korrektset makse ja miks ma
+
+867
+00:36:57,319 --> 00:36:59,880
+peaksin kriisiks valmistuma. Ehk et
+
+868
+00:36:59,880 --> 00:37:02,680
+kelle kelle kelle
+
+869
+00:37:02,680 --> 00:37:06,720
+arusaam sellest on, et kui ma pukun ja
+
+870
+00:37:06,720 --> 00:37:11,480
+vigastan põlve, selle teeb korda kiirav.
+
+871
+00:37:11,480 --> 00:37:14,720
+Kui keegi mul autol esiklaasipuks viskab
+
+872
+00:37:14,720 --> 00:37:17,240
+vihaga, siis sellega tegeleb politsei.
+
+873
+00:37:17,240 --> 00:37:19,160
+Kui mu maja mõlema läheb, siis see üldse
+
+874
+00:37:19,160 --> 00:37:23,240
+on tulekir ja kui ma täispeaga ujuma
+
+875
+00:37:23,240 --> 00:37:25,400
+minnes ära hukkuma, siis peab kuskilt
+
+876
+00:37:25,400 --> 00:37:27,680
+välja ilmuma vaalas kalana vettel
+
+877
+00:37:27,680 --> 00:37:31,480
+päästa. Kui sõdamaale tuleb, siis on
+
+878
+00:37:31,480 --> 00:37:33,200
+niivest see kaitse eevägi ja siis on
+
+879
+00:37:33,200 --> 00:37:35,640
+kaitsevägi sellest. Ja kui need kui need
+
+880
+00:37:35,640 --> 00:37:37,480
+asjad kõik korraga juhtuvad ja siis
+
+881
+00:37:37,480 --> 00:37:38,880
+tuleb kuskilt välja lüstivine
+
+882
+00:37:38,880 --> 00:37:40,880
+kaitseliitlane, kes need kõik asjad minu
+
+883
+00:37:40,880 --> 00:37:44,079
+meest poolda teeb. Et see on nagu see
+
+884
+00:37:44,079 --> 00:37:45,880
+see oli veel kümond aastat tagasi väga
+
+885
+00:37:45,880 --> 00:37:49,119
+levik, et mille eest misse? Maksemaks
+
+886
+00:37:49,119 --> 00:37:50,480
+selle eest, et sa pensionit hakkad
+
+887
+00:37:50,480 --> 00:37:51,920
+kunagi saama. See on mis selle eest, et
+
+888
+00:37:51,920 --> 00:37:53,800
+sul teed ei oleks sa auklikult nagu
+
+889
+00:37:53,800 --> 00:37:56,560
+Venemaal või selle eest, et ee minu
+
+890
+00:37:56,560 --> 00:37:58,319
+oleks turvaline siin praegu rahuajal
+
+891
+00:37:58,319 --> 00:38:00,079
+elada. et mak maksab sa kõige selle
+
+892
+00:38:00,079 --> 00:38:02,240
+eest, mis meil praegu on, aga mitte
+
+893
+00:38:02,240 --> 00:38:04,160
+selle eest, kui tulevad mingisugused
+
+894
+00:38:04,160 --> 00:38:07,880
+erakorraded asjadki juhtuvad. et väga ee
+
+895
+00:38:07,880 --> 00:38:10,640
+väga rumal siin ma julgeks öelda on
+
+896
+00:38:10,640 --> 00:38:15,040
+arvata, et ee kuni kriitilised
+
+897
+00:38:15,040 --> 00:38:17,880
+laiaolatuslikud muutused tulevad, et
+
+898
+00:38:17,880 --> 00:38:20,280
+kuskilt tuleb mingi lüstiline riik või
+
+899
+00:38:20,280 --> 00:38:23,359
+vall ja toob mulle koju süüa ja
+
+900
+00:38:23,359 --> 00:38:25,800
+joogivett ja kütab mu maja soojaks ja
+
+901
+00:38:25,800 --> 00:38:27,800
+teeb kõik muud toredad asjad mulle ära,
+
+902
+00:38:27,800 --> 00:38:30,119
+kaitseb mind rünnete eest ja ja nõnda
+
+903
+00:38:30,119 --> 00:38:32,160
+edasi ja ei tule ja ei peagi tulema.
+
+904
+00:38:32,160 --> 00:38:33,520
+Riigil on omad mured lahendada ja
+
+905
+00:38:33,520 --> 00:38:35,680
+pealegi mis asi see riik on oleme me
+
+906
+00:38:35,680 --> 00:38:38,599
+keegi käega riiki katsunud või maitsnud
+
+907
+00:38:38,599 --> 00:38:41,720
+üles lugenud ära mõõtnud kui suur ta on
+
+908
+00:38:41,720 --> 00:38:43,760
+no ei ole riik ka see on üldse siin
+
+909
+00:38:43,760 --> 00:38:45,880
+jabur välja et miks riik ei tee seda
+
+910
+00:38:45,880 --> 00:38:48,640
+riiki ei tee teist riik on kokkuleppe
+
+911
+00:38:48,640 --> 00:38:50,680
+riip on meie kõigi kes me siin maal elam
+
+912
+00:38:50,680 --> 00:38:52,960
+meie omavaheline kokkulepe kuidas me oma
+
+913
+00:38:52,960 --> 00:38:55,640
+elu siin korraldam ja ja kui mulle riik
+
+914
+00:38:55,640 --> 00:38:57,560
+ei meeldi siis ma peaksin peeglisse
+
+915
+00:38:57,560 --> 00:38:59,720
+vaatama noh ja meil on demokraatlik
+
+916
+00:38:59,720 --> 00:39:01,520
+valimised alati on keegi, kes võigab kes
+
+917
+00:39:01,520 --> 00:39:04,240
+taot ootab, aga alati tuleb kellegi
+
+918
+00:39:04,240 --> 00:39:07,119
+kellegi teise korda ja ja kõik on
+
+919
+00:39:07,119 --> 00:39:10,319
+kokkulepp ee need, kes teevad neid halbu
+
+920
+00:39:10,319 --> 00:39:12,480
+asju, mis meile meile ei meeldi või
+
+921
+00:39:12,480 --> 00:39:14,119
+jätavad tegemata need asjad, mis meile
+
+922
+00:39:14,119 --> 00:39:16,200
+meeldivad, see ei ole riik. Meil on
+
+923
+00:39:16,200 --> 00:39:17,960
+konkreetsed isikud, need on poliitikud.
+
+924
+00:39:17,960 --> 00:39:20,200
+Neil on eesnimi, perekonnanimi erakond,
+
+925
+00:39:20,200 --> 00:39:22,680
+kuhu nad kuuluvad. tee oma järelisel
+
+926
+00:39:22,680 --> 00:39:24,920
+valimistel, järgmistel valimistel kui
+
+927
+00:39:24,920 --> 00:39:27,760
+ülejärgmistel ja ära ole nii loll, et sa
+
+928
+00:39:27,760 --> 00:39:30,200
+see nädal aega enne kesot valet usud ja
+
+929
+00:39:30,200 --> 00:39:31,720
+lähed ikka valid need inimesed tagasi,
+
+930
+00:39:31,720 --> 00:39:34,880
+kes on haska keeranud. Ehk et ee ei tasu
+
+931
+00:39:34,880 --> 00:39:37,800
+riiki süüdistada. Riik pole meie kõik.
+
+932
+00:39:37,800 --> 00:39:38,560
+>> Mhm.
+
+933
+00:39:38,560 --> 00:39:42,400
+>> Et ise selline isesev hakkama saamine on
+
+934
+00:39:42,400 --> 00:39:44,920
+jõudnud inimeste teadusesse. Ilmselt on
+
+935
+00:39:44,920 --> 00:39:46,960
+see jõudnud ka
+
+936
+00:39:46,960 --> 00:39:49,000
+ee sõja tõttu, onju. Et et seda on ka
+
+937
+00:39:49,000 --> 00:39:50,880
+tihti räägitud, et sõda on ju kogu aeg
+
+938
+00:39:50,880 --> 00:39:52,599
+toimub igal pool, onju. Aga aga mida
+
+939
+00:39:52,599 --> 00:39:54,680
+kaugemal see sõda on, seda vähem see on
+
+940
+00:39:54,680 --> 00:39:57,119
+kuidagi niimoodi psühholoogiliselt ka
+
+941
+00:39:57,119 --> 00:39:58,400
+üldse sellele mõttele, et noh see ei
+
+942
+00:39:58,400 --> 00:39:59,760
+puutu ju sinusse, aga kui ta on siin
+
+943
+00:39:59,760 --> 00:40:02,160
+hästi lähedal onj, et siis ee siis kas
+
+944
+00:40:02,160 --> 00:40:03,560
+sa oled ka märganud, et noh ma ei tea
+
+945
+00:40:03,560 --> 00:40:05,680
+kasvõi koolitustel, et ee on ikkagi
+
+946
+00:40:05,680 --> 00:40:08,040
+alates sõjast on rohkem inimesi sellest
+
+947
+00:40:08,040 --> 00:40:10,760
+huvitatud onju. Ja väga oluliselt, kui
+
+948
+00:40:10,760 --> 00:40:12,520
+ütleme räägin suurest sõjastu sõda
+
+949
+00:40:12,520 --> 00:40:14,200
+suurest väga oluliselt on hakanud
+
+950
+00:40:14,200 --> 00:40:16,520
+muutuma just see sama tendelt keegi
+
+951
+00:40:16,520 --> 00:40:18,520
+teine leiab minu eest teel ebamudavad
+
+952
+00:40:18,520 --> 00:40:20,760
+asjad täna ära või täna või siis kui
+
+953
+00:40:20,760 --> 00:40:23,160
+olukord käes on ja ja tõesti ma olen
+
+954
+00:40:23,160 --> 00:40:24,800
+täiesti sinuga nõus nii kaua kuni seda
+
+955
+00:40:24,800 --> 00:40:26,599
+ei ole meie ukse ei olnud meie ukse aga
+
+956
+00:40:26,599 --> 00:40:29,760
+tulnud niikaua me elasime issanda
+
+957
+00:40:29,760 --> 00:40:32,680
+tuhandeaastases rahuriigis ee mõtlemata
+
+958
+00:40:32,680 --> 00:40:36,760
+sellele e ee need statistiliselt ma võin
+
+959
+00:40:36,760 --> 00:40:38,920
+arvudes veidi eksida, aga aga laias
+
+960
+00:40:38,920 --> 00:40:41,560
+laastus eelmisel aastal toimus erineva
+
+961
+00:40:41,560 --> 00:40:45,079
+suurusjärgu ee revastatud konflikte,
+
+962
+00:40:45,079 --> 00:40:48,520
+sõjad, narposõjad, ee mingisugust
+
+963
+00:40:48,520 --> 00:40:50,400
+riigipöörded, kodusõjad, et üleüldse
+
+964
+00:40:50,400 --> 00:40:52,520
+kõik kõik relvastovad konfliktid kokku
+
+965
+00:40:52,520 --> 00:40:54,960
+maailmas 300 relvastatud konflikti 25.
+
+966
+00:40:54,960 --> 00:40:58,560
+aasta ja ja sealhulgas oli sealhulgas
+
+967
+00:40:58,560 --> 00:41:00,520
+hukkunuid oli suurusjärks seal alla
+
+968
+00:41:00,520 --> 00:41:04,760
+poole miljoni ehk et ee mis on ee noh
+
+969
+00:41:04,760 --> 00:41:07,839
+siin ligi ligi ligi kogu Tallinna elanik
+
+970
+00:41:07,839 --> 00:41:09,880
+ehk et me maailmad kogu aeg toimuvad
+
+971
+00:41:09,880 --> 00:41:11,440
+sõjad täpselt nagu sa ütlesid aga seni
+
+972
+00:41:11,440 --> 00:41:13,440
+kuni nad meile ukse alla ei tule seni me
+
+973
+00:41:13,440 --> 00:41:19,520
+ei märka neid ja ja ka nüüd kus
+
+974
+00:41:19,760 --> 00:41:22,599
+jah me oleme nagu harjunud selle mõttega
+
+975
+00:41:22,599 --> 00:41:24,800
+toetame fraat
+
+976
+00:41:24,800 --> 00:41:26,880
+panname raha üle või või poome käpikut
+
+977
+00:41:26,880 --> 00:41:30,040
+või teeme mingeid asju ee paneme väike
+
+978
+00:41:30,040 --> 00:41:31,880
+südameid inimestele, kes sinna autosid
+
+979
+00:41:31,880 --> 00:41:34,680
+veavad. Aga aga me oleme selle täna ära
+
+980
+00:41:34,680 --> 00:41:36,200
+harjunud. Me oleme ära harjunud. Me
+
+981
+00:41:36,200 --> 00:41:38,920
+oleme võtnud omale ee me oleme võtnud
+
+982
+00:41:38,920 --> 00:41:43,160
+omaks mõtte, et ee sõda on ja ee sõda
+
+983
+00:41:43,160 --> 00:41:44,640
+võid kunagi ka siia jõuda. See on
+
+984
+00:41:44,640 --> 00:41:47,480
+muutunud märtsa ee
+
+985
+00:41:47,480 --> 00:41:49,960
+ee märksa tõepärasemaks see mõte
+
+986
+00:41:49,960 --> 00:41:52,640
+inimestel. Aga tänaseks me oleme jälle
+
+987
+00:41:52,640 --> 00:41:54,560
+ära harjunud ja me ei mõrka, noh, me ei
+
+988
+00:41:54,560 --> 00:41:57,599
+peagi iga päev sellele mõtlema, aga meil
+
+989
+00:41:57,599 --> 00:41:59,880
+on aastaid sõjas olnud kaks Euroopa
+
+990
+00:41:59,880 --> 00:42:02,319
+suurimat riiti. Territoriaalselt, kui me
+
+991
+00:42:02,319 --> 00:42:03,720
+räägime poliitiliselt peab olema
+
+992
+00:42:03,720 --> 00:42:05,400
+poliitilisest Euroopa kaandist, siis
+
+993
+00:42:05,400 --> 00:42:06,920
+arvatakse ju Vene Föderatsioon ka selle
+
+994
+00:42:06,920 --> 00:42:09,200
+osaks. Ja selle juhul me saame julgelt
+
+995
+00:42:09,200 --> 00:42:10,760
+väita, et meil on juba aastaid olnud
+
+996
+00:42:10,760 --> 00:42:14,119
+totaalses sõjas kolm või kaks Euroopa
+
+997
+00:42:14,119 --> 00:42:17,520
+suurimat riiki. See ei ole see ei ole
+
+998
+00:42:17,520 --> 00:42:19,800
+konflikt Bosnias või või midagi muud
+
+999
+00:42:19,800 --> 00:42:23,440
+sarnast, et ee see on see on midagi väga
+
+1000
+00:42:23,440 --> 00:42:26,400
+väga väga ofvü kurja kuulutavat ja ja
+
+1001
+00:42:26,400 --> 00:42:29,599
+kui kuigi see tundub meist kaugel olevat
+
+1002
+00:42:29,599 --> 00:42:32,240
+ehk et ee kuskil Ukrainas käib see sõda,
+
+1003
+00:42:32,240 --> 00:42:34,079
+see on nii palju kui kaugel lõunas, siis
+
+1004
+00:42:34,079 --> 00:42:36,200
+ei ole no nii kaugel meest midagi. ee
+
+1005
+00:42:36,200 --> 00:42:38,119
+mida näitavad ka need üksikud droonid,
+
+1006
+00:42:38,119 --> 00:42:40,200
+kes on ära eksinud ja siia sattunud, aga
+
+1007
+00:42:40,200 --> 00:42:43,240
+enam veel, et et ee Ukraina piir jääb
+
+1008
+00:42:43,240 --> 00:42:45,119
+meistundes sama kaugele kui väga paljude
+
+1009
+00:42:45,119 --> 00:42:46,839
+eestlaste poolt külastatud Jovane
+
+1010
+00:42:46,839 --> 00:42:49,280
+jõulumaa. Ehk et distantsid on ee
+
+1011
+00:42:49,280 --> 00:42:52,880
+suurusärgus samad ja
+
+1012
+00:42:52,880 --> 00:42:54,920
+see sõda on lähedal ja ta on väga kaua
+
+1013
+00:42:54,920 --> 00:42:56,319
+kestnud ja ta on jäinud ka lõppemise
+
+1014
+00:42:56,319 --> 00:42:59,640
+märke olnata sellest, mida siin ühe või
+
+1015
+00:42:59,640 --> 00:43:02,920
+teised poliitilised jõud üritavad nagu
+
+1016
+00:43:02,920 --> 00:43:07,000
+muljeka jätta. Ja see see fakt on
+
+1017
+00:43:07,000 --> 00:43:10,800
+inimestele kohale jõudnud, et see rahu,
+
+1018
+00:43:10,800 --> 00:43:13,480
+mis meil siin on, ei ole igavene. See
+
+1019
+00:43:13,480 --> 00:43:16,480
+rahu ei ole igave. Ükskõik mismoodi meil
+
+1020
+00:43:16,480 --> 00:43:19,160
+asjad edasi ei lähe,
+
+1021
+00:43:19,160 --> 00:43:22,119
+me meil tasub arvestada sellega. Me
+
+1022
+00:43:22,119 --> 00:43:25,599
+muidugi me loodame väga ehk et meie
+
+1023
+00:43:25,599 --> 00:43:30,119
+silmad sõda ei näe, aga eeldada
+
+1024
+00:43:30,520 --> 00:43:34,800
+jah küs küsinda, et kas
+
+1025
+00:43:34,800 --> 00:43:38,800
+sõda tuleb Eestisse või ei tule on ee on
+
+1026
+00:43:38,800 --> 00:43:42,200
+ee ei ole mõistlik. Küsimus on selles
+
+1027
+00:43:42,200 --> 00:43:45,440
+niillal, sest et
+
+1028
+00:43:45,440 --> 00:43:47,040
+see jaah ma tean, paljud oli minuga
+
+1029
+00:43:47,040 --> 00:43:49,720
+nõus, kes
+
+1030
+00:43:49,720 --> 00:43:52,640
+valdkonpan kukku väga ei puutu ja ja
+
+1031
+00:43:52,640 --> 00:43:57,240
+neid tendentse ei tunne. Aga
+
+1032
+00:43:57,240 --> 00:44:00,839
+kui me vaatame ajast tagasi,
+
+1033
+00:44:00,839 --> 00:44:03,920
+Eesti rahva eestlaste kirja pandud
+
+1034
+00:44:03,920 --> 00:44:05,960
+ajalugu, adapteeritud ajalugu hakas
+
+1035
+00:44:05,960 --> 00:44:09,760
+peale aastal 1030
+
+1036
+00:44:09,760 --> 00:44:12,359
+Jaroslav Targa Letopissiga, kus Proonik
+
+1037
+00:44:12,359 --> 00:44:15,680
+kiitis ja ülistas oma isandat Jaroslavi,
+
+1038
+00:44:15,680 --> 00:44:17,920
+kes oma vägedega Tartu maha põletas,
+
+1039
+00:44:17,920 --> 00:44:20,960
+vägistas, röövis, ee riisus ja vedas
+
+1040
+00:44:20,960 --> 00:44:23,640
+inimesi orjadeks. selatas peale meie
+
+1041
+00:44:23,640 --> 00:44:26,520
+fikseeritud kirja pandud ajalugu
+
+1042
+00:44:26,520 --> 00:44:30,040
+ja ja sellest sündmusest ee on täna kohe
+
+1043
+00:44:30,040 --> 00:44:32,400
+samas tuhat aastat eks ole 10 sajandit.
+
+1044
+00:44:32,400 --> 00:44:34,359
+Selle 10ne sajandi vältel olnud aega,
+
+1045
+00:44:34,359 --> 00:44:35,839
+kui sajandit, kui meil ei oleks
+
+1046
+00:44:35,839 --> 00:44:37,440
+mingisuguseid suuri tänapäeva
+
+1047
+00:44:37,440 --> 00:44:39,599
+võistlusti, ütleme siis põhinise meil ei
+
+1048
+00:44:39,599 --> 00:44:41,400
+oleks mingisugused suuri jamasid siin
+
+1049
+00:44:41,400 --> 00:44:45,200
+olnud enamus sajanditel mitmeid enamus
+
+1050
+00:44:45,200 --> 00:44:48,280
+sajanditel paljudel ütleme ja kahel
+
+1051
+00:44:48,280 --> 00:44:51,839
+kolmel sajandil lausa terve hunnik jamas
+
+1052
+00:44:51,839 --> 00:44:55,240
+sõjad, karud naljahädad, mikrojää, kõik
+
+1053
+00:44:55,240 --> 00:44:59,599
+siuksed asjad sinna otsa panna. Me
+
+1054
+00:44:59,599 --> 00:45:02,800
+me oleme väga rahutuskohas ja kui me
+
+1055
+00:45:02,800 --> 00:45:04,480
+küsime, et miks peaks Kiri Pahtme Eestit
+
+1056
+00:45:04,480 --> 00:45:07,400
+vallutada, siis põhjused ei ole ka
+
+1057
+00:45:07,400 --> 00:45:10,280
+muutunud sellest ajast peale, kui Taani
+
+1058
+00:45:10,280 --> 00:45:13,760
+väe Taani kuningas taanlastele lipu sai
+
+1059
+00:45:13,760 --> 00:45:16,680
+1219 Tallinnal Tallinna Tallinna
+
+1060
+00:45:16,680 --> 00:45:19,280
+vallutades toi eestile kontrolli saa,
+
+1061
+00:45:19,280 --> 00:45:23,079
+sest seda ee ala siin meie maad on
+
+1062
+00:45:23,079 --> 00:45:25,040
+himustatud iidsetest aegadest peale ühel
+
+1063
+00:45:25,040 --> 00:45:26,920
+lind on toidus. See on Läänemere
+
+1064
+00:45:26,920 --> 00:45:28,720
+kaubatee ja Läänemere kaubatee
+
+1065
+00:45:28,720 --> 00:45:31,280
+sadamateks sobilitud kohad. Ei ole neid
+
+1066
+00:45:31,280 --> 00:45:33,960
+palju. Soomel Soomes on loodud, aga
+
+1067
+00:45:33,960 --> 00:45:37,720
+looduslikke ei ole liiga palju. Ja ja
+
+1068
+00:45:37,720 --> 00:45:41,119
+kui me lähme Lääne-Eestisse, siis ee
+
+1069
+00:45:41,119 --> 00:45:44,119
+jällegi need pikad madalad liivarannad
+
+1070
+00:45:44,119 --> 00:45:46,200
+sadamateks enamasti sobimatud alad.
+
+1071
+00:45:46,200 --> 00:45:48,800
+Samamoodi ka Läti, Veedu.
+
+1072
+00:45:48,800 --> 00:45:51,760
+Ee paljud suur osa Läänemere rannikust.
+
+1073
+00:45:51,760 --> 00:45:53,640
+Teisipidi jälle kõrged kõrgete
+
+1074
+00:45:53,640 --> 00:45:58,119
+kallastega Fjordid. ee Rootsi poole peal
+
+1075
+00:45:58,119 --> 00:46:01,240
+ja kõige sobilikumad sadamakohad jäävad
+
+1076
+00:46:01,240 --> 00:46:03,680
+ka Koh-Estisse
+
+1077
+00:46:03,680 --> 00:46:07,000
+ja need sadamad on ja kui me vaatame
+
+1078
+00:46:07,000 --> 00:46:09,839
+meie üle kontrolli kaotanud Venemaa
+
+1079
+00:46:09,839 --> 00:46:12,880
+rajas Tuugasse sadama, mis täna ei ole
+
+1080
+00:46:12,880 --> 00:46:15,680
+kasutuskõlblik või on seda olnud
+
+1081
+00:46:15,680 --> 00:46:18,000
+kasutuskõlblik väga oluliste alaliste
+
+1082
+00:46:18,000 --> 00:46:19,760
+süvendistööde kaudu, sest soov peale
+
+1083
+00:46:19,760 --> 00:46:21,680
+sadamat ei tee, mida nad siis küsid seal
+
+1084
+00:46:21,680 --> 00:46:24,319
+teha, sest et Narva tagant kaob kaob
+
+1085
+00:46:24,319 --> 00:46:26,119
+korralik tugev rannikuala ära ja muutub
+
+1086
+00:46:26,119 --> 00:46:29,079
+sooiseks. Ee
+
+1087
+00:46:29,079 --> 00:46:32,200
+ja ketsedenditud odavaim viis suures
+
+1088
+00:46:32,200 --> 00:46:35,800
+kogusest kauku liigutada on laevandus.
+
+1089
+00:46:35,800 --> 00:46:38,680
+Läänemeri on ülilahevatatav meri. Siin
+
+1090
+00:46:38,680 --> 00:46:41,480
+on meeletu kauavahetus toimub. Ja kui
+
+1091
+00:46:41,480 --> 00:46:43,599
+Venemaa vallutas grinni sellepärast, et
+
+1092
+00:46:43,599 --> 00:46:46,319
+kontrollida kaubavahetust Mustav, mis on
+
+1093
+00:46:46,319 --> 00:46:48,160
+sarnane Läänemere oma funktsiooni
+
+1094
+00:46:48,160 --> 00:46:52,280
+poolest ee kaua tee, siis ee ei ole
+
+1095
+00:46:52,280 --> 00:46:54,359
+vähemalt põhjust vähemalt põhjust arvat,
+
+1096
+00:46:54,359 --> 00:46:57,240
+et ei himustaks tagasi neid, mida enda
+
+1097
+00:46:57,240 --> 00:47:00,280
+omaks peab. Ee aga mis ei ole seda neid
+
+1098
+00:47:00,280 --> 00:47:02,720
+sadamaid, mille üle ta poolsandit
+
+1099
+00:47:02,720 --> 00:47:05,680
+kontrolli omas. Nii et jah
+
+1100
+00:47:05,680 --> 00:47:09,079
+>> nii nii koha peal elame lihtsalt. Jaa ja
+
+1101
+00:47:09,079 --> 00:47:11,599
+meie geodiiline asend, et senikaua kuni
+
+1102
+00:47:11,599 --> 00:47:13,079
+me seda ei ole muutnud või ei ole
+
+1103
+00:47:13,079 --> 00:47:15,079
+tekkinud alternatiivi suures koguses
+
+1104
+00:47:15,079 --> 00:47:17,040
+kaupade vedamisele, mida ei ole tänase
+
+1105
+00:47:17,040 --> 00:47:19,359
+tehnoloogia puhul näha või alternatiivi
+
+1106
+00:47:19,359 --> 00:47:20,880
+merevaevandusega,
+
+1107
+00:47:20,880 --> 00:47:23,559
+siis nii kaua me oleme võtnähtsusega koh
+
+1108
+00:47:23,559 --> 00:47:26,400
+midagi pole teha. et kui leiutatakse
+
+1109
+00:47:26,400 --> 00:47:28,599
+lõpuks siis teleporteerumine, siis on
+
+1110
+00:47:28,599 --> 00:47:30,400
+meil võib-olla täitsa ohutum siin.
+
+1111
+00:47:30,400 --> 00:47:32,160
+>> Oa, kindlasti on ohutum, aga kindlasti
+
+1112
+00:47:32,160 --> 00:47:34,160
+mõeldakse ka minutatakse ka või
+
+1113
+00:47:34,160 --> 00:47:35,400
+mõeldakse välja ka viis, kuidas
+
+1114
+00:47:35,400 --> 00:47:38,079
+teleporteerida mingisuguseid neid
+
+1115
+00:47:38,079 --> 00:47:39,520
+kobarlõhke sealid.
+
+1116
+00:47:39,520 --> 00:47:41,839
+>> Just, just seda ma ütlesingi. Jah. Et
+
+1117
+00:47:41,839 --> 00:47:45,280
+lõpetuseks võib-olla
+
+1118
+00:47:45,280 --> 00:47:48,240
+kuidas sina näed siukest Eesti inimest,
+
+1119
+00:47:48,240 --> 00:47:50,559
+et soel välja, et põhimõtteliselt puhat
+
+1120
+00:47:50,559 --> 00:47:53,599
+aastat on meid siin rapitud igatpidi onj
+
+1121
+00:47:53,599 --> 00:47:56,920
+selle asupoha tõttu just, et ee et nii
+
+1122
+00:47:56,920 --> 00:47:59,400
+palju kui sa inimesi koolitad ja üldse
+
+1123
+00:47:59,400 --> 00:48:01,280
+igapäevaselt ka suhted inimestega, et
+
+1124
+00:48:01,280 --> 00:48:05,160
+kas sa tunned, et see ajalugu on ikkagi
+
+1125
+00:48:05,160 --> 00:48:07,720
+muutnud meil inimestena selliseks ee
+
+1126
+00:48:07,720 --> 00:48:10,240
+sikkeks ka?
+
+1127
+00:48:10,240 --> 00:48:11,520
+>> Jaa, kindlasti.
+
+1128
+00:48:11,520 --> 00:48:15,280
+See, kui meil praeguse hea ühiskonna
+
+1129
+00:48:15,280 --> 00:48:17,200
+najal
+
+1130
+00:48:17,200 --> 00:48:19,359
+on tekkinud teatud teatud võtlus, siis
+
+1131
+00:48:19,359 --> 00:48:21,720
+ma vähemalt usun nagu Fred ütles, kui
+
+1132
+00:48:21,720 --> 00:48:24,000
+usut siis salmi, ma usun, et inimestes
+
+1133
+00:48:24,000 --> 00:48:26,359
+on kuklas säilinud see sikkus, see
+
+1134
+00:48:26,359 --> 00:48:29,559
+kadakalik ee paindlikkus ja vibuna
+
+1135
+00:48:29,559 --> 00:48:32,640
+tagasilöömise võime ee iseenda
+
+1136
+00:48:32,640 --> 00:48:34,520
+kehtestamiseks ja enda elus elus
+
+1137
+00:48:34,520 --> 00:48:36,559
+hoidmiseks, mis meil oli no näiteks
+
+1138
+00:48:36,559 --> 00:48:38,800
+15-16 sajand, kui meie rahvastik vähenes
+
+1139
+00:48:38,800 --> 00:48:42,200
+alla taasloome peitilise piiri ja
+
+1140
+00:48:42,200 --> 00:48:44,720
+teandlaste teandlaste on siin ees nad ei
+
+1141
+00:48:44,720 --> 00:48:46,760
+oska põhjendada, kuidas Eesti rahvas sai
+
+1142
+00:48:46,760 --> 00:48:49,599
+tagasi tagasi tekkida. See see ei ole
+
+1143
+00:48:49,599 --> 00:48:52,760
+nagu reeglite reeglite vastane. Ehk et
+
+1144
+00:48:52,760 --> 00:48:55,160
+see on see meie jonn mida Soome õrgilase
+
+1145
+00:48:55,160 --> 00:48:57,319
+jonn, mida soomlased nimetavad sisuks.
+
+1146
+00:48:57,319 --> 00:49:00,119
+Ja see sisu, see sisu on meil alles, kui
+
+1147
+00:49:00,119 --> 00:49:02,799
+meil on tekkinud väga palju väga pakski
+
+1148
+00:49:02,799 --> 00:49:04,720
+pehmeid udusulgi peale tänu sellele
+
+1149
+00:49:04,720 --> 00:49:07,079
+paarikunneaastasele heaoluühiskonnale,
+
+1150
+00:49:07,079 --> 00:49:09,079
+aga aga ma usun, et seal all on kõik
+
+1151
+00:49:09,079 --> 00:49:11,520
+kõik säilinud, sest miks peaks küll on
+
+1152
+00:49:11,520 --> 00:49:13,319
+kestnud vändanud tuhandeid aastaid see
+
+1153
+00:49:13,319 --> 00:49:16,040
+meie südikus.
+
+1154
+00:49:16,040 --> 00:49:18,559
+Super. Kui keegi kuulas, kas kellelgi
+
+1155
+00:49:18,559 --> 00:49:23,559
+tekkis mõni küsimus Erkile näiteks?
+
+1156
+00:49:25,040 --> 00:49:27,920
+>> Kui küsimusi ei ole, siis igatahes Erki,
+
+1157
+00:49:27,920 --> 00:49:29,760
+mina tänan sind ja soovin sulle head
+
+1158
+00:49:29,760 --> 00:49:33,359
+isade päeva ja ja usun, et eestlase
+
+1159
+00:49:33,359 --> 00:49:35,200
+sitkus säilib.
+
+1160
+00:49:35,200 --> 00:49:37,920
+Jaa, aitäh sulle, et sa kutsusid vähengi
+
+1161
+00:49:37,920 --> 00:49:40,200
+tagasi laste juurde isand päeva
+
+1162
+00:49:40,200 --> 00:49:44,160
+tännistama, aga kindlasti ma olen ma
+
+1163
+00:49:44,160 --> 00:49:46,400
+olen selles treenunud. Seda südikust on
+
+1164
+00:49:46,400 --> 00:49:47,960
+ja meie Uudas on inimesi, kes seda
+
+1165
+00:49:47,960 --> 00:49:52,000
+südikust kannavad ja me jääme ellu.
+
+1166
+00:49:52,000 --> 00:49:55,319
+>> Aitäh sulle.
+
+1167
+00:49:55,480 --> 00:49:58,359
+Noh, ilus [juubeldamine]
+
+1168
+00:49:58,359 --> 00:50:01,299
+asja [aplaus]
+
+1169
+00:50:02,554 --> 00:50:03,119
+[muusika]
+
+1170
+00:50:03,119 --> 00:50:06,119
+Eesti
+
+1171
+00:50:10,920 --> 00:50:14,480
+bus [muusika] busс busino
+
+1172
+00:50:16,640 --> 00:50:18,480
+busсino [muusika]
+
+1173
+00:50:18,480 --> 00:50:23,514
+o busс bu busс buз buus buз buз buus Bke
+
+1174
+00:50:23,514 --> 00:50:25,534
+[muusika]
