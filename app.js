@@ -40,6 +40,7 @@ let nextVideo = 0, loading = false;
 const icon = (name, body) => `<svg class="${name}" viewBox="0 0 24 24" aria-hidden="true">${body}</svg>`;
 const langIcon = code => icon('cc', `<rect x="2" y="4" width="20" height="16" rx="3"/><text x="12" y="15.2" text-anchor="middle">${code}</text>`);
 
+const captionsOpen = () => document.body.classList.contains('captionsOpen');
 const pressed = lang => !document.body.classList.contains('hide'+lang);
 
 function cardHtml(sl, i){
@@ -54,8 +55,13 @@ function cardHtml(sl, i){
     <div class="sub et" id="et${i}"></div>
     <div class="controls">
       <a class="channel" href="https://www.youtube.com/channel/${channel.id}?sub_confirmation=1" target="_blank" rel="noopener" aria-label="Subscribe to ${channel.handle} on YouTube"><img class="logo" src="${channel.logo}" onerror="this.onerror=null;this.src='${channel.logoFallback}'" alt=""><span class="handle">${channel.handle}</span><span class="subscribe">Subscribe</span></a>
-      <button class="lang" data-lang="En" aria-label="English subtitles" aria-pressed="${pressed('En')}"><span class="round">${langIcon('EN')}</span></button>
-      <button class="lang" data-lang="Et" aria-label="Estonian subtitles" aria-pressed="${pressed('Et')}"><span class="round">${langIcon('ET')}</span></button>
+      <div class="captions">
+        <div class="menu">
+          <button class="lang" data-lang="En" aria-label="English captions" aria-pressed="${pressed('En')}"><span class="round">${langIcon('EN')}</span></button>
+          <button class="lang" data-lang="Et" aria-label="Estonian captions" aria-pressed="${pressed('Et')}"><span class="round">${langIcon('ET')}</span></button>
+        </div>
+        <button class="captionsToggle" aria-label="Captions" aria-expanded="${captionsOpen()}"><span class="round">${langIcon('CC')}</span></button>
+      </div>
     </div>
   </div>
 </section>`;
@@ -170,6 +176,16 @@ function enableSound(){
   return true;
 }
 
+function setCaptionsOpen(open){
+  document.body.classList.toggle('captionsOpen', open);
+  document.querySelectorAll('.captionsToggle').forEach(x=>x.setAttribute('aria-expanded', open));
+}
+
+function toggleLanguage(lang){
+  const hidden = document.body.classList.toggle('hide'+lang);
+  document.querySelectorAll(`[data-lang=${lang}]`).forEach(x=>x.setAttribute('aria-pressed', !hidden));
+}
+
 function clearCard(i){
   cards[i].classList.remove('live', 'paused');
   for (const lang of ['et','en']) document.getElementById(lang+i).textContent = '';
@@ -183,6 +199,7 @@ function activate(i){
   clearTimeout(watchdog);
   active = i; seekTarget = null; dragging = false;
   setPaused(false);
+  setCaptionsOpen(false);
   feed.style.setProperty('--active', i);
   loadAhead();
   if (ready) showActive();
@@ -237,15 +254,12 @@ feed.addEventListener('click', ev=>{
     if (!userPaused) togglePlay();
     return;
   }
-  const b = ev.target.closest('button');
   const justUnmuted = enableSound();
-  if (!b){
-    if (ev.target.classList.contains('tap') && !justUnmuted) togglePlay();
-    return;
-  }
-  const lang = b.dataset.lang;
-  const hidden = document.body.classList.toggle('hide'+lang);
-  document.querySelectorAll(`[data-lang=${lang}]`).forEach(x=>x.setAttribute('aria-pressed', !hidden));
+  const language = ev.target.closest('.lang');
+  if (language) toggleLanguage(language.dataset.lang);
+  else if (ev.target.closest('.captionsToggle')) setCaptionsOpen(!captionsOpen());
+  else if (captionsOpen()) setCaptionsOpen(false);
+  else if (ev.target.classList.contains('tap') && !justUnmuted) togglePlay();
 });
 
 document.addEventListener('keydown', ev=>{
