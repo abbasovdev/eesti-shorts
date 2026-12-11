@@ -1,0 +1,14 @@
+{
+  "sliceSeconds": 60,
+  "videos": [
+    {
+      "id": "pIs_fQAv_mk",
+      "channel": {
+        "handle": "@TEEMA-tv",
+        "id": "UChWmeIc6QG-V1RU3ugKW4Tg",
+        "logo": "https://yt3.ggpht.com/gS1kiC7WxzhsolAgIm2YGDFAfzfzVr6VAlkTtPflxKCcwjrEdDFNUk62PtDjbFY-Kpg0hfDFCQ=s96-c-k-c0x00ffffff-no-rj",
+        "logoFallback": "https://yt3.googleusercontent.com/gS1kiC7WxzhsolAgIm2YGDFAfzfzVr6VAlkTtPflxKCcwjrEdDFNUk62PtDjbFY-Kpg0hfDFCQ=s96-c-k-c0x00ffffff-no-rj"
+      }
+    }
+  ]
+}
