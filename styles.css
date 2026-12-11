@@ -25,7 +25,6 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1
 .logo{flex:none;width:36px;height:36px;border-radius:50%;background:#272727}
 .handle{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .channel:hover .handle{text-decoration:underline}
-.subscribe{flex:none;padding:6px 14px;border-radius:18px;background:#fff;color:#0f0f0f}
 .captions{position:relative;flex:none}
 .menu{display:none;position:absolute;bottom:100%;left:0;margin-bottom:4px;border-radius:22px;background:#212121}
 .captionsOpen .menu{display:block}

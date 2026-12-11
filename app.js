@@ -54,7 +54,7 @@ function cardHtml(sl, i){
     <input class="seek" id="g${i}" type="range" min="0" max="${sl.e-sl.s-0.5}" step="0.1" value="0" aria-label="Seek">
     <div class="sub et" id="et${i}"></div>
     <div class="controls">
-      <a class="channel" href="https://www.youtube.com/channel/${channel.id}?sub_confirmation=1" target="_blank" rel="noopener" aria-label="Subscribe to ${channel.handle} on YouTube"><img class="logo" src="${channel.logo}" onerror="this.onerror=null;this.src='${channel.logoFallback}'" alt=""><span class="handle">${channel.handle}</span><span class="subscribe">Subscribe</span></a>
+      <a class="channel" href="https://www.youtube.com/channel/${channel.id}" target="_blank" rel="noopener" aria-label="${channel.handle} on YouTube"><img class="logo" src="${channel.logo}" onerror="this.onerror=null;this.src='${channel.logoFallback}'" alt=""><span class="handle">${channel.handle}</span></a>
       <div class="captions">
         <div class="menu">
           <button class="lang" data-lang="En" aria-label="English captions" aria-pressed="${pressed('En')}"><span class="round">${langIcon('EN')}</span></button>
