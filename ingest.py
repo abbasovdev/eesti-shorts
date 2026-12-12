@@ -271,7 +271,7 @@ class Claude:
         parts = [self.pool.submit(work, range(start, min(start + size, count))) for start in starts]
         return [line for part in parts for line in part.result()]
 
-    def complete(self, numbers, read_reply):
+    def complete(self, numbers, read_reply, required=True):
         found, spare, problem = {}, {}, None
         for _ in range(ATTEMPTS):
             missing = [n for n in numbers if n not in found]
@@ -287,9 +287,9 @@ class Claude:
                 problem = error
         found = spare | found
         missing = [n for n in numbers if n not in found]
-        if missing:
+        if missing and required:
             raise RuntimeError(f"{len(missing)} lines missing. {problem or ''}".strip())
-        return [found[n] for n in numbers]
+        return [found.get(n) for n in numbers]
 
     def ask(self, system, prompt):
         while True:
@@ -463,7 +463,7 @@ def write_quizzes(path, cues, english, claude):
                     quiz = make_quiz(kinds[n], fields, cues, *spans[n])
                     yield n, quiz, quiz is not None
 
-        return claude.complete(numbers, read_reply)
+        return claude.complete(numbers, read_reply, required=False)
 
     for row, quiz in zip(todo, claude.in_parts(len(todo), part, QUIZZES_PER_REQUEST)):
         row["quiz"] = quiz
