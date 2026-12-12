@@ -1,0 +1,13 @@
+[
+{"s":0.199,"e":61.28,"complete":true,"level":"A2","wordsPerSecond":1.65},
+{"s":61.28,"e":124.039,"complete":true,"level":"B1","wordsPerSecond":1.98},
+{"s":124.039,"e":173.56,"complete":true,"level":"B1","wordsPerSecond":2.06},
+{"s":173.56,"e":230.599,"complete":true,"level":"B2","wordsPerSecond":2.33},
+{"s":230.599,"e":292.44,"complete":true,"level":"B1","wordsPerSecond":2.31},
+{"s":292.44,"e":356.36,"complete":true,"level":"B2","wordsPerSecond":2.78},
+{"s":356.36,"e":414.84,"complete":true,"level":"B2","wordsPerSecond":2.14},
+{"s":414.84,"e":473.96,"complete":true,"level":"B1","wordsPerSecond":2.2},
+{"s":474.8,"e":533.64,"complete":true,"level":"B2","wordsPerSecond":2.67},
+{"s":533.64,"e":598.68,"complete":true,"level":"B2","wordsPerSecond":2.29},
+{"s":599.986,"e":639.24,"complete":true,"level":"A2","wordsPerSecond":1.32}
+]

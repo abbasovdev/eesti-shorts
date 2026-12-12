@@ -1,0 +1,15 @@
+[
+{"s":0.0,"e":61.92,"complete":true,"level":"B2","wordsPerSecond":3.05},
+{"s":61.92,"e":120.92,"complete":true,"level":"B2","wordsPerSecond":2.71},
+{"s":120.92,"e":179.76,"complete":true,"level":"B2","wordsPerSecond":3.11},
+{"s":179.76,"e":237.799,"complete":true,"level":"B2","wordsPerSecond":3.0},
+{"s":237.799,"e":299.44,"complete":true,"level":"B2","wordsPerSecond":2.76},
+{"s":299.44,"e":362.479,"complete":true,"level":"B2","wordsPerSecond":2.95},
+{"s":362.479,"e":422.56,"complete":true,"level":"B2","wordsPerSecond":2.96},
+{"s":422.56,"e":485.159,"complete":true,"level":"B2","wordsPerSecond":2.17},
+{"s":485.159,"e":545.76,"complete":true,"level":"B2","wordsPerSecond":3.07},
+{"s":545.76,"e":604.399,"complete":true,"level":"B2","wordsPerSecond":3.12},
+{"s":604.399,"e":664.839,"complete":true,"level":"B2","wordsPerSecond":2.75},
+{"s":664.839,"e":723.2,"complete":true,"level":"B2","wordsPerSecond":3.38},
+{"s":723.2,"e":762.483,"complete":true,"level":"A2","wordsPerSecond":1.53}
+]

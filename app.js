@@ -29,35 +29,17 @@ async function loadWordPairs(videoId){
   }
 }
 
+const SHOWN_LEVELS = ['A1', 'A2', 'B1'], MIN_WORDS_PER_SECOND = 1.2;
+
 async function loadSlices(video){
-  const [et, en, pairs] = await Promise.all([loadSubtitles(video.id, 'et'), loadSubtitles(video.id, 'en'), loadWordPairs(video.id)]);
+  const [et, en, pairs, clips] = await Promise.all([
+    loadSubtitles(video.id, 'et'), loadSubtitles(video.id, 'en'), loadWordPairs(video.id),
+    load(`subtitles/${video.id}/clips.json`).then(res=>res.json()),
+  ]);
   et.forEach((cue, i)=>{ cue.pairs = pairs[i] ?? []; });
-  return sentenceParts(et, sliceSeconds).map(({s, e})=>({video, subs:{et, en}, s, e}));
-}
-
-const endsSentence = (cue, next) => /[.?!…]["”»)]*$/.test(cue.words.at(-1)) && !/^\p{Ll}/u.test(next.words[0]);
-
-function cutAfter(cues, first, target){
-  const start = cues[first].s, length = i => cues[i].e-start;
-  const boundaries = cues.slice(first, -1).map((_, k)=>first+k);
-  const closest = list => list.reduce((best, i)=>Math.abs(length(i)-target) < Math.abs(length(best)-target) ? i : best);
-  for (const [min, max] of [[0.5, 1.5], [0.25, 2]]){
-    const ends = boundaries.filter(i=>endsSentence(cues[i], cues[i+1]) && length(i)>=target*min && length(i)<=target*max);
-    if (ends.length) return closest(ends);
-  }
-  const pauses = boundaries.filter(i=>length(i)>=target*0.75 && length(i)<=target*1.25);
-  if (pauses.length) return pauses.reduce((best, i)=>cues[i+1].s-cues[i].e > cues[best+1].s-cues[best].e ? i : best);
-  return closest(boundaries);
-}
-
-function sentenceParts(cues, target){
-  const parts = [];
-  for (let first = 0; first < cues.length;){
-    const last = cues.at(-1).e-cues[first].s < target*1.5 ? cues.length-1 : cutAfter(cues, first, target);
-    parts.push({s:cues[first].s, e:cues[last].e});
-    first = last+1;
-  }
-  return parts;
+  const shown = clips.filter(clip=>clip.complete && SHOWN_LEVELS.includes(clip.level) && clip.wordsPerSecond>=MIN_WORDS_PER_SECOND);
+  if (!shown.length) throw Object.assign(new Error(`${video.id}: no clips at your level`), {retryable:false});
+  return shown.map(({s, e})=>({video, subs:{et, en}, s, e}));
 }
 
 function showError(err){
@@ -65,7 +47,7 @@ function showError(err){
   feed.textContent = `Could not load: ${err.message}`;
 }
 
-const {sliceSeconds, channels, videos} = await load('config.json').then(res=>res.json()).catch(err=>{ showError(err); throw err; });
+const {channels, videos} = await load('config.json').then(res=>res.json()).catch(err=>{ showError(err); throw err; });
 const CARDS_AHEAD = 3, RETRY_MS = 5000, SEEK_TIMEOUT_MS = 3000;
 const slices = [], cards = [];
 const playable = [...videos], unseen = {};
@@ -143,9 +125,9 @@ async function loadAhead(){
       appendCards([await nextSlice(video)]);
     } catch (err){
       console.error(err);
-      if (!slices.length) showError(err);
       if (err.retryable===false) playable.splice(playable.indexOf(video), 1);
-      else await new Promise(done=>setTimeout(done, RETRY_MS));
+      if (!slices.length && (err.retryable!==false || !playable.length)) showError(err);
+      if (err.retryable!==false) await new Promise(done=>setTimeout(done, RETRY_MS));
     }
   }
   loading = false;
