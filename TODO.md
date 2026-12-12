@@ -1,9 +1,7 @@
 # To do
 
-- [ ] Ingest kids' and slow speech channels for levels 1 and 2
-- [ ] Ingest new videos daily
+- [ ] Missing purpose: I love current version but once video finishes I would like to test myself and grow streak or smth
 - [ ] Fix the "Loading video…" wait when swiping between shorts (three-player preload was glitchy on iPhone and reverted in fc941e8)
-- [ ] Tag videos by topic (e.g. animals/KODULOOMAD, cars, daily life) and let me pick favourite topics
 - [ ] Try one at a time: replay sentence, slow mode, daily goal and streak, save a word and open it in Sõnaveeb, progress stats, hide English at higher levels
 
 ## Done
