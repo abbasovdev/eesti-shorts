@@ -106,7 +106,7 @@
 {"s":1107.6,"e":1123.679,"seconds":10,"complete":false,"level":null,"wordsPerSecond":1.49,"shown":false},
 {"s":1123.84,"e":1133.88,"seconds":10,"complete":false,"level":null,"wordsPerSecond":1.89,"shown":false},
 {"s":1133.88,"e":1149.48,"seconds":10,"complete":false,"level":null,"wordsPerSecond":2.05,"shown":false},
-{"s":1149.48,"e":1155.08,"seconds":10,"complete":true,"level":"B1","wordsPerSecond":2.32,"shown":true,"quiz":null},
+{"s":1149.48,"e":1155.08,"seconds":10,"complete":true,"level":"B1","wordsPerSecond":2.32,"shown":true,"quiz":{"type":"reverse","question":"crash","answer":"avarii","wrong":["aku","põhjus","lahti"],"cue":446}},
 {"s":1155.08,"e":1166.6,"seconds":10,"complete":true,"level":"B1","wordsPerSecond":1.56,"shown":true,"quiz":{"type":"meaning","question":"vahetada","answer":"to replace","wrong":["to charge","to drive","to wash"],"cue":449}},
 {"s":1166.6,"e":1175.32,"seconds":10,"complete":false,"level":null,"wordsPerSecond":2.18,"shown":false},
 {"s":1175.32,"e":1184.08,"seconds":10,"complete":false,"level":null,"wordsPerSecond":3.08,"shown":false},

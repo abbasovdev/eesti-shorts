@@ -38,7 +38,7 @@
 {"s":366.479,"e":374.919,"seconds":10,"complete":false,"level":null,"wordsPerSecond":2.37,"shown":false},
 {"s":374.919,"e":382.84,"seconds":10,"complete":false,"level":null,"wordsPerSecond":2.27,"shown":false},
 {"s":382.84,"e":402.319,"seconds":10,"complete":false,"level":null,"wordsPerSecond":2.21,"shown":false},
-{"s":402.319,"e":412.16,"seconds":10,"complete":true,"level":"A2","wordsPerSecond":1.83,"shown":true,"quiz":null},
+{"s":402.319,"e":412.16,"seconds":10,"complete":true,"level":"A2","wordsPerSecond":1.83,"shown":true},
 {"s":412.16,"e":421.599,"seconds":10,"complete":false,"level":null,"wordsPerSecond":1.17,"shown":false},
 {"s":421.599,"e":429.96,"seconds":10,"complete":false,"level":null,"wordsPerSecond":2.03,"shown":false},
 {"s":429.96,"e":438.08,"seconds":10,"complete":false,"level":null,"wordsPerSecond":2.71,"shown":false},

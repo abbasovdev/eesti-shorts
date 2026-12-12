@@ -80,7 +80,7 @@
 {"s":1139.2,"e":1157.48,"seconds":10,"complete":false,"level":null,"wordsPerSecond":2.52,"shown":false},
 {"s":1157.48,"e":1168.0,"seconds":10,"complete":true,"level":"B1","wordsPerSecond":3.04,"shown":true,"quiz":{"type":"meaning","question":"ajast maas","answer":"behind the times","wrong":["for free","very rich","on the farm"],"cue":264}},
 {"s":1168.0,"e":1179.24,"seconds":10,"complete":true,"level":"B1","wordsPerSecond":2.14,"shown":true,"quiz":{"type":"gap","question":">> Mida >> teisi muna hakka niimoodi ___ vä?","answer":"katsuma","wrong":["sööma","ostma","pesema"],"cue":269}},
-{"s":1179.24,"e":1189.159,"seconds":10,"complete":true,"level":"B1","wordsPerSecond":1.41,"shown":true,"quiz":{"type":"reverse","question":"watch","answer":"käekell","wrong":["tuled","farm","elav"],"cue":277}},
+{"s":1179.24,"e":1189.159,"seconds":10,"complete":true,"level":"B1","wordsPerSecond":1.41,"shown":true,"quiz":{"type":"reverse","question":"costs","answer":"maksab","wrong":["kasulik","aeglane","tühi"],"cue":277}},
 {"s":1189.159,"e":1200.28,"seconds":10,"complete":true,"level":"A2","wordsPerSecond":2.25,"shown":true,"quiz":{"type":"gap","question":"Siin on Apple Watch. A see on ka ___. Mina tahad ka.","answer":"kinni","wrong":["lahti","puhas","vana"],"cue":282}},
 {"s":1200.28,"e":1212.96,"seconds":10,"complete":true,"level":"B1","wordsPerSecond":1.81,"shown":true,"quiz":{"type":"gap","question":"Sina sa olid kuu aega ___.","answer":"töötu","wrong":["tööl","kodus","haige"],"cue":284}},
 {"s":1212.96,"e":1227.52,"seconds":10,"complete":true,"level":"B1","wordsPerSecond":2.2,"shown":true,"quiz":{"type":"reverse","question":"work","answer":"tööd","wrong":["elavat","hinge","ühtegi"],"cue":290}},

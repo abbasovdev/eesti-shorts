@@ -27,7 +27,7 @@
 {"s":287.84,"e":295.56,"seconds":10,"complete":true,"level":"B1","wordsPerSecond":2.59,"shown":true,"quiz":{"type":"meaning","question":"tasa","answer":"pay for itself","wrong":["break down","go away","wake up"],"cue":97}},
 {"s":295.56,"e":306.44,"seconds":10,"complete":true,"level":"A1","wordsPerSecond":1.01,"shown":false},
 {"s":0.199,"e":11.599,"seconds":20,"complete":true,"level":"A2","wordsPerSecond":2.02,"shown":true,"quiz":{"type":"meaning","question":"ostsime","answer":"we bought","wrong":["we sold","we found","we lost"],"cue":0}},
-{"s":11.599,"e":33.0,"seconds":20,"complete":true,"level":"B1","wordsPerSecond":2.06,"shown":true,"quiz":null},
+{"s":11.599,"e":33.0,"seconds":20,"complete":true,"level":"B1","wordsPerSecond":2.06,"shown":true,"quiz":{"type":"meaning","question":"Kontseptsioon","answer":"concept","wrong":["money","car","street"],"cue":4}},
 {"s":33.0,"e":56.719,"seconds":20,"complete":true,"level":"A2","wordsPerSecond":1.81,"shown":true,"quiz":{"type":"gap","question":"See on tõesti kasulik ___.","answer":"ost","wrong":["kingitus","pilt","küsimus"],"cue":18}},
 {"s":56.719,"e":76.119,"seconds":20,"complete":true,"level":"B1","wordsPerSecond":1.75,"shown":true,"quiz":{"type":"meaning","question":"ma eeldan","answer":"I assume","wrong":["I'll get on with life","upset","bunny"],"cue":22}},
 {"s":76.119,"e":88.72,"seconds":20,"complete":true,"level":"B1","wordsPerSecond":2.22,"shown":true,"quiz":{"type":"gap","question":"Siis peab peab meil mingit mingit sisu hakata tootma, et saada ___ sokke.","answer":"odavaid","wrong":["kalleid","punaseid","suuri"],"cue":29}},

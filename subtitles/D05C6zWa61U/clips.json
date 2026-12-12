@@ -194,7 +194,7 @@
 {"s":670.04,"e":702.68,"seconds":20,"complete":true,"level":"B2","wordsPerSecond":1.62,"shown":false},
 {"s":702.68,"e":739.639,"seconds":20,"complete":true,"level":"B2","wordsPerSecond":2.49,"shown":false},
 {"s":739.639,"e":760.24,"seconds":20,"complete":true,"level":"B2","wordsPerSecond":2.23,"shown":false},
-{"s":761.72,"e":788.76,"seconds":20,"complete":true,"level":"B1","wordsPerSecond":1.52,"shown":true,"quiz":null},
+{"s":761.72,"e":788.76,"seconds":20,"complete":true,"level":"B1","wordsPerSecond":1.52,"shown":true,"quiz":{"type":"reverse","question":"mõte","answer":"ma arvan","wrong":["ma ei tea","ma ütlen","ma kuulen"],"cue":261}},
 {"s":788.76,"e":811.839,"seconds":20,"complete":true,"level":"B2","wordsPerSecond":1.69,"shown":false},
 {"s":811.839,"e":818.92,"seconds":20,"complete":true,"level":"B1","wordsPerSecond":1.55,"shown":false},
 {"s":818.92,"e":834.24,"seconds":20,"complete":false,"level":null,"wordsPerSecond":1.96,"shown":false},
