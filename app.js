@@ -54,9 +54,9 @@ const quizFor = (quiz, video, et, en) => ({...quiz, key:`${video.id}/${quiz.cue}
 const PER_LEVEL = 20, QUIZ_EVERY = 5, MAX_MISSED = 50, WORD_MILESTONES = [50, 100, 250, 500, 1000];
 const RANKS = [[1, 'Algaja'], [3, 'Õppija'], [6, 'Rääkija'], [10, 'Eestlane']];
 const MISSIONS = [
-  {key:'correct', goal:10, icon:'🎯', label:'right'},
-  {key:'watched', goal:15, icon:'▶', label:'shorts'},
-  {key:'bestRun', goal:3, icon:'🔥', label:'in a row'},
+  {key:'correct', goal:10, label:'Right answers'},
+  {key:'watched', goal:15, label:'Shorts watched'},
+  {key:'bestRun', goal:3, label:'In a row'},
 ];
 const today = () => new Date().toLocaleDateString('sv');
 const yesterday = () => new Date(Date.now()-864e5).toLocaleDateString('sv');
@@ -137,6 +137,15 @@ function pickQuiz(){
 }
 
 const icon = (name, body) => `<svg class="${name}" viewBox="0 0 24 24" aria-hidden="true">${body}</svg>`;
+const ICONS = {
+  flame:'<path d="M12 21c-3.9 0-6.5-2.6-6.5-6.2 0-3.1 2.1-5.2 3.6-7 .3 1.6 1.2 2.7 2.3 3.2C11.2 7.6 12.6 5 15 3c-.2 2.8 1 4.6 2.2 6.3 1 1.5 1.8 3 1.8 5.1C19 18.3 16.1 21 12 21z"/>',
+  calendar:'<rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
+  words:'<path d="M4 6.5C4 5.1 5.1 4 6.5 4h11C18.9 4 20 5.1 20 6.5v7c0 1.4-1.1 2.5-2.5 2.5H10l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z"/>',
+  check:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  cross:'<path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/>',
+  up:'<path d="M6 15l6-6 6 6"/>',
+};
+const svg = name => icon('i-'+name, ICONS[name]);
 const langIcon = code => icon('cc', `<rect x="2" y="4" width="20" height="16" rx="3"/><text x="12" y="15.2" text-anchor="middle">${code}</text>`);
 
 const captionsOpen = () => document.body.classList.contains('captionsOpen');
@@ -146,19 +155,34 @@ const escapeHtml = text => text.replace(/[&<>"']/g, ch=>`&#${ch.charCodeAt(0)};`
 const dotsHtml = (round, rounds) => Array.from({length:rounds}, (_, k)=>`<i class="${k<round ? 'on' : ''}"></i>`).join('');
 const dotsLabel = (round, rounds) => `Short ${round} of ${rounds} before the quiz`;
 
-function missionHtml({key, goal, icon, label}){
-  const done = stats[key]>=goal;
-  return `<span class="mission${done ? ' done' : ''}">${done ? '✓' : icon} ${Math.min(stats[key], goal)}/${goal} ${label}</span>`;
+function missionHtml({key, goal, label}){
+  const value = Math.min(stats[key], goal), done = value>=goal;
+  return `<li class="mission${done ? ' done' : ''}" style="--p:${value/goal}">
+    <span class="count">${done ? svg('check') : ''}${value}<small>/${goal}</small></span>
+    <span class="label">${label}</span>
+    <i class="meter"><i></i></i>
+  </li>`;
 }
 
-const hudHtml = () => `
-  <p class="rank"><b>${rank()}</b> · ${levelTitle()}</p>
-  <div class="levelBar" role="progressbar" aria-label="Level progress" aria-valuenow="${levelPercent()}" aria-valuemin="0" aria-valuemax="100"><span style="width:${levelPercent()}%"></span></div>
-  <p class="levelNote">${levelPercent()}% · ${levelNote()}</p>
-  <p class="counters"><span title="Days in a row with all missions done">📅 ${plural(dailyStreak(), 'day')}</span><span title="Right answers in a row">🔥 ${stats.streak}</span><span title="Words learned">📚 ${plural(learned.length, 'word')}</span></p>
-  <div class="missions">${MISSIONS.map(missionHtml).join('')}</div>`;
+const counterHtml = (name, value, title) => `<span class="counter c-${name}" title="${title}">${svg(name)}${value}</span>`;
 
-const QUIZ_TITLES = {meaning:'What does this mean?', reverse:'How do you say this in Estonian?', gap:'Fill the gap'};
+const hudHtml = () => `
+  <div class="hudTop">
+    <p class="rank"><b>${rank()}</b><span>${levelTitle()}</span></p>
+    <p class="counters">${counterHtml('flame', stats.streak, 'Right answers in a row')}${counterHtml('calendar', dailyStreak(), 'Days in a row with all missions done')}${counterHtml('words', learned.length, 'Words learned')}</p>
+  </div>
+  <div class="levelBar" role="progressbar" aria-label="Level progress" aria-valuenow="${levelPercent()}" aria-valuemin="0" aria-valuemax="100"><span style="width:${levelPercent()}%"></span></div>
+  <p class="levelNote"><b>${levelPercent()}%</b>${levelNote()}</p>
+  <ul class="missions" aria-label="Today">${MISSIONS.map(missionHtml).join('')}</ul>`;
+
+const QUIZ_TITLES = {meaning:'What does this mean?', reverse:'Say it in Estonian', gap:'Fill the gap'};
+const answerLang = type => type==='meaning' ? 'inEn' : 'inEt';
+const estonianTerm = quiz => quiz.type==='meaning' ? quiz.question : quiz.answer;
+
+function markTerm(sentence, term){
+  const safe = escapeHtml(sentence), pattern = escapeHtml(term).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return safe.replace(new RegExp(`(?<!\\p{L})${pattern}(?!\\p{L})`, 'iu'), match=>`<mark>${match}</mark>`);
+}
 
 function quizHtml({quiz}, i){
   const question = escapeHtml(quiz.question).replace('___', '<span class="blank"></span>');
@@ -166,14 +190,16 @@ function quizHtml({quiz}, i){
   return `
 <section class="card quizCard" data-i="${i}">
   <div class="quiz">
-    <div class="hud">${hudHtml()}</div>
-    <div class="ask">
-      <p class="kind">${quiz.review ? 'Review · ' : ''}${QUIZ_TITLES[quiz.type]}</p>
-      <p class="question ${quiz.type==='reverse' ? 'inEn' : 'inEt'}">${question}</p>
+    <header class="hud">${hudHtml()}</header>
+    <div class="play">
+      <div class="ask">
+        <p class="kind">${quiz.review ? '<span class="tag">Review</span>' : ''}${QUIZ_TITLES[quiz.type]}</p>
+        <p class="question ${quiz.type==='reverse' ? 'inEn' : 'inEt'}${quiz.type==='gap' ? ' long' : ''}">${question}</p>
+      </div>
+      <div class="choices ${answerLang(quiz.type)}">${choices.map((choice, k)=>`<button class="choice" data-correct="${choice===quiz.answer}"><kbd>${k+1}</kbd><span>${escapeHtml(choice)}</span>${svg('check')}${svg('cross')}</button>`).join('')}</div>
+      <div class="feedback" aria-live="polite"></div>
     </div>
-    <div class="choices">${choices.map(choice=>`<button class="choice" data-correct="${choice===quiz.answer}">${escapeHtml(choice)}</button>`).join('')}</div>
-    <div class="feedback" aria-live="polite"></div>
-    <p class="next">Swipe up for the next short</p>
+    <p class="next">${svg('up')}Swipe up for the next short</p>
   </div>
 </section>`;
 }
@@ -410,17 +436,19 @@ function answer(choice){
   }
   if (!right) choice.classList.add('wrong');
   const news = right ? scoreRight(quiz) : scoreWrong(quiz);
-  const lines = right ? [stats.streak>1 ? `🔥 ${stats.streak} in a row` : 'Correct!'] : [];
-  if (news.level) lines.push(`🎉 Level ${level} unlocked!${news.shorts ? ` ${news.shorts}` : ''}`);
-  if (news.rank) lines.push(`🏅 New rank: ${rank()}`);
-  if (news.finished) lines.push('🗺 You finished the map!');
-  if (news.day) lines.push('✓ All daily missions done');
-  if (news.words) lines.push(`📚 ${news.words} words learned!`);
+  const wins = [];
+  if (news.level) wins.push(`Level ${level} unlocked${news.shorts ? `. ${news.shorts}` : ''}`);
+  if (news.rank) wins.push(`New rank: ${rank()}`);
+  if (news.finished) wins.push('You finished the map');
+  if (news.day) wins.push('All daily missions done');
+  if (news.words) wins.push(`${news.words} words learned`);
   const points = quiz.lesson===undefined ? `+${100/PER_LEVEL}%` : '+1 word';
-  card.querySelector('.feedback').innerHTML = right
-    ? `<p class="points">${points}</p>${lines.map(line=>`<p>${line}</p>`).join('')}`
-    : `<p>Not quite. It was <b>${escapeHtml(quiz.answer)}</b>.</p><p class="sentence inEt">${escapeHtml(quiz.et)}</p><p class="sentence inEn">${escapeHtml(quiz.en)}</p>${news.level ? `<p>🎉 Level ${level} unlocked!</p>` : ''}`;
-  if (right && (lines.length>1 || stats.streak%5===0)) celebrate(card);
+  const verdict = right
+    ? `<p class="verdict right">${svg('check')}<span>${stats.streak>1 ? `${stats.streak} in a row` : 'Correct'}</span><b class="points">${points}</b></p>`
+    : `<p class="verdict wrong">${svg('cross')}<span>It was <b class="${answerLang(quiz.type)}">${escapeHtml(quiz.answer)}</b></span></p>`;
+  const context = !right && quiz.et ? `<div class="context"><p class="inEt">${markTerm(quiz.et, estonianTerm(quiz))}</p><p class="inEn">${escapeHtml(quiz.en)}</p></div>` : '';
+  card.querySelector('.feedback').innerHTML = verdict + context + wins.map(win=>`<p class="win">${escapeHtml(win)}</p>`).join('');
+  if (right && (wins.length || stats.streak%5===0)) celebrate(card);
   refreshStats();
 }
 
@@ -584,6 +612,8 @@ feed.addEventListener('pointerout', ev=>{
 
 document.addEventListener('keydown', ev=>{
   if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
+  const pick = isQuiz(active) && /^[1-4]$/.test(ev.key) && cards[active].querySelectorAll('.choice')[ev.key-1];
+  if (pick) return answer(pick);
   const step = {ArrowDown:1, ArrowUp:-1}[ev.key];
   const space = ev.key===' ' && !ev.target.closest('button');
   const jump = {ArrowRight:5, ArrowLeft:-5}[ev.key];
