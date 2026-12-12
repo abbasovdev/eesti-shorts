@@ -1,6 +1,6 @@
 # To do
 
-- [ ] Score clips by difficulty at ingest and serve them on a fixed ladder of levels, with my level stored on the phone
+- [ ] Make difficulty grow with the ladder too, not only length (today every level shows A1-B1 clips)
 - [ ] Ingest kids' and slow speech channels for levels 1 and 2
 - [ ] Ingest new videos daily
 - [ ] Fix the "Loading video…" wait when swiping between shorts (three-player preload was glitchy on iPhone and reverted in fc941e8)
@@ -13,3 +13,4 @@
 + [x] Randomize videos
 + [x] Ingest more videos
 + [x] Start level 1 at about 10 second clips and grow the length level by level
++ [x] Score clips by difficulty at ingest and serve them on a fixed ladder of levels, with my level stored on the phone
