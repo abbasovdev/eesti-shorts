@@ -121,8 +121,9 @@ function sentenceSubs({lines}){
 const reviewQuiz = () => ({...missed[Math.floor(Math.random()*missed.length)], review:true});
 
 async function lessonCards(lesson, replay=false){
-  const shorts = await Promise.all(lesson.shorts.filter(short=>videoById[short.video]).map(async (short, k)=>({
-    video:videoById[short.video], s:short.s, e:short.e, round:k+1, lesson:lesson.index,
+  const usable = lesson.shorts.filter(short=>videoById[short.video]);
+  const shorts = await Promise.all(usable.map(async (short, k)=>({
+    video:videoById[short.video], s:short.s, e:short.e, round:k+1, rounds:usable.length, lesson:lesson.index,
     subs:short.lines ? sentenceSubs(short) : await videoSubs(short.video),
   })));
   const quiz = lesson.quizzes[Math.floor(Math.random()*lesson.quizzes.length)];
@@ -142,10 +143,8 @@ const captionsOpen = () => document.body.classList.contains('captionsOpen');
 const plural = (n, word) => `${n} ${word}${n===1 ? '' : 's'}`;
 const escapeHtml = text => text.replace(/[&<>"']/g, ch=>`&#${ch.charCodeAt(0)};`);
 
-const dotsHtml = round => Array.from({length:QUIZ_EVERY}, (_, k)=>`<i class="${k<round ? 'on' : ''}"></i>`).join('');
-const mapIcon = icon('map', '<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/>');
-const statsHtml = round => `<span class="lv">Lv ${level}</span><span class="dots">${dotsHtml(round)}</span><span class="bar" style="--p:${levelPercent()}%"></span>`;
-const statsLabel = round => `Level ${level}, ${levelPercent()}% to level ${level+1}. Short ${Math.min(round, QUIZ_EVERY)} of ${QUIZ_EVERY} before the quiz`;
+const dotsHtml = (round, rounds) => Array.from({length:rounds}, (_, k)=>`<i class="${k<round ? 'on' : ''}"></i>`).join('');
+const dotsLabel = (round, rounds) => `Short ${round} of ${rounds} before the quiz`;
 
 function missionHtml({key, goal, icon, label}){
   const done = stats[key]>=goal;
@@ -153,7 +152,7 @@ function missionHtml({key, goal, icon, label}){
 }
 
 const hudHtml = () => `
-  <p class="rank"><b>${rank()}</b> · ${levelTitle()} <button class="mapToggle textButton">${mapIcon} Map</button></p>
+  <p class="rank"><b>${rank()}</b> · ${levelTitle()}</p>
   <div class="levelBar" role="progressbar" aria-label="Level progress" aria-valuenow="${levelPercent()}" aria-valuemin="0" aria-valuemax="100"><span style="width:${levelPercent()}%"></span></div>
   <p class="levelNote">${levelPercent()}% · ${levelNote()}</p>
   <p class="counters"><span title="Days in a row with all missions done">📅 ${plural(dailyStreak(), 'day')}</span><span title="Right answers in a row">🔥 ${stats.streak}</span><span title="Words learned">📚 ${plural(learned.length, 'word')}</span></p>
@@ -192,8 +191,7 @@ function cardHtml(sl, i){
     <div class="sub et" id="et${i}"></div>
     <div class="controls">
       <a class="channel" href="https://www.youtube.com/channel/${channel.id}" target="_blank" rel="noopener" aria-label="${handle} on YouTube"><img class="logo" src="${channel.logo}" onerror="this.onerror=null;this.src='${channel.logoFallback}'" alt=""><span class="handle">${handle}</span></a>
-      <div class="stats" role="img" data-round="${sl.round}" aria-label="${statsLabel(sl.round)}">${statsHtml(sl.round)}</div>
-      <button class="mapToggle" aria-label="Map"><span class="round">${mapIcon}</span></button>
+      <div class="dots" role="img" aria-label="${dotsLabel(sl.round, sl.rounds)}">${dotsHtml(sl.round, sl.rounds)}</div>
       <div class="captions">
         <div class="menu">
           <button class="lang" data-lang="En" aria-label="English captions" aria-pressed="${pressed('En')}"><span class="round">${langIcon('EN')}</span></button>
@@ -266,7 +264,7 @@ async function loadAhead(){
     try {
       const slice = await nextSlice(video);
       if (started!==generation) continue;
-      appendCards([{...slice, round:Math.min(++shortsSinceQuiz, QUIZ_EVERY)}]);
+      appendCards([{...slice, round:Math.min(++shortsSinceQuiz, QUIZ_EVERY), rounds:QUIZ_EVERY}]);
       const quiz = shortsSinceQuiz>=QUIZ_EVERY && pickQuiz();
       if (quiz){ appendCards([{quiz}]); shortsSinceQuiz = 0; }
     } catch (err){
@@ -401,81 +399,6 @@ function setCaptionsOpen(open){
   document.querySelectorAll('.captionsToggle').forEach(x=>x.setAttribute('aria-expanded', open));
 }
 
-function dropAhead(){
-  for (const card of cards.splice(active+1)){ io.unobserve(card); card.remove(); }
-  slices.splice(active+1);
-  shortsSinceQuiz = 0;
-  pending = [];
-  plannedLesson = journey.next;
-  generation++;
-}
-
-async function replayLesson(index){
-  closeMap();
-  const added = await lessonCards(lessons[index], true);
-  dropAhead();
-  pending = added;
-  loadAhead();
-  for (let tries = 0; tries<50 && !cards[active+1]; tries++) await sleep(100);
-  cards[active+1]?.scrollIntoView();
-}
-
-const mapView = Object.assign(document.createElement('div'), {id:'mapView', hidden:true});
-mapView.setAttribute('role', 'dialog');
-mapView.setAttribute('aria-label', 'Your map');
-document.body.append(mapView);
-let pausedByMap = false;
-
-function lessonState(lesson){
-  return journey.results[lesson.index] ?? (lesson.index===journey.next ? 'current' : lesson.index>journey.next ? 'locked' : 'learned');
-}
-
-const STATE_ICONS = {learned:'✓', review:'↻', current:'▶', locked:'🔒'};
-const STATE_LABELS = {learned:'learned, tap to watch again', review:'to review, tap to watch again', current:'current lesson', locked:'locked'};
-
-function mapHtml(){
-  return `<div class="mapHead"><h2>Your map</h2><button class="mapClose" aria-label="Close map">×</button></div>
-    <p class="mapSummary">${plural(Object.values(journey.results).filter(state=>state==='learned').length, 'word')} learned · ${Math.min(journey.next, lessons.length)} of ${lessons.length} lessons done</p>
-    ${mapLevels.map((stage, n)=>{
-      const own = lessons.filter(lesson=>lesson.level===n+1);
-      const done = own.filter(lesson=>lesson.index<journey.next).length;
-      return `<section class="mapLevel${n+1===level && !mapDone() ? ' here' : ''}">
-        <h3><span>Level ${n+1} · ${escapeHtml(stage.theme)}</span><span class="count">${done}/${own.length}</span></h3>
-        ${own.map(lesson=>{
-          const state = lessonState(lesson), open = state==='learned' || state==='review';
-          return `<button class="lessonRow ${state}" data-lesson="${lesson.index}" ${open ? '' : 'disabled'} aria-label="${escapeHtml(lesson.word)}, ${STATE_LABELS[state]}">
-            <span class="state" aria-hidden="true">${STATE_ICONS[state]}</span>
-            <span class="word">${escapeHtml(lesson.word)}</span>
-            <span class="meaning">${escapeHtml(lesson.english)}</span></button>`;
-        }).join('')}
-      </section>`;
-    }).join('')}`;
-}
-
-function openMap(){
-  mapView.innerHTML = mapHtml();
-  mapView.hidden = false;
-  document.body.classList.add('mapOpen');
-  pausedByMap = !isQuiz(active) && !userPaused && ready;
-  if (pausedByMap) togglePlay();
-  mapView.querySelector('.here')?.scrollIntoView({block:'center'});
-  mapView.querySelector('.mapClose').focus();
-}
-
-function closeMap(){
-  if (mapView.hidden) return;
-  mapView.hidden = true;
-  document.body.classList.remove('mapOpen');
-  if (pausedByMap && userPaused) togglePlay();
-  pausedByMap = false;
-}
-
-mapView.addEventListener('click', ev=>{
-  const row = ev.target.closest('.lessonRow');
-  if (row && !row.disabled) replayLesson(+row.dataset.lesson);
-  else if (ev.target.closest('.mapClose')) closeMap();
-});
-
 function answer(choice){
   const card = choice.closest('.quizCard'), {quiz} = slices[+card.dataset.i];
   if (card.classList.contains('answered')) return;
@@ -552,11 +475,6 @@ function countWatched(){
 }
 
 function refreshStats(){
-  document.querySelectorAll('.stats').forEach(el=>{
-    const round = +el.dataset.round;
-    el.innerHTML = statsHtml(round);
-    el.setAttribute('aria-label', statsLabel(round));
-  });
   document.querySelectorAll('.hud').forEach(el=>{ el.innerHTML = hudHtml(); });
 }
 
@@ -644,7 +562,6 @@ feed.addEventListener('click', ev=>{
   }
   const choice = ev.target.closest('.choice');
   if (choice) return answer(choice);
-  if (ev.target.closest('.mapToggle')) return openMap();
   const justUnmuted = enableSound();
   const language = ev.target.closest('.lang');
   if (language) toggleLanguage(language.dataset.lang);
@@ -667,7 +584,6 @@ feed.addEventListener('pointerout', ev=>{
 
 document.addEventListener('keydown', ev=>{
   if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
-  if (!mapView.hidden){ if (ev.key==='Escape') closeMap(); return; }
   const step = {ArrowDown:1, ArrowUp:-1}[ev.key];
   const space = ev.key===' ' && !ev.target.closest('button');
   const jump = {ArrowRight:5, ArrowLeft:-5}[ev.key];

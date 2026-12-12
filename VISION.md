@@ -28,7 +28,7 @@ The feed follows this map. Each lesson is one word or phrase: its shorts, then a
 
 Levels 1 to 4 build each short around one short sentence with the word, plus the sentences around it, so I hear at least two sentences and at least 5 seconds. Word timings cut them exactly at sentence edges. Later levels use longer clips that contain the word. The words come from `curriculum.json`, `build_map.py` turns them into `map.json` from our own videos, and `python3 build_map.py --markdown` prints this list. A lesson marked "only N found" needs more videos.
 
-The Map screen in the app shows the same path: ✓ learned, ↻ to review, ▶ current and 🔒 locked. Tapping a learned word plays its lesson again.
+The map is not shown in the app, because seeing the next words would give away the quiz answers. On a short, dots count down to the quiz; level and progress show on the quiz screen.
 
 ### Level 1 · First words
 
