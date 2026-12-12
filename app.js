@@ -6,13 +6,13 @@ async function load(path){
   return res;
 }
 
+const toWords = text => text.replace(/^>>\s*/,'– ').replace(/\s>>\s*/g,' – ').split(/\s+/).filter(Boolean);
 const toSec = t => { const [h,m,r]=t.trim().split(':'); return +h*3600 + +m*60 + parseFloat(r.replace(',','.')); };
 const parseSrt = (path, srt) => srt.replace(/\r/g,'').trim().split(/\n\s*\n/).map(block=>{
   const lines = block.trim().split('\n'), timing = lines.findIndex(l=>l.includes('-->'));
   if (timing<0) throw Object.assign(new Error(`${path}: no timing line in "${block.trim()}"`), {retryable:false});
   const [start,end] = lines[timing].split('-->');
-  const text = lines.slice(timing+1).join(' ').replace(/^>>\s*/,'– ').replace(/\s>>\s*/g,' – ');
-  return {s:toSec(start), e:toSec(end), words:text.split(/\s+/).filter(Boolean), pairs:[]};
+  return {s:toSec(start), e:toSec(end), words:toWords(lines.slice(timing+1).join(' ')), pairs:[]};
 });
 
 async function loadSubtitles(videoId, lang){
@@ -29,20 +29,23 @@ async function loadWordPairs(videoId){
   }
 }
 
-const LEVEL_SECONDS = [10, 20, 30, 60, 90];
+const FREE_SECONDS = 30;
 const saved = (key, fallback) => { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } };
 const save = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} };
 let generation = 0;
+const subtitleCache = {};
+
+function videoSubs(id){
+  return subtitleCache[id] ??= Promise.all([loadSubtitles(id, 'et'), loadSubtitles(id, 'en'), loadWordPairs(id)])
+    .then(([et, en, pairs])=>{ et.forEach((cue, i)=>{ cue.pairs = pairs[i] ?? []; }); return {et, en}; })
+    .catch(err=>{ delete subtitleCache[id]; throw err; });
+}
 
 async function loadSlices(video){
-  const [et, en, pairs, clips] = await Promise.all([
-    loadSubtitles(video.id, 'et'), loadSubtitles(video.id, 'en'), loadWordPairs(video.id),
-    load(`subtitles/${video.id}/clips.json`).then(res=>res.json()),
-  ]);
-  et.forEach((cue, i)=>{ cue.pairs = pairs[i] ?? []; });
-  const shown = clips.filter(clip=>clip.shown && clip.seconds===LEVEL_SECONDS[Math.min(level, LEVEL_SECONDS.length)-1]);
+  const [subs, clips] = await Promise.all([videoSubs(video.id), load(`subtitles/${video.id}/clips.json`).then(res=>res.json())]);
+  const shown = clips.filter(clip=>clip.shown && clip.seconds===FREE_SECONDS);
   if (!shown.length) throw Object.assign(new Error(`${video.id}: no clips at your level`), {retryable:false});
-  return shown.map(({s, e, quiz})=>({video, subs:{et, en}, s, e, quiz:quiz && quizFor(quiz, video, et, en)}));
+  return shown.map(({s, e, quiz})=>({video, subs, s, e, quiz:quiz && quizFor(quiz, video, subs.et, subs.en)}));
 }
 
 const quizFor = (quiz, video, et, en) => ({...quiz, key:`${video.id}/${quiz.cue}/${quiz.question}`,
@@ -57,13 +60,11 @@ const MISSIONS = [
 ];
 const today = () => new Date().toLocaleDateString('sv');
 const yesterday = () => new Date(Date.now()-864e5).toLocaleDateString('sv');
-const stats = {total:0, streak:0, day:today(), correct:0, watched:0, bestRun:0, days:0, goalDay:'', ...saved('stats', {})};
+const stats = {free:0, streak:0, day:today(), correct:0, watched:0, bestRun:0, days:0, goalDay:'', ...saved('stats', {})};
 if (stats.day!==today()) Object.assign(stats, {day:today(), correct:0, watched:0, bestRun:0});
 let missed = saved('missed', []), learned = saved('learned', []);
-const levelOf = total => 1 + Math.floor(total/PER_LEVEL);
-let level = levelOf(stats.total);
+const journey = {next:0, results:{}, ...saved('journey', {})};
 const rank = () => RANKS.findLast(([from])=>level>=from)[1];
-const levelPercent = () => Math.round(stats.total%PER_LEVEL / PER_LEVEL * 100);
 const dailyStreak = () => [today(), yesterday()].includes(stats.goalDay) ? stats.days : 0;
 const missionsDone = () => MISSIONS.every(({key, goal})=>stats[key]>=goal);
 
@@ -75,6 +76,7 @@ function finishDay(){
 }
 
 function saveProgress(){
+  save('journey', journey);
   save('stats', stats);
   save('missed', missed);
   save('learned', learned);
@@ -85,16 +87,48 @@ function showError(err){
   feed.textContent = `Could not load: ${err.message}`;
 }
 
-const {channels, videos} = await load('config.json').then(res=>res.json()).catch(err=>{ showError(err); throw err; });
-const CARDS_AHEAD = 3, RETRY_MS = 5000, SEEK_TIMEOUT_MS = 3000;
+const [{channels, videos}, {levels:mapLevels}] = await Promise.all([
+  load('config.json').then(res=>res.json()),
+  load('map.json').then(res=>res.json()),
+]).catch(err=>{ showError(err); throw err; });
+const lessons = mapLevels.flatMap((stage, n)=>stage.lessons.map(lesson=>({...lesson, level:n+1}))).map((lesson, index)=>({...lesson, index}));
+const videoById = Object.fromEntries(videos.map(video=>[video.id, video]));
+const mapDone = () => journey.next>=lessons.length;
+const levelNow = () => mapDone() ? mapLevels.length + 1 + Math.floor(stats.free/PER_LEVEL) : lessons[journey.next].level;
+let level = levelNow();
+const levelLessons = () => lessons.filter(lesson=>lesson.level===level);
+const lessonsLeft = () => levelLessons().filter(lesson=>lesson.index>=journey.next).length;
+const levelPercent = () => mapDone() ? Math.round(stats.free%PER_LEVEL / PER_LEVEL * 100) : Math.round((1 - lessonsLeft()/levelLessons().length) * 100);
+const levelNote = () => mapDone()
+  ? `${plural(PER_LEVEL-stats.free%PER_LEVEL, 'more right answer')} to level ${level+1}`
+  : `${plural(lessonsLeft(), 'more lesson')} to ${level===mapLevels.length ? 'finish the map' : `level ${level+1}`}`;
+const levelTitle = () => mapDone() ? `Level ${level}` : `Level ${level} · ${mapLevels[level-1].theme}`;
+const CARDS_AHEAD = 3, RETRY_MS = 5000, SEEK_TIMEOUT_MS = 3000, HOLD_MS = 1200;
 const slices = [], cards = [];
 const playable = [...videos], unseen = {};
 let queue = [], lastChannel = null, loading = false;
-let shortsSinceQuiz = 0;
+let shortsSinceQuiz = 0, plannedLesson = journey.next, pending = [];
 const isQuiz = i => !slices[i]?.video;
+const sleep = ms => new Promise(done=>setTimeout(done, ms));
+
+function sentenceSubs({s, e, et, en, pairs}){
+  return {et:[{s, e, words:toWords(et), pairs}], en:[{s, e, words:toWords(en), pairs:[]}]};
+}
+
+const reviewQuiz = () => ({...missed[Math.floor(Math.random()*missed.length)], review:true});
+
+async function lessonCards(lesson, replay=false){
+  const shorts = await Promise.all(lesson.shorts.filter(short=>videoById[short.video]).map(async (short, k)=>({
+    video:videoById[short.video], s:short.s, e:short.e, round:k+1, lesson:lesson.index, hold:!!short.pairs,
+    subs:short.pairs ? sentenceSubs(short) : await videoSubs(short.video),
+  })));
+  const quiz = lesson.quizzes[Math.floor(Math.random()*lesson.quizzes.length)];
+  if (!quiz) return shorts;
+  return [...shorts, {quiz:{...quiz, key:`lesson:${lesson.index}`, lesson:lesson.index, review:replay}}];
+}
 
 function pickQuiz(){
-  if (missed.length && Math.random()<0.3) return {...missed[Math.floor(Math.random()*missed.length)], review:true};
+  if (missed.length && Math.random()<0.3) return reviewQuiz();
   return slices.slice(-shortsSinceQuiz).reverse().find(sl=>sl.quiz)?.quiz;
 }
 
@@ -106,6 +140,7 @@ const plural = (n, word) => `${n} ${word}${n===1 ? '' : 's'}`;
 const escapeHtml = text => text.replace(/[&<>"']/g, ch=>`&#${ch.charCodeAt(0)};`);
 
 const dotsHtml = round => Array.from({length:QUIZ_EVERY}, (_, k)=>`<i class="${k<round ? 'on' : ''}"></i>`).join('');
+const mapIcon = icon('map', '<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/>');
 const statsHtml = round => `<span class="lv">Lv ${level}</span><span class="dots">${dotsHtml(round)}</span><span class="bar" style="--p:${levelPercent()}%"></span>`;
 const statsLabel = round => `Level ${level}, ${levelPercent()}% to level ${level+1}. Short ${Math.min(round, QUIZ_EVERY)} of ${QUIZ_EVERY} before the quiz`;
 
@@ -115,9 +150,9 @@ function missionHtml({key, goal, icon, label}){
 }
 
 const hudHtml = () => `
-  <p class="rank"><b>${rank()}</b> · Level ${level}</p>
+  <p class="rank"><b>${rank()}</b> · ${levelTitle()} <button class="mapToggle textButton">${mapIcon} Map</button></p>
   <div class="levelBar" role="progressbar" aria-label="Level progress" aria-valuenow="${levelPercent()}" aria-valuemin="0" aria-valuemax="100"><span style="width:${levelPercent()}%"></span></div>
-  <p class="levelNote">${levelPercent()}% · ${plural(PER_LEVEL-stats.total%PER_LEVEL, 'more right answer')} to level ${level+1}</p>
+  <p class="levelNote">${levelPercent()}% · ${levelNote()}</p>
   <p class="counters"><span title="Days in a row with all missions done">📅 ${plural(dailyStreak(), 'day')}</span><span title="Right answers in a row">🔥 ${stats.streak}</span><span title="Words learned">📚 ${plural(learned.length, 'word')}</span></p>
   <div class="missions">${MISSIONS.map(missionHtml).join('')}</div>`;
 
@@ -155,6 +190,7 @@ function cardHtml(sl, i){
     <div class="controls">
       <a class="channel" href="https://www.youtube.com/channel/${channel.id}" target="_blank" rel="noopener" aria-label="${handle} on YouTube"><img class="logo" src="${channel.logo}" onerror="this.onerror=null;this.src='${channel.logoFallback}'" alt=""><span class="handle">${handle}</span></a>
       <div class="stats" role="img" data-round="${sl.round}" aria-label="${statsLabel(sl.round)}">${statsHtml(sl.round)}</div>
+      <button class="mapToggle" aria-label="Map"><span class="round">${mapIcon}</span></button>
       <div class="captions">
         <div class="menu">
           <button class="lang" data-lang="En" aria-label="English captions" aria-pressed="${pressed('En')}"><span class="round">${langIcon('EN')}</span></button>
@@ -204,9 +240,26 @@ async function nextSlice(video){
 async function loadAhead(){
   if (loading) return;
   loading = true;
-  while (playable.length && slices.length-active <= CARDS_AHEAD){
-    const video = nextVideo();
+  while (slices.length-active <= CARDS_AHEAD){
     const started = generation;
+    if (!pending.length && plannedLesson<lessons.length){
+      try {
+        const added = await lessonCards(lessons[plannedLesson]);
+        if (started!==generation) continue;
+        pending.push(...added);
+        if (missed.length && Math.random()<0.3) pending.push({quiz:reviewQuiz()});
+        plannedLesson++;
+      } catch (err){
+        console.error(err);
+        if (started!==generation) continue;
+        if (!slices.length) showError(err);
+        await sleep(RETRY_MS);
+        continue;
+      }
+    }
+    if (pending.length){ appendCards([pending.shift()]); continue; }
+    if (!playable.length) break;
+    const video = nextVideo();
     try {
       const slice = await nextSlice(video);
       if (started!==generation) continue;
@@ -218,7 +271,7 @@ async function loadAhead(){
       if (started!==generation) continue;
       if (err.retryable===false) playable.splice(playable.indexOf(video), 1);
       if (!slices.length && (err.retryable!==false || !playable.length)) showError(err);
-      if (err.retryable!==false) await new Promise(done=>setTimeout(done, RETRY_MS));
+      if (err.retryable!==false) await sleep(RETRY_MS);
     }
   }
   loading = false;
@@ -326,6 +379,14 @@ function playActive(){
 
 function restart(){ seekWithinPart(slices[active].s); playActive(); }
 
+let holdTimer;
+function endShort(sl){
+  if (!sl.hold) return restart();
+  player.pauseVideo();
+  const shown = active;
+  holdTimer = setTimeout(()=>{ if (active===shown && !userPaused) restart(); }, HOLD_MS);
+}
+
 function togglePlay(){
   if (!ready || isQuiz(active)) return;
   if (userPaused) return playActive();
@@ -345,16 +406,80 @@ function setCaptionsOpen(open){
   document.querySelectorAll('.captionsToggle').forEach(x=>x.setAttribute('aria-expanded', open));
 }
 
-function applyLevel(){
+function dropAhead(){
   for (const card of cards.splice(active+1)){ io.unobserve(card); card.remove(); }
   slices.splice(active+1);
-  for (const id in unseen) delete unseen[id];
   shortsSinceQuiz = 0;
-  playable.splice(0, playable.length, ...videos);
-  queue = [];
+  pending = [];
+  plannedLesson = journey.next;
   generation++;
-  loadAhead();
 }
+
+async function replayLesson(index){
+  closeMap();
+  const added = await lessonCards(lessons[index], true);
+  dropAhead();
+  pending = added;
+  loadAhead();
+  for (let tries = 0; tries<50 && !cards[active+1]; tries++) await sleep(100);
+  cards[active+1]?.scrollIntoView();
+}
+
+const mapView = Object.assign(document.createElement('div'), {id:'mapView', hidden:true});
+mapView.setAttribute('role', 'dialog');
+mapView.setAttribute('aria-label', 'Your map');
+document.body.append(mapView);
+let pausedByMap = false;
+
+function lessonState(lesson){
+  return journey.results[lesson.index] ?? (lesson.index===journey.next ? 'current' : lesson.index>journey.next ? 'locked' : 'learned');
+}
+
+const STATE_ICONS = {learned:'✓', review:'↻', current:'▶', locked:'🔒'};
+const STATE_LABELS = {learned:'learned, tap to watch again', review:'to review, tap to watch again', current:'current lesson', locked:'locked'};
+
+function mapHtml(){
+  return `<div class="mapHead"><h2>Your map</h2><button class="mapClose" aria-label="Close map">×</button></div>
+    <p class="mapSummary">${plural(Object.values(journey.results).filter(state=>state==='learned').length, 'word')} learned · ${Math.min(journey.next, lessons.length)} of ${lessons.length} lessons done</p>
+    ${mapLevels.map((stage, n)=>{
+      const own = lessons.filter(lesson=>lesson.level===n+1);
+      const done = own.filter(lesson=>lesson.index<journey.next).length;
+      return `<section class="mapLevel${n+1===level && !mapDone() ? ' here' : ''}">
+        <h3><span>Level ${n+1} · ${escapeHtml(stage.theme)}</span><span class="count">${done}/${own.length}</span></h3>
+        ${own.map(lesson=>{
+          const state = lessonState(lesson), open = state==='learned' || state==='review';
+          return `<button class="lessonRow ${state}" data-lesson="${lesson.index}" ${open ? '' : 'disabled'} aria-label="${escapeHtml(lesson.word)}, ${STATE_LABELS[state]}">
+            <span class="state" aria-hidden="true">${STATE_ICONS[state]}</span>
+            <span class="word">${escapeHtml(lesson.word)}</span>
+            <span class="meaning">${escapeHtml(lesson.english)}</span></button>`;
+        }).join('')}
+      </section>`;
+    }).join('')}`;
+}
+
+function openMap(){
+  mapView.innerHTML = mapHtml();
+  mapView.hidden = false;
+  document.body.classList.add('mapOpen');
+  pausedByMap = !isQuiz(active) && !userPaused && ready;
+  if (pausedByMap) togglePlay();
+  mapView.querySelector('.here')?.scrollIntoView({block:'center'});
+  mapView.querySelector('.mapClose').focus();
+}
+
+function closeMap(){
+  if (mapView.hidden) return;
+  mapView.hidden = true;
+  document.body.classList.remove('mapOpen');
+  if (pausedByMap && userPaused) togglePlay();
+  pausedByMap = false;
+}
+
+mapView.addEventListener('click', ev=>{
+  const row = ev.target.closest('.lessonRow');
+  if (row && !row.disabled) replayLesson(+row.dataset.lesson);
+  else if (ev.target.closest('.mapClose')) closeMap();
+});
 
 function answer(choice){
   const card = choice.closest('.quizCard'), {quiz} = slices[+card.dataset.i];
@@ -368,36 +493,47 @@ function answer(choice){
   if (!right) choice.classList.add('wrong');
   const news = right ? scoreRight(quiz) : scoreWrong(quiz);
   const lines = right ? [stats.streak>1 ? `🔥 ${stats.streak} in a row` : 'Correct!'] : [];
-  if (news.level) lines.push(`🎉 Level ${level} unlocked!${news.longer ? ` Shorts are now about ${news.longer} seconds.` : ''}`);
+  if (news.level) lines.push(`🎉 Level ${level} unlocked!${news.shorts ? ` ${news.shorts}` : ''}`);
   if (news.rank) lines.push(`🏅 New rank: ${rank()}`);
+  if (news.finished) lines.push('🗺 You finished the map!');
   if (news.day) lines.push('✓ All daily missions done');
   if (news.words) lines.push(`📚 ${news.words} words learned!`);
+  const points = quiz.lesson===undefined ? `+${100/PER_LEVEL}%` : '+1 word';
   card.querySelector('.feedback').innerHTML = right
-    ? `<p class="points">+${100/PER_LEVEL}%</p>${lines.map(line=>`<p>${line}</p>`).join('')}`
-    : `<p>Not quite. It was <b>${escapeHtml(quiz.answer)}</b>.</p><p class="sentence inEt">${escapeHtml(quiz.et)}</p><p class="sentence inEn">${escapeHtml(quiz.en)}</p>`;
+    ? `<p class="points">${points}</p>${lines.map(line=>`<p>${line}</p>`).join('')}`
+    : `<p>Not quite. It was <b>${escapeHtml(quiz.answer)}</b>.</p><p class="sentence inEt">${escapeHtml(quiz.et)}</p><p class="sentence inEn">${escapeHtml(quiz.en)}</p>${news.level ? `<p>🎉 Level ${level} unlocked!</p>` : ''}`;
   if (right && (lines.length>1 || stats.streak%5===0)) celebrate(card);
   refreshStats();
-  if (news.longer) applyLevel();
+}
+
+function finishLesson(quiz, right){
+  const index = quiz.lesson;
+  if (index===undefined) return {};
+  journey.results[index] = right || journey.results[index]==='learned' ? 'learned' : 'review';
+  if (quiz.review || index<journey.next) return {};
+  journey.next = Math.max(journey.next, index+1);
+  return moveLevel();
+}
+
+function moveLevel(){
+  const before = {level, rank:rank()};
+  level = levelNow();
+  if (level===before.level) return {};
+  return {level:true, rank:rank()!==before.rank, finished:mapDone() && before.level===mapLevels.length,
+          shorts:mapLevels[level-1] && mapLevels[level-1].shorts!==mapLevels[before.level-1]?.shorts ? `Shorts are now ${mapLevels[level-1].shorts}.` : ''};
 }
 
 function scoreRight(quiz){
-  const before = {rank:rank(), seconds:LEVEL_SECONDS[Math.min(level, LEVEL_SECONDS.length)-1]};
   stats.streak++;
   stats.bestRun = Math.max(stats.bestRun, stats.streak);
   stats.correct++;
-  stats.total++;
   const news = {};
   if (!learned.includes(quiz.key)){
     learned.push(quiz.key);
     if (WORD_MILESTONES.includes(learned.length)) news.words = learned.length;
   }
-  if (levelOf(stats.total)>level){
-    level = levelOf(stats.total);
-    news.level = true;
-    news.rank = rank()!==before.rank;
-    const seconds = LEVEL_SECONDS[Math.min(level, LEVEL_SECONDS.length)-1];
-    if (seconds!==before.seconds) news.longer = seconds;
-  }
+  if (quiz.lesson===undefined && mapDone()) stats.free++;
+  Object.assign(news, quiz.lesson===undefined ? moveLevel() : finishLesson(quiz, true));
   news.day = finishDay();
   missed = missed.filter(item=>item.key!==quiz.key);
   saveProgress();
@@ -408,8 +544,9 @@ function scoreWrong(quiz){
   stats.streak = 0;
   const {review, ...item} = quiz;
   missed = [item, ...missed.filter(other=>other.key!==quiz.key)].slice(0, MAX_MISSED);
+  const news = finishLesson(quiz, false);
   saveProgress();
-  return {};
+  return news;
 }
 
 function countWatched(){
@@ -452,6 +589,7 @@ function clearCard(i){
 function activate(i){
   clearCard(active);
   clearTimeout(watchdog);
+  clearTimeout(holdTimer);
   active = i; seekTarget = null; dragging = false;
   setPaused(false);
   setCaptionsOpen(false);
@@ -498,7 +636,7 @@ setInterval(()=>{
   const sl = slices[active], now = player.getCurrentTime(), playing = player.getPlayerState()===PLAYING;
   if (!dragging && (Math.abs(now-seekTarget)<1 || Date.now()>seekDeadline)) seekTarget = null;
   const t = seekTarget ?? now;
-  if (seekTarget===null && playing) t >= sl.e ? restart() : cards[active].classList.add('live');
+  if (seekTarget===null && playing) t >= sl.e ? endShort(sl) : cards[active].classList.add('live');
   if (!dragging) showProgress(t);
   if (!captionFrozen) for (const [lang, cues] of Object.entries(sl.subs)){
     showCue(document.getElementById(lang+active), cueAt(cues, t));
@@ -512,6 +650,7 @@ feed.addEventListener('click', ev=>{
   }
   const choice = ev.target.closest('.choice');
   if (choice) return answer(choice);
+  if (ev.target.closest('.mapToggle')) return openMap();
   const justUnmuted = enableSound();
   const language = ev.target.closest('.lang');
   if (language) toggleLanguage(language.dataset.lang);
@@ -534,6 +673,7 @@ feed.addEventListener('pointerout', ev=>{
 
 document.addEventListener('keydown', ev=>{
   if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
+  if (!mapView.hidden){ if (ev.key==='Escape') closeMap(); return; }
   const step = {ArrowDown:1, ArrowUp:-1}[ev.key];
   const space = ev.key===' ' && !ev.target.closest('button');
   const jump = {ArrowRight:5, ArrowLeft:-5}[ev.key];

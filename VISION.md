@@ -24,420 +24,422 @@ An A1-A2 learner on an iPhone who wants to hear real Estonian every day without 
 
 ## Map
 
-Planned, the app does not follow it yet. The map turns the feed into a path: each lesson is one word or phrase, five shorts that contain it, then a quiz on that word. Twelve levels of five lessons make 60 lessons. Early levels use one short sentence per short, later levels grow longer.
+The feed follows this map. Each lesson is one word or phrase: its shorts, then a quiz on that word. Finishing a level's lessons unlocks the next level, and a wrong answer marks the word for review without holding me back. After the last lesson the feed continues with random shorts and quizzes.
 
-The words are the most common useful ones in our own videos, and every example is a real sentence from our captions. They become the lesson's shorts once captions are re-ingested with word timings, so a short can be cut to exactly one sentence. A lesson marked "only N found" needs more videos.
+Levels 1 to 4 use single sentences cut with word timings. Each one plays, pauses for a moment and replays. Later levels use longer clips that contain the word. The words come from `curriculum.json`, `build_map.py` turns them into `map.json` from our own videos, and `python3 build_map.py --markdown` prints this list. A lesson marked "only N found" needs more videos.
 
-In the app, the same map becomes a screen where learned words get a tick, locked ones a lock, and a learned word can be tapped to watch its shorts again.
+The Map screen in the app shows the same path: ✓ learned, ↻ to review, ▶ current and 🔒 locked. Tapping a learned word plays its lesson again.
 
 ### Level 1 · First words
 
-Shorts: one short sentence, about 2-4 s.
+Shorts: one sentence of up to 5 words.
 
 1. **tere** - hello
    - Ma lihtsalt kirjutasin tere.
    - No nii, tere teile kõigile.
+   - Ütle tere.
    - No tere!
    - Tere sõbrad.
-   - Ütle tere.
 2. **hommikust / hommikut / hommikul** - good morning / in the morning (only 2 found)
    - No tere hommikust!
    - Hommikust sööma.
 3. **aitäh** - thank you
-   - Nii et aitäh teile.
    - Väga super, aitäh teile!
+   - Nii et aitäh teile.
    - Jaa, suur aitäh.
-   - Aitäh ees.
-   - Aitäh kõigile.
+   - Oo, aitäh.
+   - Suur aitäh.
 4. **jah** - yes
-   - Aga lihtsalt kuidagi jah.
-   - Ei ole üldse jah.
-   - Ei olnud lähedal jah.
-   - Ja jah ja jah.
    - Jah, aga nii ongi.
+   - Jah, mulle tundub küll.
+   - Lähme jah podcasti juurde.
+   - Ei ole üldse jah.
+   - Jah, neli tükki välja.
 5. **see on** - this is
-   - Aga see on valmis.
-   - Ei, see on crazy.
-   - Ei, see on hea.
-   - Ei, see on kaks.
-   - Ei, see on äge.
+   - See on nii rõve.
+   - Mis asi see on?
+   - Oota, see on neli.
+   - See on väga põnev.
+   - See on nii raske.
 
 ### Level 2 · Me and you
 
-Shorts: one short sentence, about 2-4 s.
+Shorts: one sentence of up to 5 words.
 
 1. **ei** - no, not
-   - A ma ei tea.
-   - Aga ei ole hull.
+   - Ei, ma tean ka.
+   - Ei tule vist kedagi.
    - Aga ei ole hullu.
-   - Aga mina ei meeldi.
-   - Ai ma ei oska.
+   - Seega ei ole hea.
+   - No vahet ei ole.
 2. **ei ole** - is not
-   - Aga ei ole hull.
    - Aga ei ole hullu.
-   - Ei ole liiga hull.
-   - Ei ole nagunii hull.
+   - Seega ei ole hea.
+   - No vahet ei ole.
+   - Ei, veel ei ole.
    - Ei ole neid palju.
-3. **ma olen** - I am
-   - Ma olen ilmselgelt sõja.
+3. **ma olen** - I am (only 3 found)
    - Ma olen jumala läbi.
-   - Ma olen rahul jälle.
-   - Ma olen teisel pool.
-   - Ma olen täitsa joo.
+   - Ma olen vaadanud seda.
+   - Okei, ma olen hull.
 4. **mul on** - I have
-   - Mul on autot vaja.
-   - Mul on mingi probleem.
    - Mul on pluss üks.
+   - Mul on autot vaja.
    - Mul on selleks mees.
    - Mul on siuke tunne.
+   - Mul on viga.
 5. **ma ei tea** - I don't know
-   - A ma ei tea.
-   - Ei, ma ei tea.
    - No ma ei tea.
    - Oi, ma ei tea.
+   - A ma ei tea.
    - Ma ei tea.
+   - Ega ma ei tea ka.
 
 ### Level 3 · Questions
 
-Shorts: one sentence, about 3-6 s.
+Shorts: one sentence of up to 7 words.
 
 1. **mis** - what
-   - A mis tuleb juba.
-   - A mis vahet on?
-   - Ega mis seal ikka.
-   - Ei no mis asja?
-   - Issand, mis sa teed?
+   - Ja mis edasi saab?
+   - Mis asi see on?
+   - Mis mul veel on?
+   - Mis ma saan öelda?
+   - Mis enda kohta öeldakse?
 2. **kus** - where
-   - Kus ma üldse olen?
    - Kus sa sõitma pead?
-   - Kus ta olema peab?
-   - Kus ta on üldse?
    - Ma ei Kus kohas?
+   - Kus ma üldse olen?
+   - Kus ta on üldse?
+   - Kus ta olema peab?
 3. **kuidas** - how
    - Kuidas ma seda teen?
-   - Kuidas see kõik oli?
    - Kuidas see ära käib?
-   - Teada, kuidas on õige.
+   - Kuidas see kõik oli?
    - Vaatame, kuidas välja tuleb.
+   - Teada, kuidas on õige.
 4. **miks** - why
-   - Miks sa niimoodi ütlesid?
-   - Miks ta nii palju?
    - Miks ta tuli üldse?
    - Mõtlesin, et miks mitte.
+   - Miks sa niimoodi ütlesid?
+   - Miks ta nii palju?
    - Miks ei pea?
 5. **kas** - question word, is it...?
    - Kas me oleme valmis?
-   - Kas sinna pannakse siit?
    - Kas oli fun?
-   - Kas pere on?
+   - Kas sa tead?
    - Vaatame, kas saame.
+   - Kas teised teevad ka nii?
 
 ### Level 4 · Here and now
 
-Shorts: one sentence, about 3-6 s.
+Shorts: one sentence of up to 7 words.
 
 1. **siin** - here
-   - Aga selline on siin.
-   - Kes teab on siin?
-   - Kohe on inimesed siin.
-   - Las ta käib siin.
-   - Mina siin ei ole.
+   - Näed, need on siin.
+   - Mis meil siin on?
+   - Siin on väga pehme.
+   - Siin ma nüüd olen.
+   - Mingi jama on siin.
 2. **seal** - there
+   - Viis on seal siis.
    - Ega mis seal ikka.
-   - Mine käi ära seal.
-   - Mis me tegime seal?
-   - Mis meil seal on?
    - Mis sa teed seal?
+   - Vaata, vaata seda seal.
+   - Seal sai trenni tehtud.
 3. **nüüd** - now
-   - Ja nüüd lähme sööma.
-   - Jaa, kallis, tule nüüd.
-   - Käi ära nüüd või.
-   - Lähme nüüd siukse vot.
-   - Mis nüüd edasi saab?
+   - Mul tuleb meelde nüüd.
+   - Oo, nüüd on korras.
+   - Need oleme nüüd meie.
+   - Nojah, lähme nüüd palun.
+   - Nüüd olen kahe vahel.
 4. **täna** - today
    - Aga täna oli okei.
    - Mida täna pakutakse?
-   - Täna oleks poisid.
-   - Huvitav, kus ta täna on?
    - Mina ei tule täna kuskile.
+   - Täna ma arvan, et, oi.
+   - Huvitav, kus ta täna on?
 5. **praegu** - right now
-   - Ei, praegu ei taha.
    - Praegu on ta selline.
+   - Ei, praegu ei taha.
    - Ma praegu siia.
    - Ei kuule ka praegu midagi.
    - Mul on see lahti praegu.
 
 ### Level 5 · How much
 
-Shorts: one or two sentences, about 10 s.
+Shorts: about 10 seconds.
 
 1. **väga** - very
-   - Auto on väga mugav.
-   - Ja väga tore oli.
-   - Mulle väga meeldis see.
-   - Nad oleks väga ilusad.
-   - Nii väga ilus ju.
+   - Ma olen väga rõõmus, ma olen väga õnnelik. Ma juba olen õnnelik. Let's go.
+   - Kurb. Jah. – Näita nüüd Alleed. – No vaata Alleed. – Väga ilus. – Tamsari park.
+   - Ollakse väga paindumatud, võib-olla isegi nagu sellised jonnakad pisikestes asjades.
+   - Põhjapõdra kõrvad. Ma tahaks midagi soolast süüa. Kas seal on vä? – Siin on krõps. – Siin on väga spicid krõpsud.
+   - Me teeme ma arvan, väga imelikku nalja 247. – Teeme küll. Jah. Nii, aga ma ei tea siis ee – lähme koju vä?
 2. **palju** - a lot
-   - Ei ole neid palju.
-   - Miks ta nii palju?
-   - Nii palju on olnud.
-   - Ruumi on väga palju.
-   - Vaatame palju siin on.
+   - Nii palju ma välja pean võtma. Selle ka vist vä?
+   - Aga see – aga see jah. – Vaata seda külje pealt. Kurat, see on palju hingesid vedanud.
+   - Jah. No – valmis. – Jah. – Ja läks. – J. [karjumine] – Praegu see droon lendab umbes mingi 30% oma reaalse võimekusega. …
+   - See näitab, kui turvalised need on ja kui palju me oma toodetesse usume.
+   - Ehk siis meie eelmine episood Loky Legendiga pakkus palju kõneainet.
 3. **natuke** - a little
-   - Ja võib-olla natuke midagi.
-   - Vaat natuke saab ju.
-   - Ma natuke tegin.
-   - E no natuke nii natuke.
-   - Ta nina on natuke suur.
+   - Kuule, – uus rekord. – Kuule, see oli juba nagu natuke rohkem asjad. – No see juba täitsa nagu asja moodi jah. Taab ühe …
+   - Seal oli natuke märg see, kus see vesi lõpuks jõuab, kui ta põllult välja tuleb. Siin on väga väga väga märg.
+   - Ai, siin on natuke kõvemat pauku raisk. Aa, töötab. Kuidas tundub siis uus kodu? [naer] – Valgust panen koju.
+   - Ja las ta natuke käib soojaks siin ja siis lähme sõidame taga. Vaatame, mis see kast teeb siis.
+   - Oo, kelle näpud? Kõdi kõdi kõdi. – Tõsta natuke tagantust saa. – Nii palju jugui saad. Jah. – No hoiad. Nüüd on hea vä? …
 4. **kõik** - all, everything
-   - Kuidas see kõik oli?
-   - Kõik kõik ei ole.
-   - Kõik tahavad seda teada.
-   - Nii ilus on kõik.
-   - Said kõik on ilusti.
+   - Kui ilusasti kõik särab. Nunnu. No nii, nunnu. Ma armastan Kuressaaret päriselt.
+   - Esmalt käis lihtsalt külas. Sisse kolis nii, et ma ei saanud arugi enne, kui tema asju olid majas kõik kohad täis.
+   - Kurat, ma ja mis ma siin kinni jää, siis ongi kõik vä?
+   - Treenerid olid siis Varrak oli peatreener – Varrake ja siis oli Pehka ja Kandimaa olid pingi peal. – Kõik nagu töötas.
+   - Siis näete autot esimest korda komplektsena. Ja kui kõik tähtide seis on õige, siis homme on plaan minna ülevaatusele.
 5. **veel** - still, more
-   - Ah paar asja veel.
-   - Ei, veel ei ole.
-   - Mis mul veel on?
-   - Mis siin veel on?
-   - Nemad veel ei tea.
+   - No nii, et ta otsib kuhu minna. Ei saa veel.
+   - Aga tead kedagi veel, kes teeb midagi pulli peale Tomi ja Kono?
+   - Ja see on komplektne pool veel siis. pidurisupport tuleb ära võtta. Siis tuleb see pealiskate on siin ära võtta.
+   - Ma tean, et see loksutab seda praami korralikult. Ahah. Läggi – täna jääme veel pimeda peale.
+   - Kuule, – uus rekord. – Kuule, see oli juba nagu natuke rohkem asjad. – No see juba täitsa nagu asja moodi jah. Taab ühe …
 
 ### Level 6 · Describing
 
-Shorts: one or two sentences, about 10 s.
+Shorts: about 10 seconds.
 
 1. **hea** - good
-   - Ei, see on hea.
-   - Eriti hea ja mugav.
-   - Muidu oli täitsa hea.
-   - See on hea küsimus.
-   - See tundus nii hea.
+   - [muusika] Ekraanhirm ka. – Murrake ära. Nüüd on hea [naer] ekraanirm.
+   - Töötab. Jah. No vägev, kurat. Päris hea ju. Siuke cleanup küll ju.
+   - Oled õnnelik. – Noh ikka. – Noh, kui nii öeldakse, et peab olema siis ma olen. – Täpselt – ongi hea. Ei, tore. Jah.
+   - Ühesõnaga let's go. – JP väga hea. Väga hea. Väga hea. – Noh. Vot.
+   - Sa ei pea jooksma. Rahulikult kõnnid, nad näevad. Tule minule. No vot. Lähme juba. Vot väga hea.
 2. **ilus** - beautiful
-   - Nii ilus on kõik.
-   - Nii väga ilus ju.
-   - See oli nii ilus.
-   - See on täiega ilus.
-   - Issand, kui ilus.
+   - Opadii. Vaadake, kui ilus siin on. Uu, lille.
+   - Kurb. Jah. – Näita nüüd Alleed. – No vaata Alleed. – Väga ilus. – Tamsari park.
+   - See on täiega ilus. Mis see maksab? 11 eurot. M Cranberry spiks.
+   - Ei, – ainult minu asjad on siin. – Ainult ühe pannkoogi tsin enda oma siia. – Oh my god, kui ilus. Mm. Mm.
+   - Kes – vaata, kui ilus see välja kallis plaksutage, – plaksutage. Vaata, esimest korda kõik. Ootage, kes varem käinud.
 3. **tore** - nice
-   - Ja väga tore oli.
-   - Nii tore vaadata siin.
-   - No nii väga tore.
-   - See oli väga tore.
-   - Siin on tore olla.
+   - See on väga lahe. – Nii tore. – See on väga väga lahe. – Vot nii. Vot nii.
+   - Igal juhul oli tore päev. Homme on mega tore päev, sest me läheme Saaremaale. Meil tuleb romantikapakett Margoga.
+   - Mhm. Nii tore. Väga väga armas ja palju palju õnne. – Tänan, tänan, tänan. [naer] Näed, sa oled siis nüüd esimene. Just.
+   - Kas poleks tore, kui sisse kukuks kõik visked? Viiendal veerandajal tabab märki iga öeldud sõna.
+   - Oled õnnelik. – Noh ikka. – Noh, kui nii öeldakse, et peab olema siis ma olen. – Täpselt – ongi hea. Ei, tore. Jah.
 4. **suur** - big
-   - See on liiga suur.
-   - Jaa, suur aitäh.
-   - Suur auto oli.
-   - Suur tänu teile!
-   - Ta nina on natuke suur.
-5. **väike** - small (only 3 found)
-   - Ta on nii väike.
-   - Ei, ikka väike.
-   - O väike on siin ka.
+   - Aga igatahes tõmbame kokku. Raigo, suur tänu, et tulid ja rääkisid. – Tänu, et kutsid.
+   - [aplaus][juubeldamine] – Nii. Üks kiire küsimus sealt ka palun, – et kui suur osa sellest 380 000 krüpto on?
+   - Nii, on aeg on aeg ja minu hommikus sööma. Aa, no nii. Mida täna pakutakse? Siuke suur kandik vä? Opsa, ossa. Issand, ku…
+   - Jaanuar samuti on esituskontsert. – Suur tänu. Edu teile esituskontseritega. Ja tead, üldse me ei kuulu siia. Lähme ära …
+   - Kuule, aga poti ääre peal oli suur defender kirjas. Jomma jo ma ei [naer] teid – siit ei olegi – näe siin on ka.
+5. **väike** - small
+   - Ma arvan, et M vä? Ei. Ei, ikka väike. No nii.
+   - Jumal põnev. – Mehed, te olete ikka võimsad. Jaa, need neli naist. – Droonioperaator ütles ka, et tegelikult oli väga ra…
+   - Real. Aa, vaata, siin [naer] isegi väike kummitus on, kes oma käega seda ust liigutab.
+   - [naer] Nisaha – ja ja – täitsa. Kuidas sa nii väike oled vä? [naer] – Ta vastab sulle. Mhm.
+   - Täitsa haige. – Oh my god, sa oled – täitsa haige, kui sa nii väike oled.
 
 ### Level 7 · Thinking and wanting
 
-Shorts: about 20 s.
+Shorts: about 20 seconds.
 
 1. **ma tahan** - I want
-   - Ma tahan neid müüa.
-   - Seda ma tahan ka.
-   - Ma tahan veel.
-   - Ma tahan osta seda ainult.
-   - Ma tahan.
+   - Ja sor minu – sorry minu poolt ka. Minu [naer] – esimene viga on siis see teie noot. Onj. Hea puna peel laubaõhtu [muusi…
+   - No nii. Ega ma kurat ei mäleta ka ju väga hästi. Aga mis seal keerulist on? Paned põka tööle ja kurat siin on. Oot. Aa n…
+   - See on nüüd üks. Ütle mulle, miks kõik raamatud on nii Sa peadki siit ju, sa saadki nagu Oh my god, see Urmas Vadi armas…
+   - Nüüd me oleme otsinud kolm minutit. – Mis kolm minutit? – Mikrit taga. Mina olen juba olnud siin neli minutit valmis. – …
+   - Tead Kristina, ma tahan lihtsalt sulle öelda, ma pean pilti tegema, sest sa oled siin juppa aega niimoodi istunud, et su…
 2. **ma tean** - I know
-   - Ei, ma tean ka.
-   - Ma tean ka ühte.
-   - No ma tean ju.
-   - No ühte ma tean.
-   - Oota, aga sellel oli ma tean.
+   - Ou, – ma tean, kus ta on. – Oli meil siseramas juba – lifti – lifti ja siis abikaas ütles, et et ta teab, kus see on. Va…
+   - Teeb tuure vä? – Ma tean, et minu klass klass käis leiburis. – Aa – ja seal sai leiba. – Uu. – Ja see oli tasut minu mee…
+   - Oi oi oi oi kui amm. – Covidi esimesel aastal. – See oli Covidi esimene aasta. Vaata, kui on mälus. – No ma tean ju. Ma …
+   - Sest ma tean, et ma ükskord lugesin seda Ehini raamatut, luule raamatut, siis samamoodi alguses ma mõtlesin, et ai ma ei…
+   - Mina ma ka otseselt otse, kui minu vanemad käisid reisil, mitte tihti, aga vahepeal käisid, minu esimene reis oli, kui m…
 3. **ma arvan** - I think
-   - Ma arvan ka jah.
-   - Ma arvan see sama.
-   - Ma tean ühte, ma arvan.
-   - Täna ma arvan, et, oi.
-   - Ma arvan mingi neli aastat tagasi.
-4. **ma saan aru** - I understand (only 4 found)
-   - No ma saan aru.
-   - No sellest ennast ma saan aru.
-   - Nüüd ma saan aru, mida ma valesti tegin.
-   - Et jah, ma saan aru, et see jääb meelde.
+   - Ma arvan, et M vä? Ei. Ei, ikka väike. No nii. Lähevad meie asjad. Ma panen kõik need need asjad siia maha alla. – Pane …
+   - Sa minuga aega veeta. – Jaa, väga tahan sinuga aega veeta siin. H&M-ilis. – Me olime siin siis tunnikesega vä? – Jaa. – …
+   - No ma arvan, et sa võid võtta. – Võin võtta vä? – No panen võid võtta. – Vaguse järgi tuleks hiljem. – Mis – vaadake lub…
+   - Eem [naer] okei. Kas siin on midagi [muusika] huvitavat sees ka? Vau, jänes. What the – See on tõesti kasulik ost. Mul o…
+   - Ma saan uuesti need üle näidata. Mida ma ise kohe tahaksin endale. See on nii ilus ja ma arvan, et see läheb mulle endal…
+4. **ma saan aru** - I understand (only 3 found)
+   - No mina ei ole kunagi kaalunud ise nii palju, et paned minu keakaalul 15 kilo otsa. Ma võin öelda, kes on. Seda ei ole t…
+   - Noh, no nagu sa tegid. [naer] Täiesti normaalne. Ma filmisin. – No ma saan aru. Jah. Mul ei – tul. Nii. Ma proovin nüüd …
+   - Mida lapsed soovivad? Lepadrinud soovivad kõigile häid jõule. Soovime palju palju lund. Tihtipeale nad on vene keeles. A…
 5. **meeldib** - like, is liked
-   - Jah, mulle ka meeldib.
-   - Mulle meeldib lihtsalt see.
-   - Mulle meeldib see.
-   - Mulle väga meeldib.
-   - Tule vaata, kas sulle meeldib.
+   - Jah, jah, jah, vabandust. Väikene väike asi. Paulil on kool. Ja vaadake seda päikest. Nii mõnus. Väga meeldib sellisel r…
+   - Palju armastust ja päikest teile. No Ivar jah mõtles selle food fetishi all seda, et talle meeldib väga palju süüa jah. …
+   - Nüüd piduripedaal on selline, et nii õrnalt vajutad, kohe hakkab juhtuma ja see mulle väga meeldib. See uus poolhübriidl…
+   - Et ühesõnaga ma just enne naersin, et huvitav, et kas see on siis siuke nagu, et siuke noore inimene, et noor inimene, e…
+   - Äkki peaks selle võtma ja sellest siis tegema selle 300 pilli. – Sa ikka nii igatsed seda autot. – No tegelt on hea auto…
 
 ### Level 8 · Going and looking
 
-Shorts: about 20 s.
+Shorts: about 20 seconds.
 
 1. **lähme** - let's go
-   - Ja nüüd lähme sööma.
-   - Lähme jah podcasti juurde.
-   - Lähme nüüd siukse vot.
-   - Lähme siit tagasi siis.
-   - Lähme vaatame laua juures.
+   - Lähme hüppam. – Palju siin neid pingpong show on? [muusika] – Need on oma kikusi. Mitu auku on? – Palju. – Mul on ka nel…
+   - Normaalne ju. Kuule, nüüd on pangautomaati ole vaja. Siis ma tulin siin ma olen päris pikalt tahtnud isegi Eestis mõtles…
+   - Jaah, elus. Paneme uued rebid alla ja siis lähme samooga edasi. – Loogiline. Nii on hästi. – No tere pojakene. Paul tuli…
+   - Väga tore. – Nii tore on. Kas läheb? – Väga hästi. – Pane nüüd kinni. Me tahame teada kõik õhtuslöögile – siit. Sa ei sa…
+   - Ei, normaalne juba tõmbavad. Vaata, ma olen üksi ja kohe tõmbam. Oota, oot oot. – Aga lähme mängime pillarid ka kuskil v…
 2. **tule** - come
-   - Ei tule vist kedagi.
-   - Jaa, kallis, tule nüüd.
-   - No tule siia.
-   - Mina ei tule täna kuskile.
-   - Tule vaata, kas sulle meeldib.
+   - Sa ei pea jooksma. Rahulikult kõnnid, nad näevad. Tule minule. No vot. Lähme juba. Vot väga hea. Pataias on ikka väga su…
+   - Ai see 7-Eleven on ikka mõnus pood. Mis sa näpid siin? – Ei taha sinna. – Mine minema. Vaata, siin on jällegi sama see. …
+   - Aga siuke teooria mul kunagi tekkis jah, et noh, ma ei tea, lööd elus esimest korda golfi palli sealt joppab lihtsalt ju…
+   - Ja kui sa ei ela ja sa oled kahe vahel ära, lihtsalt tule. – Okei. No ühesõnaga saime saime rää. – Sain südamelt ära. – …
+   - Kõik – kõik ei ole. – Ja see keskkonsool hakkab ka valmima seal. Viimased pingutused – kaetakse juhtmed ära ja siis kui …
 3. **vaata** - look
-   - Ei, vaata siit nii.
-   - Issand jumal, vaata seda.
-   - Mine vaata, mine vaata.
-   - No vaata, nüüd läheb.
-   - Vaata seda külje pealt.
+   - Why broken – ja see on ammu broken ju? Vaata see on – roostes ju. – See on roostas ju. ongi vaata viimane täpikene on si…
+   - Aga kui me võtamegi siit näiteks selle ühe selle paneme selle kõrvuti. Kas need on valed vä? Ei, need on õiged. Näiteks …
+   - Noh, külm ei ole vä? Külm ei ole vä? Külm ei ole vä? Oi oi oi. Külm ei ole vä? Musullu. Mine vaata, mine vaata. Vaadake,…
+   - Mis selle foorumi nimi oli? Kas ee – no eh.ee ee oli ja siis üks teine oli eh.e nagu jah [naer] – ma ei tea. Seal oli ük…
+   - Oo, ma siis alustan samamoodi. Ma panen natukene seda concealerit juurde endal silma peale, et mul siuke ühtlane põhi ol…
 4. **tagasi** - back
-   - Lähme siit tagasi siis.
-   - Nad on tagasi.
-   - Nüüd tuleb tagasi.
-   - Siit olin tagasi.
-   - Varsti oleme tagasi.
+   - Why broken – ja see on ammu broken ju? Vaata see on – roostes ju. – See on roostas ju. ongi vaata viimane täpikene on si…
+   - Need on mulle suureks jäänud. – Ma saan endale nüüd, nüüd ma saan endale. – Jah, püksid on täiega vajuvad alla. – Jah. –…
+   - Vaata vaata saad kätte saada. Vau, see on sündinud ju see on mingi paar [karjumine] aa mingi paar päeva tagasi. – Täitsa…
+   - Tere, minu nimi on Sitni ja tere tulemast tagasi minu kanalile. Sel aastal täitub minu esimesest eestikeelsest videost 1…
+   - Nüüd kui meie rahvusvaheline kategooria on läbi, saame liikuda tagasi meie armsasse pisikesse Eesti koduriiki. Järgmisek…
 5. **koju** - home
-   - Tegelt tahaks siukest koju.
-   - Lähme koju.
-   - Ah, aeg on koju ära minna.
-   - Eesmärk ongi saada asjad siit koju.
-   - Jah, ma panen tööle koju ära.
+   - Ütleme nii, et ikka iga päev vähemalt ühe korra. Issand, sul on silmad nii vässud kohe. Pujakene tuli koju. Sai kõigepea…
+   - Nii ja siis imelised ehted. Jätame selle siis teda koju ootama. Nii ja siis me paneme need täna kas Kuressaares või või …
+   - Ma jõudsingi täna päris vara koju. Kell on läks 12 päeva. Ku sa magasid 12ni? Mida sa valetad? – Oh, ma mängisin eile ni…
+   - Kui suumima sisse, näeme hästi. – Ja seal see üleval on. – Päästsime ühe [muusika] õnnetu hinge. Või siis vastupidi. – M…
+   - No muidugi noh. 40 euro eest kohver. Lisapagas maksis 80 eurot ja kohver on 40 eurot, nagu sa tead. Eesmärk ongi saada a…
 
 ### Level 9 · Time
 
-Shorts: about 30 s.
+Shorts: about 30 seconds.
 
-1. **kogu aeg** - all the time (only 4 found)
-   - Mida ma siis kogu aeg räägin?
-   - Vaata, sina olid nii ilus kogu aeg.
-   - Ei, ei, seda nad on kogu aeg teinud.
-   - Ma vahepeal mõtlesin, ta tegi mulle kogu aeg sama asja tegi.
+1. **kogu aeg** - all the time
+   - Jaah. Kui me sinna USA juurde jõuame, siis ega seal oli ka, et kui tuppa saad kogu aeg, siis ei ole väga rõõmus rõõmus m…
+   - Ja see on nagu lõpmatu, lõpmatu. Kogu aeg ainult mustus, segadus, sodi. Mul tegelikult on praegu väga tugev paariline ko…
+   - No siuksed, aga nagu pool pead, mis on ülihea mõte. Ma teeks ka pool pead pigem. Ütle talle samei vä – tund aega läks na…
+   - Uskumatu, meie kodus alkohol. Oh my God, ma ei oleks – See on küll uudis. Uudis uuest sajandist. – Jaa. Mina õnneks olen…
+   - Jah. Ja ärge häbenege, vaata, mis juttu meie siin kogu aeg ajame, et tegelikult eks kõigil meist on kinda samasugused pr…
 2. **alati** - always
-   - Alati on puudu.
-   - Ja see alati aitab kaasa.
-   - Alati valmis.
-   - Ja ta ei tea seda alati.
-   - Need on alati väga head, sellepärast.
+   - Toa koristamine aitab alati õudselt hästi kaasa. Panin uue voodipesu. Et ma tegin praegu just ühe õudse arvutuse. Ee mm …
+   - Minu saladus on see, et partnereiga vahekorras olles ma alati kujutan oma peas ette suht pornofilmid, stsenaariumid, et …
+   - Ma olen eluaeg olnud väike mees, aga mul on alati olnud suur huvi loodusteaduste vastu, selle vastu, kuidas maailm täna …
+   - Üks on eriti suur objekt siinsamas garaažis. Hakkame korraldama kaalat, mis kõigeks selleks vaja teha on siin, et see ga…
+   - Mhm. – Vaatame, kuidas välja tuleb. Ma alati naeran, et mul on aastakümnete jooksul olnud erinevaid ee ametialaseid välj…
 3. **kunagi** - ever, once
-   - Kahjuks mitte kunagi.
-   - Sa kunagi ei tea, mis seal sees on.
-   - Aga ennem seda ma arvan mitte kunagi on teinud.
-   - Ausalt öeldes, ma ei viitsi kunagi mitte midagi teha.
-   - Vaata, ma ei tea, mina ei saa mitte kunagi niimoodi teha.
+   - Jaa ja no juu vist jäi siis, kui ta sai raadiot vähemalt vaiksemaks keerata. – Showle ikka jõudsid. Vaata. – Jaa. Jah. A…
+   - The see on? Eem [naer] okei. Kas siin on midagi [muusika] huvitavat sees ka? Vau, jänes. What the – See on tõesti kasuli…
+   - Me sa kalistad siin üleval. – Aa, ei midagi. Ma siit vaatan asju võt kenad lambid sai ikkagi kunagi pandud siia esika po…
+   - Mina ma ka otseselt otse, kui minu vanemad käisid reisil, mitte tihti, aga vahepeal käisid, minu esimene reis oli, kui m…
+   - On spiceysi vä? – Ma ei saa aru. – Sandrale spicei ei meeldi. – Ei vä? – See ei ole hau on nagu nagu – tee selle supiga.…
 4. **kohe** - right away
-   - Kohe on inimesed siin.
-   - Ma annan sulle kohe.
-   - Ma tulen kohe sööma.
-   - Nendest räägime ka kohe.
-   - Näe, kohe teine asi.
+   - tead, tee niimoodi, et oled kohe-kohe koju jõudmas, no okei, ma ei tea, pane korra käsi siis, ma ei tea – püksi. – natuk…
+   - Kui ei ole kolmekat elus proovit. – No mis see on siis? – Ei mingi kuue tonniga sai normaalse. Kolm tonni oli ilbe – aga…
+   - [muusika] – Start engine. Noh. Oh, läks. Aga aga aga siin on üks mure. Suur mure niimoodi, et kohe näeme ja kuuleme ka s…
+   - Kana. – Kana ja – vinegretti. Väga hea, ma olen selle jälle tasakaalustanud. – Kohe, kohe, kohe, kohe vinegretti. – Ee k…
+   - Ehk siis meiega on liitunud tänavuse Eesti Kossu ühe vahvaima eduloo üks osalistest, suurtest osalistest, logo Juss ehk …
 5. **jälle** - again
-   - Kuule, hakkab pihta jälle.
-   - Ma olen rahul jälle.
-   - Nüüd käis jälle.
-   - Jälle elus.
-   - See on kõik täis ju kõik jälle.
+   - Rünnaku lõpuni on 10 sekundit. See on meie võimalus. Nüüd jälle seda mängu korra juhtuni. [karjumine] [juubeldamine] Saa…
+   - Kana. – Kana ja – vinegretti. Väga hea, ma olen selle jälle tasakaalustanud. – Kohe, kohe, kohe, kohe vinegretti. – Ee k…
+   - Ma vahepeal võtan oma kõrvaklapid ära, lihtsalt lasen peast läbi mõtteid, mis iganes sinna võivad tulla. Kui need mõtted…
+   - Ja sellepärast nagu kui jälle keegi kolitaja tuleb minu juurde ja räägib mulle, et miks see kõik on vale ja kuidas ma ko…
+   - Lastea kaaslasele, et noh, et ei ole ni võib-olla perega nii palju kokku puutunud, siis – jälle ma krõbistan, – sest et …
 
 ### Level 10 · Numbers and things
 
-Shorts: about 30 s.
+Shorts: about 30 seconds.
 
 1. **üks** - one
-   - Mul on pluss üks.
-   - Nad on üks inimesed.
-   - Nii, siin on üks.
-   - See on nüüd üks.
-   - See on üks asi.
+   - Aa, teepidi. Aa, ta jänku. Jänku on mul kuskil siin. Jänku, näe, siin on üks sisekurv. Siin on auke. Seda vaja täita sii…
+   - Ee, no selle aastaga ee on nüüd niimoodi, et mul on veel ee [ohked] kolm etendust ee prügipedagoogi tuuri jäänud, milles…
+   - Väljas hakkas natukene mingit lörsi sadama, aga see meid ei murjanda. Ma lähen hakkan asju ootosse viima. – Nii vaan – k…
+   - 10 on üks varasja. – Ossa – kolm eurot kuule – kokku oleks kolm eurot ja pere on söönud. Siis võtad ühe kausi vä? Hakkad…
+   - Häi palju viirukeid. – Hästi palju viirukeid. Siin on seda kalalõhna hästi palju lihtsalt viirukilõirukilõhn ajab selle …
 2. **kaks** - two
-   - Ei, see on kaks.
-   - Ma panen pluss kaks.
-   - Mina õnneks olen kaks.
-   - Neid on kaks tükki.
-   - Neid on nimelt kaks.
+   - Me sa kalistad siin üleval. – Aa, ei midagi. Ma siit vaatan asju võt kenad lambid sai ikkagi kunagi pandud siia esika po…
+   - Tipp jah. Keskmine oli võib-olla mingi siuk tonni ringi vä. – Aa, et siis sellega võrreldes nagu Eestiga – mõeletud käär…
+   - Ee mõlemad olid siis Aivariga – ja siis lihtsalt nagu lisandati lisand sa lisandusid nagu nende nende tavalise pundiga, …
+   - Troros saab simmereid. Nii, siis ma juba vaatasin ette ruttavalt igast asju ka veel. Lamerihmasid tellisin. A nüüd ma va…
+   - Ei ole. – Era isiku pankrot. Oota, ma ei saa isegi enda tahta pankrot. Era isiku pankrott. Hei naised! Tahtsin, et keegi…
 3. **kolm** - three
-   - Need on kolm tükki.
-   - Üks, kaks, kolm, neli.
-   - Kolm, kaks, üks.
-   - Mis kolm minutit?
-   - Kolm aastat tagasi oli 15.
-4. **raha** - money (only 4 found)
-   - Kust raha tuleb?
-   - Raha ei taha.
-   - Palju palju seal raha läks?
-   - Nemad saavad raha küll ja veel.
+   - Ee, no selle aastaga ee on nüüd niimoodi, et mul on veel ee [ohked] kolm etendust ee prügipedagoogi tuuri jäänud, milles…
+   - Eem, samuti väga vajalik toode. Mul on nagu jah, me ei ole oleks osanud oodata, et keegi tellib selliseid asju. Ee jaa, …
+   - 10 on üks varasja. – Ossa – kolm eurot kuule – kokku oleks kolm eurot ja pere on söönud. Siis võtad ühe kausi vä? Hakkad…
+   - Kui ei ole kolmekat elus proovit. – No mis see on siis? – Ei mingi kuue tonniga sai normaalse. Kolm tonni oli ilbe – aga…
+   - Me sa kalistad siin üleval. – Aa, ei midagi. Ma siit vaatan asju võt kenad lambid sai ikkagi kunagi pandud siia esika po…
+4. **raha** - money
+   - Toa koristamine aitab alati õudselt hästi kaasa. Panin uue voodipesu. Et ma tegin praegu just ühe õudse arvutuse. Ee mm …
+   - 150 – 150 tuleb raha võttle – nagu lapsel annad raha. Mine maksa. Mine maksa. – Väga hea. Lähme võtame sealt kooli midag…
+   - Ja sellepärast nagu kui jälle keegi kolitaja tuleb minu juurde ja räägib mulle, et miks see kõik on vale ja kuidas ma ko…
+   - Räpparid räpivad väga palju rahast tihtipeale, et see sul nagu siukest ambitsiooni ei ole olnud, et sa mingi noh, et tah…
+   - Ta ei tea, et ta on valgus. Ta ei tea, et temast saab kunagi informatsioon ja kindlasti ei tea ta, et temaga hakatakse k…
 5. **auto** - car
-   - Auto on väga mugav.
-   - Osta uus auto.
-   - Suur auto oli.
-   - Ega see auto ongi pehme.
-   - Ma pole ümber auto teinud.
+   - No tere varahommikut või no mis ta nii vara on? Kell hakkab 10 saama. Oleme jõudnud siis selles episoodis sellisesse koh…
+   - Aah. Mõnus. – See on nagu [köhatab] liivammaste vahel. Hägiseb. Auto seismine on surm piduritel eriti veel. Liiutame ted…
+   - Kurat, see on head uudised. Hea tunne on siin istuda üle pikka aja. Rais – luksus auto ikkagi. Nii. Vaata, kuid käima lä…
+   - Tavaliselt on kere sisse, aga – seekord on teistmoodi. – Täisraami ma pole välja teinud. Mingi niisama raudasi ma olen v…
+   - Ma ei tea, mis ta tahab. Aa, ta on taga. Suur auto oli. Ühesõnaga, [köhatab] kas me oleme valmis Saaremaale minema? – Ja…
 
 ### Level 11 · People
 
-Shorts: about 60 s.
+Shorts: about 60 seconds.
 
 1. **inimesed** - people
-   - Kohe on inimesed siin.
-   - Nad on üks inimesed.
-   - Osad inimesed tead seda.
-   - Paljud inimesed võivad minna.
-   - Siis kujuta ette, inimesed tulevad sulle ütlema.
+   - Oih, ei paista välja. Paistab. Kertu paistab seal. Kertu hakkab meile tegema kunsti kunstiõpetust. Ja seal on mu kallis …
+   - Jaa. Mina õnneks olen kaks. Ma üritan – hoida seda kodu korras, et okei, ma iga päev kogu aeg midagi natuke toimetan pra…
+   - Täna on toodud palju rendistahvi. Fun rendist, RGB rendist. Siin tuleb SIM riigi rent, siis tuleb arkaid rent. Tentestis…
+   - Sade pole veel täna õues käinud. Valli pole ka veel käinud. No mine! Mine, mine, vaata talve! Aga nad tahavad tegelikult…
+   - Ee ma jäin täna ee jälle ühest sõbrast ilma. – Mhm. Tell siis – igavesest ajast igavesti. – Kes see – lihtsalt mul ei ol…
 2. **mees** - man
-   - Mees ei lähe minema.
-   - Mul on selleks mees.
-   - Tegelt väga huvitav mees.
-   - Oota mu mees.
-   - See tõesti oli ilus mees.
-3. **keegi** - someone (only 4 found)
-   - Kuule, keegi tuleb vastu.
-   - Muidu keegi seda ära ei osta.
-   - No aga keegi ei kuule meid ju.
-   - Ega keegi ei tea, kui vana su vanaema on, lihtsalt hullu paneb.
-4. **laps / lapsed** - child / children (only 4 found)
-   - Lapsed tuppa magama.
-   - See on väga ilus laps.
-   - Üldse lapsed võiks vähem käia.
-   - No kuskilt need lapsed on tulnud ju.
-5. **elu** - life (only 4 found)
-   - Elu on ikka päris huvitav.
-   - Mis sul elu sees on?
-   - Aga ei ole hullu, elu läheb edasi.
-   - Ai, tal on ikka nii mõnus elu.
+   - Kana. – Kana ja – vinegretti. Väga hea, ma olen selle jälle tasakaalustanud. – Kohe, kohe, kohe, kohe vinegretti. – Ee k…
+   - Mul abikaasa just uimes 10 minutit kava järgi ja ma räägin talle külje hüljes selle ujumis stiili siin on külje hüljest …
+   - No – mis on? – Mis sul öelda on? – No mees on nagu välk. – Pole mitte kunagi näinud, et sa nii kaua riidesse paned. Mul …
+   - Ole siis tasav. – Vaata, mis jook talle toodi. Coca. Noh, nii äge kokudel vä? – Vaata poolt. – Vau, – style cup – vau va…
+   - Nüüd aga asja tuumani. Minu mehe ema umbes neli aastat tagasi jäi ta pensionile ja kolis oma Tartu külje Tartu korterist…
+3. **keegi** - someone
+   - Näe ja nii lihtne ongi. Keegi stikutab sul tekki pealt ära, keegi tõstab su voodist õhku ja siis nad hommikul vaatavad n…
+   - Ei ole. – Era isiku pankrot. Oota, ma ei saa isegi enda tahta pankrot. Era isiku pankrott. Hei naised! Tahtsin, et keegi…
+   - Ja sellepärast nagu kui jälle keegi kolitaja tuleb minu juurde ja räägib mulle, et miks see kõik on vale ja kuidas ma ko…
+   - Elan selle ilma selle jäneseta edasi. Oh, pakk number kaks. Crcks. Okei. Temaatika on võrdlemisi võrdlemisi sarnane. Sha…
+   - Mina arvan seda, et kronomist tema tahab kella kahest kolmest juba õlle lahti teha, onju. Mina ei tule täna kuskile. Üks…
+4. **laps / lapsed** - child / children (only 3 found)
+   - Jaa, jaa. Ee Arensburg kutsus meid, ütles, et võime lapsed ka kaasa võtta, me ütlesime, te ei taha võtta. Tahame tulla k…
+   - M ja L ei saa olla nii suure vahega. Nagu nalja teete vä? See on nagu X ja XL ja see on – Ei sobi. – No sobib sihukesed …
+   - [muusika] A kurat ikka iso poiss tuleb meile siia külla, eks ole onju. Hea poiss tuleb peale noh. Väga hea. Lapsed tuppa…
+5. **elu** - life
+   - Ülle madise. Ülle või siis Madise? Kumb siis [naer] Pandi, – näed teda vä? – Jaah. Pandi, [naer] oota ära tule siia. sa …
+   - Siis ma räägin, et tegelt tahaks vähe popimat võib-olla aparaati endale. Oh no ei tööta need asjad kui vaja. Miks see tu…
+   - Ei no vana vana kuradi külvaja, et see on lollikindel süsteem. Kurat, aga olid need kõik nii üleval ikka olid vä? Ei oln…
+   - Sealt edasi saadeti mind üsna kiiresti läbivaatusele, kus nii praktikant kui ka valvekirurg üritasid oma sõrmedega minu …
+   - Hanf Kung on jaah kuidagi nii hästi kõlav nimi, et ee ei oskagi nagu – Vot see on üle ülekeelne – ja täpselt täpselt – r…
 
 ### Level 12 · Linking words
 
-Shorts: about 60 s.
+Shorts: about 60 seconds.
 
 1. **aga** - but
-   - Aga ei ole hull.
-   - Aga ei ole hullu.
-   - Aga lihtsalt kuidagi jah.
-   - Aga mina ei meeldi.
-   - Aga nii see oli.
+   - [muusika] Näita – näita neile kermo. – Oli fucking crazy. Ma ütlen ausalt, ma ei suuda, ma ei suuda uskuda. Ma ei suuda …
+   - Siis hakkavad toakaas siis hakkavad toasad jälle tulema. Jah. Aga oota, Sidile pange ka ikkagi like ja subscribe, sest e…
+   - No nii. Ega ma kurat ei mäleta ka ju väga hästi. Aga mis seal keerulist on? Paned põka tööle ja kurat siin on. Oot. Aa n…
+   - lähme rihtiga. – Issand, mis sa teed? – Metsa ma teen nalja lihtsalt. – Nii naljakas oli. – [naer] [muusika] – No tere h…
+   - Lähme hüppam. – Palju siin neid pingpong show on? [muusika] – Need on oma kikusi. Mitu auku on? – Palju. – Mul on ka nel…
 2. **sest** - because
-   - Sest see on nii ilus.
-   - Sest sa saad selliseid asju ainult endale.
-   - Jah, sest et mehed ja naised on erinevad.
-   - On see päriselt ka nii, sest sa oled hästi palju seal.
-   - Sest me ei tea, me ei tea, mis oleks vahepeal juhtunud.
+   - Siis hakkavad toakaas siis hakkavad toasad jälle tulema. Jah. Aga oota, Sidile pange ka ikkagi like ja subscribe, sest e…
+   - Mul savi. Lasen sul valida. – Ja meie sponsor on ka Coolbet. Aitäh meie leiva isale. – On alanud 20. hooaeg juubel. – Ju…
+   - ilusaid jõule. – Great mind think alike või midagi siukest. [muusika] – No tere hommikut Tallinna hommikut. Teate, ma üt…
+   - Tu – kus sa oled? Sa sul on juba valmis kõik vä? Ei, [karjumine] – ma arvan, ma saan teha nii kaua, kuni saab minu peale…
+   - Ma ei saa neid enam kritiseerida nii palju nagu ma seda tegin. Ee ja noh selline väike boonus ka, et mida iganes ma edas…
 3. **kui** - if, when
-   - Kui jah, siis kes?
-   - Kui pikk sa oled?
-   - Ole siis, kui tahad.
-   - Vaata, kui hästi käib.
-   - Appi, kui halb.
+   - Mul savi. Lasen sul valida. – Ja meie sponsor on ka Coolbet. Aitäh meie leiva isale. – On alanud 20. hooaeg juubel. – Ju…
+   - [muusika] Bus bu busino busino [muusika] bus bu [muusika] kasino. Kasino – busino [muusika] – Eesti esu – saadet toetab …
+   - Jah. Ahah. – No mida see loeb siin? Pommb. – Jah. Ma ei tea. – Puusti kell ei täita midagi. Kus valgus on? – Ei tea. Pea…
+   - Lähme hüppam. – Palju siin neid pingpong show on? [muusika] – Need on oma kikusi. Mitu auku on? – Palju. – Mul on ka nel…
+   - BYD brändiga pakume premium-autosid massturule. Siis on meil Denza, mis on suunatud premium-turule. Ja meil on ka Yangwa…
 4. **ka** - also
-   - Ai ka aega läks.
-   - Ei, ma tean ka.
-   - Hirmus oli ka ju.
-   - Jah, mulle ka meeldib.
-   - M seda ka võib-olla.
+   - Siis hakkavad toakaas siis hakkavad toasad jälle tulema. Jah. Aga oota, Sidile pange ka ikkagi like ja subscribe, sest e…
+   - Mul savi. Lasen sul valida. – Ja meie sponsor on ka Coolbet. Aitäh meie leiva isale. – On alanud 20. hooaeg juubel. – Ju…
+   - No nii. Ega ma kurat ei mäleta ka ju väga hästi. Aga mis seal keerulist on? Paned põka tööle ja kurat siin on. Oot. Aa n…
+   - [naer] – Ma arvan, ta paska täis seal ees lihtsalt. – Ma arvan ka jah. – Ta ei saa õhku kätte. Aine temperatuure. Ei ole…
+   - Ülle madise. Ülle või siis Madise? Kumb siis [naer] Pandi, – näed teda vä? – Jaah. Pandi, [naer] oota ära tule siia. sa …
 5. **siis** - then
-   - Ei, siis ei ole.
-   - Hakkame siit minema siis.
-   - Kes see oli siis?
-   - Kui jah, siis kes?
-   - Lähme siit tagasi siis.
+   - Siis hakkavad toakaas siis hakkavad toasad jälle tulema. Jah. Aga oota, Sidile pange ka ikkagi like ja subscribe, sest e…
+   - [naer] – Ma arvan, ta paska täis seal ees lihtsalt. – Ma arvan ka jah. – Ta ei saa õhku kätte. Aine temperatuure. Ei ole…
+   - [muusika] Bus bu busino busino [muusika] bus bu [muusika] kasino. Kasino – busino [muusika] – Eesti esu – saadet toetab …
+   - [muusika] Bus bu busino busino [muusika] bus bu [muusika] kasino. Kasino – busino [muusika] – Eesti Esu – saadet toetabu…
+   - Ülle madise. Ülle või siis Madise? Kumb siis [naer] Pandi, – näed teda vä? – Jaah. Pandi, [naer] oota ära tule siia. sa …
 
 ## Clips
 
@@ -448,12 +450,9 @@ Shorts: about 60 s.
 
 ## Roadmap
 
-1. Re-ingest captions with word timings so shorts can be cut to exactly one sentence.
-2. Follow the map: serve each lesson's five shorts, then quiz its word.
-3. Map screen in the app to see progress and review learned words.
-4. More videos for thin lessons, then ingest new videos daily.
-5. Smooth swiping: remove the "Loading video…" wait between shorts.
-6. Try and see: add these one at a time and keep only what feels good on the phone.
+1. More videos for thin lessons, then ingest new videos daily and rebuild the map.
+2. Smooth swiping: remove the "Loading video…" wait between shorts.
+3. Try and see: add these one at a time and keep only what feels good on the phone.
    - Replay the current sentence with one tap
    - Slow mode at 0.75x speed
    - Save a word and open it in Sõnaveeb

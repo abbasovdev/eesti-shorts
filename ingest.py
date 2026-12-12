@@ -209,11 +209,17 @@ class Downloader:
         self.blocked = None
 
     def fetch(self, video):
+        return self._politely(self._fetch, video)
+
+    def timed_words(self, video):
+        return self._politely(self._timed_words, video)
+
+    def _politely(self, download, video):
         with self.lock:
             if self.blocked:
                 raise self.blocked
             try:
-                return self._fetch(video)
+                return download(video)
             except Blocked as error:
                 self.blocked = error
                 raise
@@ -238,6 +244,52 @@ class Downloader:
             if not files:
                 raise RuntimeError("captions could not be downloaded")
             return without_overlaps(parse_srt(files[0].read_text()))
+
+
+    def _timed_words(self, video):
+        with tempfile.TemporaryDirectory() as folder:
+            yt_dlp("--write-auto-subs", "--sub-langs", "et-orig", "--sub-format", "json3", "-o", f"{folder}/captions.%(ext)s",
+                   f"https://www.youtube.com/watch?v={video}")
+            files = list(Path(folder).glob("*.json3"))
+            return json3_words(json.loads(files[0].read_text())) if files else []
+
+
+def json3_words(data):
+    found = []
+    for event in data.get("events", []):
+        for n, seg in enumerate(event.get("segs", [])):
+            text = seg.get("utf8", "").strip()
+            if text and ("tOffsetMs" in seg or n == 0):
+                found.append((text, (event["tStartMs"] + seg.get("tOffsetMs", 0)) / 1000))
+    return found
+
+
+def word_timing(cues, timed):
+    tokens = [(k, word) for k, (_, _, text) in enumerate(cues) for word in text.split()]
+    matcher = difflib.SequenceMatcher(None, [letters(word) for _, word in tokens], [letters(word) for word, _ in timed], autojunk=False)
+    times = [None] * len(tokens)
+    for a, b, size in matcher.get_matching_blocks():
+        for i in range(size):
+            times[a + i] = timed[b + i][1]
+    timing, n = [], 0
+    for start, end, text in cues:
+        count = len(text.split())
+        known = [(-1, seconds(start))] + [(i, times[n + i]) for i in range(count)
+                                          if times[n + i] is not None and seconds(start) - 1 <= times[n + i] <= seconds(end) + 1]
+        known.append((count, seconds(end)))
+        row = []
+        for i in range(count):
+            (i0, t0), (i1, t1) = max(p for p in known if p[0] <= i), min(p for p in known if p[0] >= i)
+            row.append(round(t0 if i1 == i0 else t0 + (t1 - t0) * (i - i0) / (i1 - i0), 3))
+        timing.append(row)
+        n += count
+    return timing
+
+
+def write_timing(path, timing):
+    partial = path.with_suffix(".partial")
+    partial.write_text("[\n" + ",\n".join(json.dumps(row, separators=(",", ":")) for row in timing) + "\n]\n")
+    partial.replace(path)
 
 
 def limit_reset_time(message):
@@ -413,7 +465,8 @@ def make_quiz(kind, fields, cues, first, last):
     question, answer, *wrong = [field.strip() for field in fields]
     if len({letters(option) for option in [answer, *wrong]}) != 4:
         return None
-    transcript = letters(" ".join(text for _, _, text in cues[first:last + 1]))
+    transcript = f' {" ".join(letters(word) for _, _, text in cues[first:last + 1] for word in text.split())} '
+    spoken = lambda phrase: f' {" ".join(letters(word) for word in phrase.split())} ' in transcript
     estonian = question if kind == "meaning" else answer
     if len(estonian.split()) > MAX_QUIZ_WORDS or len(answer.split()) > MAX_QUIZ_WORDS:
         return None
@@ -422,11 +475,11 @@ def make_quiz(kind, fields, cues, first, last):
         return None
     if kind != "meaning" and any(map(looks_english, [answer, *wrong])):
         return None
-    if kind == "meaning" and any(letters(option) in transcript or heard & {letters(word) for word in option.split() if len(word) > 3}
+    if kind == "meaning" and any(spoken(option) or heard & {letters(word) for word in option.split() if len(word) > 3}
                                  for option in [answer, *wrong]):
         return None
     if kind == "reverse" and (len(question.split()) > MAX_QUIZ_WORDS or "___" in question
-                              or letters(question) in transcript or question.lower() in QUIZ_TYPES):
+                              or spoken(question) or question.lower() in QUIZ_TYPES):
         return None
     if kind == "gap":
         if question.count("___") != 1:
@@ -512,13 +565,16 @@ def write_pairs(path, pairs):
 
 
 def ingest(video, out, downloader, claude):
-    estonian, english, pairs, clips = (out / video / name for name in ("et.srt", "en.srt", "words.json", "clips.json"))
+    estonian, english, pairs, clips, timing = (out / video / name for name in ("et.srt", "en.srt", "words.json", "clips.json", "timing.json"))
     try:
         if not estonian.exists():
             log(video, "downloading captions")
             write_srt(estonian, downloader.fetch(video))
         cues = parse_srt(estonian.read_text())
         texts = [text for _, _, text in cues]
+        if not timing.exists():
+            log(video, "downloading word timings")
+            write_timing(timing, word_timing(cues, downloader.timed_words(video)))
         if not english.exists():
             log(video, f"translating {len(cues)} captions")
             translations = translate(claude, texts)
@@ -554,7 +610,7 @@ def video_ids(sources):
 def arguments():
     # An ID can start with a dash, which argparse would read as an option.
     argv = [f"https://youtu.be/{arg}" if re.fullmatch(r"-[\w-]{10}", arg) else arg for arg in sys.argv[1:]]
-    parser = argparse.ArgumentParser(description="Download Estonian captions, translate them to English, match their words, rate their clips and write quiz questions.")
+    parser = argparse.ArgumentParser(description="Download Estonian captions and word timings, translate them to English, match their words, rate their clips and write quiz questions.")
     parser.add_argument("videos", nargs="+", help="YouTube IDs, links, or files that contain links")
     parser.add_argument("--jobs", type=int, default=6, help="how many to run in parallel (default: 6)")
     parser.add_argument("--model", default=DEFAULT_MODEL, help=f"Claude model (default: {DEFAULT_MODEL})")

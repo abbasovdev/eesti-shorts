@@ -1,6 +1,6 @@
 # To do
 
-- Research: Define how should app progress, like first find "tere hommikust", "see on", etc
+- Build the map from a textbook A1 list, A2 list, B1 list and ingest new videos to cover it
 - Fix the "Loading video…" wait when swiping between shorts (three-player preload was glitchy on iPhone and reverted in fc941e8)
 - Try one at a time: replay sentence, slow mode, save a word and open it in Sõnaveeb, hide English at higher levels
 
@@ -14,3 +14,4 @@
 + Quiz card every 2-3 shorts with score, answer streak, daily streak and daily goal
 + Missing purpose: I love current version but once video finishes I would like to test myself and grow streak or smth
 + Level up automatically every 20 right answers, quiz after every 5 shorts, daily missions, ranks, words learned and level progress in %
++ Word map: 12 levels of 5 lessons from our videos, each lesson its shorts then a quiz on its word, single-sentence shorts with word timings, and a Map screen to review

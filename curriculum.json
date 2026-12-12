@@ -1,0 +1,16 @@
+{
+  "levels": [
+    {"theme": "First words", "maxWords": 5, "words": [{"word": "tere", "english": "hello"}, {"word": "hommikust / hommikut / hommikul", "english": "good morning / in the morning"}, {"word": "aitäh", "english": "thank you"}, {"word": "jah", "english": "yes"}, {"word": "see on", "english": "this is"}]},
+    {"theme": "Me and you", "maxWords": 5, "words": [{"word": "ei", "english": "no, not"}, {"word": "ei ole", "english": "is not"}, {"word": "ma olen", "english": "I am"}, {"word": "mul on", "english": "I have"}, {"word": "ma ei tea", "english": "I don't know"}]},
+    {"theme": "Questions", "maxWords": 7, "words": [{"word": "mis", "english": "what"}, {"word": "kus", "english": "where"}, {"word": "kuidas", "english": "how"}, {"word": "miks", "english": "why"}, {"word": "kas", "english": "question word, is it...?"}]},
+    {"theme": "Here and now", "maxWords": 7, "words": [{"word": "siin", "english": "here"}, {"word": "seal", "english": "there"}, {"word": "nüüd", "english": "now"}, {"word": "täna", "english": "today"}, {"word": "praegu", "english": "right now"}]},
+    {"theme": "How much", "clipSeconds": 10, "words": [{"word": "väga", "english": "very"}, {"word": "palju", "english": "a lot"}, {"word": "natuke", "english": "a little"}, {"word": "kõik", "english": "all, everything"}, {"word": "veel", "english": "still, more"}]},
+    {"theme": "Describing", "clipSeconds": 10, "words": [{"word": "hea", "english": "good"}, {"word": "ilus", "english": "beautiful"}, {"word": "tore", "english": "nice"}, {"word": "suur", "english": "big"}, {"word": "väike", "english": "small"}]},
+    {"theme": "Thinking and wanting", "clipSeconds": 20, "words": [{"word": "ma tahan", "english": "I want"}, {"word": "ma tean", "english": "I know"}, {"word": "ma arvan", "english": "I think"}, {"word": "ma saan aru", "english": "I understand"}, {"word": "meeldib", "english": "like, is liked"}]},
+    {"theme": "Going and looking", "clipSeconds": 20, "words": [{"word": "lähme", "english": "let's go"}, {"word": "tule", "english": "come"}, {"word": "vaata", "english": "look"}, {"word": "tagasi", "english": "back"}, {"word": "koju", "english": "home"}]},
+    {"theme": "Time", "clipSeconds": 30, "words": [{"word": "kogu aeg", "english": "all the time"}, {"word": "alati", "english": "always"}, {"word": "kunagi", "english": "ever, once"}, {"word": "kohe", "english": "right away"}, {"word": "jälle", "english": "again"}]},
+    {"theme": "Numbers and things", "clipSeconds": 30, "words": [{"word": "üks", "english": "one"}, {"word": "kaks", "english": "two"}, {"word": "kolm", "english": "three"}, {"word": "raha", "english": "money"}, {"word": "auto", "english": "car"}]},
+    {"theme": "People", "clipSeconds": 60, "words": [{"word": "inimesed", "english": "people"}, {"word": "mees", "english": "man"}, {"word": "keegi", "english": "someone"}, {"word": "laps / lapsed", "english": "child / children"}, {"word": "elu", "english": "life"}]},
+    {"theme": "Linking words", "clipSeconds": 60, "words": [{"word": "aga", "english": "but"}, {"word": "sest", "english": "because"}, {"word": "kui", "english": "if, when"}, {"word": "ka", "english": "also"}, {"word": "siis", "english": "then"}]}
+  ]
+}
