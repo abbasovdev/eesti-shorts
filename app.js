@@ -170,9 +170,11 @@ function applySound(){
   if (ready) soundOn ? player.unMute() : player.mute();
 }
 
+const shownCues = new WeakMap();
+
 function showCue(el, cue){
-  if (el.cue===cue) return;
-  el.cue = cue;
+  if (shownCues.get(el)===cue) return;
+  shownCues.set(el, cue);
   const words = (cue?.words ?? []).map((word, i)=>{
     const span = Object.assign(document.createElement('span'), {className:'word', textContent:word});
     span.dataset.i = i;
@@ -183,7 +185,7 @@ function showCue(el, cue){
 
 function highlightWord(word){
   const et = word.closest('.et'), en = et.closest('.stage').querySelector('.en'), i = +word.dataset.i;
-  const pairs = et.cue.pairs.filter(([first, last])=>first<=i && i<=last);
+  const pairs = (shownCues.get(et)?.pairs ?? []).filter(([first, last])=>first<=i && i<=last);
   const inRange = (el, from, to) => [...el.querySelectorAll('.word')].slice(from, to+1);
   clearHighlight();
   for (const span of [word, ...pairs.flatMap(([a,b,c,d])=>[...inRange(et,a,b), ...inRange(en,c,d)])]) span.classList.add('on');
