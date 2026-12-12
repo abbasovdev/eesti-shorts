@@ -3,7 +3,11 @@
 + [x] Ingest more videos
 + [x] Randomize videos
 + [x] Hover a word in the Estonian captions to highlight the matching part in the English captions
-- [ ] Research: Categorize videos (or channels) by topic (e.g. about animals/KODULOOMAD, cars, daily lifes) + one quiz end of each video. Order shorts from easy to difficult and make them less difficult overall, because right now the app is hard and not fun, so I keep leaving it for YouTube Shorts when I want to stay in it. It should also feel like an endless feed of shorts that keeps me learning. Shorts should start shorter than 60 seconds, maybe around 10 seconds, and grow longer as I progress.
-- [ ] Maybe open sonaveeb for words meaning ?
-- [ ] Fix the "Loading video…" wait when swiping between shorts (three-player preload was glitchy on iPhone and reverted in fc941e8)
+- [ ] Cut shorts at sentence boundaries so none starts or ends mid-sentence
+- [ ] Score clips by difficulty at ingest and serve them on a fixed ladder of levels, with my level stored on the phone
+- [ ] Start level 1 at about 10 second clips and grow the length level by level
+- [ ] Ingest kids' and slow speech channels for levels 1 and 2
 - [ ] Ingest new videos daily
+- [ ] Fix the "Loading video…" wait when swiping between shorts (three-player preload was glitchy on iPhone and reverted in fc941e8)
+- [ ] Tag videos by topic (e.g. animals/KODULOOMAD, cars, daily life) and let me pick favourite topics
+- [ ] Try one at a time: replay sentence, slow mode, daily goal and streak, save a word and open it in Sõnaveeb, progress stats, hide English at higher levels
