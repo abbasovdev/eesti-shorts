@@ -1,8 +1,9 @@
 # To do
 
-- [ ] Cut shorts at sentence boundaries so none starts or ends mid-sentence
-- [ ] Score clips by difficulty at ingest and serve them on a fixed ladder of levels, with my level stored on the phone
+- [ ] Cut current shorts at sentence boundaries so none starts or ends mid-sentence
+- [ ] Keep only A1-A2 level clips in app, do not remove rest just hide them from me at this moment
 - [ ] Start level 1 at about 10 second clips and grow the length level by level
+- [ ] Score clips by difficulty at ingest and serve them on a fixed ladder of levels, with my level stored on the phone
 - [ ] Ingest kids' and slow speech channels for levels 1 and 2
 - [ ] Ingest new videos daily
 - [ ] Fix the "Loading video…" wait when swiping between shorts (three-player preload was glitchy on iPhone and reverted in fc941e8)
