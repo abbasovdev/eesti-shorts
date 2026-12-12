@@ -11,6 +11,8 @@ MAX_SHORTS_PER_VIDEO = 2
 MIN_WORD_FREQUENCY = 15
 START_PAD, MAX_TAIL, GAP_AFTER_PREVIOUS = 0.3, 1.2, 0.25
 MIN_SECONDS, MIN_SECONDS_PER_WORD = 0.6, 0.18
+MIN_SENTENCES, MIN_SHORT_SECONDS, MAX_SHORT_SECONDS = 2, 5, 12
+MAX_NEIGHBOUR_WORDS, MAX_PAUSE = 20, 3
 LESSONS_PER_REQUEST = 5
 CLIP_LEVELS = ("A1", "A2", "B1")
 FILLERS = {"ee", "noh", "nagu", "onju", "vä", "aa", "mhm", "mm", "kurat", "kuradi", "god", "my", "oh"}
@@ -68,27 +70,48 @@ class Video:
             following = tokens[n + 1][1] if n + 1 < len(tokens) else times[-1] + MAX_TAIL
             text = " ".join(words)
             start = n + 1
-            if ">>" in text or "[" in text or not text[:1].isupper():
-                continue
             yield {"video": self.id, "s": round(max(0, previous, times[0] - START_PAD), 3),
-                   "e": round(min(following, times[-1] + MAX_TAIL), 3), "et": text}
+                   "e": round(min(following, times[-1] + MAX_TAIL), 3), "et": text,
+                   "clean": ">>" not in text and "[" not in text and text[:1].isupper()}
 
     def clip_text(self, clip, cues):
         return readable(" ".join(text for start, _, text in cues if clip["s"] - 0.01 <= ingest.seconds(start) < clip["e"]))
 
 
-def sentence_shorts(word, sentences, frequency, max_words):
+def sentence_shorts(word, by_video, frequency, max_words):
     wanted = forms(word)
     allowed = {w for form in wanted for w in form}
     found = []
-    for sentence in sentences:
-        words = lower_words(sentence["et"])
-        names = {ingest.letters(w) for w in sentence["et"].split()[1:] if w[:1].isupper()}
-        long_enough = sentence["e"] - sentence["s"] >= max(MIN_SECONDS, MIN_SECONDS_PER_WORD * len(words))
-        if (long_enough and 2 <= len(words) <= max_words and any(contains(words, form) for form in wanted) and not FILLERS & set(words)
-                and names <= allowed and all(frequency[w] >= MIN_WORD_FREQUENCY or w in allowed for w in words)):
-            found.append((abs(len(words) - 4), len(words), sentence))
-    return pick([sentence for _, _, sentence in sorted(found, key=lambda item: item[:2])], key=lambda s: s["et"].lower())
+    for sentences in by_video.values():
+        for n, sentence in enumerate(sentences):
+            words = lower_words(sentence["et"])
+            names = {ingest.letters(w) for w in sentence["et"].split()[1:] if w[:1].isupper()}
+            long_enough = sentence["e"] - sentence["s"] >= max(MIN_SECONDS, MIN_SECONDS_PER_WORD * len(words))
+            if (sentence["clean"] and long_enough and 2 <= len(words) <= max_words and any(contains(words, form) for form in wanted)
+                    and not FILLERS & set(words) and names <= allowed
+                    and all(frequency[w] >= MIN_WORD_FREQUENCY or w in allowed for w in words)):
+                if short := with_neighbours(sentences, n):
+                    found.append((abs(len(words) - 4), len(words), short))
+    return pick([short for _, _, short in sorted(found, key=lambda item: item[:2])], key=lambda s: s["target"].lower())
+
+
+def with_neighbours(sentences, n):
+    def fits(j, lo, hi):
+        if not 0 <= j < len(sentences) or "[" in sentences[j]["et"] or len(sentences[j]["et"].split()) > MAX_NEIGHBOUR_WORDS:
+            return False
+        before, after = sorted((j, lo if j < lo else hi))
+        return (sentences[after]["s"] - sentences[before]["e"] < MAX_PAUSE
+                and sentences[max(hi, j)]["e"] - sentences[min(lo, j)]["s"] <= MAX_SHORT_SECONDS)
+
+    lo = hi = n
+    while hi - lo + 1 < MIN_SENTENCES or sentences[hi]["e"] - sentences[lo]["s"] < MIN_SHORT_SECONDS:
+        sides = [hi + 1, lo - 1] if hi - n <= n - lo else [lo - 1, hi + 1]
+        j = next((j for j in sides if fits(j, lo, hi)), None)
+        if j is None:
+            return None
+        lo, hi = min(lo, j), max(hi, j)
+    lines = [{"s": line["s"], "e": line["e"], "et": readable(line["et"])} for line in sentences[lo:hi + 1]]
+    return {"video": sentences[n]["video"], "s": lines[0]["s"], "e": lines[-1]["e"], "target": sentences[n]["et"], "lines": lines}
 
 
 def clip_shorts(word, videos, seconds):
@@ -119,23 +142,23 @@ def pick(candidates, key):
 
 
 def translate_sentences(claude, lessons, previous):
-    known = {(short["video"], short["s"]): short for lesson in previous for short in lesson["shorts"] if "pairs" in short}
+    known = {(short["video"], line["s"], line["et"]): line for lesson in previous for short in lesson["shorts"]
+             for line in short.get("lines", []) if "pairs" in line}
     todo = []
-    for lesson in lessons:
-        for short in lesson["shorts"]:
-            if "en" in short:
-                continue
-            if (old := known.get((short["video"], short["s"]))) and old["et"] == short["et"]:
-                short.update(en=old["en"], pairs=old["pairs"])
-            else:
-                todo.append(short)
+    for short, line in ((short, line) for lesson in lessons for short in lesson["shorts"] for line in short.get("lines", [])):
+        if old := known.get((short["video"], line["s"], line["et"])):
+            line.update(en=old["en"], pairs=old["pairs"])
+        else:
+            todo.append(line)
     if todo:
         print(f"translating {len(todo)} sentences", flush=True)
-        texts = [short["et"] for short in todo]
+        texts = [line["et"] for line in todo]
         english = ingest.translate(claude, texts)
         pairs = ingest.align(claude, texts, english)
-        for short, en, pair in zip(todo, english, pairs):
-            short.update(en=en, pairs=pair)
+        for line, en, pair in zip(todo, english, pairs):
+            line.update(en=en, pairs=pair)
+    for short in (short for lesson in lessons for short in lesson["shorts"] if "lines" in short):
+        short.update(et=" ".join(line["et"] for line in short["lines"]), en=" ".join(line["en"] for line in short["lines"]))
 
 
 def lesson_quizzes(claude, lessons, previous):
@@ -192,8 +215,7 @@ def markdown(levels):
         for k, lesson in enumerate(level["lessons"], 1):
             count = len(lesson["shorts"])
             out.append(f"{k}. **{lesson['word']}** - {lesson['english']}{f' (only {count} found)' if count < SHORTS_PER_LESSON else ''}")
-            out += [f"   - {short['et'] if 'pairs' in short else short['et'][:120] + ('…' if len(short['et']) > 120 else '')}"
-                    for short in lesson["shorts"]]
+            out += [f"   - {short['et'][:160] + ('…' if len(short['et']) > 160 else '')}" for short in lesson["shorts"]]
     return "\n".join(out)
 
 
@@ -206,14 +228,15 @@ def main():
         print(markdown(json.loads(MAP.read_text())["levels"]))
         return
     videos = [Video(folder) for folder in sorted(ingest.SUBTITLES.iterdir()) if (folder / "timing.json").exists()]
-    sentences = [sentence for video in videos for sentence in video.sentences()]
-    frequency = collections.Counter(w for sentence in sentences for w in lower_words(sentence["et"]))
+    by_video = {video.id: list(video.sentences()) for video in videos}
+    frequency = collections.Counter(w for sentences in by_video.values() for sentence in sentences if sentence["clean"]
+                                    for w in lower_words(sentence["et"]))
     previous = [lesson for level in json.loads(MAP.read_text())["levels"] for lesson in level["lessons"]] if MAP.exists() else []
     levels = []
     for level in json.loads(CURRICULUM.read_text())["levels"]:
         if "maxWords" in level:
-            pick_shorts = lambda word: sentence_shorts(word, sentences, frequency, level["maxWords"])
-            described = f"one sentence of up to {level['maxWords']} words"
+            pick_shorts = lambda word: sentence_shorts(word, by_video, frequency, level["maxWords"])
+            described = f"a short sentence of up to {level['maxWords']} words with the sentences around it, {MIN_SHORT_SECONDS}-{MAX_SHORT_SECONDS} seconds"
         else:
             pick_shorts = lambda word: clip_shorts(word, videos, level["clipSeconds"])
             described = f"about {level['clipSeconds']} seconds"

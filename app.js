@@ -103,7 +103,7 @@ const levelNote = () => mapDone()
   ? `${plural(PER_LEVEL-stats.free%PER_LEVEL, 'more right answer')} to level ${level+1}`
   : `${plural(lessonsLeft(), 'more lesson')} to ${level===mapLevels.length ? 'finish the map' : `level ${level+1}`}`;
 const levelTitle = () => mapDone() ? `Level ${level}` : `Level ${level} · ${mapLevels[level-1].theme}`;
-const CARDS_AHEAD = 3, RETRY_MS = 5000, SEEK_TIMEOUT_MS = 3000, HOLD_MS = 1200;
+const CARDS_AHEAD = 3, RETRY_MS = 5000, SEEK_TIMEOUT_MS = 3000;
 const slices = [], cards = [];
 const playable = [...videos], unseen = {};
 let queue = [], lastChannel = null, loading = false;
@@ -111,16 +111,19 @@ let shortsSinceQuiz = 0, plannedLesson = journey.next, pending = [];
 const isQuiz = i => !slices[i]?.video;
 const sleep = ms => new Promise(done=>setTimeout(done, ms));
 
-function sentenceSubs({s, e, et, en, pairs}){
-  return {et:[{s, e, words:toWords(et), pairs}], en:[{s, e, words:toWords(en), pairs:[]}]};
+function sentenceSubs({lines}){
+  return {
+    et:lines.map(({s, e, et, pairs})=>({s, e, words:toWords(et), pairs})),
+    en:lines.map(({s, e, en})=>({s, e, words:toWords(en), pairs:[]})),
+  };
 }
 
 const reviewQuiz = () => ({...missed[Math.floor(Math.random()*missed.length)], review:true});
 
 async function lessonCards(lesson, replay=false){
   const shorts = await Promise.all(lesson.shorts.filter(short=>videoById[short.video]).map(async (short, k)=>({
-    video:videoById[short.video], s:short.s, e:short.e, round:k+1, lesson:lesson.index, hold:!!short.pairs,
-    subs:short.pairs ? sentenceSubs(short) : await videoSubs(short.video),
+    video:videoById[short.video], s:short.s, e:short.e, round:k+1, lesson:lesson.index,
+    subs:short.lines ? sentenceSubs(short) : await videoSubs(short.video),
   })));
   const quiz = lesson.quizzes[Math.floor(Math.random()*lesson.quizzes.length)];
   if (!quiz) return shorts;
@@ -379,14 +382,6 @@ function playActive(){
 
 function restart(){ seekWithinPart(slices[active].s); playActive(); }
 
-let holdTimer;
-function endShort(sl){
-  if (!sl.hold) return restart();
-  player.pauseVideo();
-  const shown = active;
-  holdTimer = setTimeout(()=>{ if (active===shown && !userPaused) restart(); }, HOLD_MS);
-}
-
 function togglePlay(){
   if (!ready || isQuiz(active)) return;
   if (userPaused) return playActive();
@@ -589,7 +584,6 @@ function clearCard(i){
 function activate(i){
   clearCard(active);
   clearTimeout(watchdog);
-  clearTimeout(holdTimer);
   active = i; seekTarget = null; dragging = false;
   setPaused(false);
   setCaptionsOpen(false);
@@ -636,7 +630,7 @@ setInterval(()=>{
   const sl = slices[active], now = player.getCurrentTime(), playing = player.getPlayerState()===PLAYING;
   if (!dragging && (Math.abs(now-seekTarget)<1 || Date.now()>seekDeadline)) seekTarget = null;
   const t = seekTarget ?? now;
-  if (seekTarget===null && playing) t >= sl.e ? endShort(sl) : cards[active].classList.add('live');
+  if (seekTarget===null && playing) t >= sl.e ? restart() : cards[active].classList.add('live');
   if (!dragging) showProgress(t);
   if (!captionFrozen) for (const [lang, cues] of Object.entries(sl.subs)){
     showCue(document.getElementById(lang+active), cueAt(cues, t));
