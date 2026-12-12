@@ -11,3 +11,4 @@
 + [x] Cut current shorts at sentence boundaries so none starts or ends mid-sentence
 + [x] Start level 1 at about 10 second clips and grow the length level by level
 + [x] Score clips by difficulty at ingest and serve them on a fixed ladder of levels, with my level stored on the phone
++ [x] Quiz card every 2-3 shorts with score, answer streak, daily streak and daily goal
