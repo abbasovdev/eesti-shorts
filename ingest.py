@@ -8,7 +8,7 @@ from pathlib import Path
 SUBTITLES = Path(__file__).resolve().parent / "subtitles"
 CUES_PER_REQUEST = 40
 CLIPS_PER_REQUEST = 20
-CLIP_SECONDS = 60
+CLIP_LENGTHS = (10, 20, 30, 60, 90)
 CONTEXT_CUES = 6
 ATTEMPTS = 4
 MAX_GROUPED_WORDS = 4
@@ -121,7 +121,7 @@ def cut_after(cues, first, target):
     return closest(boundaries), False
 
 
-def sentence_clips(cues, target=CLIP_SECONDS):
+def sentence_clips(cues, target):
     clips, first, starts_cleanly = [], 0, True
     while first < len(cues):
         if seconds(cues[-1][1]) - seconds(cues[first][0]) < target * 1.5:
@@ -356,14 +356,30 @@ def rate(claude, clips):
     return claude.in_parts(len(clips), part, CLIPS_PER_REQUEST)
 
 
-def write_clips(path, cues, claude):
-    clips = sentence_clips(cues)
+def saved_clips(path):
+    return json.loads(path.read_text()) if path.exists() else []
+
+
+def missing_lengths(path):
+    return [length for length in CLIP_LENGTHS if length not in {row["seconds"] for row in saved_clips(path)}]
+
+
+def rated_clips(cues, target, claude):
+    clips = sentence_clips(cues, target)
     texts = [" ".join(text for _, _, text in cues[clip["first"]:clip["last"] + 1]) for clip in clips]
     spans = [(seconds(cues[clip["first"]][0]), seconds(cues[clip["last"]][1])) for clip in clips]
     speeds = [len(spoken_words(text)) / max(end - start, 1) for text, (start, end) in zip(texts, spans)]
-    levels = rate(claude, list(zip(speeds, texts)))
-    rows = [{"s": round(start, 3), "e": round(end, 3), "complete": clip["complete"], "level": level, "wordsPerSecond": round(speed, 2)}
-            for clip, (start, end), level, speed in zip(clips, spans, levels, speeds)]
+    complete = [n for n, clip in enumerate(clips) if clip["complete"]]
+    levels = dict(zip(complete, rate(claude, [(speeds[n], texts[n]) for n in complete])))
+    return [{"s": round(start, 3), "e": round(end, 3), "seconds": target, "complete": clip["complete"], "level": levels.get(n),
+             "wordsPerSecond": round(speed, 2)} for n, (clip, (start, end), speed) in enumerate(zip(clips, spans, speeds))]
+
+
+def write_clips(path, cues, claude):
+    rows = saved_clips(path)
+    for target in missing_lengths(path):
+        rows += rated_clips(cues, target, claude)
+    rows.sort(key=lambda row: (row["seconds"], row["s"]))
     partial = path.with_suffix(".partial")
     partial.write_text("[\n" + ",\n".join(json.dumps(row, separators=(",", ":")) for row in rows) + "\n]\n")
     partial.replace(path)
@@ -390,8 +406,8 @@ def ingest(video, out, downloader, claude):
         if not pairs.exists():
             log(video, f"matching words in {len(cues)} captions")
             write_pairs(pairs, align(claude, texts, [text for _, _, text in parse_srt(english.read_text())]))
-        if not clips.exists():
-            log(video, "rating clips")
+        if lengths := missing_lengths(clips):
+            log(video, f"rating {', '.join(map(str, lengths))} second clips")
             write_clips(clips, cues, claude)
         log(video, "done")
         return True

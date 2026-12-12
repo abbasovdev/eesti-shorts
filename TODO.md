@@ -1,7 +1,5 @@
 # To do
 
-- [ ] Keep only A1-A2 level clips in app, do not remove rest just hide them from me at this moment
-- [ ] Start level 1 at about 10 second clips and grow the length level by level
 - [ ] Score clips by difficulty at ingest and serve them on a fixed ladder of levels, with my level stored on the phone
 - [ ] Ingest kids' and slow speech channels for levels 1 and 2
 - [ ] Ingest new videos daily
@@ -14,3 +12,4 @@
 + [x] Hover a word in the Estonian captions to highlight the matching part in the English captions
 + [x] Randomize videos
 + [x] Ingest more videos
++ [x] Start level 1 at about 10 second clips and grow the length level by level

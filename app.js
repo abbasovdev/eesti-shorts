@@ -29,7 +29,10 @@ async function loadWordPairs(videoId){
   }
 }
 
-const SHOWN_LEVELS = ['A1', 'A2', 'B1'], MIN_WORDS_PER_SECOND = 1.2;
+const SHOWN_LEVELS = ['A1', 'A2', 'B1'], MIN_WORDS_PER_SECOND = 1.2, LEVEL_SECONDS = [10, 20, 30, 60, 90];
+const savedLevel = () => { try { return +localStorage.getItem('level'); } catch { return 0; } };
+let level = LEVEL_SECONDS[savedLevel()-1] ? savedLevel() : 1, generation = 0;
+const fitsLevel = ({s, e, seconds}) => e-s >= seconds*0.5 && e-s <= seconds*1.5;
 
 async function loadSlices(video){
   const [et, en, pairs, clips] = await Promise.all([
@@ -37,7 +40,7 @@ async function loadSlices(video){
     load(`subtitles/${video.id}/clips.json`).then(res=>res.json()),
   ]);
   et.forEach((cue, i)=>{ cue.pairs = pairs[i] ?? []; });
-  const shown = clips.filter(clip=>clip.complete && SHOWN_LEVELS.includes(clip.level) && clip.wordsPerSecond>=MIN_WORDS_PER_SECOND);
+  const shown = clips.filter(clip=>clip.seconds===LEVEL_SECONDS[level-1] && fitsLevel(clip) && clip.complete && SHOWN_LEVELS.includes(clip.level) && clip.wordsPerSecond>=MIN_WORDS_PER_SECOND);
   if (!shown.length) throw Object.assign(new Error(`${video.id}: no clips at your level`), {retryable:false});
   return shown.map(({s, e})=>({video, subs:{et, en}, s, e}));
 }
@@ -57,6 +60,7 @@ const icon = (name, body) => `<svg class="${name}" viewBox="0 0 24 24" aria-hidd
 const langIcon = code => icon('cc', `<rect x="2" y="4" width="20" height="16" rx="3"/><text x="12" y="15.2" text-anchor="middle">${code}</text>`);
 
 const captionsOpen = () => document.body.classList.contains('captionsOpen');
+const levelsOpen = () => document.body.classList.contains('levelsOpen');
 const pressed = lang => !document.body.classList.contains('hide'+lang);
 
 function cardHtml(sl, i){
@@ -71,6 +75,12 @@ function cardHtml(sl, i){
     <div class="sub et" id="et${i}"></div>
     <div class="controls">
       <a class="channel" href="https://www.youtube.com/channel/${channel.id}" target="_blank" rel="noopener" aria-label="${handle} on YouTube"><img class="logo" src="${channel.logo}" onerror="this.onerror=null;this.src='${channel.logoFallback}'" alt=""><span class="handle">${handle}</span></a>
+      <div class="levels">
+        <div class="menu">
+          ${[5, 4, 3, 2, 1].map(n=>`<button class="level" data-level="${n}" aria-label="Level ${n}, about ${LEVEL_SECONDS[n-1]} second shorts" aria-pressed="${n===level}"><span class="round">${n}</span></button>`).join('')}
+        </div>
+        <button class="levelsToggle" aria-label="Level ${level}" aria-expanded="${levelsOpen()}"><span class="round">L${level}</span></button>
+      </div>
       <div class="captions">
         <div class="menu">
           <button class="lang" data-lang="En" aria-label="English captions" aria-pressed="${pressed('En')}"><span class="round">${langIcon('EN')}</span></button>
@@ -121,10 +131,13 @@ async function loadAhead(){
   loading = true;
   while (playable.length && slices.length-active <= CARDS_AHEAD){
     const video = nextVideo();
+    const started = generation;
     try {
-      appendCards([await nextSlice(video)]);
+      const slice = await nextSlice(video);
+      if (started===generation) appendCards([slice]);
     } catch (err){
       console.error(err);
+      if (started!==generation) continue;
       if (err.retryable===false) playable.splice(playable.indexOf(video), 1);
       if (!slices.length && (err.retryable!==false || !playable.length)) showError(err);
       if (err.retryable!==false) await new Promise(done=>setTimeout(done, RETRY_MS));
@@ -251,6 +264,30 @@ function setCaptionsOpen(open){
   document.querySelectorAll('.captionsToggle').forEach(x=>x.setAttribute('aria-expanded', open));
 }
 
+function setLevelsOpen(open){
+  document.body.classList.toggle('levelsOpen', open);
+  document.querySelectorAll('.levelsToggle').forEach(x=>x.setAttribute('aria-expanded', open));
+}
+
+function setLevel(n){
+  setLevelsOpen(false);
+  if (n===level) return;
+  level = n;
+  try { localStorage.setItem('level', n); } catch {}
+  document.querySelectorAll('.level').forEach(x=>x.setAttribute('aria-pressed', +x.dataset.level===n));
+  document.querySelectorAll('.levelsToggle').forEach(x=>{
+    x.setAttribute('aria-label', `Level ${n}`);
+    x.querySelector('.round').textContent = `L${n}`;
+  });
+  for (const card of cards.splice(active+1)){ io.unobserve(card); card.remove(); }
+  slices.splice(active+1);
+  for (const id in unseen) delete unseen[id];
+  playable.splice(0, playable.length, ...videos);
+  queue = [];
+  generation++;
+  loadAhead();
+}
+
 function toggleLanguage(lang){
   const hidden = document.body.classList.toggle('hide'+lang);
   document.querySelectorAll(`[data-lang=${lang}]`).forEach(x=>x.setAttribute('aria-pressed', !hidden));
@@ -270,6 +307,7 @@ function activate(i){
   active = i; seekTarget = null; dragging = false;
   setPaused(false);
   setCaptionsOpen(false);
+  setLevelsOpen(false);
   feed.style.setProperty('--active', i);
   loadAhead();
   if (ready) showActive();
@@ -325,10 +363,12 @@ feed.addEventListener('click', ev=>{
     return;
   }
   const justUnmuted = enableSound();
-  const language = ev.target.closest('.lang');
+  const language = ev.target.closest('.lang'), levelButton = ev.target.closest('.level');
   if (language) toggleLanguage(language.dataset.lang);
-  else if (ev.target.closest('.captionsToggle')) setCaptionsOpen(!captionsOpen());
-  else if (captionsOpen()) setCaptionsOpen(false);
+  else if (levelButton) setLevel(+levelButton.dataset.level);
+  else if (ev.target.closest('.captionsToggle')){ setLevelsOpen(false); setCaptionsOpen(!captionsOpen()); }
+  else if (ev.target.closest('.levelsToggle')){ setCaptionsOpen(false); setLevelsOpen(!levelsOpen()); }
+  else if (captionsOpen() || levelsOpen()){ setCaptionsOpen(false); setLevelsOpen(false); }
   else if (ev.target.matches('.et .word')){
     if (!userPaused && !justUnmuted) togglePlay();
     highlightWord(ev.target);

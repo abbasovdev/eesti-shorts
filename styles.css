@@ -25,12 +25,14 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1
 .logo{flex:none;width:36px;height:36px;border-radius:50%;background:#272727}
 .handle{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .channel:hover .handle{text-decoration:underline}
-.captions{position:relative;flex:none}
+.captions,.levels{position:relative;flex:none}
 .menu{display:none;position:absolute;bottom:100%;left:0;margin-bottom:4px;border-radius:22px;background:#212121}
-.captionsOpen .menu{display:block}
-.lang,.captionsToggle{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:none;color:#fff;cursor:pointer}
+.captionsOpen .captions .menu,.levelsOpen .levels .menu{display:block}
+.lang,.captionsToggle,.level,.levelsToggle{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:none;color:#fff;cursor:pointer}
 .round{display:grid;place-items:center;width:36px;height:36px;border:1px solid rgba(255,255,255,.18);border-radius:50%;background:rgba(0,0,0,.55)}
-:is(.lang,.captionsToggle):hover .round{background:#3f3f3f}
+:is(.lang,.captionsToggle,.level,.levelsToggle):hover .round{background:#3f3f3f}
+:is(.level,.levelsToggle) .round{font:800 14px Figtree,system-ui,sans-serif}
+.level[aria-pressed=true] .round,.level[aria-pressed=true]:hover .round{background:#fff;color:#222}
 button:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 svg .solid{fill:currentColor}
