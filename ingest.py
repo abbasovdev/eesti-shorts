@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import argparse, difflib, json, os, re, subprocess, sys, tempfile, threading, time
+import argparse, difflib, functools, json, os, re, subprocess, sys, tempfile, threading, time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -383,6 +383,23 @@ def letters(text):
     return re.sub(r"\W", "", text.lower())
 
 
+@functools.cache
+def vocabulary(language):
+    return frozenset(letters(word) for path in SUBTITLES.glob(f"*/{language}.srt")
+                     for _, _, text in parse_srt(path.read_text()) for word in text.split())
+
+
+def looks_estonian(option):
+    estonian, english = vocabulary("et"), vocabulary("en")
+    return any(re.search(r"[õäöüšž]", word.lower()) or (letters(word) in estonian and letters(word) not in english)
+               for word in option.split())
+
+
+def looks_english(option):
+    estonian, english = vocabulary("et"), vocabulary("en")
+    return all(letters(word) in english and letters(word) not in estonian for word in option.split())
+
+
 def quiz_cue(cues, first, last, phrase):
     wanted = letters(phrase)
     alone = [k for k in range(first, last + 1) if wanted in letters(cues[k][2])]
@@ -401,6 +418,10 @@ def make_quiz(kind, fields, cues, first, last):
     if len(estonian.split()) > MAX_QUIZ_WORDS or len(answer.split()) > MAX_QUIZ_WORDS:
         return None
     heard = {letters(word) for _, _, text in cues[first:last + 1] for word in text.split()}
+    if kind == "meaning" and any(map(looks_estonian, [answer, *wrong])):
+        return None
+    if kind != "meaning" and any(map(looks_english, [answer, *wrong])):
+        return None
     if kind == "meaning" and any(letters(option) in transcript or heard & {letters(word) for word in option.split() if len(word) > 3}
                                  for option in [answer, *wrong]):
         return None
