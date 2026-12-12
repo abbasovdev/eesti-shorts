@@ -29,10 +29,10 @@ async function loadWordPairs(videoId){
   }
 }
 
-const SHOWN_LEVELS = ['A1', 'A2', 'B1'], MIN_WORDS_PER_SECOND = 1.2, LEVEL_SECONDS = [10, 20, 30, 60, 90];
-const savedLevel = () => { try { return +localStorage.getItem('level'); } catch { return 0; } };
-let level = LEVEL_SECONDS[savedLevel()-1] ? savedLevel() : 1, generation = 0;
-const fitsLevel = ({s, e, seconds}) => e-s >= seconds*0.5 && e-s <= seconds*1.5;
+const LEVEL_SECONDS = [10, 20, 30, 60, 90];
+const saved = (key, fallback) => { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } };
+const save = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} };
+let level = LEVEL_SECONDS[saved('level', 1)-1] ? saved('level', 1) : 1, generation = 0;
 
 async function loadSlices(video){
   const [et, en, pairs, clips] = await Promise.all([
@@ -40,10 +40,21 @@ async function loadSlices(video){
     load(`subtitles/${video.id}/clips.json`).then(res=>res.json()),
   ]);
   et.forEach((cue, i)=>{ cue.pairs = pairs[i] ?? []; });
-  const shown = clips.filter(clip=>clip.seconds===LEVEL_SECONDS[level-1] && fitsLevel(clip) && clip.complete && SHOWN_LEVELS.includes(clip.level) && clip.wordsPerSecond>=MIN_WORDS_PER_SECOND);
+  const shown = clips.filter(clip=>clip.shown && clip.seconds===LEVEL_SECONDS[level-1]);
   if (!shown.length) throw Object.assign(new Error(`${video.id}: no clips at your level`), {retryable:false});
-  return shown.map(({s, e})=>({video, subs:{et, en}, s, e}));
+  return shown.map(({s, e, quiz})=>({video, subs:{et, en}, s, e, quiz:quiz && quizFor(quiz, video, et, en)}));
 }
+
+const quizFor = (quiz, video, et, en) => ({...quiz, key:`${video.id}/${quiz.cue}/${quiz.question}`,
+  et:et[quiz.cue]?.words.join(' ') ?? '', en:en[quiz.cue]?.words.join(' ') ?? ''});
+
+const DAILY_GOAL = 10, MAX_MISSED = 50;
+const today = () => new Date().toLocaleDateString('sv');
+const yesterday = () => new Date(Date.now()-864e5).toLocaleDateString('sv');
+const stats = {score:0, streak:0, day:today(), correct:0, days:0, goalDay:'', ...saved('stats', {})};
+if (stats.day!==today()) Object.assign(stats, {day:today(), correct:0});
+let missed = saved('missed', []);
+const dailyStreak = () => [today(), yesterday()].includes(stats.goalDay) ? stats.days : 0;
 
 function showError(err){
   feed.className = 'ph';
@@ -55,12 +66,55 @@ const CARDS_AHEAD = 3, RETRY_MS = 5000, SEEK_TIMEOUT_MS = 3000;
 const slices = [], cards = [];
 const playable = [...videos], unseen = {};
 let queue = [], lastChannel = null, loading = false;
+const randomGap = () => 2 + Math.floor(Math.random()*2);
+let shortsSinceQuiz = 0, quizGap = randomGap();
+const isQuiz = i => !slices[i]?.video;
+
+function pickQuiz(){
+  if (missed.length && Math.random()<0.5) return {...missed[Math.floor(Math.random()*missed.length)], review:true};
+  return slices.slice(-shortsSinceQuiz).reverse().find(sl=>sl.quiz)?.quiz;
+}
 
 const icon = (name, body) => `<svg class="${name}" viewBox="0 0 24 24" aria-hidden="true">${body}</svg>`;
 const langIcon = code => icon('cc', `<rect x="2" y="4" width="20" height="16" rx="3"/><text x="12" y="15.2" text-anchor="middle">${code}</text>`);
 
 const captionsOpen = () => document.body.classList.contains('captionsOpen');
 const levelsOpen = () => document.body.classList.contains('levelsOpen');
+const escapeHtml = text => text.replace(/[&<>"']/g, ch=>`&#${ch.charCodeAt(0)};`);
+
+function ringHtml(){
+  const progress = Math.min(stats.correct/DAILY_GOAL, 1);
+  return `<svg class="ring" viewBox="0 0 36 36" aria-hidden="true"><circle class="track" cx="18" cy="18" r="15"/>${progress ? `<circle class="fill" cx="18" cy="18" r="15" pathLength="100" stroke-dasharray="${progress*100} 100"/>` : ''}</svg>`;
+}
+
+const statsHtml = () => `<span class="goal">${ringHtml()}<span class="days">${dailyStreak()}</span></span><span class="score">⭐ ${stats.score}</span>`;
+const statsLabel = () => `${stats.correct} of ${DAILY_GOAL} correct today, ${dailyStreak()} day streak, score ${stats.score}`;
+
+const hudHtml = () => `
+  <span class="today">${ringHtml()}<span>${Math.min(stats.correct, DAILY_GOAL)}/${DAILY_GOAL} today</span></span>
+  <span title="Days in a row">📅 ${dailyStreak()}</span>
+  <span title="Correct in a row">🔥 ${stats.streak}</span>
+  <span title="Score">⭐ ${stats.score}</span>`;
+
+const QUIZ_TITLES = {meaning:'What does this mean?', reverse:'How do you say this in Estonian?', gap:'Fill the gap'};
+
+function quizHtml({quiz}, i){
+  const question = escapeHtml(quiz.question).replace('___', '<span class="blank"></span>');
+  const choices = shuffle([quiz.answer, ...quiz.wrong]);
+  return `
+<section class="card quizCard" data-i="${i}">
+  <div class="quiz">
+    <div class="hud">${hudHtml()}</div>
+    <div class="ask">
+      <p class="kind">${quiz.review ? 'Review · ' : ''}${QUIZ_TITLES[quiz.type]}</p>
+      <p class="question ${quiz.type==='reverse' ? 'inEn' : 'inEt'}">${question}</p>
+    </div>
+    <div class="choices">${choices.map(choice=>`<button class="choice" data-correct="${choice===quiz.answer}">${escapeHtml(choice)}</button>`).join('')}</div>
+    <div class="feedback" aria-live="polite"></div>
+    <p class="next">Swipe up for the next short</p>
+  </div>
+</section>`;
+}
 const pressed = lang => !document.body.classList.contains('hide'+lang);
 
 function cardHtml(sl, i){
@@ -75,6 +129,7 @@ function cardHtml(sl, i){
     <div class="sub et" id="et${i}"></div>
     <div class="controls">
       <a class="channel" href="https://www.youtube.com/channel/${channel.id}" target="_blank" rel="noopener" aria-label="${handle} on YouTube"><img class="logo" src="${channel.logo}" onerror="this.onerror=null;this.src='${channel.logoFallback}'" alt=""><span class="handle">${handle}</span></a>
+      <div class="stats" role="img" aria-label="${statsLabel()}">${statsHtml()}</div>
       <div class="levels">
         <div class="menu">
           ${[5, 4, 3, 2, 1].map(n=>`<button class="level" data-level="${n}" aria-label="Level ${n}, about ${LEVEL_SECONDS[n-1]} second shorts" aria-pressed="${n===level}"><span class="round">${n}</span></button>`).join('')}
@@ -99,7 +154,7 @@ function appendCards(added){
   if (!slices.length){ feed.className = ''; feed.replaceChildren(screen); }
   const first = slices.length;
   slices.push(...added);
-  feed.insertAdjacentHTML('beforeend', added.map((sl,k)=>cardHtml(sl, first+k)).join(''));
+  feed.insertAdjacentHTML('beforeend', added.map((sl,k)=>(sl.quiz && !sl.video ? quizHtml : cardHtml)(sl, first+k)).join(''));
   for (const card of [...feed.querySelectorAll('.card')].slice(first)){ cards.push(card); io.observe(card); }
   if (!player) makePlayer();
 }
@@ -134,7 +189,10 @@ async function loadAhead(){
     const started = generation;
     try {
       const slice = await nextSlice(video);
-      if (started===generation) appendCards([slice]);
+      if (started!==generation) continue;
+      appendCards([slice]);
+      const quiz = ++shortsSinceQuiz>=quizGap && pickQuiz();
+      if (quiz){ appendCards([{quiz}]); shortsSinceQuiz = 0; quizGap = randomGap(); }
     } catch (err){
       console.error(err);
       if (started!==generation) continue;
@@ -155,7 +213,7 @@ function makePlayer(wait=5000){
   if (!apiReady || !slices.length) return;
   const slot = document.createElement('div');
   screen.querySelector('.vid').replaceChildren(slot);
-  const {s, video} = slices[active];
+  const {s, video} = slices.slice(0, active+1).findLast(sl=>sl.video);
   const vars = {start:Math.floor(s), playsinline:1, controls:0, disablekb:1, fs:0, rel:0, iv_load_policy:3, cc_load_policy:0};
   if (location.protocol.startsWith('http')) vars.origin = location.origin;
   playerVideoId = video.id;
@@ -168,11 +226,14 @@ function makePlayer(wait=5000){
 }
 
 function onState(state){
+  if (isQuiz(active)) return player.pauseVideo();
   if (state===ENDED) restart();
   if (state===PLAYING){ hasPlayed = true; setPaused(false); }
 }
 
 function showActive(){
+  document.body.classList.toggle('quizActive', isQuiz(active));
+  if (isQuiz(active)) return player.pauseVideo();
   const {s, video} = slices[active];
   if (playerVideoId===video.id) return restart();
   playerVideoId = video.id;
@@ -233,7 +294,7 @@ const isStalled = state => hasPlayed ? state===PAUSED : ![PLAYING,BUFFERING].inc
 
 let watchdog;
 function playActive(){
-  if (!ready) return;
+  if (!ready || isQuiz(active)) return;
   setPaused(false);
   applySound();
   player.playVideo();
@@ -246,7 +307,7 @@ function playActive(){
 function restart(){ seekWithinPart(slices[active].s); playActive(); }
 
 function togglePlay(){
-  if (!ready) return;
+  if (!ready || isQuiz(active)) return;
   if (userPaused) return playActive();
   setPaused(true);
   player.pauseVideo();
@@ -273,7 +334,7 @@ function setLevel(n){
   setLevelsOpen(false);
   if (n===level) return;
   level = n;
-  try { localStorage.setItem('level', n); } catch {}
+  save('level', n);
   document.querySelectorAll('.level').forEach(x=>x.setAttribute('aria-pressed', +x.dataset.level===n));
   document.querySelectorAll('.levelsToggle').forEach(x=>{
     x.setAttribute('aria-label', `Level ${n}`);
@@ -282,10 +343,67 @@ function setLevel(n){
   for (const card of cards.splice(active+1)){ io.unobserve(card); card.remove(); }
   slices.splice(active+1);
   for (const id in unseen) delete unseen[id];
+  shortsSinceQuiz = 0;
   playable.splice(0, playable.length, ...videos);
   queue = [];
   generation++;
   loadAhead();
+}
+
+function answer(choice){
+  const card = choice.closest('.quizCard'), {quiz} = slices[+card.dataset.i];
+  if (card.classList.contains('answered')) return;
+  card.classList.add('answered');
+  const right = choice.dataset.correct==='true';
+  for (const button of card.querySelectorAll('.choice')){
+    button.disabled = true;
+    button.classList.toggle('right', button.dataset.correct==='true');
+  }
+  if (!right) choice.classList.add('wrong');
+  const reachedGoal = right ? scoreRight(quiz) : scoreWrong(quiz);
+  const feedback = card.querySelector('.feedback');
+  feedback.innerHTML = right
+    ? `<p class="points">+${reachedGoal.points}</p><p>${stats.streak>1 ? `🔥 ${stats.streak} in a row` : 'Correct!'}${reachedGoal.goal ? ' · Daily goal reached!' : ''}</p>`
+    : `<p>Not quite. It was <b>${escapeHtml(quiz.answer)}</b>.</p><p class="sentence inEt">${escapeHtml(quiz.et)}</p><p class="sentence inEn">${escapeHtml(quiz.en)}</p>`;
+  if (right && (reachedGoal.goal || stats.streak%5===0)) celebrate(card);
+  refreshStats();
+}
+
+function scoreRight(quiz){
+  stats.streak++;
+  const points = 10 + 5*Math.min(stats.streak-1, 4);
+  stats.score += points;
+  stats.correct++;
+  const goal = stats.correct===DAILY_GOAL;
+  if (goal){
+    stats.days = stats.goalDay===yesterday() ? stats.days+1 : stats.goalDay===today() ? stats.days : 1;
+    stats.goalDay = today();
+  }
+  missed = missed.filter(item=>item.key!==quiz.key);
+  save('stats', stats);
+  save('missed', missed);
+  return {points, goal};
+}
+
+function scoreWrong(quiz){
+  stats.streak = 0;
+  const {review, ...item} = quiz;
+  missed = [item, ...missed.filter(other=>other.key!==quiz.key)].slice(0, MAX_MISSED);
+  save('stats', stats);
+  save('missed', missed);
+  return {};
+}
+
+function refreshStats(){
+  document.querySelectorAll('.stats').forEach(el=>{ el.innerHTML = statsHtml(); el.setAttribute('aria-label', statsLabel()); });
+  document.querySelectorAll('.hud').forEach(el=>{ el.innerHTML = hudHtml(); });
+}
+
+function celebrate(card){
+  const burst = Object.assign(document.createElement('div'), {className:'confetti'});
+  burst.innerHTML = Array.from({length:40}, (_, k)=>`<i style="--x:${Math.random()*100}%;--d:${0.6+Math.random()*0.9}s;--r:${Math.random()*720-360}deg;--c:${['#ffd166','#0a5cff','#1f8f4e','#ffffff','#ef476f'][k%5]}"></i>`).join('');
+  card.append(burst);
+  setTimeout(()=>burst.remove(), 1800);
 }
 
 function toggleLanguage(lang){
@@ -295,6 +413,7 @@ function toggleLanguage(lang){
 
 function clearCard(i){
   cards[i].classList.remove('live', 'paused');
+  if (isQuiz(i)) return;
   for (const lang of ['et','en']) showCue(document.getElementById(lang+i), null);
   const bar = document.getElementById('g'+i);
   bar.value = 0;
@@ -328,7 +447,7 @@ function showProgress(t){
 }
 
 function seekWithinPart(t){
-  if (!ready) return;
+  if (!ready || isQuiz(active)) return;
   const sl = slices[active];
   unfreezeCaption();
   seekTarget = Math.max(sl.s, Math.min(sl.e-0.5, t));
@@ -346,7 +465,7 @@ for (const type of ['pointerup','pointercancel']) document.addEventListener(type
 feed.addEventListener('input', ev=>seekWithinPart(slices[active].s + +ev.target.value));
 
 setInterval(()=>{
-  if (!ready) return;
+  if (!ready || isQuiz(active)) return;
   const sl = slices[active], now = player.getCurrentTime(), playing = player.getPlayerState()===PLAYING;
   if (!dragging && (Math.abs(now-seekTarget)<1 || Date.now()>seekDeadline)) seekTarget = null;
   const t = seekTarget ?? now;
@@ -362,6 +481,8 @@ feed.addEventListener('click', ev=>{
     if (!userPaused) togglePlay();
     return;
   }
+  const choice = ev.target.closest('.choice');
+  if (choice) return answer(choice);
   const justUnmuted = enableSound();
   const language = ev.target.closest('.lang'), levelButton = ev.target.closest('.level');
   if (language) toggleLanguage(language.dataset.lang);
